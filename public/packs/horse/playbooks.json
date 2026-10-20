@@ -1,0 +1,391 @@
+[
+ {
+  "id": "daily-health-check",
+  "title": "Daily health check (TPR & gut sounds)",
+  "category": "first-aid",
+  "minutes": 10,
+  "frequency": "Daily, and whenever something seems wrong",
+  "summary": "Knowing your horse's normal temperature, pulse, breathing, gut sounds and droppings lets you spot colic and illness early.",
+  "steps": [
+   {
+    "title": "Look before you touch",
+    "body": "From outside the stable, check posture, appetite, alertness and whether hay and water have been used. Count droppings — most horses pass 8–12 piles a day.",
+    "focus": [
+     "small-colon",
+     "skin-coat"
+    ],
+    "why": "Fewer droppings or untouched hay is often the first sign of colic."
+   },
+   {
+    "title": "Count the breathing",
+    "body": "Watch the flank rise and fall for 30 seconds and double it. Normal at rest is about 8–16 breaths a minute.",
+    "focus": [
+     "lungs"
+    ]
+   },
+   {
+    "title": "Take the pulse",
+    "body": "Press two fingers under the jawbone where the facial artery crosses it, or listen behind the left elbow. Normal adult rate is 28–44 beats a minute.",
+    "focus": [
+     "facial-artery",
+     "heart"
+    ],
+    "warning": "A resting rate over 60, especially with colic signs, is an emergency."
+   },
+   {
+    "title": "Take the temperature",
+    "body": "Use a lubricated digital thermometer in the rectum, standing close to the hindquarters at the side, not behind. Normal is about 37.2–38.3 °C.",
+    "focus": [
+     "sacrum-tail"
+    ],
+    "warning": "Never stand directly behind a horse. Use a thermometer with a string and clip so it cannot be lost."
+   },
+   {
+    "title": "Listen for gut sounds",
+    "body": "Put an ear or stethoscope on the upper and lower flank on both sides, about a minute each. You should hear gurgling and rumbling every few seconds.",
+    "focus": [
+     "caecum",
+     "large-colon",
+     "small-intestine"
+    ],
+    "why": "A silent gut on one or both sides is an early colic warning."
+   },
+   {
+    "title": "Check gums and hydration",
+    "body": "Gums should be moist and salmon-pink; pressed gum should return to pink within 2 seconds. Pinch skin on the shoulder — it should flatten in 1–2 seconds.",
+    "focus": [
+     "jugular-vein",
+     "skin-coat"
+    ]
+   },
+   {
+    "title": "Run hands down the legs",
+    "body": "Feel each leg for heat, swelling or pain, especially the back of the cannons. Feel the digital pulse at the back of the fetlock — it should be faint.",
+    "focus": [
+     "flexor-tendons",
+     "fetlock-sesamoids",
+     "digital-vessels"
+    ],
+    "warning": "A bounding digital pulse with warm feet may be laminitis — call a vet."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "hoof-care",
+  "title": "Picking out feet & farrier schedule",
+  "category": "grooming",
+  "minutes": 10,
+  "frequency": "Daily picking; farrier every 6–8 weeks",
+  "summary": "\"No foot, no horse.\" Daily cleaning catches stones, nails and thrush; regular trimming keeps the legs sound.",
+  "steps": [
+   {
+    "title": "Pick up the foot safely",
+    "body": "Stand beside the shoulder facing the tail, run your hand down the back of the leg and squeeze gently above the fetlock until the horse lifts the foot.",
+    "focus": [
+     "cannon-splint-bones",
+     "fetlock-sesamoids"
+    ],
+    "warning": "Keep your head and feet out of the way; for the hind feet stand close to the hip, never directly behind."
+   },
+   {
+    "title": "Clean from heel to toe",
+    "body": "Use a hoof pick from heel towards toe, clearing the grooves on both sides of the frog and the central groove.",
+    "focus": [
+     "frog",
+     "sole"
+    ],
+    "why": "Working away from the frog avoids jabbing it."
+   },
+   {
+    "title": "Check for thrush and punctures",
+    "body": "Smell and look: black, foul material in the frog grooves is thrush. Look for nails, thorns or stones in the sole.",
+    "focus": [
+     "frog",
+     "sole"
+    ],
+    "warning": "If you find a nail, do not pull it out if the horse will stand — call the vet so it can be X-rayed."
+   },
+   {
+    "title": "Inspect wall and shoe",
+    "body": "Look for cracks, loose clenches, risen nails or a shifted shoe. Check the coronary band for cuts.",
+    "focus": [
+     "hoof-wall",
+     "coronary-band"
+    ]
+   },
+   {
+    "title": "Feel for heat and pulse",
+    "body": "Compare the warmth of all four hooves and feel the digital pulses.",
+    "focus": [
+     "hoof-wall",
+     "digital-vessels",
+     "coffin-bone"
+    ]
+   },
+   {
+    "title": "Book the farrier",
+    "body": "Trim or reshoe every 6–8 weeks (sooner for fast-growing or problem feet). Do not leave shoes on too long.",
+    "focus": [
+     "hoof-wall",
+     "navicular-bone",
+     "flexor-tendons"
+    ],
+    "why": "Long toes and low heels overload the navicular area and the tendons."
+   },
+   {
+    "title": "Keep footing dry",
+    "body": "Remove wet bedding and manure daily and give horses a dry standing area in the rainy season.",
+    "focus": [
+     "frog",
+     "sole"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "feeding-colic-prevention",
+  "title": "Forage, water & colic prevention",
+  "category": "nutrition",
+  "minutes": 15,
+  "frequency": "Daily routine, weekly condition check",
+  "summary": "Horses are built to eat fibre almost continuously. Plenty of forage and water and slow diet changes prevent most colic and laminitis.",
+  "steps": [
+   {
+    "title": "Forage first",
+    "body": "Provide clean hay, grass or other forage at roughly 1.5–2% of body weight a day (about 7–10 kg for a 450–500 kg horse).",
+    "focus": [
+     "caecum",
+     "large-colon",
+     "stomach"
+    ],
+    "why": "Fibre feeds the gut microbes and protects the stomach lining."
+   },
+   {
+    "title": "Keep grain meals small",
+    "body": "If concentrates are needed for hard work, split them into several small meals (no more than about 2 kg each for an average horse) and give hay first.",
+    "focus": [
+     "stomach",
+     "small-intestine"
+    ],
+    "warning": "A horse that breaks into the feed store and gorges on grain is an emergency — call a vet before signs appear."
+   },
+   {
+    "title": "Unlimited clean water",
+    "body": "Horses drink about 25–55 litres a day, much more in heat. Check and refill buckets and troughs at least twice daily.",
+    "focus": [
+     "large-colon",
+     "kidneys"
+    ],
+    "why": "Dehydration is a major cause of impaction colic at the pelvic flexure."
+   },
+   {
+    "title": "Salt",
+    "body": "Offer a plain salt lick or add salt to feed as advised, especially for working horses in the hot season.",
+    "focus": [
+     "kidneys",
+     "skin-coat"
+    ]
+   },
+   {
+    "title": "Change diets slowly",
+    "body": "Change hay type or concentrates gradually over 1–2 weeks.",
+    "focus": [
+     "caecum",
+     "large-colon"
+    ],
+    "why": "Sudden changes upset the hind-gut microbes and cause colic, diarrhoea and laminitis."
+   },
+   {
+    "title": "Avoid sand and dangerous feed",
+    "body": "Feed off the ground on sandy soil. Never feed mouldy feed, grass clippings or cattle/poultry feeds (some contain ionophores that are fatal to horses).",
+    "focus": [
+     "large-colon",
+     "liver",
+     "heart"
+    ]
+   },
+   {
+    "title": "Score body condition",
+    "body": "Every month feel the ribs (easy to feel, not seen), the crest of the neck and the tailhead.",
+    "focus": [
+     "rib-cage",
+     "epaxial-muscles"
+    ],
+    "why": "Overweight horses are at high risk of laminitis."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "dental-deworming",
+  "title": "Teeth & targeted deworming",
+  "category": "prevention",
+  "minutes": 10,
+  "frequency": "Dental check yearly; faecal egg count 2–4 times a year",
+  "summary": "Good teeth and smart worm control keep weight on and colic away. Test droppings before deworming instead of dosing blindly.",
+  "steps": [
+   {
+    "title": "Watch your horse eat",
+    "body": "Look for dropping feed (quidding), slow chewing, head tilting, or long fibres and whole grains in the droppings.",
+    "focus": [
+     "teeth",
+     "skull"
+    ]
+   },
+   {
+    "title": "Book a dental check",
+    "body": "Have a vet or qualified equine dental technician examine and float (rasp) the teeth at least once a year, twice for young and old horses.",
+    "focus": [
+     "teeth",
+     "skull"
+    ],
+    "why": "Sharp enamel points cut the cheeks; wolf teeth can interfere with the bit."
+   },
+   {
+    "title": "Collect a fresh dung sample",
+    "body": "Pick up a few fresh balls of dung (less than 12 hours old), seal in a bag, label and take to the vet lab for a faecal egg count.",
+    "focus": [
+     "small-colon",
+     "large-colon"
+    ]
+   },
+   {
+    "title": "Treat according to results",
+    "body": "Your vet will advise which horses need deworming and with what drug. Horses with low counts may not need treating.",
+    "focus": [
+     "small-intestine",
+     "caecum"
+    ],
+    "why": "Over-use of dewormers has created resistant worms worldwide."
+   },
+   {
+    "title": "Check that the dewormer worked",
+    "body": "A repeat egg count 10–14 days after deworming shows if the drug worked on your farm.",
+    "focus": [
+     "large-colon"
+    ],
+    "warning": "Market dewormers can be fake or diluted — buy from trusted veterinary suppliers."
+   },
+   {
+    "title": "Don't forget tapeworms and bots",
+    "body": "Ask the vet about tapeworm and bot treatments once or twice a year, as these are not well detected by routine egg counts.",
+    "focus": [
+     "caecum",
+     "stomach",
+     "aorta"
+    ]
+   },
+   {
+    "title": "Manage the pasture",
+    "body": "Remove droppings from paddocks at least twice a week, avoid overcrowding and do not spread fresh horse manure on grazing.",
+    "focus": [
+     "small-intestine"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "working-horse-welfare",
+  "title": "Tack fit, heat stress & working-horse welfare",
+  "category": "welfare",
+  "minutes": 15,
+  "frequency": "Before and after every ride, drive or durbar",
+  "summary": "Polo, racing, durbar and transport horses work hard in the heat. Good tack, rest, shade and water protect them.",
+  "steps": [
+   {
+    "title": "Check the saddle fit",
+    "body": "With the rider on, there should be 2–3 fingers clearance over the withers, and the saddle must not sit behind the last rib.",
+    "focus": [
+     "thoracic-spine",
+     "epaxial-muscles",
+     "lumbar-spine"
+    ]
+   },
+   {
+    "title": "Check bridle, bit and girth",
+    "body": "Make sure the bit sits comfortably without pinching and the girth and breastplate do not rub. Durbar decorations must not dig into skin.",
+    "focus": [
+     "teeth",
+     "skull",
+     "pectorals",
+     "skin-coat"
+    ],
+    "warning": "Sharp or harsh bits, tight nosebands and spurs cause pain and injury."
+   },
+   {
+    "title": "Feel for sores after work",
+    "body": "Run hands over the back, girth, chest and face after untacking. Rest the horse from tack until any sore has healed.",
+    "focus": [
+     "skin-coat",
+     "epaxial-muscles"
+    ]
+   },
+   {
+    "title": "Work in the cool hours",
+    "body": "In the hot season, schedule work early in the morning or late afternoon and give breaks in shade.",
+    "focus": [
+     "skin-coat",
+     "heart"
+    ],
+    "why": "Horses produce huge heat in muscles and cool mainly by sweating."
+   },
+   {
+    "title": "Water and electrolytes",
+    "body": "Offer water often during and after work — small regular drinks are safe even when hot. Give electrolytes after heavy sweating as advised by a vet.",
+    "focus": [
+     "kidneys",
+     "large-colon"
+    ],
+    "why": "The old belief that hot horses should not drink is wrong; dehydration is far more dangerous."
+   },
+   {
+    "title": "Cool down properly",
+    "body": "Hose or sponge the whole body with plenty of cool water and keep applying until breathing settles. Walk quietly in shade.",
+    "focus": [
+     "skin-coat",
+     "lungs",
+     "hindquarter-muscles"
+    ],
+    "warning": "Temperature above 40 °C, breathing that will not settle, stumbling or stopping sweating are emergencies."
+   },
+   {
+    "title": "Rest days and load",
+    "body": "Give at least one rest day a week, match rider and load to the horse's size, and never work lame, thin or sick horses.",
+    "focus": [
+     "flexor-tendons",
+     "suspensory-ligament",
+     "rib-cage"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

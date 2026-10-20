@@ -1,0 +1,2252 @@
+[
+ {
+  "id": "skin-fur",
+  "name": "Skin & fur",
+  "latin": "Integumentum commune",
+  "system": "integumentary",
+  "function": "A dense coat over thin, delicate skin. Fur insulates and protects; rabbits have almost no sweat glands, so they cannot cool down by sweating. Most rabbits moult two or more times a year.",
+  "commonConditions": [
+   "Fur mites (Cheyletiella — \"walking dandruff\", can bite people)",
+   "Sarcoptic and notoedric mange (crusts on nose, lips, ears, feet)",
+   "Ringworm (fungal; can spread to people)",
+   "Fly strike (maggots in soiled fur)",
+   "Urine scald and matted fur around the bottom"
+  ],
+  "careTips": [
+   "Brush weekly, and daily during a moult — rabbits groom themselves and swallow loose fur.",
+   "Check the bottom and tail area every day, twice a day in hot or fly-heavy weather.",
+   "Part the fur along the back and behind the neck to look for dandruff, crusts or bald patches."
+  ],
+  "vetNotes": [
+   "Rabbit skin tears very easily; clipping matted fur is best done by a vet or trained groomer.",
+   "Skin scrapes, tape tests and fungal culture identify mites and ringworm; ivermectin or selamectin are commonly used by vets for mites, and in meat rabbits the meat withdrawal period must be observed."
+  ],
+  "traditionalNotes": [
+   "Neem (dogonyaro) leaf preparations are traditionally applied for skin parasites; evidence in rabbits is limited and they can irritate skin."
+  ],
+  "safetyFlags": [
+   "Never use fipronil (e.g. Frontline) on rabbits — it has caused deaths.",
+   "Do not bathe rabbits or dip them in water — they chill, panic and can injure their spine. Never use kerosene, engine oil or insecticide sprays on the skin."
+  ],
+  "seeVetIf": [
+   "Bald patches, crusts or heavy dandruff",
+   "Any maggots or a bad smell from the fur — emergency",
+   "Wet, stained or sore skin around the bottom"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "skin-fur"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "ear-pinna",
+  "name": "Ear flaps (pinnae)",
+  "latin": "Auricula",
+  "system": "integumentary",
+  "function": "Large, mobile ear flaps that funnel sound and act as the rabbit's radiator: a dense network of blood vessels sheds body heat. Lop-eared breeds carry them hanging down.",
+  "commonConditions": [
+   "Ear mites (Psoroptes cuniculi) — thick brown crusts inside the ear",
+   "Heat stress (hot, very red ears)",
+   "Fly and mosquito bites (which can spread myxomatosis where it occurs)",
+   "Ear-tip injuries from fights"
+  ],
+  "careTips": [
+   "Look inside both ears weekly for crusts, wax build-up or redness.",
+   "Feel the ears: cool-to-warm is normal; very hot ears suggest overheating, very cold ears can signal shock or illness.",
+   "Never lift or hold a rabbit by its ears."
+  ],
+  "vetNotes": [
+   "Psoroptes crusts are very painful; vets treat the mites (commonly with ivermectin or selamectin) and let crusts soften and fall off rather than peeling them.",
+   "Lop ears have a fold at the base that narrows the canal and predisposes to ear infection."
+  ],
+  "traditionalNotes": [
+   "Vegetable or palm-kernel oil is sometimes dropped into ears to soften mite crusts; this may loosen crusts but does not reliably kill all mites."
+  ],
+  "safetyFlags": [
+   "Never pick or pull off ear crusts — the skin underneath bleeds and it is very painful.",
+   "Never put kerosene, engine oil, petrol or insecticides in the ears."
+  ],
+  "seeVetIf": [
+   "Crusts, scratching at the ears or head shaking",
+   "Head tilt or loss of balance",
+   "Swollen ears or eyelids (possible myxomatosis)"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "ear-pinna"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "dewlap",
+  "name": "Dewlap",
+  "latin": "Plica cutanea colli",
+  "system": "integumentary",
+  "function": "A fold of skin and fat under the chin, largest in adult does (especially unspayed females), who pull fur from it to line the nest before kindling.",
+  "commonConditions": [
+   "Moist dermatitis (\"wet dewlap\") from drinking from bowls or drooling",
+   "Fly strike in wet dewlap skin",
+   "Fat build-up in overweight rabbits"
+  ],
+  "careTips": [
+   "Check under the chin weekly — the fur should be dry and clean.",
+   "A drip-bottle or shallow, wide bowl can stop a big dewlap dipping into water.",
+   "Some fur loss here in a pregnant doe is normal nest-building."
+  ],
+  "vetNotes": [
+   "A constantly wet dewlap is often a sign of dental disease (drooling), not just a drinking problem.",
+   "A large dewlap can make skin folds and the jugular area hard to reach for grooming."
+  ],
+  "traditionalNotes": [
+   "Some keepers dust wet skin folds with wood ash or powders; these do not treat infection and can irritate sore skin."
+  ],
+  "safetyFlags": [
+   "Wet skin in hot weather attracts flies — treat a wet dewlap as a fly-strike risk."
+  ],
+  "seeVetIf": [
+   "Red, smelly or oozing skin under the chin",
+   "Drooling or a wet chin with eating problems",
+   "Maggots — emergency"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "dewlap"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "scent-glands",
+  "name": "Scent glands",
+  "latin": "Glandulae odoriferae (mentalis, inguinales, anales)",
+  "system": "integumentary",
+  "function": "Chin (submandibular) glands mark territory when a rabbit rubs its chin on objects (\"chinning\"); paired inguinal glands in small pouches either side of the genitals produce a brown waxy, strong-smelling secretion; anal glands scent the droppings.",
+  "commonConditions": [
+   "Build-up of dark wax in the inguinal pouches",
+   "Infection or abscess of a gland (uncommon)"
+  ],
+  "careTips": [
+   "Check the inguinal pouches when you check the bottom; a little brown wax is normal.",
+   "If wax builds up, a vet can show you how to clean it gently with a cotton bud moistened with plain water.",
+   "Chin-rubbing and strong scent marking are normal, especially in unneutered rabbits."
+  ],
+  "vetNotes": [
+   "Strong smell or heavy scent marking often reduces after neutering.",
+   "A swollen, painful pouch should be examined to rule out abscess or tumour."
+  ],
+  "traditionalNotes": [
+   "No reliable traditional treatment; gentle cleaning with water is the usual home care."
+  ],
+  "safetyFlags": [
+   "Do not use alcohol, disinfectant or perfumed wipes in the pouches — the skin is very sensitive."
+  ],
+  "seeVetIf": [
+   "Swelling, redness or pus near the genitals",
+   "Bad smell together with a dirty bottom (fly-strike risk)"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "scent-glands"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "mammary-glands",
+  "name": "Mammary glands & teats",
+  "latin": "Glandulae mammariae",
+  "system": "integumentary",
+  "function": "Does usually have 4–5 pairs of teats along the belly. Milk is very rich, so kits are fed only once or twice a day, usually briefly and at night or early morning.",
+  "commonConditions": [
+   "Mastitis (hot, hard, red or blue-tinged glands) in nursing does",
+   "Mammary cysts and tumours, often linked to uterine disease in older unspayed does",
+   "Swelling during false pregnancy"
+  ],
+  "careTips": [
+   "Gently feel along the belly of a nursing doe daily: glands should be soft and not hot or painful.",
+   "Check kits are plump and their bellies rounded after feeding.",
+   "Keep nest and floor clean to reduce bacteria entering the teats."
+  ],
+  "vetNotes": [
+   "Mastitis needs prompt veterinary treatment; kits may need to be fostered or hand-reared.",
+   "Lumps in older does warrant examination and usually discussion of spaying."
+  ],
+  "traditionalNotes": [
+   "Warm compresses are traditionally used for swollen udders; they may ease discomfort but do not treat infection."
+  ],
+  "safetyFlags": [
+   "Many antibiotics are dangerous to rabbits and can pass to kits through milk — only use what a vet prescribes. For meat does, follow the meat withdrawal period."
+  ],
+  "seeVetIf": [
+   "Hot, hard, dark-red or bluish glands",
+   "Doe off her food after kindling",
+   "Any lump on the belly"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "mammary-glands"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "feet-hocks",
+  "name": "Feet & hocks",
+  "latin": "Pes et regio tarsi plantaris",
+  "system": "integumentary",
+  "function": "Rabbits have no paw pads: thick fur cushions the soles. At rest, much of the weight sits on the long underside of the hind foot down to the hock.",
+  "commonConditions": [
+   "Sore hocks (ulcerative pododermatitis) — bald, red or ulcerated skin under the hind feet",
+   "Abscesses and bone infection from deep sores",
+   "Urine-soaked or matted foot fur"
+  ],
+  "careTips": [
+   "Turn the rabbit gently (supported) and check the soles of the hind feet monthly.",
+   "Give a solid resting area (board, mat, straw or hay) in wire-floored cages, and keep bedding dry.",
+   "Keep your rabbit at a healthy weight — heavy rabbits and thin-furred breeds (e.g. Rex) are most at risk."
+  ],
+  "vetNotes": [
+   "Deep sores can reach tendon and bone; X-rays may be needed.",
+   "Treatment combines pain relief, flooring changes, padded dressings and sometimes antibiotics safe for rabbits."
+  ],
+  "traditionalNotes": [
+   "Shea butter, palm oil or honey are sometimes applied to sore feet; medical-grade honey has some wound-healing evidence, but greasy home products attract dirt."
+  ],
+  "safetyFlags": [
+   "Do not apply salt, ash, kerosene or chemicals to sores.",
+   "Bandages that are too tight can cut off circulation — have a vet show you how to dress feet."
+  ],
+  "seeVetIf": [
+   "Open, scabbed or bleeding skin under the feet",
+   "Swelling or reluctance to move",
+   "Limping or sitting with weight shifted forward"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "feet-hocks"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "claws",
+  "name": "Claws",
+  "latin": "Ungues",
+  "system": "integumentary",
+  "function": "Five claws on each front foot (including a dewclaw on the inside) and four on each hind foot, used for digging and grip.",
+  "commonConditions": [
+   "Overgrown or curled claws (common in caged rabbits)",
+   "Torn claws caught in wire",
+   "Broken toes from snagged claws"
+  ],
+  "careTips": [
+   "Check claws every month; most indoor or hutch rabbits need trimming every 4–8 weeks.",
+   "In pale claws the pink quick is visible — trim a few millimetres beyond it.",
+   "Remember the dewclaw on the inside of each front foot."
+  ],
+  "vetNotes": [
+   "A bleeding quick can be controlled with styptic powder or cornflour and pressure; persistent bleeding needs a vet.",
+   "Vets and experienced keepers can trim dark claws safely a little at a time."
+  ],
+  "traditionalNotes": [
+   "Providing a digging area, bricks or flat stones helps natural wear."
+  ],
+  "safetyFlags": [
+   "Hold the rabbit securely with the hind legs supported — a struggling rabbit can break its back.",
+   "Never cut into the quick."
+  ],
+  "seeVetIf": [
+   "Bleeding that will not stop within 5–10 minutes",
+   "Swollen toe or limping",
+   "A claw growing into the foot"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "claws"
+  ],
+  "color": "#5a4a40",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "skull",
+  "name": "Skull",
+  "latin": "Cranium",
+  "system": "skeletal",
+  "function": "Protects the brain, eyes and inner ears. The upper jaw bone (maxilla) is thin and full of small holes, and very long tooth roots sit within it — close to the eyes and tear ducts.",
+  "commonConditions": [
+   "Tooth-root abscesses causing facial swelling",
+   "Bulging eye from abscess behind the eye",
+   "Skull fractures from falls"
+  ],
+  "careTips": [
+   "Run your fingers along both sides of the face weekly and compare left and right for lumps.",
+   "Watch for one eye looking more prominent than the other."
+  ],
+  "vetNotes": [
+   "Rabbit pus is thick and paste-like and rarely drains on its own; jaw abscesses usually need surgery plus long-term treatment.",
+   "Skull X-rays or CT are used to assess tooth roots."
+  ],
+  "traditionalNotes": [
+   "Applying hot compresses or herbal pastes to facial lumps is common; it will not cure a tooth-root abscess."
+  ],
+  "safetyFlags": [
+   "Do not lance or squeeze facial lumps at home."
+  ],
+  "seeVetIf": [
+   "Any facial or jaw swelling",
+   "One eye bulging or watering",
+   "Head injury after a fall"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "skull"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "mandible",
+  "name": "Lower jaw",
+  "latin": "Mandibula",
+  "system": "skeletal",
+  "function": "Holds the lower incisors and cheek teeth and moves sideways in a rapid grinding motion to chew fibrous plants.",
+  "commonConditions": [
+   "Lumps on the lower border from tooth-root elongation or abscesses",
+   "Jaw fractures",
+   "Malocclusion (teeth not meeting properly)"
+  ],
+  "careTips": [
+   "Feel along the underside of the jaw weekly; small, firm, symmetrical bumps can be the first sign of root problems.",
+   "Feed plenty of hay so the jaw works in its natural side-to-side grinding."
+  ],
+  "vetNotes": [
+   "Many dental problems in rabbits are acquired from low-fibre diets, but some breeds (dwarf and lop) have inherited short jaws.",
+   "Rabbits with congenital malocclusion should not be bred from."
+  ],
+  "traditionalNotes": [
+   "None proven; hay-based feeding is the main preventive measure."
+  ],
+  "safetyFlags": [
+   "Do not try to open the mouth wide to look at the back teeth — a vet uses special instruments."
+  ],
+  "seeVetIf": [
+   "New lumps on the jaw",
+   "Drooling or dropping food",
+   "Eating less or only soft food"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "mandible"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "cervical-spine",
+  "name": "Neck vertebrae",
+  "latin": "Vertebrae cervicales",
+  "system": "skeletal",
+  "function": "Seven light vertebrae support the head and allow a wide range of movement for scanning for predators and grooming.",
+  "commonConditions": [
+   "Neck injury from rough handling or falls",
+   "Note: a twisted head (head tilt) is usually an ear or brain problem, not a neck problem"
+  ],
+  "careTips": [
+   "Never lift a rabbit by the ears or the scruff alone — always support the body.",
+   "Watch whether your rabbit can turn its head fully to groom."
+  ],
+  "vetNotes": [
+   "Head tilt (torticollis) is usually caused by middle/inner-ear infection or Encephalitozoon cuniculi; it needs urgent veterinary assessment."
+  ],
+  "traditionalNotes": [
+   "Pulling or massaging a tilted neck is sometimes tried; it does not treat the cause and can cause injury."
+  ],
+  "safetyFlags": [
+   "Do not try to straighten a tilted head by force."
+  ],
+  "seeVetIf": [
+   "Sudden head tilt, rolling or circling",
+   "Inability to hold the head up"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cervical-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "thoracic-spine",
+  "name": "Back vertebrae",
+  "latin": "Vertebrae thoracicae",
+  "system": "skeletal",
+  "function": "Usually 12 vertebrae carrying the ribs. Like the whole rabbit skeleton, they are light and thin for the size of the animal.",
+  "commonConditions": [
+   "Spondylosis and arthritis in older rabbits",
+   "Fractures from falls or being dropped"
+  ],
+  "careTips": [
+   "Stroke along the back; you should feel the spine with a little muscle covering, not sharp bumps.",
+   "Older rabbits that stop grooming their back or bottom may have stiff spines."
+  ],
+  "vetNotes": [
+   "Arthritis in rabbits is under-recognised and responds to pain relief prescribed by a vet.",
+   "Rabbit bones make up only about 7–8% of body weight, compared with about 12–13% in a cat."
+  ],
+  "traditionalNotes": [
+   "Gentle warmth for old stiff rabbits is low risk if the rabbit can move away from it."
+  ],
+  "safetyFlags": [
+   "Never give human painkillers such as paracetamol or ibuprofen without veterinary advice."
+  ],
+  "seeVetIf": [
+   "Hunched, stiff posture",
+   "Unable to groom or eat caecotrophs",
+   "Pain when touched along the back"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "thoracic-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "lumbar-spine",
+  "name": "Lower-back vertebrae",
+  "latin": "Vertebrae lumbales",
+  "system": "skeletal",
+  "function": "Usually 7 long vertebrae that anchor the rabbit's huge back and hind-leg muscles. This is where the spine most often breaks: a strong kick while the hindquarters are unsupported can fracture or dislocate it.",
+  "commonConditions": [
+   "Spinal fracture or dislocation (often around the last lumbar vertebrae) causing hind-leg paralysis",
+   "Arthritis and spondylosis"
+  ],
+  "careTips": [
+   "Always support the hindquarters when lifting and holding.",
+   "Hold rabbits low over the floor or a table, close to your body.",
+   "If a rabbit starts to struggle, lower it gently rather than squeezing or letting go from a height."
+  ],
+  "vetNotes": [
+   "A rabbit that suddenly drags its hind legs after handling or a fall needs urgent X-rays.",
+   "Prognosis depends on whether the spinal cord is damaged; loss of bladder control is a serious sign."
+  ],
+  "traditionalNotes": [
+   "Traditional bone-setting is sometimes used for injuries; it cannot fix a spinal fracture and moving the rabbit roughly can worsen damage."
+  ],
+  "safetyFlags": [
+   "If a spinal injury is suspected, keep the rabbit still in a small box and go to a vet — do not massage or manipulate the back."
+  ],
+  "seeVetIf": [
+   "Dragging, weak or wobbly hind legs — emergency",
+   "Pain after a struggle or fall",
+   "Urine dribbling or loss of control"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lumbar-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "sacrum-tail",
+  "name": "Sacrum & tail",
+  "latin": "Os sacrum et vertebrae caudales",
+  "system": "skeletal",
+  "function": "Fused sacral vertebrae join the spine to the pelvis; the short tail (scut) is held up and flashes white as an alarm signal.",
+  "commonConditions": [
+   "Fly strike around the tail base",
+   "Tail injuries",
+   "Soiling under the tail in overweight or arthritic rabbits"
+  ],
+  "careTips": [
+   "Lift the tail gently daily to check for soiling, wounds or maggots.",
+   "Never pick a rabbit up by the tail."
+  ],
+  "vetNotes": [
+   "Persistent soiling under the tail usually has an underlying cause — dental pain, obesity, arthritis or diet."
+  ],
+  "traditionalNotes": [
+   "None proven; keeping the area clean and dry is key."
+  ],
+  "safetyFlags": [
+   "Clean soiling with a damp cloth and dry well — do not soak the rabbit."
+  ],
+  "seeVetIf": [
+   "Maggots or a foul smell — emergency",
+   "Repeated dirty bottom"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "sacrum-tail"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "rib-cage",
+  "name": "Rib cage",
+  "latin": "Costae et sternum",
+  "system": "skeletal",
+  "function": "Usually 12 pairs of ribs and the breastbone protect a relatively small chest containing the heart, lungs and thymus.",
+  "commonConditions": [
+   "Rib fractures from crushing or dropping",
+   "Overweight (ribs hard to feel)",
+   "Underweight (ribs very sharp)"
+  ],
+  "careTips": [
+   "Body-condition check: with flat hands on the sides of the chest you should feel the ribs easily but not see them.",
+   "Weigh adult rabbits every 2–4 weeks; growers and does weekly."
+  ],
+  "vetNotes": [
+   "The chest is small for the body size, so anything that takes up space (fat, fluid, enlarged thymus) quickly affects breathing."
+  ],
+  "traditionalNotes": [
+   "None proven."
+  ],
+  "safetyFlags": [
+   "Do not squeeze the chest when restraining — rabbits can be injured and stressed."
+  ],
+  "seeVetIf": [
+   "Laboured or noisy breathing",
+   "Visible weight loss or ribs suddenly prominent"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "rib-cage"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "forelimb-bones",
+  "name": "Front-leg bones",
+  "latin": "Ossa membri thoracici",
+  "system": "skeletal",
+  "function": "Shoulder blade, upper arm, forearm and foot bones. The front legs are short and used for digging, grooming the face and propping the body.",
+  "commonConditions": [
+   "Fractures from falls or getting a leg caught",
+   "Arthritis of the elbow in older rabbits",
+   "Matted or soiled fur on the inside of the front feet (rabbits wipe their nose with them)"
+  ],
+  "careTips": [
+   "Watch your rabbit hop: both front feet should take weight evenly.",
+   "Check the inside of the front feet — crusty, matted fur there can mean a runny nose or eyes."
+  ],
+  "vetNotes": [
+   "Rabbit long bones are thin-walled and can shatter; fractures need veterinary stabilisation and pain relief."
+  ],
+  "traditionalNotes": [
+   "Splinting with sticks is sometimes done in the field; a poorly applied splint can cause pressure sores — see a vet as soon as possible."
+  ],
+  "safetyFlags": [
+   "Never pull a rabbit by its legs."
+  ],
+  "seeVetIf": [
+   "Limping or holding a leg up",
+   "Swelling of a joint",
+   "Crusty fur on the inside of the front paws"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "forelimb-bones"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "pelvis",
+  "name": "Pelvis",
+  "latin": "Pelvis (os coxae)",
+  "system": "skeletal",
+  "function": "The hip bones form a ring joined to the sacrum. It anchors the powerful hind-leg muscles and forms the birth canal.",
+  "commonConditions": [
+   "Pelvic fractures from falls or crushing",
+   "Splay leg (a developmental problem in young rabbits)",
+   "Difficulty kindling in very fat does"
+  ],
+  "careTips": [
+   "Keep does at a healthy weight before breeding.",
+   "Avoid smooth, slippery floors for young rabbits — they need grip to develop normally."
+  ],
+  "vetNotes": [
+   "Pelvic fractures can narrow the birth canal; affected does should not be bred."
+  ],
+  "traditionalNotes": [
+   "None proven."
+  ],
+  "safetyFlags": [
+   "Do not breed a doe after a pelvic fracture without veterinary advice."
+  ],
+  "seeVetIf": [
+   "Inability to stand or hop after an injury",
+   "Straining to give birth for more than 30 minutes without a kit"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pelvis"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "femur",
+  "name": "Thigh bone",
+  "latin": "Femur",
+  "system": "skeletal",
+  "function": "Connects the hip to the knee; held folded under the body in the crouched resting position.",
+  "commonConditions": [
+   "Fractures",
+   "Hip luxation (dislocation)",
+   "Splay leg in young rabbits"
+  ],
+  "careTips": [
+   "Make sure your rabbit can hop and sit with both hind legs tucked evenly beneath it."
+  ],
+  "vetNotes": [
+   "Splay leg, where a hind leg sticks out sideways, is often inherited; affected rabbits should not be bred."
+  ],
+  "traditionalNotes": [
+   "None proven."
+  ],
+  "safetyFlags": [
+   "Confine a rabbit with a suspected fracture in a small box and go to a vet."
+  ],
+  "seeVetIf": [
+   "Leg held at an abnormal angle",
+   "Sudden lameness or swelling"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "femur"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "tibia-fibula",
+  "name": "Shin bones",
+  "latin": "Tibia et fibula",
+  "system": "skeletal",
+  "function": "The long lower-leg bones between knee and hock. In rabbits the fibula is partly fused to the tibia.",
+  "commonConditions": [
+   "Tibial fractures — among the most common fractures in rabbits, often from a leg caught in wire mesh or a fall"
+  ],
+  "careTips": [
+   "Check cage floors and doors for gaps that can trap a foot.",
+   "Supervise children holding rabbits, preferably sitting on the floor."
+  ],
+  "vetNotes": [
+   "Tibial fractures usually need surgical fixation or careful external stabilisation and pain relief."
+  ],
+  "traditionalNotes": [
+   "Home splinting may be used until veterinary help is reached; check toes for swelling and coldness."
+  ],
+  "safetyFlags": [
+   "A rabbit with a broken leg is in severe pain; get veterinary help promptly."
+  ],
+  "seeVetIf": [
+   "Leg dangling or at an odd angle",
+   "Swelling of the lower leg",
+   "Not using a hind leg"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tibia-fibula"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "hindfoot",
+  "name": "Hind-foot bones",
+  "latin": "Ossa tarsi, metatarsi et digitorum",
+  "system": "skeletal",
+  "function": "The long ankle (hock) and foot bones give leverage for the powerful jump. At rest the rabbit sits with the whole length of the foot on the ground.",
+  "commonConditions": [
+   "Bone infection underneath deep sore hocks",
+   "Toe fractures",
+   "Arthritis"
+  ],
+  "careTips": [
+   "Check under the hind feet monthly for fur loss or redness over the hock.",
+   "Provide solid, dry, soft resting surfaces."
+  ],
+  "vetNotes": [
+   "Deep sore-hock infections can reach the bone (osteomyelitis); X-rays guide treatment."
+  ],
+  "traditionalNotes": [
+   "None proven beyond good flooring and dry bedding."
+  ],
+  "safetyFlags": [
+   "Wire floors without a resting board are a major cause of foot problems."
+  ],
+  "seeVetIf": [
+   "Swollen hock or foot",
+   "Bleeding or scabs on the sole"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "hindfoot"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "masticatory-muscles",
+  "name": "Chewing muscles",
+  "latin": "Musculi masticatorii (m. masseter, m. pterygoideus)",
+  "system": "muscular",
+  "function": "Large cheek muscles power fast side-to-side grinding — rabbits chew around 120 times a minute — which wears down the continuously growing cheek teeth.",
+  "commonConditions": [
+   "Wasting of the cheek muscles with chronic dental pain",
+   "Swelling from abscesses beneath the muscles"
+  ],
+  "careTips": [
+   "Feed unlimited hay or dry grass: long fibre forces the full grinding movement that keeps teeth worn.",
+   "Compare both cheeks for symmetry."
+  ],
+  "vetNotes": [
+   "Pellets and soft foods need less chewing and are linked to overgrown cheek teeth."
+  ],
+  "traditionalNotes": [
+   "Offering safe branches to gnaw (e.g. untreated fruit-tree or willow twigs) is a long-standing practice that mainly helps the incisors and enrichment."
+  ],
+  "safetyFlags": [
+   "Check any branches are from safe, unsprayed trees — some plants and treated woods are toxic."
+  ],
+  "seeVetIf": [
+   "Chewing with the mouth open or on one side",
+   "Swelling of a cheek"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "masticatory-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "epaxial-muscles",
+  "name": "Back muscles",
+  "latin": "Musculi epaxiales",
+  "system": "muscular",
+  "function": "Thick muscles either side of the spine that arch and extend the back for hopping and binkying. In meat rabbits they form the prized loin (\"saddle\").",
+  "commonConditions": [
+   "Muscle loss with age, arthritis, dental disease or chronic illness",
+   "Bruising from rough handling"
+  ],
+  "careTips": [
+   "Feel both sides of the spine during weekly checks: firm muscle should cover the vertebrae.",
+   "Encourage daily exercise outside the hutch where safe."
+  ],
+  "vetNotes": [
+   "Muscle loss with a normal or increased weight can hide obesity combined with weakness — body condition scoring helps."
+  ],
+  "traditionalNotes": [
+   "Gentle massage is low risk if the rabbit enjoys it."
+  ],
+  "safetyFlags": [
+   "Avoid pressing hard on the spine of old or thin rabbits."
+  ],
+  "seeVetIf": [
+   "Sharp, prominent spine with lost muscle",
+   "Weakness or reluctance to hop"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "epaxial-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "forelimb-muscles",
+  "name": "Shoulder & front-leg muscles",
+  "latin": "Musculi membri thoracici",
+  "system": "muscular",
+  "function": "Muscles of the shoulder, chest and front legs used for digging, braking after a jump, and face-washing.",
+  "commonConditions": [
+   "Strains from digging or falls",
+   "Weakness with neurological disease"
+  ],
+  "careTips": [
+   "Provide a digging box or loose soil area for exercise and natural behaviour."
+  ],
+  "vetNotes": [
+   "Unusual weakness in all four legs needs veterinary assessment for neurological disease or low blood calcium."
+  ],
+  "traditionalNotes": [
+   "None proven."
+  ],
+  "safetyFlags": [
+   "Do not lift rabbits by the front legs or under the armpits only — always support the rear."
+  ],
+  "seeVetIf": [
+   "Sudden weakness or lameness in a front leg"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "forelimb-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "abdominal-wall",
+  "name": "Belly wall",
+  "latin": "Musculi abdominis",
+  "system": "muscular",
+  "function": "Thin layers of muscle enclose a large abdomen dominated by the gut, especially the caecum. Gentle feeling of the belly gives clues to gut health.",
+  "commonConditions": [
+   "Hernias",
+   "Painful, tight, bloated belly in GI stasis or blockage",
+   "Fat build-up in overweight rabbits"
+  ],
+  "careTips": [
+   "With the rabbit resting on your lap, gently feel the belly: it should feel soft and doughy, not tight or drum-like.",
+   "Learn what normal feels like when your rabbit is healthy."
+  ],
+  "vetNotes": [
+   "A firm, swollen, painful abdomen with no droppings can mean an intestinal blockage — an emergency where massage and gut stimulants are dangerous."
+  ],
+  "traditionalNotes": [
+   "Belly massage is widely used for gas; it may comfort a rabbit with mild gas but can harm one with a blockage."
+  ],
+  "safetyFlags": [
+   "Never massage a tight, swollen belly — go to a vet."
+  ],
+  "seeVetIf": [
+   "Hard, swollen or painful belly",
+   "No droppings for 12 hours"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "abdominal-wall"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "hindlimb-muscles",
+  "name": "Hip & thigh muscles",
+  "latin": "Musculi glutei, quadriceps femoris et ischiocrurales",
+  "system": "muscular",
+  "function": "Very powerful rump and thigh muscles drive the jump and kick. They are strong enough for a frightened rabbit to break its own back if its hindquarters are not supported.",
+  "commonConditions": [
+   "Muscle wasting in sedentary, caged or arthritic rabbits",
+   "Injury when a struggling rabbit is held badly"
+  ],
+  "careTips": [
+   "When lifting, always cup the hindquarters so the legs cannot kick out into empty space.",
+   "Allow daily room to hop and stretch; small cages lead to weak muscles and bones."
+  ],
+  "vetNotes": [
+   "Hind-leg weakness can come from muscle, spinal injury, E. cuniculi or pain; vets distinguish these by examination and X-rays."
+  ],
+  "traditionalNotes": [
+   "None proven."
+  ],
+  "safetyFlags": [
+   "Never restrain a rabbit by holding only its front half."
+  ],
+  "seeVetIf": [
+   "Weak or uncoordinated hind legs",
+   "Sudden lameness"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "hindlimb-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "calf-muscles",
+  "name": "Calf muscles & Achilles tendon",
+  "latin": "Musculus gastrocnemius et tendo calcaneus",
+  "system": "muscular",
+  "function": "Calf muscles attach via the Achilles tendon to the point of the hock and extend the foot to push off when jumping.",
+  "commonConditions": [
+   "Tendon damage from deep sore hocks",
+   "Injury from a leg caught in wire"
+  ],
+  "careTips": [
+   "Check the back of the hock for swelling during foot checks."
+  ],
+  "vetNotes": [
+   "Deep pododermatitis can let the tendon slip off the hock, causing a permanent abnormal gait."
+  ],
+  "traditionalNotes": [
+   "None proven."
+  ],
+  "safetyFlags": [
+   "Do not ignore sore hocks — they can progress to tendon damage."
+  ],
+  "seeVetIf": [
+   "Swelling at the back of the hock",
+   "Abnormal or flat-footed hind gait"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "calf-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "diaphragm",
+  "name": "Diaphragm",
+  "latin": "Diaphragma",
+  "system": "muscular",
+  "function": "The dome-shaped breathing muscle between chest and abdomen. Rabbits breathe mainly with the diaphragm, so the belly moves with each breath.",
+  "commonConditions": [
+   "Breathing difficulty when the abdomen is swollen (gas, fat, pregnancy)",
+   "Diaphragmatic hernia after trauma"
+  ],
+  "careTips": [
+   "Learn your rabbit's resting breathing rate: count flank movements for 30 seconds and double it. Typical resting rates are about 30–60 breaths per minute."
+  ],
+  "vetNotes": [
+   "Rapid shallow breathing at rest can signal pain, heat stress or chest disease."
+  ],
+  "traditionalNotes": [
+   "None proven."
+  ],
+  "safetyFlags": [
+   "Never press heavily on the belly or chest of a rabbit that is struggling to breathe."
+  ],
+  "seeVetIf": [
+   "Breathing with the mouth open",
+   "Rapid breathing at rest in a cool place"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "diaphragm"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "brain",
+  "name": "Brain",
+  "latin": "Encephalon",
+  "system": "organs",
+  "function": "Controls behaviour, balance and the body. Rabbits are prey animals: fear responses are strong and severe stress can make them seriously ill.",
+  "commonConditions": [
+   "Encephalitozoon cuniculi (a parasite causing head tilt, weakness, tremors)",
+   "Heat stroke",
+   "Toxins (e.g. some plants, pesticides, lead)",
+   "Seizures"
+  ],
+  "careTips": [
+   "Keep housing quiet and away from predators (dogs, cats) to reduce chronic stress.",
+   "Avoid sudden diet or housing changes."
+  ],
+  "vetNotes": [
+   "E. cuniculi spreads through urine; fenbendazole is used by vets for treatment and prevention.",
+   "\"Trancing\" a rabbit on its back is a fear response (tonic immobility), not relaxation."
+  ],
+  "traditionalNotes": [
+   "None proven for neurological disease."
+  ],
+  "safetyFlags": [
+   "Do not \"trance\" rabbits for nail trims or for fun."
+  ],
+  "seeVetIf": [
+   "Seizures, head tilt, rolling or circling",
+   "Sudden weakness or collapse"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "brain"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "eyes",
+  "name": "Eyes",
+  "latin": "Oculi",
+  "system": "organs",
+  "function": "Large eyes set high on the sides of the head give an almost all-round view to spot predators, with a small blind spot just in front of the nose. A third eyelid protects the eye.",
+  "commonConditions": [
+   "Conjunctivitis and runny eyes (often linked to dental disease or snuffles)",
+   "Bulging eye from abscess or thymus enlargement",
+   "Corneal ulcers from hay seeds or scratches",
+   "Swollen eyelids in myxomatosis (where it occurs)"
+  ],
+  "careTips": [
+   "Check both eyes daily: bright, clear and dry around the corners.",
+   "Keep hay clean and dust-free."
+  ],
+  "vetNotes": [
+   "Watery eyes in rabbits often mean a blocked tear duct from overgrown tooth roots.",
+   "White or cloudy patches inside the eye can be caused by E. cuniculi."
+  ],
+  "traditionalNotes": [
+   "Bathing eyes with cooled boiled water or weak saline is a low-risk cleaning measure."
+  ],
+  "safetyFlags": [
+   "Never put breast milk, urine, herbal juices or human eye drops containing steroids into a rabbit's eye."
+  ],
+  "seeVetIf": [
+   "Cloudy eye, squinting or eye held shut",
+   "Bulging eye",
+   "Pus or a persistently wet face"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "eyes"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "nasal-cavity",
+  "name": "Nose & nasal cavity",
+  "latin": "Cavum nasi",
+  "system": "organs",
+  "function": "Rabbits breathe almost entirely through the nose (obligate nasal breathers) and the constantly twitching nose is key to smell. Mouth breathing is a sign of severe distress.",
+  "commonConditions": [
+   "Snuffles — upper respiratory infection, often Pasteurella multocida",
+   "Nasal discharge from tooth-root problems",
+   "Irritation from dusty hay or ammonia from dirty bedding"
+  ],
+  "careTips": [
+   "Keep hutches well ventilated and clean urine-soaked bedding daily to reduce ammonia.",
+   "Check the nose and the insides of the front paws for discharge.",
+   "Isolate any sneezing rabbit from others."
+  ],
+  "vetNotes": [
+   "Pasteurella is very common in rabbitries and many rabbits carry it without signs; stress triggers disease.",
+   "Treatment uses antibiotics that are safe for rabbits, sometimes for weeks; culture helps choose them."
+  ],
+  "traditionalNotes": [
+   "Steam or herbal inhalations are sometimes used; plain humid air may loosen mucus, but strong oils and menthol rubs can harm rabbits."
+  ],
+  "safetyFlags": [
+   "Never apply menthol, camphor or essential-oil rubs to a rabbit's nose.",
+   "Open-mouth breathing is an emergency."
+  ],
+  "seeVetIf": [
+   "Thick white or yellow nasal discharge",
+   "Noisy breathing or breathing through the mouth",
+   "Sneezing with weight loss or not eating"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "nasal-cavity"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "nasolacrimal-duct",
+  "name": "Tear duct",
+  "latin": "Ductus nasolacrimalis",
+  "system": "organs",
+  "function": "A narrow tube draining tears from a single opening at the inner corner of the lower eyelid to the nose. It curves tightly past the roots of the upper incisors and cheek teeth, so dental problems easily block it.",
+  "commonConditions": [
+   "Blocked or infected tear duct (dacryocystitis) — white, milky discharge at the inner corner of the eye",
+   "Tear staining and wet fur on the cheek"
+  ],
+  "careTips": [
+   "Wipe away discharge with cotton wool moistened with cooled boiled water.",
+   "Hay-based diet helps prevent the tooth-root growth that compresses the duct."
+  ],
+  "vetNotes": [
+   "Vets flush the duct through its opening, often repeatedly, and examine the teeth with X-rays."
+  ],
+  "traditionalNotes": [
+   "Cold tea or herbal eye washes are traditionally used; there is no evidence they clear a blocked duct and they may irritate."
+  ],
+  "safetyFlags": [
+   "Do not poke anything into the corner of the eye."
+  ],
+  "seeVetIf": [
+   "Milky discharge from the eye",
+   "Wet, matted fur under the eye that keeps coming back"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "nasolacrimal-duct"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "ear-canal",
+  "name": "Ear canal & middle ear",
+  "latin": "Meatus acusticus externus et auris media",
+  "system": "organs",
+  "function": "Carries sound to the eardrum and middle ear, and the inner ear controls balance. Infection can spread from the nose to the middle ear.",
+  "commonConditions": [
+   "Ear mites (Psoroptes) deep in the canal",
+   "Otitis externa (especially in lop-eared rabbits)",
+   "Middle- and inner-ear infection causing head tilt and rolling"
+  ],
+  "careTips": [
+   "Look into the visible part of the ear weekly; healthy canals have little wax and no smell.",
+   "Never push cotton buds down the canal."
+  ],
+  "vetNotes": [
+   "Middle-ear infection is common and often silent until head tilt appears; CT or X-ray may be needed."
+  ],
+  "traditionalNotes": [
+   "Oil drops are sometimes put in ears to soften wax or mite crusts; they may help soften crusts but do not cure infection, and oil should never be used if the eardrum may be damaged."
+  ],
+  "safetyFlags": [
+   "Never put kerosene, petrol, engine oil, hydrogen peroxide or insecticides into the ear."
+  ],
+  "seeVetIf": [
+   "Head tilt, rolling or circling",
+   "Discharge, smell or heavy wax",
+   "Shaking the head or scratching the ears"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "ear-canal"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "incisors",
+  "name": "Incisor teeth",
+  "latin": "Dentes incisivi",
+  "system": "organs",
+  "function": "Two upper and two lower chisel-like front teeth that cut plants. Like all rabbit teeth they grow continuously throughout life — roughly 2–3 mm a week — and must be worn down by use.",
+  "commonConditions": [
+   "Incisor malocclusion (overgrown, curling or misaligned teeth)",
+   "Broken incisors from falls or chewing cage wire",
+   "Tooth-root infection"
+  ],
+  "careTips": [
+   "Lift the lips gently every week: upper incisors should sit just in front of the lowers like a closed pair of scissors.",
+   "Feed plenty of hay and grass and offer safe gnawing materials.",
+   "Discourage chewing on cage bars — it can misalign teeth."
+  ],
+  "vetNotes": [
+   "Overgrown incisors are trimmed by a vet with a dental burr; persistent malocclusion is often best solved by removing the incisors.",
+   "Incisor malocclusion can be inherited (short-jawed breeds); do not breed affected rabbits."
+  ],
+  "traditionalNotes": [
+   "Cutting teeth with pliers, nail clippers or blades is a common traditional practice — it splits the teeth and causes pain and infection."
+  ],
+  "safetyFlags": [
+   "Never clip a rabbit's teeth with clippers or pliers.",
+   "Do not try to file teeth on a struggling rabbit — spinal and mouth injuries are common."
+  ],
+  "seeVetIf": [
+   "Teeth curling, too long or not meeting",
+   "Drooling or not eating",
+   "A broken tooth"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "incisors"
+  ],
+  "color": "#fbf7ee",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "peg-teeth",
+  "name": "Peg teeth",
+  "latin": "Dentes incisivi secundi superiores",
+  "system": "organs",
+  "function": "A second, small pair of upper incisors sitting directly behind the main upper incisors — a feature of rabbits and hares. They also grow continuously.",
+  "commonConditions": [
+   "Overgrowth or misalignment along with the main incisors",
+   "Retained or extra peg teeth"
+  ],
+  "careTips": [
+   "When checking incisors, look just behind the upper front teeth for the two small peg teeth."
+  ],
+  "vetNotes": [
+   "If incisors are extracted, peg teeth are usually removed too."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "Do not attempt home trimming."
+  ],
+  "seeVetIf": [
+   "Peg teeth growing out of line or damaging the gums"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "peg-teeth"
+  ],
+  "color": "#fbf7ee",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "cheek-teeth",
+  "name": "Cheek teeth (premolars & molars)",
+  "latin": "Dentes premolares et molares",
+  "system": "organs",
+  "function": "Six upper and five lower grinding teeth on each side, set deep in the jaw with long roots. They grow continuously and wear down only by grinding fibrous food. Adult rabbits have 28 teeth and no canines.",
+  "commonConditions": [
+   "Sharp spurs that cut the tongue (lower teeth) and cheeks (upper teeth)",
+   "Tooth-root elongation into the jaw and towards the eyes",
+   "Tooth-root abscesses"
+  ],
+  "careTips": [
+   "Hay or dry grass should make up most of the diet (around 80%) — this is the best dental care.",
+   "Weigh regularly; slow weight loss is often the first sign of dental pain.",
+   "Watch for picking at food, dropping food or preferring soft foods."
+  ],
+  "vetNotes": [
+   "Cheek teeth cannot be seen properly without an otoscope or anaesthesia; dental X-rays show root problems.",
+   "Spurs are burred under sedation or anaesthesia; many rabbits need regular check-ups for life."
+  ],
+  "traditionalNotes": [
+   "None proven beyond fibre-rich feeding."
+  ],
+  "safetyFlags": [
+   "Pellet- or bread-heavy diets are a major cause of dental disease.",
+   "Do not reach into the mouth with instruments at home."
+  ],
+  "seeVetIf": [
+   "Drooling, wet chin or bad breath",
+   "Dropping food, eating slowly or stopping eating",
+   "Eye discharge or facial swelling"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cheek-teeth"
+  ],
+  "color": "#fbf7ee",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "trachea",
+  "name": "Windpipe",
+  "latin": "Trachea",
+  "system": "organs",
+  "function": "Carries air from the throat to the lungs; narrow in rabbits, which makes anaesthesia and intubation more delicate than in cats and dogs.",
+  "commonConditions": [
+   "Inflammation with respiratory infections",
+   "Irritation from dust and ammonia"
+  ],
+  "careTips": [
+   "Feed dust-free hay and keep bedding clean and dry."
+  ],
+  "vetNotes": [
+   "Rabbits are anaesthetised routinely and safely by experienced vets; ask about rabbit experience before surgery."
+  ],
+  "traditionalNotes": [
+   "None proven."
+  ],
+  "safetyFlags": [
+   "Never pour liquids into the mouth of a rabbit that cannot swallow — risk of inhaling into the lungs."
+  ],
+  "seeVetIf": [
+   "Noisy, rattling breathing",
+   "Choking or gasping"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "trachea"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "esophagus",
+  "name": "Oesophagus",
+  "latin": "Oesophagus",
+  "system": "organs",
+  "function": "The muscular tube that carries chewed food from the mouth to the stomach. It joins the stomach through a very strong valve, which is one reason rabbits cannot vomit.",
+  "commonConditions": [
+   "Choke (rare) from large food pieces",
+   "Aspiration when syringe feeding is done too fast"
+  ],
+  "careTips": [
+   "When syringe feeding, give small amounts into the side of the mouth slowly and let the rabbit chew and swallow."
+  ],
+  "vetNotes": [
+   "Because rabbits cannot vomit, they usually need only a very short (if any) food withdrawal before anaesthesia — unlike dogs and cats."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "Do not force large volumes of liquid or food into the mouth."
+  ],
+  "seeVetIf": [
+   "Gagging, drooling or difficulty swallowing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "esophagus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "thymus",
+  "name": "Thymus",
+  "latin": "Thymus",
+  "system": "organs",
+  "function": "An immune organ in the front of the chest, below the windpipe and in front of the heart. Unlike in most pets, it stays present in adult rabbits.",
+  "commonConditions": [
+   "Thymoma (a tumour of the thymus) — can cause breathing difficulty and bulging of both eyes"
+  ],
+  "careTips": [
+   "Note any slow increase in breathing effort or both eyes becoming more prominent."
+  ],
+  "vetNotes": [
+   "Thymoma is diagnosed with X-rays or ultrasound; surgery or radiotherapy may be options."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "None specific — seek veterinary advice for breathing changes."
+  ],
+  "seeVetIf": [
+   "Both eyes bulging",
+   "Increasing breathing effort"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "thymus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "lungs",
+  "name": "Lungs",
+  "latin": "Pulmones",
+  "system": "organs",
+  "function": "Exchange oxygen and carbon dioxide. Rabbit lungs are small relative to body size, so chest disease quickly becomes serious.",
+  "commonConditions": [
+   "Pneumonia (often Pasteurella)",
+   "Spread of tumours (e.g. uterine cancer) to the lungs",
+   "Heat stress"
+  ],
+  "careTips": [
+   "Count the resting breathing rate when your rabbit is healthy and relaxed.",
+   "Keep rabbits away from smoke, dust and ammonia; ensure good ventilation."
+  ],
+  "vetNotes": [
+   "Rabbits hide illness; by the time breathing is obviously abnormal, disease is often advanced.",
+   "Chest X-rays are recommended before surgery in older does."
+  ],
+  "traditionalNotes": [
+   "None proven."
+  ],
+  "safetyFlags": [
+   "Open-mouth breathing, blue lips or gasping are emergencies."
+  ],
+  "seeVetIf": [
+   "Laboured or rapid breathing at rest",
+   "Breathing through the mouth",
+   "Blue or grey lips and tongue"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lungs"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "liver",
+  "name": "Liver",
+  "latin": "Hepar",
+  "system": "organs",
+  "function": "Processes nutrients, makes bile and clears toxins. In rabbits the liver is a target of hepatic coccidiosis and of fungal toxins in mouldy feed.",
+  "commonConditions": [
+   "Hepatic coccidiosis (Eimeria stiedae) — poor growth, pot belly, deaths in young rabbits",
+   "Fatty liver (hepatic lipidosis) when a rabbit, especially an overweight one, stops eating",
+   "Aflatoxin poisoning from mouldy feed or groundnut cake",
+   "Liver lobe torsion"
+  ],
+  "careTips": [
+   "Store pellets and grains dry and off the floor; never feed mouldy feed.",
+   "Keep feeders and water clean of droppings to break the coccidia cycle.",
+   "Never let a rabbit go without food for long — an empty gut quickly damages the liver."
+  ],
+  "vetNotes": [
+   "Hepatic coccidiosis is often found at slaughter as white spots in the liver; affected livers are condemned.",
+   "Coccidiosis is treated and prevented with drugs such as toltrazuril or sulfonamides; meat withdrawal periods must be observed."
+  ],
+  "traditionalNotes": [
+   "Bitter leaf (Vernonia amygdalina), neem and garlic are used traditionally against coccidiosis; laboratory studies show some activity but evidence in farmed rabbits is limited."
+  ],
+  "safetyFlags": [
+   "Never deliberately fast a rabbit.",
+   "Mouldy feed can kill — discard it."
+  ],
+  "seeVetIf": [
+   "Pot belly and poor growth in young rabbits",
+   "Yellowing of the eyes, ears or gums",
+   "Not eating for 12 hours or more"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "liver"
+  ],
+  "color": "#7a3b2e",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "gallbladder",
+  "name": "Gallbladder & bile ducts",
+  "latin": "Vesica fellea et ductus biliferi",
+  "system": "organs",
+  "function": "Stores bile from the liver and releases it into the small intestine to help digest fat. Bile ducts are where Eimeria stiedae coccidia multiply.",
+  "commonConditions": [
+   "Thickened, enlarged bile ducts in hepatic coccidiosis",
+   "Blockage of bile flow (jaundice)"
+  ],
+  "careTips": [
+   "Prevention is through feed and water hygiene and coccidiosis control."
+  ],
+  "vetNotes": [
+   "Ultrasound or post-mortem examination of a lost rabbit can confirm hepatic coccidiosis on a farm."
+  ],
+  "traditionalNotes": [
+   "None proven."
+  ],
+  "safetyFlags": [
+   "Ask your vet for a post-mortem on unexplained deaths — it protects the rest of the herd."
+  ],
+  "seeVetIf": [
+   "Yellow gums or eyes",
+   "Unexplained deaths in young rabbits"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "gallbladder"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "stomach",
+  "name": "Stomach",
+  "latin": "Ventriculus (gaster)",
+  "system": "organs",
+  "function": "Holds food and starts digestion with strong acid. Rabbits cannot vomit, so anything swallowed must pass through the gut. A healthy stomach is never empty.",
+  "commonConditions": [
+   "GI stasis (gut slowdown) — stomach contents become dry and compacted",
+   "Gastric dilation (bloat) from a blockage further down — an emergency",
+   "Hair and carpet fibres building up, especially in long-haired breeds"
+  ],
+  "careTips": [
+   "Make unlimited hay and fresh water available at all times.",
+   "Brush long-haired and moulting rabbits often to reduce swallowed fur.",
+   "Monitor appetite daily — a rabbit that stops eating is an emergency."
+  ],
+  "vetNotes": [
+   "A rabbit that stops eating and passing droppings needs a vet the same day; X-rays help tell stasis from blockage.",
+   "Treatment of stasis typically includes pain relief, fluids and assisted feeding; gut stimulants are given only once a blockage is ruled out."
+  ],
+  "traditionalNotes": [
+   "Pineapple or pawpaw juice is a traditional \"hairball\" remedy; it does not dissolve hair and the sugar can upset gut bacteria."
+  ],
+  "safetyFlags": [
+   "Rabbits cannot vomit — never give salt water or anything to \"make them sick\".",
+   "Do not give oils, laxatives or liquid paraffin without veterinary advice."
+  ],
+  "seeVetIf": [
+   "Not eating for 12 hours or no droppings",
+   "Swollen, tight belly",
+   "Hunched posture and tooth grinding (pain)"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "stomach"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "small-intestine",
+  "name": "Small intestine",
+  "latin": "Intestinum tenue",
+  "system": "organs",
+  "function": "Digests and absorbs sugars, proteins and fats. Its narrow sections are where swallowed hair, carpet or seed clumps can cause a blockage.",
+  "commonConditions": [
+   "Intestinal obstruction — an emergency",
+   "Enteritis and enterotoxaemia (Clostridium, E. coli), especially around weaning",
+   "Intestinal coccidiosis"
+  ],
+  "careTips": [
+   "Introduce any new food gradually over 1–2 weeks.",
+   "Keep carpets, string and plastic out of reach of indoor rabbits."
+  ],
+  "vetNotes": [
+   "Many antibiotics — especially oral amoxicillin, ampicillin, clindamycin and lincomycin — disrupt rabbit gut bacteria and can cause fatal enterotoxaemia. Only use antibiotics prescribed by a vet who knows rabbits."
+  ],
+  "traditionalNotes": [
+   "Guava leaf preparations are used for diarrhoea in some communities; there is limited laboratory evidence and none from controlled rabbit trials."
+  ],
+  "safetyFlags": [
+   "Never give a rabbit antibiotics bought for poultry, people or dogs without veterinary advice."
+  ],
+  "seeVetIf": [
+   "Sudden loss of appetite with a painful belly",
+   "Watery diarrhoea",
+   "Collapse or cold ears"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "small-intestine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "sacculus-rotundus",
+  "name": "Sacculus rotundus",
+  "latin": "Sacculus rotundus",
+  "system": "organs",
+  "function": "A round, thick-walled swelling where the small intestine meets the caecum, packed with immune (lymphoid) tissue. It acts as a gut \"checkpoint\" against infection.",
+  "commonConditions": [
+   "Site where blockages can lodge at the end of the small intestine",
+   "Involvement in enteritis"
+  ],
+  "careTips": [
+   "Care is the same as for the whole gut: hay-first diet and slow food changes."
+  ],
+  "vetNotes": [
+   "Together with the appendix at the tip of the caecum, it forms a large part of the rabbit's gut immune system."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "None specific."
+  ],
+  "seeVetIf": [
+   "Signs of gut blockage: no droppings, tight belly, pain"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "sacculus-rotundus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "caecum",
+  "name": "Caecum (with appendix)",
+  "latin": "Caecum et appendix vermiformis",
+  "system": "organs",
+  "function": "A huge fermentation chamber — about 40% of the gut's capacity — where friendly bacteria break down fibre. It produces caecotrophs: soft, shiny, smelly droppings in clusters that rabbits eat directly from the bottom, usually at night or early morning, to get vitamins and protein. The tip ends in a lymphoid appendix.",
+  "commonConditions": [
+   "Caecal dysbiosis (bacterial imbalance) causing soft, uneaten caecotrophs",
+   "Caecal impaction",
+   "Enterotoxaemia (often after unsuitable antibiotics or diet shock)",
+   "Mucoid enteropathy in young rabbits"
+  ],
+  "careTips": [
+   "Feed hay/grass as the main diet; keep pellets limited and avoid sugary treats, bread and cereals.",
+   "Uneaten caecotrophs sticking to the fur are a warning sign — of too rich a diet, obesity, dental pain or arthritis."
+  ],
+  "vetNotes": [
+   "Eating caecotrophs is essential, not a bad habit; rabbits prevented from doing it become malnourished.",
+   "Antibiotic choice in rabbits is limited because of the caecum; probiotic and fibre support are often used during recovery."
+  ],
+  "traditionalNotes": [
+   "Giving caecotrophs from a healthy rabbit to a sick one (transfaunation) is a traditional practice with very limited evidence; it can spread disease."
+  ],
+  "safetyFlags": [
+   "Sudden diet changes, especially to rich greens or legumes, can cause gas and enterotoxaemia.",
+   "Oral amoxicillin, ampicillin, clindamycin and lincomycin can be fatal to rabbits."
+  ],
+  "seeVetIf": [
+   "Soft droppings stuck to the bottom for more than a day or two",
+   "Watery diarrhoea",
+   "Bloated belly with no droppings"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "caecum"
+  ],
+  "color": "#9a6b4c",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "colon",
+  "name": "Colon",
+  "latin": "Colon",
+  "system": "organs",
+  "function": "Sorts gut contents: indigestible fibre is formed into the round, dry, hard droppings, while fine particles are sent back to the caecum. A healthy rabbit passes a large number of droppings every day.",
+  "commonConditions": [
+   "Small, dry, misshapen or chain-linked droppings (early GI stasis, fur ingestion)",
+   "Diarrhoea",
+   "Mucoid enteropathy (jelly-like mucus with no droppings)"
+  ],
+  "careTips": [
+   "Look at droppings every day: they should be plentiful, round, pea-sized, light to medium brown and crumbly.",
+   "Keep a mental baseline of how many droppings your rabbit leaves each day."
+  ],
+  "vetNotes": [
+   "Smaller, fewer droppings are often the first warning of dental pain, stress or GI stasis.",
+   "Faecal tests for coccidia oocysts are inexpensive and useful on farms."
+  ],
+  "traditionalNotes": [
+   "Feeding extra grass and encouraging exercise are traditional measures for slow guts; they are sensible support but not a substitute for veterinary care when droppings stop."
+  ],
+  "safetyFlags": [
+   "Do not give laxatives, palm oil or castor oil to \"clear\" the gut."
+  ],
+  "seeVetIf": [
+   "No droppings for 12 hours — emergency",
+   "Jelly-like mucus",
+   "Droppings much smaller or fewer than usual"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "colon"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "kidneys",
+  "name": "Kidneys",
+  "latin": "Renes",
+  "system": "organs",
+  "function": "Filter the blood and make urine. Rabbits absorb nearly all dietary calcium and pass the excess in urine, which is why normal rabbit urine is often cloudy or chalky.",
+  "commonConditions": [
+   "Kidney damage from E. cuniculi",
+   "Kidney stones (calcium)",
+   "Kidney failure in older rabbits",
+   "Damage from some drugs and toxins"
+  ],
+  "careTips": [
+   "Always provide fresh, clean water; drip bottles must be checked daily as they block.",
+   "Avoid calcium-rich supplements and very high-calcium diets (e.g. lucerne/alfalfa-based pellets for adults)."
+  ],
+  "vetNotes": [
+   "Normal rabbit urine ranges from pale yellow to orange or red-brown (plant pigments); true blood is best confirmed with a urine test.",
+   "Some anti-inflammatory drugs need care in rabbits with kidney disease."
+  ],
+  "traditionalNotes": [
+   "None proven."
+  ],
+  "safetyFlags": [
+   "Never give mineral or calcium supplements unless a vet advises them."
+  ],
+  "seeVetIf": [
+   "Drinking or urinating much more than usual",
+   "Straining to urinate",
+   "Weight loss and poor appetite"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "kidneys"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "bladder",
+  "name": "Bladder",
+  "latin": "Vesica urinaria",
+  "system": "organs",
+  "function": "Stores urine. In rabbits it often contains calcium crystals, which can settle as thick \"sludge\" or form stones.",
+  "commonConditions": [
+   "Bladder sludge and stones (calcium carbonate)",
+   "Cystitis",
+   "Urine scald (burnt, wet skin around the genitals)"
+  ],
+  "careTips": [
+   "Encourage drinking: offer water in a bowl as well as a bottle, and wet leafy greens.",
+   "Encourage exercise — inactive and overweight rabbits are more likely to develop sludge.",
+   "Check the fur around the genitals for staining."
+  ],
+  "vetNotes": [
+   "Sludge looks like thick toothpaste-like urine; X-rays confirm it. Treatment may include fluids, pain relief, bladder flushing and diet changes."
+  ],
+  "traditionalNotes": [
+   "Herbal \"kidney teas\" are sometimes offered; there is no evidence they dissolve calcium sludge."
+  ],
+  "safetyFlags": [
+   "Straining without passing urine is an emergency."
+  ],
+  "seeVetIf": [
+   "Straining, crying out or hunching to urinate",
+   "Thick, gritty or toothpaste-like urine",
+   "Wet, red skin around the genitals"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "bladder"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "uterus-ovaries",
+  "name": "Uterus & ovaries",
+  "latin": "Uterus et ovaria",
+  "system": "organs",
+  "function": "Does have two separate uterine horns, each with its own cervix. They ovulate when mated (induced ovulators) and pregnancy lasts about 31 days (range roughly 29–35).",
+  "commonConditions": [
+   "Uterine adenocarcinoma — very common in unspayed does from about 3–4 years of age (over half of older entire does in some studies)",
+   "Pyometra and endometrial hyperplasia",
+   "Pregnancy toxaemia",
+   "Difficult kindling (dystocia)",
+   "False pregnancy"
+  ],
+  "careTips": [
+   "For pet does not used for breeding, discuss spaying with a vet (often around 4–6 months of age).",
+   "Breeding does: avoid obesity, feed well in late pregnancy and provide a nest box from about day 26–28.",
+   "Watch for blood in the urine (often actually from the uterus) in older does."
+  ],
+  "vetNotes": [
+   "Uterine cancer can spread to the lungs and liver; chest X-rays are often taken before spaying older does.",
+   "Pregnancy toxaemia in late pregnancy is an emergency linked to obesity and food refusal."
+  ],
+  "traditionalNotes": [
+   "Herbal preparations are used in some communities to \"help kindling\"; there is no evidence they are safe or effective in rabbits."
+  ],
+  "safetyFlags": [
+   "Never pull on a stuck kit forcefully — seek veterinary help.",
+   "Do not give oxytocin unless prescribed by a vet who has examined the doe."
+  ],
+  "seeVetIf": [
+   "Blood in urine or from the vulva",
+   "Straining for 30 minutes without a kit, or a doe weak in late pregnancy",
+   "Swollen belly or mammary lumps in an older doe"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "uterus-ovaries"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "testes",
+  "name": "Testes",
+  "latin": "Testes",
+  "system": "organs",
+  "function": "Produce sperm and male hormones. They descend into the scrotum at around 10–12 weeks; the inguinal canals stay open, so rabbits can pull the testes back into the abdomen when frightened.",
+  "commonConditions": [
+   "Fight wounds to the scrotum",
+   "Orchitis (infection)",
+   "Testicular tumours in older bucks",
+   "Temporary infertility in hot weather"
+  ],
+  "careTips": [
+   "Check the scrotum when checking the bottom: the two testes should be similar in size.",
+   "House bucks separately once mature to prevent fights; keep breeding bucks cool.",
+   "Neutering pet bucks reduces spraying, aggression and unwanted litters."
+  ],
+  "vetNotes": [
+   "Neutered bucks can remain fertile for several weeks after castration.",
+   "High temperatures can reduce semen quality for weeks — plan breeding around the hottest periods."
+  ],
+  "traditionalNotes": [
+   "None proven."
+  ],
+  "safetyFlags": [
+   "Separate bucks immediately after a fight — wounds to the genitals can be severe."
+  ],
+  "seeVetIf": [
+   "Swollen, hot or unequal testes",
+   "Wounds to the scrotum"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "testes"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "heart",
+  "name": "Heart",
+  "latin": "Cor",
+  "system": "circulatory",
+  "function": "Pumps blood around the body. A rabbit's heart is small and fast — typically about 130–325 beats per minute — and very sensitive to stress hormones.",
+  "commonConditions": [
+   "Heart disease (cardiomyopathy, valve disease) in older rabbits",
+   "Stress-related heart damage",
+   "Effects of severe heat stress"
+  ],
+  "careTips": [
+   "Minimise fear: handle calmly, keep predators away and transport in a covered carrier.",
+   "A healthy rabbit's heartbeat can be felt on the left side of the chest just behind the elbow."
+  ],
+  "vetNotes": [
+   "Extreme fright and prolonged stress can cause serious illness or sudden death in rabbits.",
+   "Heart disease is diagnosed by X-ray, ultrasound and ECG."
+  ],
+  "traditionalNotes": [
+   "None proven."
+  ],
+  "safetyFlags": [
+   "Avoid chasing or cornering rabbits, especially in hot weather."
+  ],
+  "seeVetIf": [
+   "Collapse or fainting",
+   "Breathing difficulty",
+   "Pale or blue gums"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "heart"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "aorta",
+  "name": "Aorta",
+  "latin": "Aorta",
+  "system": "circulatory",
+  "function": "The main artery carrying blood from the heart along the underside of the spine to the body.",
+  "commonConditions": [
+   "Mineralisation (calcium deposits) of the aorta from excess vitamin D or calcium supplements"
+  ],
+  "careTips": [
+   "Feed a balanced diet; do not add vitamin and mineral supplements unless a vet advises."
+  ],
+  "vetNotes": [
+   "Aortic mineralisation is often seen on X-rays as a white line along the spine."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "Excess vitamin D supplements are harmful."
+  ],
+  "seeVetIf": [
+   "Weakness or breathing difficulty in an older rabbit"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "aorta"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "jugular-veins",
+  "name": "Jugular veins",
+  "latin": "Venae jugulares externae",
+  "system": "circulatory",
+  "function": "Large veins on each side of the neck returning blood from the head. Vets sometimes take blood from them; in does, the dewlap can make them hard to find.",
+  "commonConditions": [
+   "Bleeding or bruising after sampling",
+   "Neck wounds from fights or predators"
+  ],
+  "careTips": [
+   "Keep collars and harnesses well-fitted — never tight around the neck."
+  ],
+  "vetNotes": [
+   "Jugular sampling usually needs good restraint and sometimes sedation in rabbits."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "Never tie anything around a rabbit's neck."
+  ],
+  "seeVetIf": [
+   "Swelling or bleeding on the neck"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "jugular-veins"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "marginal-ear-vein",
+  "name": "Ear veins & artery",
+  "latin": "Vena auricularis marginalis et arteria auricularis centralis",
+  "system": "circulatory",
+  "function": "Veins run along the outer edges of each ear and a large artery runs up the centre. They carry heat away from the body and are easy to see when the ear is held to the light. Vets use the marginal ear vein for injections and blood samples.",
+  "commonConditions": [
+   "Ear-tip damage or skin loss after irritant injections into ear vessels",
+   "Very red, hot ears in heat stress; pale ears in shock or anaemia"
+  ],
+  "careTips": [
+   "On hot days, cooling the ears with a damp cloth helps the rabbit lose heat.",
+   "Note ear colour and warmth during your daily check."
+  ],
+  "vetNotes": [
+   "The central ear artery should be avoided for routine injections; some drugs can cause ear-tip necrosis.",
+   "Local anaesthetic cream applied beforehand reduces pain when sampling."
+  ],
+  "traditionalNotes": [
+   "Wetting the ears with cool water is a long-standing and sensible cooling method in hot weather."
+  ],
+  "safetyFlags": [
+   "Do not use ice-cold water or ice directly on the ears — it can shut down the blood vessels.",
+   "Untrained people should not inject into ear veins."
+  ],
+  "seeVetIf": [
+   "Very hot ears with panting or lethargy",
+   "Pale, cold ears",
+   "Darkening or dying ear tips"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "marginal-ear-vein"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "saphenous-vein",
+  "name": "Lateral saphenous vein",
+  "latin": "Vena saphena lateralis",
+  "system": "circulatory",
+  "function": "A vein on the outside of the hind leg just above the hock, commonly used by vets for small blood samples.",
+  "commonConditions": [
+   "Bruising after blood sampling"
+  ],
+  "careTips": [
+   "If blood was taken from the leg, check later that bleeding has stopped and there is no swelling."
+  ],
+  "vetNotes": [
+   "Gentle pressure for a minute or two after sampling prevents bruising."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "None specific."
+  ],
+  "seeVetIf": [
+   "Bleeding or growing swelling after a blood test"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "saphenous-vein"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "femoral-artery",
+  "name": "Femoral artery",
+  "latin": "Arteria femoralis",
+  "system": "circulatory",
+  "function": "The main artery of the hind leg, running along the inside of the thigh. It is the easiest place to feel a pulse in a rabbit.",
+  "commonConditions": [
+   "Weak pulse in shock, heat stroke or blood loss"
+  ],
+  "careTips": [
+   "With the rabbit relaxed, place two fingers high on the inside of the thigh to feel the pulse; count for 15 seconds and multiply by 4."
+  ],
+  "vetNotes": [
+   "A weak, very fast or very slow pulse with cold ears suggests shock."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "Do not hold rabbits upside down to check — keep them supported and calm."
+  ],
+  "seeVetIf": [
+   "Pulse hard to find, very fast or very slow",
+   "Cold ears and floppy, weak rabbit"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "femoral-artery"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ }
+]

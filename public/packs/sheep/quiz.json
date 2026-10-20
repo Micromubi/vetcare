@@ -1,0 +1,156 @@
+[
+ {
+  "id": "q1",
+  "prompt": "What does the FAMACHA eyelid check detect?",
+  "options": [
+   "Pinkeye",
+   "Anaemia from blood-sucking worms such as barber's pole worm",
+   "Dehydration",
+   "Vitamin A deficiency"
+  ],
+  "correct": 1,
+  "explanation": "FAMACHA compares lower-eyelid colour to a card; pale or white means anaemia, usually from Haemonchus in the abomasum.",
+  "focus": [
+   "eyelids-conjunctiva",
+   "abomasum"
+  ]
+ },
+ {
+  "id": "q2",
+  "prompt": "Which stomach compartment is the sheep's \"true stomach\"?",
+  "options": [
+   "Rumen",
+   "Reticulum",
+   "Omasum",
+   "Abomasum"
+  ],
+  "correct": 3,
+  "explanation": "The abomasum produces acid and enzymes like a human stomach — and is where barber's pole worm lives.",
+  "focus": [
+   "abomasum"
+  ]
+ },
+ {
+  "id": "q3",
+  "prompt": "Bloat shows as a swelling mainly on which side?",
+  "options": [
+   "Left flank",
+   "Right flank",
+   "Under the chest",
+   "Behind the shoulder"
+  ],
+  "correct": 0,
+  "explanation": "The rumen fills most of the left side of the abdomen, so bloat pushes out the upper left flank.",
+  "focus": [
+   "rumen",
+   "abdominal-wall"
+  ]
+ },
+ {
+  "id": "q4",
+  "prompt": "Why should sheep not be given cattle, pig or poultry feeds and mineral licks?",
+  "options": [
+   "They are too salty",
+   "They may contain copper levels that poison sheep",
+   "They lack protein",
+   "Sheep find them bitter"
+  ],
+  "correct": 1,
+  "explanation": "Sheep store copper in the liver and are easily poisoned; use sheep-specific minerals.",
+  "focus": [
+   "liver"
+  ]
+ },
+ {
+  "id": "q5",
+  "prompt": "When should a newborn lamb first drink colostrum?",
+  "options": [
+   "Within the first 2–6 hours",
+   "After 24 hours",
+   "Only after the second day",
+   "When it starts eating grass"
+  ],
+  "correct": 0,
+  "explanation": "Lambs are born without antibodies and can absorb them from colostrum only in the first hours of life.",
+  "focus": [
+   "udder-teats",
+   "abomasum"
+  ]
+ },
+ {
+  "id": "q6",
+  "prompt": "What is a normal rectal temperature for an adult sheep at rest?",
+  "options": [
+   "35–36 °C",
+   "36.5–37.5 °C",
+   "About 38.5–40 °C",
+   "Over 41 °C"
+  ],
+  "correct": 2,
+  "explanation": "Normal is roughly 38.5–40 °C; it rises a little in hot weather or after exercise. Over about 40.5 °C at rest suggests fever.",
+  "focus": [
+   "heart"
+  ]
+ },
+ {
+  "id": "q7",
+  "prompt": "A sheep has two permanent front teeth. Roughly how old is it?",
+  "options": [
+   "Under 6 months",
+   "About 1–1.5 years",
+   "About 3 years",
+   "Over 5 years"
+  ],
+  "correct": 1,
+  "explanation": "The first pair of permanent incisors usually erupts at about 1–1.5 years; a full mouth is reached at about 3–4.",
+  "focus": [
+   "incisors-dental-pad"
+  ]
+ },
+ {
+  "id": "q8",
+  "prompt": "Where should most injections be given to a sheep?",
+  "options": [
+   "Back of the thigh",
+   "Rump",
+   "Side of the neck",
+   "Into the tail"
+  ],
+  "correct": 2,
+  "explanation": "The side of the neck avoids damaging leg meat and the sciatic nerve. Always follow the label route.",
+  "focus": [
+   "neck-muscles",
+   "hindquarter-muscles"
+  ]
+ },
+ {
+  "id": "q9",
+  "prompt": "A castrated male on a grain diet is straining and dribbling urine. What is most likely?",
+  "options": [
+   "Constipation",
+   "Urinary stones blocking the urethra — an emergency",
+   "Normal behaviour",
+   "Worms"
+  ],
+  "correct": 1,
+  "explanation": "Stones lodge in the narrow male urethra; a blocked sheep can die within days without a vet.",
+  "focus": [
+   "bladder-urethra"
+  ]
+ },
+ {
+  "id": "q10",
+  "prompt": "Who should stay away from lambing ewes and aborted lambs?",
+  "options": [
+   "Children only",
+   "Pregnant women",
+   "Nobody — it is safe",
+   "Only people with a cold"
+  ],
+  "correct": 1,
+  "explanation": "Chlamydia, toxoplasmosis, Q fever and brucellosis from sheep can cause miscarriage and illness in people.",
+  "focus": [
+   "uterus-ovaries"
+  ]
+ }
+]

@@ -1,0 +1,367 @@
+[
+ {
+  "id": "daily-health-check",
+  "title": "Daily health check: appetite, droppings & bottom",
+  "category": "prevention",
+  "minutes": 5,
+  "frequency": "Daily (twice daily in hot weather)",
+  "summary": "Rabbits hide illness. A quick daily look at eating, droppings and the bottom catches GI stasis, dental pain and fly strike early.",
+  "steps": [
+   {
+    "title": "Watch them eat",
+    "body": "At feeding time, check your rabbit comes to the food and eats hay and greens eagerly.",
+    "focus": [
+     "stomach",
+     "cheek-teeth"
+    ],
+    "why": "Loss of appetite is the most important early warning sign in rabbits.",
+    "warning": "A rabbit that has not eaten for 12 hours needs a vet the same day."
+   },
+   {
+    "title": "Check the droppings",
+    "body": "Look in the litter tray or under the cage: you should see plenty of round, pea-sized, crumbly droppings. Fewer, smaller or chain-linked droppings are a warning sign.",
+    "focus": [
+     "colon",
+     "caecum"
+    ],
+    "warning": "No droppings for 12 hours is an emergency."
+   },
+   {
+    "title": "Check urine",
+    "body": "Note urine colour and amount. Cloudy, yellow-to-orange or red-brown can be normal; thick sludge or straining is not.",
+    "focus": [
+     "bladder",
+     "kidneys"
+    ]
+   },
+   {
+    "title": "Look at the face",
+    "body": "Eyes should be bright and dry, nose clean, chin dry. A wet chin or crusty fur on the inside of the front feet suggests dental or nose problems.",
+    "focus": [
+     "eyes",
+     "nasal-cavity",
+     "dewlap",
+     "cheek-teeth"
+    ]
+   },
+   {
+    "title": "Check the bottom",
+    "body": "Lift the tail gently: fur should be clean and dry. Wipe away soiling and look carefully for eggs or maggots.",
+    "focus": [
+     "sacrum-tail",
+     "skin-fur",
+     "caecum"
+    ],
+    "why": "Soiled fur attracts flies; fly strike can kill within hours."
+   },
+   {
+    "title": "Posture and ears",
+    "body": "A healthy rabbit sits relaxed and moves freely. Hunching, tooth grinding, pressing the belly to the floor or very hot/cold ears suggest pain or illness.",
+    "focus": [
+     "abdominal-wall",
+     "ear-pinna",
+     "marginal-ear-vein"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "hay-diet-teeth",
+  "title": "Hay-first diet & teeth check",
+  "category": "nutrition",
+  "minutes": 10,
+  "frequency": "Daily feeding, weekly teeth check",
+  "summary": "A rabbit's teeth and gut both depend on fibre. Hay or dry grass should make up most of the diet; teeth that grow constantly must be worn down by chewing.",
+  "steps": [
+   {
+    "title": "Hay or grass first",
+    "body": "Give unlimited good-quality grass hay or dried grass — about 80% of the diet and roughly the size of the rabbit each day. Locally, Guinea grass (Panicum maximum) and other clean grasses are widely used.",
+    "focus": [
+     "cheek-teeth",
+     "masticatory-muscles",
+     "caecum"
+    ],
+    "why": "Long fibre wears the teeth and keeps the caecum and colon moving."
+   },
+   {
+    "title": "Add fresh greens",
+    "body": "Offer a variety of washed leafy plants daily, such as Tridax procumbens, Centrosema, sweet-potato vines and leafy vegetables. Introduce new greens gradually.",
+    "focus": [
+     "caecum",
+     "small-intestine"
+    ],
+    "warning": "Wilt cassava leaves before feeding; fresh leaves contain cyanide-forming compounds. Avoid unknown or sprayed plants."
+   },
+   {
+    "title": "Limit pellets and treats",
+    "body": "Use pellets as a supplement, not the main meal (meat rabbits and nursing does need more). Avoid bread, biscuits, sugary fruit, cereals and human snacks.",
+    "focus": [
+     "stomach",
+     "caecum",
+     "liver"
+    ],
+    "why": "Starchy, sugary food upsets caecal bacteria and leads to obesity and dental disease."
+   },
+   {
+    "title": "Store feed safely",
+    "body": "Keep pellets, grain and groundnut cake dry, off the floor and away from rats. Throw away anything mouldy or damp.",
+    "focus": [
+     "liver"
+    ],
+    "warning": "Mouldy feed can contain aflatoxin, which damages the liver and can kill."
+   },
+   {
+    "title": "Fresh water always",
+    "body": "Provide clean water in a bowl and/or bottle; check that bottles are flowing every day.",
+    "focus": [
+     "kidneys",
+     "bladder"
+    ]
+   },
+   {
+    "title": "Check the front teeth",
+    "body": "Once a week, gently lift the lips. Upper incisors should overlap the lowers slightly; look for the small peg teeth behind the uppers.",
+    "focus": [
+     "incisors",
+     "peg-teeth"
+    ],
+    "warning": "Never clip teeth with clippers or pliers — it splits them. See a vet."
+   },
+   {
+    "title": "Feel the jaw and weigh",
+    "body": "Run your fingers along the lower jaw and cheeks for lumps, and weigh your rabbit every 2–4 weeks.",
+    "focus": [
+     "mandible",
+     "skull",
+     "cheek-teeth"
+    ],
+    "why": "Slow weight loss and jaw lumps are early signs of cheek-tooth problems you cannot see."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "handling-lifting",
+  "title": "Handling & lifting safely",
+  "category": "handling",
+  "minutes": 5,
+  "frequency": "Every time you pick up your rabbit",
+  "summary": "Rabbits have light bones and very strong hind legs. Lifting without supporting the back end can break the spine.",
+  "steps": [
+   {
+    "title": "Approach low and calm",
+    "body": "Get down to the rabbit's level, speak quietly and stroke the head first. Avoid grabbing from above, which mimics a predator.",
+    "focus": [
+     "brain",
+     "heart"
+    ],
+    "why": "Fear raises the heart rate and makes a rabbit more likely to kick."
+   },
+   {
+    "title": "One hand under the chest",
+    "body": "Slide one hand under the chest just behind the front legs.",
+    "focus": [
+     "rib-cage",
+     "forelimb-bones"
+    ]
+   },
+   {
+    "title": "One hand under the rump",
+    "body": "Place your other hand under the hindquarters so the hind legs are supported and tucked.",
+    "focus": [
+     "pelvis",
+     "hindlimb-muscles",
+     "lumbar-spine"
+    ],
+    "warning": "Never lift by the ears, by the scruff alone, or by the legs."
+   },
+   {
+    "title": "Lift close and low",
+    "body": "Lift smoothly and hold the rabbit against your body, with its head tucked near your elbow if it is nervous. Stay low over the floor or a table.",
+    "focus": [
+     "lumbar-spine",
+     "thoracic-spine"
+    ],
+    "why": "If the rabbit kicks free from low down, it is less likely to be hurt."
+   },
+   {
+    "title": "Put down back end first",
+    "body": "Lower the rabbit hindquarters first onto the floor and let go once all four feet are down.",
+    "focus": [
+     "hindfoot",
+     "femur",
+     "tibia-fibula"
+    ],
+    "why": "Rabbits often leap as they are put down; a supported back end prevents falls and leg fractures."
+   },
+   {
+    "title": "Children and visitors",
+    "body": "Children should sit on the floor and let the rabbit come to them rather than carrying it. Never \"trance\" a rabbit on its back.",
+    "focus": [
+     "lumbar-spine",
+     "brain"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "housing-heat-flystrike",
+  "title": "Hutch hygiene, heat & fly-strike prevention",
+  "category": "housing",
+  "minutes": 15,
+  "frequency": "Daily cleaning, weekly deep clean",
+  "summary": "Clean, dry, shaded and well-ventilated housing prevents snuffles, sore hocks, coccidiosis, heat stroke and fly strike.",
+  "steps": [
+   {
+    "title": "Space and shelter",
+    "body": "Give enough room to hop several times, stand upright and stretch out. Keep hutches raised, shaded, protected from rain and safe from dogs, cats, snakes and rats.",
+    "focus": [
+     "hindlimb-muscles",
+     "epaxial-muscles"
+    ]
+   },
+   {
+    "title": "Daily spot-clean",
+    "body": "Remove wet bedding, droppings and stale food every day; clean feeders and drinkers.",
+    "focus": [
+     "nasal-cavity",
+     "liver",
+     "small-intestine"
+    ],
+    "why": "Ammonia irritates the airways; dirty feeders spread coccidia."
+   },
+   {
+    "title": "Floors and resting boards",
+    "body": "Provide a solid, dry resting area in wire-floored cages and keep bedding dry.",
+    "focus": [
+     "feet-hocks",
+     "hindfoot"
+    ],
+    "why": "Prevents sore hocks."
+   },
+   {
+    "title": "Beat the heat",
+    "body": "Rabbits struggle above about 28–30 °C. Use shade, airflow, wet sacking over (not inside) the hutch, clay pots or frozen water bottles wrapped in cloth, and cool tiles to lie on.",
+    "focus": [
+     "ear-pinna",
+     "marginal-ear-vein",
+     "heart"
+    ],
+    "warning": "Panting, wet nose, red hot ears or floppiness = heat stroke emergency."
+   },
+   {
+    "title": "Fly-strike checks",
+    "body": "In hot or rainy fly seasons check every rabbit's bottom twice daily. Keep fur clean, fit fly screens and remove soiled bedding promptly.",
+    "focus": [
+     "sacrum-tail",
+     "skin-fur",
+     "dewlap"
+    ],
+    "warning": "Maggots can eat into living tissue within hours — go to a vet immediately."
+   },
+   {
+    "title": "Weekly deep clean and quarantine",
+    "body": "Weekly, scrub and disinfect cages with a rabbit-safe disinfectant, rinse and dry. Keep new rabbits apart for at least 2–3 weeks before mixing.",
+    "focus": [
+     "nasal-cavity",
+     "skin-fur"
+    ],
+    "why": "Quarantine limits spread of snuffles, mites and viral diseases such as RHD."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "breeding-kits-vaccination",
+  "title": "Breeding, kindling, kit care & prevention",
+  "category": "breeding",
+  "minutes": 15,
+  "frequency": "Each breeding cycle; vaccination as advised by your vet",
+  "summary": "Safe mating, nest preparation, gentle kit checks, coccidiosis control at weaning, and vaccination or neutering where appropriate.",
+  "steps": [
+   {
+    "title": "Breed at the right age and condition",
+    "body": "Small breeds are usually first bred at about 4–5 months, medium at 5–6 and large breeds at 6–9 months. Does should be fit, not fat. Take the doe to the buck's cage and supervise.",
+    "focus": [
+     "uterus-ovaries",
+     "testes",
+     "pelvis"
+    ]
+   },
+   {
+    "title": "Confirm pregnancy gently",
+    "body": "An experienced keeper or vet can feel for pregnancy about 10–14 days after mating. Press very gently — rough palpation can cause abortion.",
+    "focus": [
+     "uterus-ovaries",
+     "abdominal-wall"
+    ]
+   },
+   {
+    "title": "Prepare the nest box",
+    "body": "Add a clean nest box with dry hay or straw around day 26–28. Expect the doe to pull fur from her dewlap and belly to line it. Kindling usually happens around day 31.",
+    "focus": [
+     "dewlap",
+     "mammary-glands",
+     "uterus-ovaries"
+    ],
+    "warning": "A doe straining for 30 minutes without a kit, or weak and not eating in late pregnancy, needs a vet urgently."
+   },
+   {
+    "title": "Check kits without fuss",
+    "body": "Check the nest once a day: remove dead kits, and check that kits are warm with round bellies. The doe usually feeds only once or twice a day — this is normal, not abandonment.",
+    "focus": [
+     "mammary-glands",
+     "stomach"
+    ]
+   },
+   {
+    "title": "Weaning and coccidiosis",
+    "body": "Kits open their eyes at about 10 days and start nibbling solid food around 3 weeks. Wean gradually from about 5–8 weeks, keep hay plentiful and feeders clean.",
+    "focus": [
+     "caecum",
+     "small-intestine",
+     "liver"
+    ],
+    "why": "Weaners are most at risk of coccidiosis and enteritis; ask a vet about coccidiostats and observe meat withdrawal periods."
+   },
+   {
+    "title": "Vaccination and neutering",
+    "body": "Ask your vet about vaccines against rabbit haemorrhagic disease (RHD, including the RHDV2 strain) and myxomatosis where they are available and the diseases occur. Pet rabbits not used for breeding are usually neutered.",
+    "focus": [
+     "liver",
+     "uterus-ovaries",
+     "testes"
+    ],
+    "why": "Spaying prevents uterine cancer, which is very common in older unspayed does."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

@@ -1,0 +1,37 @@
+name: 3D model task
+description: Offer, request or propose a 3D model (skeleton, muscles, organs, region, animation)
+title: "[3D] <animal> – <layer or part>"
+labels: ["3d-models", "help wanted"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping with 3D! Please read docs/3D_PIPELINE.md and the 3D section of CONTRIBUTING.md first.
+  - type: dropdown
+    id: animal
+    attributes:
+      label: Animal
+      options: [Dog, Cat, Horse, Cow, Goat, Sheep, Pig, Rabbit, Chicken, Parrot, Other]
+    validations: { required: true }
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Layer
+      options: [Skin / body, Skeleton, Muscles, Organs, Heart & vessels, Nerves, Regional detail (joint etc.), Animation, Other]
+    validations: { required: true }
+  - type: textarea
+    id: plan
+    attributes:
+      label: What you will make or fix
+      description: Segmentation level, approximate triangle count, references you will use.
+    validations: { required: true }
+  - type: textarea
+    id: source
+    attributes:
+      label: Source and licence
+      description: Your own work, or link + licence of the source model (CC0 / CC BY / CC BY-SA only).
+    validations: { required: true }
+  - type: input
+    id: time
+    attributes:
+      label: Rough time estimate

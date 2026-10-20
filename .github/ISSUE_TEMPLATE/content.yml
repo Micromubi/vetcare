@@ -1,0 +1,26 @@
+name: Veterinary content
+description: A correction, a missing fact, or a review of an animal's content
+labels: ["content"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Animal and file / page
+      placeholder: "Goat – clinical.json – PPR"
+    validations: { required: true }
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change
+    validations: { required: true }
+  - type: textarea
+    id: source
+    attributes:
+      label: Source(s)
+      description: Textbook, paper or official guideline. Required for any factual change.
+    validations: { required: true }
+  - type: input
+    id: creds
+    attributes:
+      label: Your background (optional)
+      placeholder: "DVM, vet student, animal scientist…"

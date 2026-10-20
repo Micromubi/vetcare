@@ -1,0 +1,3465 @@
+[
+ {
+  "id": "skin",
+  "name": "Skin",
+  "latin": "Cutis",
+  "system": "integumentary",
+  "function": "Barrier against germs, parasites and sun; helps control body temperature and contains the sweat and oil (suint/lanolin) glands that protect the coat.",
+  "commonConditions": [
+   "Dermatophilosis (\"streptothricosis\") — crusty scabs, worse in the rainy season",
+   "Mange (Sarcoptes, Psoroptes \"sheep scab\", Chorioptes mites)",
+   "Ringworm (can spread to people)",
+   "Sheep pox (notifiable)",
+   "Photosensitisation — sunburn-like damage from certain plants or liver damage"
+  ],
+  "careTips": [
+   "Part the coat and look at the skin weekly — along the back, flanks, armpits and groin.",
+   "Provide shade and a dry resting area; wet skin in hot weather favours dermatophilosis and fly strike.",
+   "Isolate any new or itchy sheep until checked — mites and lice spread by contact."
+  ],
+  "vetNotes": [
+   "Skin scrapings and crust samples quickly separate mites, dermatophilosis and ringworm, which need different treatments.",
+   "Raised nodules with fever across the flock suggest sheep pox — report to the state veterinary service."
+  ],
+  "traditionalNotes": [
+   "Neem (Azadirachta indica) leaf preparations are widely applied to skin conditions; evidence in sheep is limited."
+  ],
+  "safetyFlags": [
+   "Never apply used engine oil, kerosene or crop pesticides to the skin — they burn, poison and contaminate meat.",
+   "Wear gloves when handling crusty or ringworm lesions; several skin diseases spread to people."
+  ],
+  "seeVetIf": [
+   "Crusts, nodules or raw patches spreading through the flock",
+   "Fever, dullness or not eating with skin lesions",
+   "Intense itching, rubbing or wool/hair loss"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "skin"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.1,
+     0.86,
+     0
+    ],
+    "scale": [
+     0.6,
+     0.33,
+     0.33
+    ]
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.42,
+     1.05,
+     0
+    ],
+    "to": [
+     0.62,
+     1.3,
+     0
+    ],
+    "radius": 0.13
+   }
+  ]
+ },
+ {
+  "id": "fleece",
+  "name": "Hair coat / fleece",
+  "latin": "Pili et lana",
+  "system": "integumentary",
+  "function": "Insulates against heat and cold and sheds rain. Most Nigerian breeds (Yankasa, Uda, Balami, West African Dwarf) are hair sheep that shed naturally; wool breeds grow fleece that must be shorn.",
+  "commonConditions": [
+   "Lice (Bovicola, Linognathus) and keds",
+   "Fly strike in soiled or wet fleece",
+   "Wool/hair loss from mites, rubbing or poor nutrition",
+   "\"Wool break\" (weak fibres) after illness or starvation"
+  ],
+  "careTips": [
+   "Wool breeds: shear at least once a year, before the hottest season, and crutch (trim around the tail) to keep it clean.",
+   "A dull, patchy or staring coat is an early sign of worms, poor feeding or illness — investigate the cause.",
+   "Keep the area under the tail clean; dags (dung-caked hair) attract flies."
+  ],
+  "vetNotes": [
+   "Lice and mites look alike to owners but need different products; a vet can confirm with a skin or hair sample.",
+   "Any medicine given to a sheep has a meat (and milk) withdrawal period — check the label or ask your vet before slaughter or selling milk."
+  ],
+  "traditionalNotes": [
+   "Wood-ash dusting is used in some areas against lice; evidence is limited and it can irritate eyes and skin."
+  ],
+  "safetyFlags": [
+   "Do not shear in cold, wet weather without shelter — freshly shorn sheep chill easily.",
+   "Dip and pour-on products are toxic if misused; follow the label for sheep and protect your own skin."
+  ],
+  "seeVetIf": [
+   "Maggots or a foul smell in the coat",
+   "Rapid or widespread hair/wool loss",
+   "Constant rubbing on posts and fences"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "fleece"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.1,
+     0.88,
+     0
+    ],
+    "scale": [
+     0.7,
+     0.37,
+     0.38
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.48,
+     1.12,
+     0
+    ],
+    "scale": [
+     0.16,
+     0.17,
+     0.2
+    ]
+   }
+  ]
+ },
+ {
+  "id": "horns",
+  "name": "Horns",
+  "latin": "Cornua",
+  "system": "integumentary",
+  "function": "Bony cores covered by keratin, growing from the skull. Used for display and fighting, mainly in rams. The horn core is living tissue with a blood supply and connects to the sinuses.",
+  "commonConditions": [
+   "Ingrowing horns pressing into the face or eye",
+   "Broken or cracked horns from fighting",
+   "Fly strike at horn base wounds",
+   "Sinus infection after horn injury"
+  ],
+  "careTips": [
+   "Check horned rams monthly — the tip should be well clear of the face and eye.",
+   "Separate rams that fight heavily, especially when introducing new rams."
+  ],
+  "vetNotes": [
+   "Ingrowing horns must be trimmed by a vet with a wire saw and pain relief, staying away from the blood-filled core.",
+   "Bleeding from a broken horn can be heavy; pressure and a vet visit are needed."
+  ],
+  "traditionalNotes": [
+   "Local horn trimming with hot blades is practised; it is painful and risks bleeding and infection — leave it to a vet."
+  ],
+  "safetyFlags": [
+   "Never cut a horn near its base at home — it contains blood vessels, nerves and opens into the sinus."
+  ],
+  "seeVetIf": [
+   "A horn tip touching or cutting the face",
+   "Broken horn with bleeding",
+   "Pus or a bad smell from the horn base"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "horns"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.63,
+      1.45,
+      0.08
+     ],
+     [
+      0.56,
+      1.44,
+      0.18
+     ],
+     [
+      0.54,
+      1.34,
+      0.22
+     ],
+     [
+      0.6,
+      1.28,
+      0.2
+     ],
+     [
+      0.66,
+      1.3,
+      0.16
+     ]
+    ],
+    "radius": 0.03,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "ears",
+  "name": "Ears",
+  "latin": "Auriculae",
+  "system": "integumentary",
+  "function": "Collect sound and help communicate mood. The ear is the usual site for identification tags.",
+  "commonConditions": [
+   "Ticks inside the ear",
+   "Infected or torn ear tags",
+   "Sunburn and photosensitisation on pale ears",
+   "Ear mites causing head shaking"
+  ],
+  "careTips": [
+   "Check inside the ears weekly for ticks, especially in the rainy season.",
+   "Tag in the middle third of the ear, between the cartilage ribs, with clean applicators."
+  ],
+  "vetNotes": [
+   "Drooping ears with a tilted head can mean middle-ear infection or brain disease such as listeriosis."
+  ],
+  "traditionalNotes": [
+   "Hand-removing ticks is a common practice; do it with gloves, not bare fingers."
+  ],
+  "safetyFlags": [
+   "Do not crush ticks with bare hands — tick-borne infections such as Crimean-Congo haemorrhagic fever can infect people through blood."
+  ],
+  "seeVetIf": [
+   "Ear drooping with head tilt or circling",
+   "Swollen, oozing ear-tag site",
+   "Heavy tick load despite treatment"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "ears"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.62,
+     1.38,
+     0.19
+    ],
+    "scale": [
+     0.035,
+     0.025,
+     0.07
+    ],
+    "rot": [
+     0.3,
+     0,
+     0
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "lips-muzzle",
+  "name": "Lips & muzzle",
+  "latin": "Labia et rostrum",
+  "system": "integumentary",
+  "function": "Mobile split upper lip lets sheep graze very close to the ground and pick selectively.",
+  "commonConditions": [
+   "Orf (contagious pustular dermatitis) — scabs on lips; infects people",
+   "PPR mouth erosions (notifiable)",
+   "Sheep pox lesions",
+   "Bluetongue swelling of lips and face"
+  ],
+  "careTips": [
+   "Look at the lips and gums when you handle sheep; sores stop lambs suckling and adults eating.",
+   "Isolate any sheep with mouth sores until a vet has ruled out PPR."
+  ],
+  "vetNotes": [
+   "Orf, PPR, foot-and-mouth disease and sheep pox can look similar early — a vet sample is the only way to be sure."
+  ],
+  "traditionalNotes": [
+   "Washing mouth sores with clean salt water is a common practice and can help keep them clean; it does not treat the cause."
+  ],
+  "safetyFlags": [
+   "Always wear gloves when touching scabby lips — orf causes painful sores on human hands.",
+   "Mouth sores with fever and diarrhoea may be PPR, a notifiable disease."
+  ],
+  "seeVetIf": [
+   "Mouth sores with fever, eye/nose discharge or diarrhoea",
+   "Lambs unable to suckle",
+   "Swelling of the lips, face or tongue"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lips-muzzle"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.86,
+     1.19,
+     0
+    ],
+    "scale": [
+     0.045,
+     0.06,
+     0.065
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eyelids-conjunctiva",
+  "name": "Eyelids & conjunctiva",
+  "latin": "Palpebrae et tunica conjunctiva",
+  "system": "integumentary",
+  "function": "Protect the eye. The pink lining of the lower eyelid (conjunctiva) shows blood colour and is used for the FAMACHA anaemia check.",
+  "commonConditions": [
+   "Pale or white membranes from anaemia (barber's pole worm, fluke)",
+   "Entropion — inturned eyelids in newborn lambs",
+   "Conjunctivitis / pinkeye",
+   "Yellow membranes (jaundice) from copper poisoning or liver disease"
+  ],
+  "careTips": [
+   "FAMACHA: gently push the upper lid down and pull the lower lid out; compare the colour to the card (1 red = healthy, 5 white = severely anaemic).",
+   "Check every newborn lamb's eyelids; inturned lashes rubbing the eye cause pain and blindness."
+  ],
+  "vetNotes": [
+   "FAMACHA scores 4–5 (and 3 in young or pregnant animals) usually need deworming the same day; FAMACHA only detects blood-sucking worms such as Haemonchus, not all worms.",
+   "Entropion is often fixed simply by a vet rolling the lid out, or with a small injection or clip."
+  ],
+  "traditionalNotes": [
+   "Herbal eye washes are used in some communities; anything put in the eye must be sterile — ask a vet."
+  ],
+  "safetyFlags": [
+   "Never put engine oil, salt, pepper or chemicals into an eye."
+  ],
+  "seeVetIf": [
+   "FAMACHA 4 or 5 (pale pink to white)",
+   "Yellow eyelid lining or whites of the eye",
+   "A lamb holding an eye closed or with a wet, weepy face"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "eyelids-conjunctiva"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.73,
+     1.37,
+     0.085
+    ],
+    "scale": [
+     0.024,
+     0.024,
+     0.024
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "hooves",
+  "name": "Hooves (claws)",
+  "latin": "Ungulae",
+  "system": "integumentary",
+  "function": "Each foot has two claws of hard horn over a sensitive inner layer; they bear weight and grow continuously.",
+  "commonConditions": [
+   "Foot rot (Dichelobacter nodosus) — foul smell, under-run horn",
+   "Scald (interdigital dermatitis) — red, wet skin between the claws",
+   "White-line / toe abscesses",
+   "Overgrown claws",
+   "Foot-and-mouth disease blisters (notifiable)"
+  ],
+  "careTips": [
+   "Watch the flock walk daily; sheep grazing on their knees usually have sore feet.",
+   "Keep standing areas dry and clean; mud and manure soften the horn.",
+   "Only trim clearly overgrown horn — heavy routine trimming that draws blood slows healing and spreads infection."
+  ],
+  "vetNotes": [
+   "Foot rot is contagious: treat early with vet-prescribed antibiotics and footbaths, isolate lame sheep and cull repeat cases.",
+   "Any medicine given to a sheep has a meat (and milk) withdrawal period — check the label or ask your vet before slaughter or selling milk."
+  ],
+  "traditionalNotes": [
+   "Hot palm oil or wood ash is applied to feet in some areas; evidence is limited and hot oil can burn."
+  ],
+  "safetyFlags": [
+   "Never use used engine oil or battery acid on feet.",
+   "Formalin footbaths are hazardous to people and painful on raw feet — use zinc sulphate or vet-advised products."
+  ],
+  "seeVetIf": [
+   "Lameness lasting more than 2 days",
+   "Foul smell or horn separating from the foot",
+   "Several sheep lame at once"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "hooves"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "box",
+    "pos": [
+     0.33,
+     0.03,
+     0.14
+    ],
+    "size": [
+     0.07,
+     0.06,
+     0.06
+    ],
+    "mirror": true
+   },
+   {
+    "type": "box",
+    "pos": [
+     -0.6,
+     0.03,
+     0.13
+    ],
+    "size": [
+     0.07,
+     0.06,
+     0.06
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "interdigital-glands",
+  "name": "Interdigital glands",
+  "latin": "Sinus interdigitalis",
+  "system": "integumentary",
+  "function": "A small pouch in the skin between the claws, just above the hoof on all four feet, that secretes a waxy scent used for marking trails.",
+  "commonConditions": [
+   "Blocked or impacted gland with swelling",
+   "Infection and abscess of the gland",
+   "Grass seeds or grit lodged in the opening"
+  ],
+  "careTips": [
+   "When you check feet, look at the small opening between the claws — it should be clean, not swollen or hot."
+  ],
+  "vetNotes": [
+   "An infected gland needs vet cleaning; swelling here can be confused with foot rot or an abscess."
+  ],
+  "traditionalNotes": [
+   "Washing between the claws with clean water is a common, low-risk practice."
+  ],
+  "safetyFlags": [
+   "Do not squeeze or cut into a swollen gland at home."
+  ],
+  "seeVetIf": [
+   "Swelling or pus just above the cleft of the hoof",
+   "Lameness with heat between the claws"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "interdigital-glands"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.31,
+     0.075,
+     0.14
+    ],
+    "scale": [
+     0.015,
+     0.015,
+     0.015
+    ],
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.62,
+     0.075,
+     0.13
+    ],
+    "scale": [
+     0.015,
+     0.015,
+     0.015
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "tail",
+  "name": "Tail",
+  "latin": "Cauda",
+  "system": "integumentary",
+  "function": "Covers the anus and vulva, helps swat flies. Nigerian hair breeds are thin-tailed; some other breeds are fat-tailed (energy store).",
+  "commonConditions": [
+   "Fly strike under dung-soiled tails",
+   "Infection or tetanus after docking",
+   "Rectal prolapse linked to very short docking",
+   "Dags (dung-caked tail) from diarrhoea or worms"
+  ],
+  "careTips": [
+   "Hair sheep usually do not need docking; if docking wool lambs, leave enough tail to cover the anus and vulva.",
+   "Keep the tail area clean and check it daily in hot, wet weather."
+  ],
+  "vetNotes": [
+   "If docking is needed, a vet can advise on age, method, pain relief and tetanus cover; rules differ by country."
+  ],
+  "traditionalNotes": [
+   "Docking with hot knives is practised; it is painful and risks bleeding and infection without hygiene and pain relief."
+  ],
+  "safetyFlags": [
+   "Never dock tails too short — it raises the risk of rectal prolapse and cancer of the bare skin.",
+   "Docking and castration without tetanus protection risks fatal tetanus."
+  ],
+  "seeVetIf": [
+   "Maggots under the tail",
+   "Swelling, pus or stiffness after docking",
+   "Red tissue protruding from the anus"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tail"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.74,
+     1.06,
+     0
+    ],
+    "to": [
+     -0.86,
+     0.86,
+     0
+    ],
+    "radius": 0.04
+   }
+  ]
+ },
+ {
+  "id": "udder-teats",
+  "name": "Udder & teats",
+  "latin": "Mamma et papillae",
+  "system": "integumentary",
+  "function": "Two halves, each with one teat. Produces colostrum after lambing, then milk to feed the lambs.",
+  "commonConditions": [
+   "Mastitis — hot, hard, painful half",
+   "Gangrenous mastitis (\"blue bag\") — cold, purple udder; life-threatening",
+   "Orf scabs on teats from infected lambs",
+   "Lumpy, hard udder (old infections, maedi-visna)"
+  ],
+  "careTips": [
+   "Feel both halves before mating and after lambing: they should be soft, even and lump-free.",
+   "Watch lambs suckle; constantly hungry, bleating lambs may mean the ewe has a bad udder.",
+   "Keep lambing pens dry and clean to reduce mastitis."
+  ],
+  "vetNotes": [
+   "Mastitis needs prompt vet treatment and milk must be discarded for the withdrawal period of the drug.",
+   "Ewes with lost or lumpy udder halves are usually culled because they rear lambs poorly."
+  ],
+  "traditionalNotes": [
+   "Warm compresses and frequent stripping of the affected half are traditional and supportive; they do not replace treatment."
+  ],
+  "safetyFlags": [
+   "Brucellosis and Q fever can pass to people in raw milk — boil or pasteurise sheep milk.",
+   "Wear gloves when handling a mastitic udder or orf-infected teats."
+  ],
+  "seeVetIf": [
+   "A hot, swollen or cold blue udder half",
+   "Ewe off feed or lame on one hind leg after lambing",
+   "Clots, blood or watery milk"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "udder-teats"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.53,
+     0.57,
+     0
+    ],
+    "scale": [
+     0.07,
+     0.06,
+     0.09
+    ]
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.53,
+     0.53,
+     0.04
+    ],
+    "to": [
+     -0.53,
+     0.49,
+     0.04
+    ],
+    "radius": 0.012,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "skull",
+  "name": "Skull",
+  "latin": "Cranium",
+  "system": "skeletal",
+  "function": "Protects the brain and sense organs; contains the sinuses and carries the horn cores in horned sheep.",
+  "commonConditions": [
+   "Head injuries from fighting rams",
+   "Sinusitis after horn injury",
+   "Softening of the skull over a \"gid\" cyst (Taenia multiceps)",
+   "Nasal bot fly larvae in the sinuses"
+  ],
+  "careTips": [
+   "Watch rams after introducing them — heavy butting causes concussion and broken horns.",
+   "Deworm farm and village dogs regularly; their tapeworms cause gid cysts in sheep brains."
+  ],
+  "vetNotes": [
+   "A soft area on the skull with circling or blindness suggests a gid cyst, which may be operable by a vet."
+  ],
+  "traditionalNotes": [
+   "Feeding offal to dogs is common; it spreads tapeworms back to sheep — cook offal or dispose of it."
+  ],
+  "safetyFlags": [
+   "Do not feed raw sheep heads or offal to dogs — this keeps the tapeworm cycle (and human hydatid disease) going."
+  ],
+  "seeVetIf": [
+   "Circling, head pressing or sudden blindness",
+   "Swelling or discharge over the face",
+   "A ram dazed after a fight"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "skull"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.69,
+     1.36,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.08,
+     0.075
+    ],
+    "rot": [
+     0,
+     0,
+     -0.5
+    ]
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.74,
+     1.3,
+     0
+    ],
+    "to": [
+     0.85,
+     1.2,
+     0
+    ],
+    "radius": 0.045
+   }
+  ]
+ },
+ {
+  "id": "mandible",
+  "name": "Lower jaw",
+  "latin": "Mandibula",
+  "system": "skeletal",
+  "function": "Holds the lower incisors and cheek teeth; moves side-to-side to grind food when chewing the cud.",
+  "commonConditions": [
+   "Lumpy jaw (actinobacillosis / actinomycosis)",
+   "Jaw fractures from trauma",
+   "Tooth-root abscesses",
+   "\"Bottle jaw\" — soft swelling under the jaw from protein loss (worms, fluke)"
+  ],
+  "careTips": [
+   "Feel along the jaw when handling: hard swellings are bone or abscess; a soft, fluid swelling is bottle jaw.",
+   "Avoid very hard, thorny forage for animals with poor teeth."
+  ],
+  "vetNotes": [
+   "Bottle jaw is a sign of severe anaemia or protein loss — check FAMACHA and faeces urgently.",
+   "Lumpy jaw may respond to vet-prescribed antibiotics or iodine if caught early."
+  ],
+  "traditionalNotes": [
+   "Hot fomentations are applied to jaw swellings in some areas; they do not treat the cause."
+  ],
+  "safetyFlags": [
+   "Do not lance jaw swellings yourself — some are abscesses that spread infection (caseous lymphadenitis) to the flock."
+  ],
+  "seeVetIf": [
+   "Soft swelling under the jaw",
+   "Hard lump on the jaw or face",
+   "Dropping food or drooling"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "mandible"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.66,
+     1.25,
+     0.05
+    ],
+    "to": [
+     0.84,
+     1.14,
+     0.025
+    ],
+    "radius": 0.02,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "cervical-spine",
+  "name": "Neck vertebrae",
+  "latin": "Vertebrae cervicales",
+  "system": "skeletal",
+  "function": "Seven vertebrae supporting the head and allowing it to reach the ground for grazing.",
+  "commonConditions": [
+   "Neck injuries from fighting or tethering accidents",
+   "Spinal abscesses causing weakness",
+   "Swayback in lambs (copper deficiency) affecting the spinal cord"
+  ],
+  "careTips": [
+   "Use a broad, soft collar and swivel when tethering; check daily that the rope has not cut into the neck.",
+   "Restrain sheep by the jaw and rump, never by the fleece or by twisting the neck."
+  ],
+  "vetNotes": [
+   "Sudden weakness of all four legs after trauma needs a vet; abscesses near the spine can follow docking or tail injuries."
+  ],
+  "traditionalNotes": [
+   "Tethering on rope is common; it is acceptable only with frequent moves, shade, water and a safe collar."
+  ],
+  "safetyFlags": [
+   "Never tie a rope directly around the neck with a slip knot — it can strangle the sheep."
+  ],
+  "seeVetIf": [
+   "Inability to raise the head",
+   "Rope wounds on the neck",
+   "Wobbly gait in young lambs"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cervical-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.4,
+      1.08,
+      0
+     ],
+     [
+      0.5,
+      1.18,
+      0
+     ],
+     [
+      0.58,
+      1.29,
+      0
+     ],
+     [
+      0.63,
+      1.36,
+      0
+     ]
+    ],
+    "radius": 0.035
+   }
+  ]
+ },
+ {
+  "id": "thoracolumbar-spine",
+  "name": "Back & loin vertebrae",
+  "latin": "Vertebrae thoracicae et lumbales",
+  "system": "skeletal",
+  "function": "Thoracic vertebrae carry the ribs; the lumbar (loin) vertebrae have long side processes that are felt for body-condition scoring.",
+  "commonConditions": [
+   "Spinal abscesses causing hind-leg weakness",
+   "Injury from being ridden or jumped by rams",
+   "Prominent spine from weight loss"
+  ],
+  "careTips": [
+   "Condition score monthly: place your hand over the loin behind the last rib and feel how sharp the spine and side processes are (score 1 thin – 5 fat).",
+   "Aim for score 2.5–3.5 in most adult sheep; ewes at mating and lambing around 3."
+  ],
+  "vetNotes": [
+   "Weight loss in a sheep that is eating suggests worms, fluke, bad teeth or chronic disease such as CLA or Johne's disease."
+  ],
+  "traditionalNotes": [
+   "Herders often judge condition by eye; with a heavy coat this hides thinness — always feel the loin."
+  ],
+  "safetyFlags": [
+   "Never lift a sheep by the fleece or skin over the back — it bruises and tears tissue."
+  ],
+  "seeVetIf": [
+   "Sudden hind-leg weakness or dragging",
+   "Condition score 2 or below",
+   "Weight loss despite eating"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "thoracolumbar-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.38,
+      1.1,
+      0
+     ],
+     [
+      0.1,
+      1.13,
+      0
+     ],
+     [
+      -0.2,
+      1.13,
+      0
+     ],
+     [
+      -0.45,
+      1.11,
+      0
+     ]
+    ],
+    "radius": 0.03
+   }
+  ]
+ },
+ {
+  "id": "rib-cage",
+  "name": "Rib cage",
+  "latin": "Costae et sternum",
+  "system": "skeletal",
+  "function": "Thirteen pairs of ribs and the breastbone protect the heart and lungs and move with breathing.",
+  "commonConditions": [
+   "Rib fractures from crushing or trampling",
+   "Pleurisy (adhesions) after pneumonia",
+   "Chest wounds from dog attacks"
+  ],
+  "careTips": [
+   "Handle sheep calmly and avoid crowding in narrow pens to prevent crushing injuries.",
+   "Count breaths by watching the rib cage move while the sheep rests in the shade."
+  ],
+  "vetNotes": [
+   "Painful, shallow breathing with a grunt may indicate pleurisy or broken ribs."
+  ],
+  "traditionalNotes": [
+   "Binding the chest with cloth after injury is practised; tight binding restricts breathing."
+  ],
+  "safetyFlags": [
+   "Do not bind the chest tightly."
+  ],
+  "seeVetIf": [
+   "Wounds over the chest",
+   "Grunting or very shallow breathing",
+   "Breathing over 40 breaths per minute at rest in the shade"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "rib-cage"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.08,
+     0.87,
+     0
+    ],
+    "scale": [
+     0.3,
+     0.27,
+     0.26
+    ]
+   }
+  ]
+ },
+ {
+  "id": "scapula",
+  "name": "Shoulder blade",
+  "latin": "Scapula",
+  "system": "skeletal",
+  "function": "Flat bone attaching the front leg to the body by muscle only (no collarbone), cushioning each step.",
+  "commonConditions": [
+   "Shoulder injuries from falls or being caught in fences",
+   "Swelling in front of the shoulder from an enlarged lymph node (CLA)"
+  ],
+  "careTips": [
+   "Feel in front of the shoulder blade when handling — a firm lump here is often the prescapular lymph node."
+  ],
+  "vetNotes": [
+   "Front-leg lameness with no foot problem may come from the shoulder; a vet can locate the pain."
+  ],
+  "traditionalNotes": [
+   "Massage with warm oil is used for shoulder strain; it is generally low risk if the skin is intact."
+  ],
+  "safetyFlags": [
+   "Do not open lumps in front of the shoulder — CLA pus contaminates the pen and infects other sheep."
+  ],
+  "seeVetIf": [
+   "Lump in front of the shoulder",
+   "Front-leg lameness with a normal foot"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "scapula"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.31,
+     1.1,
+     0.2
+    ],
+    "to": [
+     0.42,
+     0.86,
+     0.19
+    ],
+    "radius": 0.045,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "humerus",
+  "name": "Upper foreleg bone",
+  "latin": "Humerus",
+  "system": "skeletal",
+  "function": "Connects the shoulder to the elbow and carries much of the body weight on the front legs.",
+  "commonConditions": [
+   "Fractures in lambs trodden on by ewes or caught by the leg",
+   "Joint infection of the shoulder or elbow (joint ill)"
+  ],
+  "careTips": [
+   "Never catch or drag sheep by one leg — leg fractures and dislocations are common results."
+  ],
+  "vetNotes": [
+   "Most lamb fractures heal well with prompt vet splinting or casting; fractures above the knee are harder to support."
+  ],
+  "traditionalNotes": [
+   "Splinting with sticks and cloth is common; badly applied splints cause sores and the bone heals crooked."
+  ],
+  "safetyFlags": [
+   "Do not pull on a broken leg to \"set\" it."
+  ],
+  "seeVetIf": [
+   "Not bearing weight on a front leg",
+   "Swelling, grating or an abnormal angle"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "humerus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.42,
+     0.84,
+     0.18
+    ],
+    "to": [
+     0.33,
+     0.63,
+     0.16
+    ],
+    "radius": 0.03,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "radius-ulna",
+  "name": "Forearm bones",
+  "latin": "Radius et ulna",
+  "system": "skeletal",
+  "function": "Run from elbow to knee (carpus); the ulna forms the point of the elbow.",
+  "commonConditions": [
+   "Fractures",
+   "Rickets in growing lambs — bowed forelegs (vitamin D / phosphorus deficiency)"
+  ],
+  "careTips": [
+   "Growing lambs need sunlight, good forage and a sheep-specific mineral mix to build strong bones."
+  ],
+  "vetNotes": [
+   "Bowed legs in several lambs point to a diet problem that a vet can investigate."
+  ],
+  "traditionalNotes": [
+   "Bone-meal is added to feed in some areas; only use sterilised, feed-grade products (raw bone-meal can carry anthrax and botulism)."
+  ],
+  "safetyFlags": [
+   "Never feed untreated bone-meal or carcass material to sheep."
+  ],
+  "seeVetIf": [
+   "Bowed legs in lambs",
+   "Not bearing weight on a front leg"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "radius-ulna"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.32,
+     0.6,
+     0.15
+    ],
+    "to": [
+     0.25,
+     0.37,
+     0.14
+    ],
+    "radius": 0.025,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "carpus-metacarpus",
+  "name": "Knee & front cannon",
+  "latin": "Carpus et metacarpus",
+  "system": "skeletal",
+  "function": "The sheep's \"knee\" is the wrist joint; below it the long cannon bone runs to the fetlock.",
+  "commonConditions": [
+   "Joint ill (navel ill) — swollen, hot joints in young lambs",
+   "Calluses and swellings from grazing on the knees",
+   "Fractures of the cannon bone"
+  ],
+  "careTips": [
+   "Dip lambs' navels in strong iodine at birth and keep bedding clean — this prevents joint ill.",
+   "Sheep grazing on their knees usually have painful feet; check the feet first."
+  ],
+  "vetNotes": [
+   "Joint ill needs early antibiotic treatment from a vet; late cases may leave permanent lameness.",
+   "Any medicine given to a sheep has a meat (and milk) withdrawal period — check the label or ask your vet before slaughter or selling milk."
+  ],
+  "traditionalNotes": [
+   "Rubbing swollen joints with warm oil is common; it does not treat joint infection."
+  ],
+  "safetyFlags": [
+   "A swollen joint in a young lamb is an infection until proven otherwise."
+  ],
+  "seeVetIf": [
+   "Hot, swollen joint in a lamb",
+   "Sheep walking on its knees"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "carpus-metacarpus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.25,
+     0.35,
+     0.14
+    ],
+    "to": [
+     0.28,
+     0.11,
+     0.14
+    ],
+    "radius": 0.02,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "pelvis-sacrum",
+  "name": "Pelvis & sacrum",
+  "latin": "Pelvis et os sacrum",
+  "system": "skeletal",
+  "function": "Forms the birth canal and anchors the hind legs to the spine.",
+  "commonConditions": [
+   "Difficult lambing when the lamb is too large or the ewe too young/small",
+   "Vaginal prolapse in late pregnancy",
+   "Pelvic fractures"
+  ],
+  "careTips": [
+   "Breed ewe lambs only when they reach about two-thirds of adult weight.",
+   "Avoid very large rams on small ewes (e.g. Balami rams on West African Dwarf ewes) without vet advice."
+  ],
+  "vetNotes": [
+   "Vaginal prolapse can recur each year; a vet can replace and retain it with a harness or sutures."
+  ],
+  "traditionalNotes": [
+   "Pushing a prolapse back with bare, unwashed hands is common; clean hands, gloves and gentle handling are essential."
+  ],
+  "safetyFlags": [
+   "Pregnant women should not help with lambing — some sheep infections (toxoplasmosis, Chlamydia, Q fever) cause miscarriage in people."
+  ],
+  "seeVetIf": [
+   "Pink mass protruding from the vulva",
+   "Ewe straining for 30 minutes with no progress",
+   "Hind-leg weakness after lambing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pelvis-sacrum"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.45,
+     1.07,
+     0.1
+    ],
+    "to": [
+     -0.72,
+     0.9,
+     0.1
+    ],
+    "radius": 0.04,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.45,
+     1.12,
+     0
+    ],
+    "to": [
+     -0.7,
+     1.08,
+     0
+    ],
+    "radius": 0.03
+   }
+  ]
+ },
+ {
+  "id": "femur",
+  "name": "Thigh bone",
+  "latin": "Femur",
+  "system": "skeletal",
+  "function": "Largest bone, linking the hip to the stifle (knee) and carrying the main hindquarter muscles.",
+  "commonConditions": [
+   "Fractures in lambs",
+   "Hip dislocation after being caught or pulled by the leg"
+  ],
+  "careTips": [
+   "Lift lambs with one hand under the chest and one under the hindquarters, not by the legs."
+  ],
+  "vetNotes": [
+   "Femur fractures need prompt vet assessment; they cannot be splinted well at home."
+  ],
+  "traditionalNotes": [
+   "Splinting is often attempted; the thigh is too muscular to splint effectively at home."
+  ],
+  "safetyFlags": [
+   "Do not pull or rotate an injured hind leg."
+  ],
+  "seeVetIf": [
+   "Hind leg held up or dangling",
+   "Swelling high on the thigh"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "femur"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.6,
+     0.95,
+     0.17
+    ],
+    "to": [
+     -0.48,
+     0.68,
+     0.17
+    ],
+    "radius": 0.035,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "tibia",
+  "name": "Shin bone & stifle",
+  "latin": "Tibia et articulatio genus",
+  "system": "skeletal",
+  "function": "Runs from the stifle (true knee) down to the hock.",
+  "commonConditions": [
+   "Fractures",
+   "Stifle joint injury and arthritis in older sheep",
+   "Joint infections (e.g. Erysipelothrix) in lambs"
+  ],
+  "careTips": [
+   "Keep fences and gates free of gaps that trap legs."
+  ],
+  "vetNotes": [
+   "Fractures below the stifle often heal well with a vet-applied cast."
+  ],
+  "traditionalNotes": [
+   "Stick-and-cloth splints are used; poor padding causes pressure sores."
+  ],
+  "safetyFlags": [
+   "Do not walk a sheep with a suspected fracture."
+  ],
+  "seeVetIf": [
+   "Lameness with swelling between stifle and hock",
+   "Leg at an abnormal angle"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tibia"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.48,
+     0.66,
+     0.15
+    ],
+    "to": [
+     -0.72,
+     0.42,
+     0.13
+    ],
+    "radius": 0.028,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "tarsus-metatarsus",
+  "name": "Hock & hind cannon",
+  "latin": "Tarsus et metatarsus",
+  "system": "skeletal",
+  "function": "The hock is the \"ankle\" joint of the hind leg; below it the cannon bone runs to the fetlock.",
+  "commonConditions": [
+   "Joint ill in lambs",
+   "Hock swellings from hard floors",
+   "Fractures of the cannon bone"
+  ],
+  "careTips": [
+   "Provide bedding on concrete floors to prevent hock sores."
+  ],
+  "vetNotes": [
+   "Lower-leg fractures in lambs usually heal well with a vet-applied splint or cast."
+  ],
+  "traditionalNotes": [
+   "Splinting with bamboo or sticks is common; pad well and check daily for rubbing."
+  ],
+  "safetyFlags": [
+   "Do not apply splints so tight that the foot swells or goes cold."
+  ],
+  "seeVetIf": [
+   "Swollen hock in a lamb",
+   "Foot swelling below a splint"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tarsus-metatarsus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.73,
+     0.4,
+     0.13
+    ],
+    "to": [
+     -0.66,
+     0.11,
+     0.13
+    ],
+    "radius": 0.022,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "digits-pastern",
+  "name": "Pastern & toe bones",
+  "latin": "Ossa digitorum",
+  "system": "skeletal",
+  "function": "Three small bones in each claw carry weight down to the hoof; the fetlock and pastern joints flex with each step.",
+  "commonConditions": [
+   "Septic pedal arthritis (infected toe joint) after foot rot or abscess",
+   "Toe fractures"
+  ],
+  "careTips": [
+   "Treat foot infections early so they cannot spread into the toe joint."
+  ],
+  "vetNotes": [
+   "A hugely swollen single claw with severe lameness may need vet surgery or claw amputation.",
+   "Any medicine given to a sheep has a meat (and milk) withdrawal period — check the label or ask your vet before slaughter or selling milk."
+  ],
+  "traditionalNotes": [
+   "Bathing the foot in warm salty water is a low-risk supportive practice."
+  ],
+  "safetyFlags": [
+   "Severe lameness with swelling above the hoof is not something to treat at home."
+  ],
+  "seeVetIf": [
+   "Swelling above one claw",
+   "Non-weight-bearing lameness"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "digits-pastern"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.28,
+     0.1,
+     0.14
+    ],
+    "to": [
+     0.32,
+     0.035,
+     0.14
+    ],
+    "radius": 0.018,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.65,
+     0.1,
+     0.13
+    ],
+    "to": [
+     -0.61,
+     0.035,
+     0.13
+    ],
+    "radius": 0.018,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "masticatory-muscles",
+  "name": "Jaw muscles",
+  "latin": "Musculi masticatorii",
+  "system": "muscular",
+  "function": "Masseter and related muscles grind food and chew the cud for many hours each day.",
+  "commonConditions": [
+   "Tetanus (\"lockjaw\") after wounds, docking or castration",
+   "White muscle disease (selenium / vitamin E deficiency)"
+  ],
+  "careTips": [
+   "Watch for cudding: healthy sheep resting in a group are usually chewing the cud.",
+   "Vaccinate against tetanus (clostridial vaccine) — especially before docking or castration."
+  ],
+  "vetNotes": [
+   "Tetanus is often fatal; early vet treatment and a dark, quiet pen give the best chance."
+  ],
+  "traditionalNotes": [
+   "None widely recommended."
+  ],
+  "safetyFlags": [
+   "Do not try to force-feed a sheep that cannot open its mouth — it can choke."
+  ],
+  "seeVetIf": [
+   "Stiff jaw, stiff legs, raised tail after a wound",
+   "Not chewing the cud for half a day"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "masticatory-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.68,
+     1.26,
+     0.075
+    ],
+    "scale": [
+     0.06,
+     0.06,
+     0.03
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "neck-muscles",
+  "name": "Neck muscles",
+  "latin": "Musculi colli",
+  "system": "muscular",
+  "function": "Hold up the head and move it while grazing. The side of the neck is the preferred site for most injections.",
+  "commonConditions": [
+   "Injection-site abscesses and lumps",
+   "Bruising from rough handling"
+  ],
+  "careTips": [
+   "Give injections into the side of the neck (in front of the shoulder), not the leg or rump, unless the label says otherwise.",
+   "Use a clean, sharp needle for each animal or after every few animals, and never inject wet or dirty sheep."
+  ],
+  "vetNotes": [
+   "Neck injections protect valuable leg meat and avoid nerve damage; abscesses ruin carcasses.",
+   "Any medicine given to a sheep has a meat (and milk) withdrawal period — check the label or ask your vet before slaughter or selling milk."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "Never share needles between sick and healthy animals.",
+   "Never inject a product not labelled for sheep without vet advice."
+  ],
+  "seeVetIf": [
+   "Swelling or abscess at an injection site",
+   "Lameness or a stiff neck after injections"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "neck-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.4,
+     1.04,
+     0
+    ],
+    "to": [
+     0.62,
+     1.3,
+     0
+    ],
+    "radius": 0.1
+   }
+  ]
+ },
+ {
+  "id": "epaxial-muscles",
+  "name": "Back muscles (loin)",
+  "latin": "Musculi epaxiales",
+  "system": "muscular",
+  "function": "Long muscles along the spine that support the back; the loin \"eye\" muscle is a key meat cut and a body-condition indicator.",
+  "commonConditions": [
+   "Muscle wasting from worms, poor feeding or chronic disease",
+   "White muscle disease in lambs"
+  ],
+  "careTips": [
+   "Feel muscle cover over the loin when condition scoring — it should feel full, not hollow."
+  ],
+  "vetNotes": [
+   "Stiff-legged lambs that are reluctant to move may have white muscle disease; a vet can confirm and treat with selenium/vitamin E."
+  ],
+  "traditionalNotes": [
+   "Herders may massage stiff lambs; it does not treat mineral deficiency."
+  ],
+  "safetyFlags": [
+   "Selenium injections can be toxic in overdose — use only as a vet prescribes."
+  ],
+  "seeVetIf": [
+   "Lambs stiff, weak or unable to stand",
+   "Visible hollowing either side of the spine"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "epaxial-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.3,
+     1.07,
+     0.07
+    ],
+    "to": [
+     -0.55,
+     1.06,
+     0.07
+    ],
+    "radius": 0.06,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "abdominal-wall",
+  "name": "Abdominal wall & flanks",
+  "latin": "Paries abdominis",
+  "system": "muscular",
+  "function": "Muscle layers support the heavy rumen and pregnant uterus. The hollow behind the last rib on the left (left flank) shows rumen fill and bloat.",
+  "commonConditions": [
+   "Umbilical hernia in lambs",
+   "Ventral rupture in heavily pregnant ewes",
+   "Bloat — swelling of the left flank"
+  ],
+  "careTips": [
+   "Look at both flanks daily: a hollow left flank means the sheep is not eating; a tight, drum-like left flank is bloat."
+  ],
+  "vetNotes": [
+   "A sudden large swelling low on the belly of a heavily pregnant ewe needs vet support for lambing."
+  ],
+  "traditionalNotes": [
+   "Binding the belly of pregnant ewes with cloth is practised; it does not prevent rupture and can cause sores."
+  ],
+  "safetyFlags": [
+   "Do not stab the flank to relieve bloat unless trained or directed by a vet in a true emergency."
+  ],
+  "seeVetIf": [
+   "Tight, swollen left flank",
+   "Soft swelling at the navel or lower belly"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "abdominal-wall"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.2,
+     0.8,
+     0.26
+    ],
+    "scale": [
+     0.25,
+     0.2,
+     0.04
+    ],
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.12,
+     0.6,
+     0
+    ],
+    "scale": [
+     0.3,
+     0.035,
+     0.2
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hindquarter-muscles",
+  "name": "Hindquarter muscles",
+  "latin": "Musculi glutei et femoris caudales",
+  "system": "muscular",
+  "function": "Gluteal and hamstring muscles power walking and running; they form the leg of lamb.",
+  "commonConditions": [
+   "Nerve damage and lameness from injections into the rump or leg",
+   "White muscle disease",
+   "Clostridial infection (blackleg-like) after deep wounds"
+  ],
+  "careTips": [
+   "Avoid injecting into the leg or rump — use the neck unless the label says otherwise."
+  ],
+  "vetNotes": [
+   "Sudden death with dark, swollen muscle can be clostridial disease; vaccination prevents it."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "Injections into the back of the thigh can damage the sciatic nerve, especially in lambs."
+  ],
+  "seeVetIf": [
+   "Hot, crackling swelling over a muscle",
+   "Dragging a hind leg after an injection"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "hindquarter-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.6,
+     0.85,
+     0.17
+    ],
+    "scale": [
+     0.13,
+     0.2,
+     0.1
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "diaphragm",
+  "name": "Diaphragm",
+  "latin": "Diaphragma",
+  "system": "muscular",
+  "function": "Dome-shaped muscle separating chest from abdomen; the main breathing muscle.",
+  "commonConditions": [
+   "Breathing difficulty when the rumen is bloated and presses forward",
+   "Diaphragmatic hernia (rare)"
+  ],
+  "careTips": [
+   "Do not let sheep lie flat on their side for long — the rumen presses on the diaphragm."
+  ],
+  "vetNotes": [
+   "Sheep on their side with bloat or after casting need to be rolled upright quickly."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "A sheep stuck on its back (\"cast\") can die within hours — turn it upright."
+  ],
+  "seeVetIf": [
+   "Open-mouth breathing",
+   "Sheep stuck on its side or back"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "diaphragm"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.08,
+     0.88,
+     0
+    ],
+    "scale": [
+     0.05,
+     0.26,
+     0.25
+    ],
+    "rot": [
+     0,
+     0,
+     0.35
+    ]
+   }
+  ]
+ },
+ {
+  "id": "brain",
+  "name": "Brain & spinal cord",
+  "latin": "Encephalon et medulla spinalis",
+  "system": "organs",
+  "function": "Controls movement, behaviour, balance and the senses.",
+  "commonConditions": [
+   "Listeriosis — circling, one-sided facial paralysis (also infects people)",
+   "Polioencephalomalacia (thiamine deficiency) — blindness, star-gazing",
+   "Gid / coenurosis (dog tapeworm cyst)",
+   "Rabies (fatal; infects people)",
+   "Swayback in lambs (copper deficiency)"
+  ],
+  "careTips": [
+   "Do not feed spoiled or mouldy silage or feed (Listeria).",
+   "Deworm dogs and vaccinate them against rabies."
+  ],
+  "vetNotes": [
+   "Many brain diseases look alike; early vet treatment (e.g. thiamine for polio) can save the animal.",
+   "Pregnancy toxaemia, heartwater and copper deficiency can all cause nervous signs."
+  ],
+  "traditionalNotes": [
+   "None reliable — nervous signs need a vet."
+  ],
+  "safetyFlags": [
+   "Never put your hand in the mouth of a sheep with nervous signs or excess drooling — rabies risk.",
+   "Listeria, rabies and some others infect people; wear gloves."
+  ],
+  "seeVetIf": [
+   "Circling, head tilt, blindness or head pressing",
+   "Fits, star-gazing or unusual aggression",
+   "Drooling with difficulty swallowing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "brain"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.66,
+     1.4,
+     0
+    ],
+    "scale": [
+     0.06,
+     0.045,
+     0.045
+    ]
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.62,
+      1.36,
+      0
+     ],
+     [
+      0.5,
+      1.2,
+      0
+     ],
+     [
+      0.38,
+      1.1,
+      0
+     ],
+     [
+      0.1,
+      1.13,
+      0
+     ],
+     [
+      -0.2,
+      1.13,
+      0
+     ],
+     [
+      -0.5,
+      1.11,
+      0
+     ]
+    ],
+    "radius": 0.012
+   }
+  ]
+ },
+ {
+  "id": "eyes",
+  "name": "Eyes",
+  "latin": "Oculi",
+  "system": "organs",
+  "function": "Wide-set eyes with horizontal pupils give sheep almost all-round vision for spotting predators.",
+  "commonConditions": [
+   "Infectious keratoconjunctivitis (pinkeye) — cloudy eye, tears",
+   "Eye injuries from thorns and grass seeds",
+   "Blindness from brain disease or polio"
+  ],
+  "careTips": [
+   "Check eyes daily for tears, cloudiness or squinting; pinkeye spreads quickly at feed troughs.",
+   "Reduce flies and dust; trim overhanging thorny browse."
+  ],
+  "vetNotes": [
+   "Pinkeye responds to vet-prescribed eye ointments or injections; untreated eyes can rupture.",
+   "Any medicine given to a sheep has a meat (and milk) withdrawal period — check the label or ask your vet before slaughter or selling milk."
+  ],
+  "traditionalNotes": [
+   "Breast milk or herbal juices are put into eyes in some communities; non-sterile liquids can worsen infection."
+  ],
+  "safetyFlags": [
+   "Never put non-sterile liquids, salt or chemicals into the eye."
+  ],
+  "seeVetIf": [
+   "Cloudy, blue-white eye",
+   "Eye held shut or weeping",
+   "Several sheep with sore eyes"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "eyes"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.725,
+     1.36,
+     0.085
+    ],
+    "scale": [
+     0.025,
+     0.025,
+     0.025
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "nasal-cavity",
+  "name": "Nose & sinuses",
+  "latin": "Cavum nasi et sinus paranasales",
+  "system": "organs",
+  "function": "Warms and filters air; contains the sense of smell and connects to the sinuses.",
+  "commonConditions": [
+   "Nasal bot fly (Oestrus ovis) larvae — sneezing, snotty nose",
+   "Discharge from pneumonia or PPR",
+   "Nasal tumours (older sheep)"
+  ],
+  "careTips": [
+   "Note nasal discharge during daily checks: clear and mild is common; thick, bloody or with fever is not."
+  ],
+  "vetNotes": [
+   "Some dewormers also kill nasal bot larvae — a vet can advise.",
+   "Thick discharge with fever and mouth sores across the flock suggests PPR — report to the state vet."
+  ],
+  "traditionalNotes": [
+   "Smoke inhalation from burning herbs is used for nasal discharge; smoke irritates lungs and evidence is lacking."
+  ],
+  "safetyFlags": [
+   "Nasal bot larvae can occasionally infest people's eyes — wash hands after handling snotty sheep."
+  ],
+  "seeVetIf": [
+   "Thick or bloody nasal discharge",
+   "Discharge with fever or mouth sores",
+   "Noisy breathing or one-sided facial swelling"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "nasal-cavity"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.72,
+     1.32,
+     0
+    ],
+    "to": [
+     0.86,
+     1.22,
+     0
+    ],
+    "radius": 0.035
+   }
+  ]
+ },
+ {
+  "id": "incisors-dental-pad",
+  "name": "Incisors & dental pad",
+  "latin": "Dentes incisivi et pulvinus dentalis",
+  "system": "organs",
+  "function": "Sheep have 8 lower front teeth and no upper front teeth — instead a firm dental pad. They bite grass between the two. Front teeth are used to estimate age.",
+  "commonConditions": [
+   "Broken or lost teeth (\"broken mouth\") in older sheep",
+   "Overshot or undershot jaw",
+   "Teeth worn down on sandy pasture"
+  ],
+  "careTips": [
+   "Age by teeth: first pair of permanent incisors about 1–1.5 years, two pairs about 1.5–2, three pairs about 2.5–3, full mouth about 3–4 years (varies by breed and feeding).",
+   "Check teeth before buying sheep and when condition drops."
+  ],
+  "vetNotes": [
+   "Broken-mouthed ewes may still do well on soft feed; a vet can advise on culling."
+  ],
+  "traditionalNotes": [
+   "Counting teeth for age is a long-standing herder practice and is reasonably reliable."
+  ],
+  "safetyFlags": [
+   "Do not file or grind sheep teeth — it exposes the pulp and is painful."
+  ],
+  "seeVetIf": [
+   "Dropping food or slow eating",
+   "Weight loss in an older ewe",
+   "Bad smell from the mouth"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "incisors-dental-pad"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "box",
+    "pos": [
+     0.87,
+     1.15,
+     0
+    ],
+    "size": [
+     0.03,
+     0.03,
+     0.06
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.855,
+     1.19,
+     0
+    ],
+    "scale": [
+     0.03,
+     0.012,
+     0.035
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cheek-teeth",
+  "name": "Cheek teeth",
+  "latin": "Dentes premolares et molares",
+  "system": "organs",
+  "function": "Six upper and six lower grinding teeth on each side (24 in adults) chew the cud into fine particles.",
+  "commonConditions": [
+   "Uneven wear with sharp edges",
+   "Tooth-root abscesses and jaw swellings",
+   "Loose molars in old sheep"
+  ],
+  "careTips": [
+   "Feel the cheeks from outside: a firm swelling or pain on pressure can mean a tooth problem."
+  ],
+  "vetNotes": [
+   "Cheek teeth problems are a hidden cause of thin sheep; examination needs a gag and light."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "Do not put your fingers between a sheep's molars — they can crush them."
+  ],
+  "seeVetIf": [
+   "Cud balls dropped from the mouth",
+   "Swollen cheek or jaw"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cheek-teeth"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.7,
+     1.25,
+     0.045
+    ],
+    "to": [
+     0.8,
+     1.19,
+     0.035
+    ],
+    "radius": 0.015,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "trachea",
+  "name": "Windpipe & throat",
+  "latin": "Trachea et pharynx",
+  "system": "organs",
+  "function": "Carries air to the lungs; the throat (pharynx) is shared with the food passage.",
+  "commonConditions": [
+   "Throat injury from careless drenching guns",
+   "Aspiration (liquid into the lungs) during drenching",
+   "Swollen throat from abscesses"
+  ],
+  "careTips": [
+   "Drench with the head level, the nozzle over the tongue at the side of the mouth, and give the liquid slowly."
+  ],
+  "vetNotes": [
+   "Coughing and breathing difficulty right after drenching suggests aspiration pneumonia — vet treatment needed."
+  ],
+  "traditionalNotes": [
+   "Forced drenching with herbal brews is common; giving liquid too fast with the head raised is dangerous."
+  ],
+  "safetyFlags": [
+   "Never drench a sheep that is lying down, struggling to breathe or cannot swallow."
+  ],
+  "seeVetIf": [
+   "Coughing or distress after drenching",
+   "Swelling in the throat area",
+   "Noisy breathing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "trachea"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.7,
+      1.24,
+      0
+     ],
+     [
+      0.6,
+      1.19,
+      0
+     ],
+     [
+      0.5,
+      1.06,
+      0
+     ],
+     [
+      0.4,
+      0.95,
+      0
+     ],
+     [
+      0.28,
+      0.9,
+      0
+     ]
+    ],
+    "radius": 0.025
+   }
+  ]
+ },
+ {
+  "id": "lungs",
+  "name": "Lungs",
+  "latin": "Pulmones",
+  "system": "organs",
+  "function": "Exchange oxygen and carbon dioxide. Sheep lungs are easily damaged by stress, poor ventilation and infection.",
+  "commonConditions": [
+   "Pneumonia (Mannheimia, Pasteurella), often after transport or weather change",
+   "PPR pneumonia",
+   "Lungworm (Dictyocaulus)",
+   "Jaagsiekte and maedi-visna (chronic, in some countries)"
+  ],
+  "careTips": [
+   "Count breaths at rest in the shade: roughly 12–30 per minute in adults is normal; higher may mean fever, heat stress or pneumonia.",
+   "House sheep in airy shelters without draughts at sheep level; avoid overcrowding and dust.",
+   "Avoid moving or mixing sheep in extreme heat."
+  ],
+  "vetNotes": [
+   "Pneumonia needs early vet-prescribed antibiotics and anti-inflammatories; pasteurella vaccines are available in many areas.",
+   "Any medicine given to a sheep has a meat (and milk) withdrawal period — check the label or ask your vet before slaughter or selling milk."
+  ],
+  "traditionalNotes": [
+   "Smoke from burning herbs or inhaling pepper fumes is used; it irritates damaged lungs."
+  ],
+  "safetyFlags": [
+   "Never drench a sheep with breathing difficulty — liquid can enter the lungs."
+  ],
+  "seeVetIf": [
+   "Fast or laboured breathing at rest",
+   "Cough with fever or dullness",
+   "Several sheep coughing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lungs"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.12,
+     0.95,
+     0.12
+    ],
+    "scale": [
+     0.22,
+     0.17,
+     0.1
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "oesophagus",
+  "name": "Oesophagus (gullet)",
+  "latin": "Oesophagus",
+  "system": "organs",
+  "function": "Muscular tube carrying food to the rumen, and carrying gas and cud back up for belching and rechewing.",
+  "commonConditions": [
+   "Choke from whole tubers, fruit, mango seeds or cassava pieces",
+   "Free-gas bloat when choke blocks belching",
+   "Injury from drench guns"
+  ],
+  "careTips": [
+   "Chop fruit, tubers and peels into small pieces before feeding."
+  ],
+  "vetNotes": [
+   "Choke can quickly cause bloat; a vet may pass a stomach tube or remove the object."
+  ],
+  "traditionalNotes": [
+   "Massaging the throat downward is a common first-aid practice and may help soft blockages."
+  ],
+  "safetyFlags": [
+   "Do not push sticks or wire down the throat."
+  ],
+  "seeVetIf": [
+   "Drooling, stretching the neck, repeated swallowing",
+   "Choke with swelling of the left flank"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "oesophagus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.7,
+      1.25,
+      0.02
+     ],
+     [
+      0.5,
+      1.08,
+      0.04
+     ],
+     [
+      0.35,
+      0.98,
+      0.02
+     ],
+     [
+      0.05,
+      0.95,
+      0
+     ],
+     [
+      -0.06,
+      0.88,
+      -0.03
+     ]
+    ],
+    "radius": 0.018
+   }
+  ]
+ },
+ {
+  "id": "rumen",
+  "name": "Rumen",
+  "latin": "Rumen",
+  "system": "organs",
+  "function": "The largest stomach compartment, filling most of the left side of the abdomen. Microbes ferment grass and fibre, producing energy and gas that must be belched up.",
+  "commonConditions": [
+   "Bloat — frothy (lush legumes) or free gas",
+   "Grain overload / acidosis",
+   "Plastic bag and rope impaction (common in urban and peri-urban sheep)",
+   "Rumen stasis from illness"
+  ],
+  "careTips": [
+   "Change diets gradually over 2–3 weeks, especially when adding grain or concentrates.",
+   "Keep plastic bags, rope and rubbish away from sheep.",
+   "Feel the left flank: you should feel a rumen contraction about 1–2 times a minute."
+  ],
+  "vetNotes": [
+   "Repeated bloat or a sheep eating little but with a firm, enlarged abdomen may have plastic impaction, which only surgery can fix."
+  ],
+  "traditionalNotes": [
+   "Vegetable-oil drenches for frothy bloat are a traditional practice with some evidence; they must be given carefully to avoid aspiration."
+  ],
+  "safetyFlags": [
+   "Never feed large amounts of grain, bread or kitchen waste suddenly — acidosis can kill.",
+   "Do not stab the rumen unless it is a true emergency and you have been trained."
+  ],
+  "seeVetIf": [
+   "Tight, swollen left flank",
+   "No rumen movement or cud chewing for half a day",
+   "Grunting, kicking at belly or diarrhoea after grain"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "rumen"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.27,
+     0.84,
+     -0.1
+    ],
+    "scale": [
+     0.25,
+     0.22,
+     0.17
+    ]
+   }
+  ]
+ },
+ {
+  "id": "reticulum",
+  "name": "Reticulum (honeycomb)",
+  "latin": "Reticulum",
+  "system": "organs",
+  "function": "Front compartment with a honeycomb lining; sorts food, traps heavy objects and pushes cud back up for rechewing.",
+  "commonConditions": [
+   "Swallowed nails, wire and stones (hardware disease — less common than in cattle)",
+   "Plastic and foreign bodies"
+  ],
+  "careTips": [
+   "Keep pens and feed free of wire, nails and plastic."
+  ],
+  "vetNotes": [
+   "Sheep with a hunched back and reluctance to move after feeding near rubbish need a vet."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "Do not let sheep graze on rubbish dumps."
+  ],
+  "seeVetIf": [
+   "Hunched posture with grunting",
+   "Reduced appetite with no obvious cause"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "reticulum"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.03,
+     0.72,
+     -0.02
+    ],
+    "scale": [
+     0.07,
+     0.08,
+     0.08
+    ]
+   }
+  ]
+ },
+ {
+  "id": "omasum",
+  "name": "Omasum",
+  "latin": "Omasum",
+  "system": "organs",
+  "function": "Small, round compartment with many leaf-like folds that squeeze water and minerals out of digested food.",
+  "commonConditions": [
+   "Omasal impaction (rare) with very dry, poor-quality feed and little water"
+  ],
+  "careTips": [
+   "Provide clean water at all times, especially when feeding dry crop residues."
+  ],
+  "vetNotes": [
+   "Problems of the omasum are hard to tell apart from the rumen and abomasum without a vet."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "Do not give large amounts of dry bran without water."
+  ],
+  "seeVetIf": [
+   "Small, hard, dry dung or no dung for a day"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "omasum"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.08,
+     0.79,
+     0.12
+    ],
+    "scale": [
+     0.06,
+     0.06,
+     0.06
+    ]
+   }
+  ]
+ },
+ {
+  "id": "abomasum",
+  "name": "Abomasum (true stomach)",
+  "latin": "Abomasum",
+  "system": "organs",
+  "function": "The glandular \"true stomach\" that digests protein with acid and enzymes. It is where barber's pole worm (Haemonchus contortus) lives and sucks blood.",
+  "commonConditions": [
+   "Haemonchosis (barber's pole worm) — anaemia, bottle jaw, sudden death",
+   "Abomasal ulcers",
+   "Abomasal bloat in bottle-fed lambs"
+  ],
+  "careTips": [
+   "Use FAMACHA eyelid checks every 1–2 weeks in the rainy season to catch barber's pole worm early.",
+   "Rotate grazing and avoid grazing very short grass near dung."
+  ],
+  "vetNotes": [
+   "Deworm based on FAMACHA, faecal egg counts and body condition rather than the whole flock blindly — this slows drug resistance.",
+   "Weigh or estimate weight carefully; underdosing breeds resistant worms.",
+   "Any medicine given to a sheep has a meat (and milk) withdrawal period — check the label or ask your vet before slaughter or selling milk."
+  ],
+  "traditionalNotes": [
+   "Tannin-rich browse and some plant materials (e.g. papaya seeds, neem) are used against worms; evidence ranges from moderate (tannin forages) to limited."
+  ],
+  "safetyFlags": [
+   "Albendazole and some other dewormers should not be used in early pregnancy — check with a vet.",
+   "Never give tobacco or snuff as a dewormer — nicotine is toxic."
+  ],
+  "seeVetIf": [
+   "Pale or white eyelids (FAMACHA 4–5)",
+   "Bottle jaw",
+   "Weakness or collapse when moved"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "abomasum"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.1,
+     0.65,
+     0.1
+    ],
+    "scale": [
+     0.14,
+     0.05,
+     0.07
+    ],
+    "rot": [
+     0,
+     0.3,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "small-intestine",
+  "name": "Small intestine",
+  "latin": "Intestinum tenue",
+  "system": "organs",
+  "function": "Long tube where most nutrients are absorbed.",
+  "commonConditions": [
+   "Coccidiosis in lambs (diarrhoea, straining)",
+   "Trichostrongylus and Nematodirus worms",
+   "Tapeworm (Moniezia) — visible segments, usually mild",
+   "Enterotoxaemia (\"pulpy kidney\") — sudden death"
+  ],
+  "careTips": [
+   "Vaccinate against clostridial diseases (enterotoxaemia, tetanus).",
+   "Keep lamb pens dry and clean feed and water off the ground to reduce coccidia."
+  ],
+  "vetNotes": [
+   "A faecal test identifies which parasite is present so the right drug is used.",
+   "Any medicine given to a sheep has a meat (and milk) withdrawal period — check the label or ask your vet before slaughter or selling milk."
+  ],
+  "traditionalNotes": [
+   "Kaolin or local clays are given for diarrhoea in some areas; they do not treat infection."
+  ],
+  "safetyFlags": [
+   "Sudden death of fast-growing lambs is often enterotoxaemia — vaccination prevents it.",
+   "Cryptosporidium and Salmonella in lamb diarrhoea can infect people — wash hands."
+  ],
+  "seeVetIf": [
+   "Watery or bloody diarrhoea",
+   "Sudden deaths",
+   "Lambs straining and losing weight"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "small-intestine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.35,
+     0.74,
+     0.16
+    ],
+    "scale": [
+     0.14,
+     0.12,
+     0.1
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caecum-colon",
+  "name": "Caecum & colon",
+  "latin": "Caecum et colon",
+  "system": "organs",
+  "function": "Large intestine that ferments remaining fibre, absorbs water and forms the firm, pellet-shaped dung of healthy sheep.",
+  "commonConditions": [
+   "Nodular worm (Oesophagostomum) — common in the tropics",
+   "Whipworm (Trichuris)",
+   "Rectal prolapse in lambs"
+  ],
+  "careTips": [
+   "Look at dung: normal sheep dung is firm, separate pellets. Clumped or loose dung signals a problem.",
+   "Keep the tail area clean to avoid dags and fly strike."
+  ],
+  "vetNotes": [
+   "Nodular worm damage can cause chronic diarrhoea and weight loss even when eggs are hard to find."
+  ],
+  "traditionalNotes": [
+   "None reliable."
+  ],
+  "safetyFlags": [
+   "Do not push back a rectal prolapse with dirty hands — keep it moist and clean and call a vet."
+  ],
+  "seeVetIf": [
+   "Diarrhoea for more than 2 days",
+   "Red tissue protruding from the anus",
+   "Blood or mucus in dung"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "caecum-colon"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.4,
+     0.93,
+     0.15
+    ],
+    "scale": [
+     0.12,
+     0.08,
+     0.08
+    ]
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.5,
+     1,
+     0
+    ],
+    "to": [
+     -0.72,
+     0.98,
+     0
+    ],
+    "radius": 0.025
+   }
+  ]
+ },
+ {
+  "id": "liver",
+  "name": "Liver",
+  "latin": "Hepar",
+  "system": "organs",
+  "function": "Processes nutrients, makes energy for late pregnancy, stores vitamins and copper, and filters toxins. Lies on the right side behind the diaphragm.",
+  "commonConditions": [
+   "Liver fluke (Fasciola gigantica / hepatica) — anaemia, bottle jaw",
+   "Chronic copper poisoning — copper builds up then is released suddenly",
+   "Pregnancy toxaemia (fatty liver)",
+   "Hydatid cysts (dog tapeworm; infects people)",
+   "Toxic plant damage causing photosensitisation"
+  ],
+  "careTips": [
+   "Fence sheep away from wet, snail-infested areas around streams and irrigation channels.",
+   "Never feed cattle, pig, poultry or goat feeds or mineral licks to sheep — the added copper can poison them.",
+   "Deworm dogs and dispose of livers with cysts properly."
+  ],
+  "vetNotes": [
+   "Different flukicides kill different fluke stages; ask a vet which suits your season.",
+   "Copper poisoning causes sudden jaundice, red-brown urine and death; treatment is difficult, prevention is key.",
+   "Any medicine given to a sheep has a meat (and milk) withdrawal period — check the label or ask your vet before slaughter or selling milk."
+  ],
+  "traditionalNotes": [
+   "Herbal \"liver tonics\" are sold; there is no evidence they treat fluke or copper poisoning."
+  ],
+  "safetyFlags": [
+   "Sheep are far more sensitive to copper than cattle or goats.",
+   "Some flukicides are not allowed in milking sheep — check the label."
+  ],
+  "seeVetIf": [
+   "Yellow eyelids or gums (jaundice)",
+   "Red-brown urine",
+   "Bottle jaw or sudden weight loss"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "liver"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.02,
+     0.9,
+     0.15
+    ],
+    "scale": [
+     0.08,
+     0.13,
+     0.1
+    ]
+   }
+  ]
+ },
+ {
+  "id": "spleen",
+  "name": "Spleen",
+  "latin": "Lien",
+  "system": "organs",
+  "function": "Stores blood, filters old red cells and blood parasites, and helps fight infection. Lies on the left side against the rumen.",
+  "commonConditions": [
+   "Anthrax — sudden death, dark unclotted blood from body openings (infects people; notifiable)",
+   "Blood parasites (Anaplasma, Babesia, Theileria)",
+   "Trypanosomosis in tsetse areas"
+  ],
+  "careTips": [
+   "Vaccinate against anthrax where your veterinary service advises it.",
+   "Control ticks and tsetse to reduce blood parasites."
+  ],
+  "vetNotes": [
+   "Blood smears from a live animal identify blood parasites quickly."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "Never open the carcass of a sheep that died suddenly with bleeding from the nose or anus — anthrax spores spread and infect people. Report it.",
+   "Do not eat or sell meat from sheep that died of unknown causes."
+  ],
+  "seeVetIf": [
+   "Sudden death with blood from body openings",
+   "Fever with pale or yellow membranes"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "spleen"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.08,
+     0.98,
+     -0.2
+    ],
+    "scale": [
+     0.08,
+     0.08,
+     0.02
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kidneys",
+  "name": "Kidneys",
+  "latin": "Renes",
+  "system": "organs",
+  "function": "Filter blood, remove waste in urine and keep water and salt balance.",
+  "commonConditions": [
+   "Pulpy kidney (enterotoxaemia) — sudden death",
+   "Kidney damage from toxic plants or drugs",
+   "Leptospirosis (infects people)"
+  ],
+  "careTips": [
+   "Provide unlimited clean water.",
+   "Vaccinate against clostridial diseases including pulpy kidney."
+  ],
+  "vetNotes": [
+   "Some drugs (e.g. certain antibiotics, anti-inflammatories) need care in dehydrated sheep."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "Red urine from a sheep can mean copper poisoning, leptospirosis or blood parasites — all need a vet."
+  ],
+  "seeVetIf": [
+   "Red or brown urine",
+   "Not drinking or drinking excessively",
+   "Sudden deaths in well-grown lambs"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "kidneys"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.3,
+     1.03,
+     0.07
+    ],
+    "scale": [
+     0.04,
+     0.03,
+     0.025
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "bladder-urethra",
+  "name": "Bladder & urethra",
+  "latin": "Vesica urinaria et urethra",
+  "system": "organs",
+  "function": "Store and pass urine. In males the urethra is long and narrow, with an S-bend and a small worm-like tip (urethral process) where stones lodge.",
+  "commonConditions": [
+   "Urinary stones (urolithiasis) blocking male sheep — an emergency",
+   "Bladder rupture after blockage",
+   "Cystitis"
+  ],
+  "careTips": [
+   "Rams and wethers on concentrate or grain diets: ensure lots of water, salt as advised, and a balanced calcium-to-phosphorus ratio.",
+   "Watch males urinate — a strong stream is normal; dribbling or straining is not."
+  ],
+  "vetNotes": [
+   "A blocked male can die in 1–3 days; a vet may snip the urethral process or operate.",
+   "Ammonium chloride in the ration helps prevent some stones; use only as a vet advises."
+  ],
+  "traditionalNotes": [
+   "Herbal diuretic drinks are given in some areas; they cannot clear a blockage."
+  ],
+  "safetyFlags": [
+   "Straining to urinate in a male sheep is an emergency, not constipation."
+  ],
+  "seeVetIf": [
+   "Male straining, dribbling or kicking at belly",
+   "Blood or crystals on the hairs at the penis tip",
+   "Swollen lower belly in a male"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "bladder-urethra"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.58,
+     0.72,
+     0
+    ],
+    "scale": [
+     0.04,
+     0.04,
+     0.04
+    ]
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.62,
+     0.73,
+     0
+    ],
+    "to": [
+     -0.75,
+     0.86,
+     0
+    ],
+    "radius": 0.01
+   }
+  ]
+ },
+ {
+  "id": "uterus-ovaries",
+  "name": "Uterus & ovaries (ewe)",
+  "latin": "Uterus et ovaria",
+  "system": "organs",
+  "function": "Ovaries release eggs about every 17 days when in season; the uterus carries lambs for about 5 months (around 147 days).",
+  "commonConditions": [
+   "Abortion — brucellosis, Chlamydia, toxoplasmosis, Q fever, Campylobacter, Rift Valley fever (several infect people)",
+   "Difficult lambing (dystocia)",
+   "Uterine or vaginal prolapse",
+   "Retained afterbirth and uterine infection (metritis)"
+  ],
+  "careTips": [
+   "Feed ewes well in the last 6 weeks of pregnancy, when lambs grow fastest.",
+   "Keep cats away from sheep feed and stores (toxoplasmosis).",
+   "Burn or bury afterbirths and aborted lambs."
+  ],
+  "vetNotes": [
+   "Report abortion storms (several abortions) to a vet — samples identify the cause and protect people.",
+   "Any medicine given to a sheep has a meat (and milk) withdrawal period — check the label or ask your vet before slaughter or selling milk."
+  ],
+  "traditionalNotes": [
+   "Herbal drinks to \"clean the womb\" after lambing are used in some areas; they do not treat infection."
+  ],
+  "safetyFlags": [
+   "Pregnant women must avoid lambing ewes, aborted material and afterbirths.",
+   "Always wear gloves and wash well when helping a ewe lamb."
+  ],
+  "seeVetIf": [
+   "Ewe straining 30 minutes with no lamb",
+   "Smelly discharge after lambing",
+   "Any abortion, especially more than one"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "uterus-ovaries"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.5,
+     0.82,
+     0
+    ],
+    "scale": [
+     0.08,
+     0.05,
+     0.07
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.45,
+     0.86,
+     0.08
+    ],
+    "scale": [
+     0.015,
+     0.015,
+     0.015
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "testes-scrotum",
+  "name": "Testes & scrotum (ram)",
+  "latin": "Testes et scrotum",
+  "system": "organs",
+  "function": "Produce sperm and male hormone. The scrotum holds the testes away from the body to keep them cool enough for fertility.",
+  "commonConditions": [
+   "Epididymitis / orchitis (Brucella ovis and others) — swollen, hard testes, poor fertility",
+   "Infertility after fever or heat stress",
+   "Castration wounds infected or with tetanus"
+  ],
+  "careTips": [
+   "Feel both testes before the breeding season — they should be firm, even, springy and freely movable.",
+   "Provide shade for rams; high temperatures lower fertility for weeks."
+  ],
+  "vetNotes": [
+   "A vet breeding-soundness check (testes, semen, feet, teeth) is worth doing before each season.",
+   "Castration should be done young, with pain relief and tetanus cover; rules differ by country."
+  ],
+  "traditionalNotes": [
+   "Traditional castration by crushing with stones or sticks is painful and unreliable; a vet or trained person with proper tools is safer."
+  ],
+  "safetyFlags": [
+   "Castration without tetanus protection risks fatal tetanus."
+  ],
+  "seeVetIf": [
+   "Swollen, hot or uneven testes",
+   "Ram not mating ewes",
+   "Swelling, pus or maggots after castration"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "testes-scrotum"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.53,
+     0.5,
+     0.03
+    ],
+    "scale": [
+     0.045,
+     0.07,
+     0.04
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "heart",
+  "name": "Heart",
+  "latin": "Cor",
+  "system": "circulatory",
+  "function": "Pumps blood around the body; an adult sheep's resting heart rate is roughly 70–90 beats per minute (higher in lambs).",
+  "commonConditions": [
+   "Heartwater (Ehrlichia ruminantium, spread by Amblyomma ticks) — fever, nervous signs, sudden death",
+   "White muscle disease of the heart (selenium / vitamin E)",
+   "Pericarditis"
+  ],
+  "careTips": [
+   "Feel the heartbeat on the left side of the chest behind the elbow.",
+   "Control bont (Amblyomma) ticks — they spread heartwater."
+  ],
+  "vetNotes": [
+   "Heartwater responds to early antibiotics from a vet; delay is often fatal.",
+   "Any medicine given to a sheep has a meat (and milk) withdrawal period — check the label or ask your vet before slaughter or selling milk."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "Sudden death in tick-infested sheep may be heartwater — get a vet to check the flock."
+  ],
+  "seeVetIf": [
+   "Weakness or collapse",
+   "Fever with nervous signs in tick season",
+   "Very fast or irregular heartbeat at rest"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "heart"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.25,
+     0.78,
+     -0.02
+    ],
+    "scale": [
+     0.07,
+     0.09,
+     0.07
+    ]
+   }
+  ]
+ },
+ {
+  "id": "aorta",
+  "name": "Aorta",
+  "latin": "Aorta",
+  "system": "circulatory",
+  "function": "The main artery carrying oxygen-rich blood from the heart along the spine to the body.",
+  "commonConditions": [
+   "Rarely diseased; major bleeding from deep wounds or trauma"
+  ],
+  "careTips": [
+   "Apply firm pressure to any heavily bleeding wound and call a vet."
+  ],
+  "vetNotes": [
+   "Pale membranes and weakness after trauma may mean internal bleeding."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "Do not apply cow dung, ash or soil to bleeding wounds — they cause tetanus and infection."
+  ],
+  "seeVetIf": [
+   "Bleeding that will not stop with pressure",
+   "Pale membranes after an injury"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "aorta"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.25,
+      0.85,
+      0
+     ],
+     [
+      0.22,
+      0.98,
+      0
+     ],
+     [
+      0.12,
+      1.04,
+      0
+     ],
+     [
+      -0.2,
+      1.05,
+      0
+     ],
+     [
+      -0.5,
+      1.02,
+      0
+     ]
+    ],
+    "radius": 0.015
+   }
+  ]
+ },
+ {
+  "id": "jugular-vein",
+  "name": "Jugular veins",
+  "latin": "Venae jugulares externae",
+  "system": "circulatory",
+  "function": "Large veins in a groove each side of the neck returning blood from the head; used by vets for blood samples and drips.",
+  "commonConditions": [
+   "Vein swelling or clots after repeated injections",
+   "Swollen veins with heart failure or heartwater"
+  ],
+  "careTips": [
+   "Leave intravenous injections to a vet or trained person."
+  ],
+  "vetNotes": [
+   "Blood samples from the jugular are used for tests such as brucellosis and blood parasites."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "Some drugs are dangerous if accidentally injected into a vein — follow label routes."
+  ],
+  "seeVetIf": [
+   "Hard, swollen cord along the neck",
+   "Visible pulsing or swollen neck veins"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "jugular-vein"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.62,
+      1.22,
+      0.06
+     ],
+     [
+      0.5,
+      1.06,
+      0.07
+     ],
+     [
+      0.4,
+      0.94,
+      0.06
+     ]
+    ],
+    "radius": 0.012,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "femoral-artery",
+  "name": "Femoral artery",
+  "latin": "Arteria femoralis",
+  "system": "circulatory",
+  "function": "Runs down the inner thigh; the best place to feel a sheep's pulse.",
+  "commonConditions": [
+   "Bleeding from deep wounds on the inner thigh"
+  ],
+  "careTips": [
+   "Learn your sheep's normal pulse: two fingers high on the inner thigh while the sheep stands calmly."
+  ],
+  "vetNotes": [
+   "A weak, fast pulse with pale membranes suggests shock, blood loss or severe anaemia."
+  ],
+  "traditionalNotes": [
+   "None."
+  ],
+  "safetyFlags": [
+   "Inner-thigh wounds can bleed heavily — apply firm pressure."
+  ],
+  "seeVetIf": [
+   "Weak or very fast pulse",
+   "Heavy bleeding from the inner thigh"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "femoral-artery"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.5,
+      0.9,
+      0.12
+     ],
+     [
+      -0.5,
+      0.75,
+      0.13
+     ],
+     [
+      -0.55,
+      0.62,
+      0.12
+     ]
+    ],
+    "radius": 0.01,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "lymph-nodes",
+  "name": "Lymph nodes",
+  "latin": "Lymphonodi",
+  "system": "circulatory",
+  "function": "Filter lymph and trap germs. Ones you can feel: under the jaw, in front of the shoulder, in the flank in front of the thigh, behind the stifle and above the udder.",
+  "commonConditions": [
+   "Caseous lymphadenitis (CLA) — abscesses with thick green-white pus; spreads in the flock and occasionally to people",
+   "Enlarged nodes with trypanosomosis, theileriosis or skin infections"
+  ],
+  "careTips": [
+   "Feel the main lymph nodes when you handle sheep and when buying new stock — check for hard lumps.",
+   "Isolate sheep with abscesses and disinfect shearing tools, pens and needles."
+  ],
+  "vetNotes": [
+   "A vet can lance abscesses safely, collect pus and advise on culling and vaccination."
+  ],
+  "traditionalNotes": [
+   "Lancing abscesses in the open pen is common; burst pus contaminates pasture and infects other sheep."
+  ],
+  "safetyFlags": [
+   "Wear gloves when handling abscesses — CLA can infect people."
+  ],
+  "seeVetIf": [
+   "Any new lump on the head, neck, shoulder or flank",
+   "Several sheep with lumps",
+   "Swollen nodes with fever"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lymph-nodes"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.42,
+     1,
+     0.2
+    ],
+    "scale": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.72,
+     1.18,
+     0.06
+    ],
+    "scale": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.4,
+     0.75,
+     0.25
+    ],
+    "scale": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.65,
+     0.7,
+     0.12
+    ],
+    "scale": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "mirror": true
+   }
+  ]
+ }
+]

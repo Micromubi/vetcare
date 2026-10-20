@@ -1,0 +1,2531 @@
+[
+ {
+  "id": "west-african-dwarf",
+  "name": "West African Dwarf",
+  "altNames": [
+   "WAD",
+   "Djallonké",
+   "Fouta Djallon"
+  ],
+  "origin": "West and Central Africa (humid forest and derived savanna)",
+  "localRelevance": "Main goat of southern Nigeria’s humid and sub-humid zones; kept by almost every village household.",
+  "purpose": [
+   "meat",
+   "milk"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    20,
+    30
+   ],
+   "female": [
+    18,
+    25
+   ]
+  },
+  "heightCm": {
+   "male": [
+    40,
+    55
+   ],
+   "female": [
+    38,
+    50
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Short-legged, compact, deep-bodied dwarf goat; coat colour very variable (black, brown, white, pied); both sexes usually horned; males have a mane and beard.",
+  "temperament": "Hardy, alert and adaptable; does are good mothers.",
+  "productionTraits": "Very prolific: early puberty (about 4–6 months), frequent twins and triplets, kidding interval about 8–9 months. Little milk surplus. Valued meat and skin.",
+  "healthPredispositions": [
+   "Relatively trypanotolerant",
+   "Highly susceptible to PPR (heavy losses in unvaccinated flocks)",
+   "Haemonchosis and coccidiosis in the rainy season",
+   "Pneumonia in wet, cold housing",
+   "Mange"
+  ],
+  "careNotes": [
+   "Vaccinate against PPR",
+   "Use FAMACHA during the rains",
+   "Dry, raised housing",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 1,
+     "max": 1.6
+    },
+    {
+     "age": 1,
+     "min": 2.7,
+     "max": 4.5
+    },
+    {
+     "age": 3,
+     "min": 5.4,
+     "max": 9
+    },
+    {
+     "age": 6,
+     "min": 8.5,
+     "max": 14.1
+    },
+    {
+     "age": 9,
+     "min": 10.8,
+     "max": 18
+    },
+    {
+     "age": 12,
+     "min": 12.6,
+     "max": 21
+    },
+    {
+     "age": 18,
+     "min": 15.3,
+     "max": 25.5
+    },
+    {
+     "age": 24,
+     "min": 17.1,
+     "max": 28.5
+    },
+    {
+     "age": 36,
+     "min": 18,
+     "max": 30
+    }
+   ]
+  },
+  "sources": [
+   "ngere-1984",
+   "fao-dad-is",
+   "smith-sherman"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "red-sokoto",
+  "name": "Red Sokoto",
+  "altNames": [
+   "Maradi",
+   "Kano Brown (related type)",
+   "Sokoto Red"
+  ],
+  "origin": "Northern Nigeria and southern Niger (Sokoto, Kano, Zamfara, Katsina; Maradi region)",
+  "localRelevance": "Most numerous goat in northern Nigeria; famous for high-quality skins (Morocco/Sokoto leather).",
+  "purpose": [
+   "meat",
+   "milk"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    25,
+    35
+   ],
+   "female": [
+    20,
+    30
+   ]
+  },
+  "heightCm": {
+   "male": [
+    60,
+    70
+   ],
+   "female": [
+    55,
+    65
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Medium-sized, uniformly dark red to mahogany coat, short hair, both sexes horned, ears horizontal.",
+  "temperament": "Docile and easy to manage.",
+  "productionTraits": "Good meat; best-known for skins; does may give modest milk. Twinning common.",
+  "healthPredispositions": [
+   "PPR",
+   "Pneumonia",
+   "Mange (damages valuable skins)",
+   "Haemonchosis"
+  ],
+  "careNotes": [
+   "Protect skins from mange, ticks and branding",
+   "Vaccinate against PPR",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 1.5,
+     "max": 2.2
+    },
+    {
+     "age": 1,
+     "min": 3,
+     "max": 5.3
+    },
+    {
+     "age": 3,
+     "min": 6,
+     "max": 10.5
+    },
+    {
+     "age": 6,
+     "min": 9.4,
+     "max": 16.4
+    },
+    {
+     "age": 9,
+     "min": 12,
+     "max": 21
+    },
+    {
+     "age": 12,
+     "min": 14,
+     "max": 24.5
+    },
+    {
+     "age": 18,
+     "min": 17,
+     "max": 29.8
+    },
+    {
+     "age": 24,
+     "min": 19,
+     "max": 33.3
+    },
+    {
+     "age": 36,
+     "min": 20,
+     "max": 35
+    }
+   ]
+  },
+  "sources": [
+   "ngere-1984",
+   "fao-dad-is"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "sahel",
+  "name": "Sahel (Desert) goat",
+  "altNames": [
+   "West African long-legged goat",
+   "Sahelian",
+   "Desert goat"
+  ],
+  "origin": "Sahel belt: Niger, Mali, Chad, northern Nigeria, Burkina Faso",
+  "localRelevance": "Kept by pastoralists in the far north of Nigeria (Borno, Yobe, Sokoto, Kebbi); often traded south.",
+  "purpose": [
+   "meat",
+   "milk"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    30,
+    45
+   ],
+   "female": [
+    25,
+    35
+   ]
+  },
+  "heightCm": {
+   "male": [
+    70,
+    85
+   ],
+   "female": [
+    65,
+    75
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Tall, long-legged, slender goat with short coat (white, pied or spotted), long drooping or horizontal ears, horns twisted outwards in males.",
+  "temperament": "Active, tolerant of heat and long walking.",
+  "productionTraits": "Larger meat goat; does can give more milk than WAD or Red Sokoto.",
+  "healthPredispositions": [
+   "Not trypanotolerant (do poorly in tsetse zones)",
+   "PPR",
+   "Pneumonia when moved south in the rainy season"
+  ],
+  "careNotes": [
+   "Watch carefully for trypanosomosis when moved into the humid south",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 2,
+     "max": 3
+    },
+    {
+     "age": 1,
+     "min": 3.8,
+     "max": 6.8
+    },
+    {
+     "age": 3,
+     "min": 7.5,
+     "max": 13.5
+    },
+    {
+     "age": 6,
+     "min": 11.8,
+     "max": 21.1
+    },
+    {
+     "age": 9,
+     "min": 15,
+     "max": 27
+    },
+    {
+     "age": 12,
+     "min": 17.5,
+     "max": 31.5
+    },
+    {
+     "age": 18,
+     "min": 21.3,
+     "max": 38.3
+    },
+    {
+     "age": 24,
+     "min": 23.8,
+     "max": 42.8
+    },
+    {
+     "age": 36,
+     "min": 25,
+     "max": 45
+    }
+   ]
+  },
+  "sources": [
+   "ngere-1984",
+   "fao-dad-is"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "kano-brown",
+  "name": "Kano Brown",
+  "altNames": [
+   "Kano Brown goat"
+  ],
+  "origin": "Kano and neighbouring northern Nigerian states",
+  "localRelevance": "Northern Nigerian type closely related to Red Sokoto; sometimes treated as a variety of it.",
+  "purpose": [
+   "meat",
+   "milk"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    25,
+    35
+   ],
+   "female": [
+    20,
+    30
+   ]
+  },
+  "heightCm": {
+   "male": [
+    60,
+    70
+   ],
+   "female": [
+    55,
+    65
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Brown to reddish-brown coat, medium size, horned.",
+  "temperament": "Docile.",
+  "productionTraits": "Similar to Red Sokoto; valued for meat and skins. Data limited — approximate values.",
+  "healthPredispositions": [
+   "PPR",
+   "Haemonchosis",
+   "Pneumonia"
+  ],
+  "careNotes": [
+   "Breed data are limited; values are borrowed from Red Sokoto and approximate",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 1.5,
+     "max": 2.2
+    },
+    {
+     "age": 1,
+     "min": 3,
+     "max": 5.3
+    },
+    {
+     "age": 3,
+     "min": 6,
+     "max": 10.5
+    },
+    {
+     "age": 6,
+     "min": 9.4,
+     "max": 16.4
+    },
+    {
+     "age": 9,
+     "min": 12,
+     "max": 21
+    },
+    {
+     "age": 12,
+     "min": 14,
+     "max": 24.5
+    },
+    {
+     "age": 18,
+     "min": 17,
+     "max": 29.8
+    },
+    {
+     "age": 24,
+     "min": 19,
+     "max": 33.3
+    },
+    {
+     "age": 36,
+     "min": 20,
+     "max": 35
+    }
+   ]
+  },
+  "sources": [
+   "ngere-1984",
+   "fao-dad-is"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "borno-white",
+  "name": "Borno White",
+  "altNames": [
+   "Bornu White",
+   "Borno goat"
+  ],
+  "origin": "Borno and north-eastern Nigeria (Lake Chad basin)",
+  "localRelevance": "North-east Nigerian local type, a white Sahel-type goat.",
+  "purpose": [
+   "meat",
+   "milk"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    28,
+    40
+   ],
+   "female": [
+    22,
+    32
+   ]
+  },
+  "heightCm": {
+   "male": [
+    65,
+    80
+   ],
+   "female": [
+    60,
+    72
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "White coat, long legs, Sahel-type conformation.",
+  "temperament": "Hardy, adapted to semi-arid conditions.",
+  "productionTraits": "Meat and some milk; published data are limited — values approximate.",
+  "healthPredispositions": [
+   "PPR",
+   "Sheep and goat pox in the north-east",
+   "Pneumonia"
+  ],
+  "careNotes": [
+   "Breed data limited; values approximate",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 1.8,
+     "max": 2.8
+    },
+    {
+     "age": 1,
+     "min": 3.3,
+     "max": 6
+    },
+    {
+     "age": 3,
+     "min": 6.6,
+     "max": 12
+    },
+    {
+     "age": 6,
+     "min": 10.3,
+     "max": 18.8
+    },
+    {
+     "age": 9,
+     "min": 13.2,
+     "max": 24
+    },
+    {
+     "age": 12,
+     "min": 15.4,
+     "max": 28
+    },
+    {
+     "age": 18,
+     "min": 18.7,
+     "max": 34
+    },
+    {
+     "age": 24,
+     "min": 20.9,
+     "max": 38
+    },
+    {
+     "age": 36,
+     "min": 22,
+     "max": 40
+    }
+   ]
+  },
+  "sources": [
+   "fao-dad-is"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "boer",
+  "name": "Boer",
+  "altNames": [
+   "South African Boer"
+  ],
+  "origin": "South Africa",
+  "localRelevance": "Imported and crossed with WAD and Red Sokoto in Nigerian commercial meat-goat projects.",
+  "purpose": [
+   "meat"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    90,
+    130
+   ],
+   "female": [
+    60,
+    90
+   ]
+  },
+  "heightCm": {
+   "male": [
+    70,
+    85
+   ],
+   "female": [
+    65,
+    75
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "White body with red-brown head, Roman nose, pendulous ears, heavily muscled.",
+  "temperament": "Calm, docile.",
+  "productionTraits": "Fast-growing meat goat; good carcass yield; twinning common.",
+  "healthPredispositions": [
+   "Susceptible to haemonchosis in humid tropics",
+   "Heat stress",
+   "Pregnancy toxaemia when overfed"
+  ],
+  "careNotes": [
+   "Need good nutrition and worm control in Nigeria",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 3,
+     "max": 4.5
+    },
+    {
+     "age": 1,
+     "min": 9,
+     "max": 19.5
+    },
+    {
+     "age": 3,
+     "min": 18,
+     "max": 39
+    },
+    {
+     "age": 6,
+     "min": 28.2,
+     "max": 61.1
+    },
+    {
+     "age": 9,
+     "min": 36,
+     "max": 78
+    },
+    {
+     "age": 12,
+     "min": 42,
+     "max": 91
+    },
+    {
+     "age": 18,
+     "min": 51,
+     "max": 110.5
+    },
+    {
+     "age": 24,
+     "min": 57,
+     "max": 123.5
+    },
+    {
+     "age": 36,
+     "min": 60,
+     "max": 130
+    }
+   ]
+  },
+  "sources": [
+   "okstate-breeds",
+   "smith-sherman"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "kalahari-red",
+  "name": "Kalahari Red",
+  "altNames": [
+   "Kalahari Rooi"
+  ],
+  "origin": "South Africa",
+  "localRelevance": "Imported in small numbers for meat-goat crossbreeding in Nigeria and West Africa; the dark red coat and pigmented skin cope with strong sun better than the white-bodied Boer.",
+  "purpose": [
+   "meat"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    90,
+    115
+   ],
+   "female": [
+    60,
+    80
+   ]
+  },
+  "heightCm": {
+   "male": [
+    70,
+    85
+   ],
+   "female": [
+    65,
+    75
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Solid red to dark red coat with pigmented skin, Boer-like heavy conformation, long pendulous ears, backward-curving horns.",
+  "temperament": "Calm and docile; reported to forage widely and need less herding than Boer.",
+  "productionTraits": "Hardy meat goat with good growth and mothering ability; twins common. Crosses with Red Sokoto or WAD increase mature size.",
+  "healthPredispositions": [
+   "Haemonchosis in humid zones",
+   "Heat stress if unshaded",
+   "Pregnancy toxaemia in overfed or underfed does",
+   "PPR (as for all goats)"
+  ],
+  "careNotes": [
+   "Provide shade, clean water and targeted worm control",
+   "Quarantine imported animals and vaccinate against PPR before mixing with local goats",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 3,
+     "max": 4.5
+    },
+    {
+     "age": 1,
+     "min": 9,
+     "max": 17.3
+    },
+    {
+     "age": 3,
+     "min": 18,
+     "max": 34.5
+    },
+    {
+     "age": 6,
+     "min": 28.2,
+     "max": 54
+    },
+    {
+     "age": 9,
+     "min": 36,
+     "max": 69
+    },
+    {
+     "age": 12,
+     "min": 42,
+     "max": 80.5
+    },
+    {
+     "age": 18,
+     "min": 51,
+     "max": 97.8
+    },
+    {
+     "age": 24,
+     "min": 57,
+     "max": 109.3
+    },
+    {
+     "age": 36,
+     "min": 60,
+     "max": 115
+    }
+   ]
+  },
+  "sources": [
+   "okstate-breeds",
+   "smith-sherman"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "saanen",
+  "name": "Saanen",
+  "altNames": [],
+  "origin": "Switzerland",
+  "localRelevance": "Imported dairy breed used in some Nigerian dairy and crossbreeding projects.",
+  "purpose": [
+   "milk"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    70,
+    90
+   ],
+   "female": [
+    55,
+    70
+   ]
+  },
+  "heightCm": {
+   "male": [
+    80,
+    90
+   ],
+   "female": [
+    70,
+    80
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "White or cream coat, erect ears, often polled.",
+  "temperament": "Gentle, calm.",
+  "productionTraits": "High milk yield (often 2–4 L/day under good management, less in hot climates).",
+  "healthPredispositions": [
+   "Sunburn and skin cancer",
+   "Heat stress",
+   "Mastitis"
+  ],
+  "careNotes": [
+   "Shade; protect pale skin",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 3,
+     "max": 4
+    },
+    {
+     "age": 1,
+     "min": 8.3,
+     "max": 13.5
+    },
+    {
+     "age": 3,
+     "min": 16.5,
+     "max": 27
+    },
+    {
+     "age": 6,
+     "min": 25.8,
+     "max": 42.3
+    },
+    {
+     "age": 9,
+     "min": 33,
+     "max": 54
+    },
+    {
+     "age": 12,
+     "min": 38.5,
+     "max": 63
+    },
+    {
+     "age": 18,
+     "min": 46.8,
+     "max": 76.5
+    },
+    {
+     "age": 24,
+     "min": 52.3,
+     "max": 85.5
+    },
+    {
+     "age": 36,
+     "min": 55,
+     "max": 90
+    }
+   ]
+  },
+  "sources": [
+   "okstate-breeds",
+   "smith-sherman"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "alpine",
+  "name": "Alpine",
+  "altNames": [
+   "French Alpine",
+   "British Alpine (related)"
+  ],
+  "origin": "French and Swiss Alps",
+  "localRelevance": "Imported dairy breed occasionally used in Nigerian dairy-goat and crossbreeding projects; struggles in the humid south without good housing.",
+  "purpose": [
+   "milk"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    70,
+    90
+   ],
+   "female": [
+    55,
+    70
+   ]
+  },
+  "heightCm": {
+   "male": [
+    75,
+    90
+   ],
+   "female": [
+    70,
+    80
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Medium–large dairy goat, erect ears, straight face; many colour patterns (cou blanc, chamoisée, sundgau). Usually disbudded.",
+  "temperament": "Alert, curious, strong-willed but easy to train for milking.",
+  "productionTraits": "High milk yield with long lactations in temperate systems; yields fall considerably under tropical heat and low-quality feed.",
+  "healthPredispositions": [
+   "Mastitis",
+   "Heat stress",
+   "Haemonchosis in the tropics",
+   "Caprine arthritis encephalitis (CAE) in some imported lines",
+   "Pregnancy toxaemia and milk fever in high yielders"
+  ],
+  "careNotes": [
+   "Shade, ventilation and high-quality feed are essential in Nigeria",
+   "Test imported stock for CAE and brucellosis; quarantine and vaccinate against PPR",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 3,
+     "max": 4
+    },
+    {
+     "age": 1,
+     "min": 8.3,
+     "max": 13.5
+    },
+    {
+     "age": 3,
+     "min": 16.5,
+     "max": 27
+    },
+    {
+     "age": 6,
+     "min": 25.8,
+     "max": 42.3
+    },
+    {
+     "age": 9,
+     "min": 33,
+     "max": 54
+    },
+    {
+     "age": 12,
+     "min": 38.5,
+     "max": 63
+    },
+    {
+     "age": 18,
+     "min": 46.8,
+     "max": 76.5
+    },
+    {
+     "age": 24,
+     "min": 52.3,
+     "max": 85.5
+    },
+    {
+     "age": 36,
+     "min": 55,
+     "max": 90
+    }
+   ]
+  },
+  "sources": [
+   "okstate-breeds",
+   "smith-sherman"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "nubian",
+  "name": "Anglo-Nubian",
+  "altNames": [
+   "Nubian"
+  ],
+  "origin": "Britain (from Nubian/African and Indian stock crossed with British goats)",
+  "localRelevance": "Widely used for dairy crossing in the tropics, including Nigeria; better heat tolerance than the Swiss dairy breeds.",
+  "purpose": [
+   "milk",
+   "meat"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    70,
+    90
+   ],
+   "female": [
+    55,
+    70
+   ]
+  },
+  "heightCm": {
+   "male": [
+    75,
+    90
+   ],
+   "female": [
+    70,
+    80
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Tall, with a strongly convex (\"Roman\") nose and long, wide, pendulous ears; short glossy coat of any colour.",
+  "temperament": "Friendly but very vocal.",
+  "productionTraits": "Dual-purpose; moderate milk yield with high butterfat and protein, good for cheese. Good carcass for a dairy breed.",
+  "healthPredispositions": [
+   "Mastitis",
+   "Haemonchosis",
+   "Ear injuries and ticks on long ears",
+   "CAE in some imported lines"
+  ],
+  "careNotes": [
+   "Check long ears for ticks and wounds",
+   "Good feeding in late pregnancy and lactation",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 3,
+     "max": 4
+    },
+    {
+     "age": 1,
+     "min": 8.3,
+     "max": 13.5
+    },
+    {
+     "age": 3,
+     "min": 16.5,
+     "max": 27
+    },
+    {
+     "age": 6,
+     "min": 25.8,
+     "max": 42.3
+    },
+    {
+     "age": 9,
+     "min": 33,
+     "max": 54
+    },
+    {
+     "age": 12,
+     "min": 38.5,
+     "max": 63
+    },
+    {
+     "age": 18,
+     "min": 46.8,
+     "max": 76.5
+    },
+    {
+     "age": 24,
+     "min": 52.3,
+     "max": 85.5
+    },
+    {
+     "age": 36,
+     "min": 55,
+     "max": 90
+    }
+   ]
+  },
+  "sources": [
+   "okstate-breeds",
+   "smith-sherman"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "toggenburg",
+  "name": "Toggenburg",
+  "altNames": [
+   "Toggs"
+  ],
+  "origin": "Toggenburg valley, Switzerland",
+  "localRelevance": "Rare in Nigeria; included as a major world dairy breed.",
+  "purpose": [
+   "milk"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    60,
+    80
+   ],
+   "female": [
+    45,
+    60
+   ]
+  },
+  "heightCm": {
+   "male": [
+    70,
+    85
+   ],
+   "female": [
+    65,
+    75
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Light fawn to dark chocolate with white facial stripes, white lower legs and white either side of the tail; erect ears.",
+  "temperament": "Calm, sometimes reserved.",
+  "productionTraits": "Good, persistent milk yield with lower butterfat than Nubian.",
+  "healthPredispositions": [
+   "Heat stress in the tropics",
+   "Mastitis",
+   "Haemonchosis"
+  ],
+  "careNotes": [
+   "Shade and ventilation",
+   "Targeted worm control",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 2.5,
+     "max": 3.5
+    },
+    {
+     "age": 1,
+     "min": 6.8,
+     "max": 12
+    },
+    {
+     "age": 3,
+     "min": 13.5,
+     "max": 24
+    },
+    {
+     "age": 6,
+     "min": 21.1,
+     "max": 37.6
+    },
+    {
+     "age": 9,
+     "min": 27,
+     "max": 48
+    },
+    {
+     "age": 12,
+     "min": 31.5,
+     "max": 56
+    },
+    {
+     "age": 18,
+     "min": 38.3,
+     "max": 68
+    },
+    {
+     "age": 24,
+     "min": 42.8,
+     "max": 76
+    },
+    {
+     "age": 36,
+     "min": 45,
+     "max": 80
+    }
+   ]
+  },
+  "sources": [
+   "okstate-breeds"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "lamancha",
+  "name": "LaMancha",
+  "altNames": [
+   "American LaMancha"
+  ],
+  "origin": "USA (Oregon, from Spanish short-eared goats)",
+  "localRelevance": "Rare in Nigeria; included as a world dairy breed.",
+  "purpose": [
+   "milk"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    60,
+    75
+   ],
+   "female": [
+    45,
+    60
+   ]
+  },
+  "heightCm": {
+   "male": [
+    70,
+    80
+   ],
+   "female": [
+    65,
+    75
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Very short ears (\"gopher\" ear with almost no pinna, or \"elf\" ear up to about 5 cm); any colour; straight face.",
+  "temperament": "Very docile, calm and friendly.",
+  "productionTraits": "Good milk yield with fairly high butterfat.",
+  "healthPredispositions": [
+   "Wax and debris build-up in the tiny ear canals",
+   "Mastitis",
+   "Heat stress"
+  ],
+  "careNotes": [
+   "Check and clean ears and look for ticks",
+   "Usual dairy hygiene",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 2.5,
+     "max": 3.5
+    },
+    {
+     "age": 1,
+     "min": 6.8,
+     "max": 11.3
+    },
+    {
+     "age": 3,
+     "min": 13.5,
+     "max": 22.5
+    },
+    {
+     "age": 6,
+     "min": 21.1,
+     "max": 35.3
+    },
+    {
+     "age": 9,
+     "min": 27,
+     "max": 45
+    },
+    {
+     "age": 12,
+     "min": 31.5,
+     "max": 52.5
+    },
+    {
+     "age": 18,
+     "min": 38.3,
+     "max": 63.8
+    },
+    {
+     "age": 24,
+     "min": 42.8,
+     "max": 71.3
+    },
+    {
+     "age": 36,
+     "min": 45,
+     "max": 75
+    }
+   ]
+  },
+  "sources": [
+   "okstate-breeds"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "oberhasli",
+  "name": "Oberhasli",
+  "altNames": [
+   "Swiss Alpine (historic name in USA)"
+  ],
+  "origin": "Bernese Oberland, Switzerland",
+  "localRelevance": "Rare in Nigeria; included as a world dairy breed.",
+  "purpose": [
+   "milk"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    60,
+    75
+   ],
+   "female": [
+    45,
+    60
+   ]
+  },
+  "heightCm": {
+   "male": [
+    70,
+    85
+   ],
+   "female": [
+    65,
+    75
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Bay (\"chamoisée\") coat with black dorsal stripe, belly, legs and face stripes; erect ears.",
+  "temperament": "Gentle, alert.",
+  "productionTraits": "Moderate–good milk yield with a mild flavour.",
+  "healthPredispositions": [
+   "Heat stress",
+   "Mastitis"
+  ],
+  "careNotes": [
+   "Shade and good ventilation",
+   "Usual dairy hygiene",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 2.5,
+     "max": 3.5
+    },
+    {
+     "age": 1,
+     "min": 6.8,
+     "max": 11.3
+    },
+    {
+     "age": 3,
+     "min": 13.5,
+     "max": 22.5
+    },
+    {
+     "age": 6,
+     "min": 21.1,
+     "max": 35.3
+    },
+    {
+     "age": 9,
+     "min": 27,
+     "max": 45
+    },
+    {
+     "age": 12,
+     "min": 31.5,
+     "max": 52.5
+    },
+    {
+     "age": 18,
+     "min": 38.3,
+     "max": 63.8
+    },
+    {
+     "age": 24,
+     "min": 42.8,
+     "max": 71.3
+    },
+    {
+     "age": 36,
+     "min": 45,
+     "max": 75
+    }
+   ]
+  },
+  "sources": [
+   "okstate-breeds"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "nigerian-dwarf-us",
+  "name": "Nigerian Dwarf (American breed)",
+  "altNames": [
+   "Nigerian Dwarf dairy goat"
+  ],
+  "origin": "USA (developed from West African dwarf stock imported via zoos)",
+  "localRelevance": "Not the same as Nigeria’s local West African Dwarf goat — this is a US miniature dairy breed descended from West African stock.",
+  "purpose": [
+   "milk",
+   "companion"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    25,
+    35
+   ],
+   "female": [
+    20,
+    30
+   ]
+  },
+  "heightCm": {
+   "male": [
+    45,
+    60
+   ],
+   "female": [
+    43,
+    57
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Miniature dairy goat with balanced dairy conformation, straight face, erect ears; many colours, sometimes blue eyes.",
+  "temperament": "Friendly, gentle; popular as a pet and homestead goat.",
+  "productionTraits": "Small volumes of very rich milk (high butterfat); breeds year-round; frequent triplets/quads.",
+  "healthPredispositions": [
+   "Urinary stones in pet wethers",
+   "Obesity on rich diets",
+   "Kidding difficulty with large litters"
+  ],
+  "careNotes": [
+   "Limit grain for pet males; keep Ca:P about 2:1",
+   "Keep in pairs or groups",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 1,
+     "max": 1.8
+    },
+    {
+     "age": 1,
+     "min": 3,
+     "max": 5.3
+    },
+    {
+     "age": 3,
+     "min": 6,
+     "max": 10.5
+    },
+    {
+     "age": 6,
+     "min": 9.4,
+     "max": 16.4
+    },
+    {
+     "age": 9,
+     "min": 12,
+     "max": 21
+    },
+    {
+     "age": 12,
+     "min": 14,
+     "max": 24.5
+    },
+    {
+     "age": 18,
+     "min": 17,
+     "max": 29.8
+    },
+    {
+     "age": 24,
+     "min": 19,
+     "max": 33.3
+    },
+    {
+     "age": 36,
+     "min": 20,
+     "max": 35
+    }
+   ]
+  },
+  "sources": [
+   "okstate-breeds"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "pygmy",
+  "name": "Pygmy",
+  "altNames": [
+   "African Pygmy",
+   "Cameroon Dwarf (historic)"
+  ],
+  "origin": "West and Central African dwarf goats, developed in Europe and the USA",
+  "localRelevance": "Pet/hobby breed developed from the same West African dwarf stock as Nigeria’s WAD goat.",
+  "purpose": [
+   "companion",
+   "meat"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    25,
+    40
+   ],
+   "female": [
+    20,
+    30
+   ]
+  },
+  "heightCm": {
+   "male": [
+    45,
+    58
+   ],
+   "female": [
+    40,
+    55
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Short-legged, cobby, barrel-bodied goat with a full coat; caramel with black markings, agouti or black; males have a full beard.",
+  "temperament": "Playful, sociable, hardy.",
+  "productionTraits": "Mainly kept as pets; prolific breeder.",
+  "healthPredispositions": [
+   "Obesity",
+   "Urinary stones in wethers",
+   "Overgrown hooves on soft ground"
+  ],
+  "careNotes": [
+   "Limit concentrates and treats",
+   "Trim hooves regularly",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 1,
+     "max": 1.8
+    },
+    {
+     "age": 1,
+     "min": 3,
+     "max": 6
+    },
+    {
+     "age": 3,
+     "min": 6,
+     "max": 12
+    },
+    {
+     "age": 6,
+     "min": 9.4,
+     "max": 18.8
+    },
+    {
+     "age": 9,
+     "min": 12,
+     "max": 24
+    },
+    {
+     "age": 12,
+     "min": 14,
+     "max": 28
+    },
+    {
+     "age": 18,
+     "min": 17,
+     "max": 34
+    },
+    {
+     "age": 24,
+     "min": 19,
+     "max": 38
+    },
+    {
+     "age": 36,
+     "min": 20,
+     "max": 40
+    }
+   ]
+  },
+  "sources": [
+   "okstate-breeds"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "kiko",
+  "name": "Kiko",
+  "altNames": [],
+  "origin": "New Zealand (feral goats crossed with dairy bucks)",
+  "localRelevance": "Not common in Nigeria; included as a hardy world meat breed.",
+  "purpose": [
+   "meat"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    80,
+    120
+   ],
+   "female": [
+    50,
+    70
+   ]
+  },
+  "heightCm": {
+   "male": [
+    70,
+    85
+   ],
+   "female": [
+    65,
+    75
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Usually white or cream, large, with long spreading horns in males.",
+  "temperament": "Hardy, independent, good mothers that need little help at kidding.",
+  "productionTraits": "Meat goat selected for performance under low-input conditions.",
+  "healthPredispositions": [
+   "Reported to be relatively hardy against worms and foot problems, but still susceptible to haemonchosis"
+  ],
+  "careNotes": [
+   "Still use FAMACHA and faecal egg counts",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 2.5,
+     "max": 4
+    },
+    {
+     "age": 1,
+     "min": 7.5,
+     "max": 18
+    },
+    {
+     "age": 3,
+     "min": 15,
+     "max": 36
+    },
+    {
+     "age": 6,
+     "min": 23.5,
+     "max": 56.4
+    },
+    {
+     "age": 9,
+     "min": 30,
+     "max": 72
+    },
+    {
+     "age": 12,
+     "min": 35,
+     "max": 84
+    },
+    {
+     "age": 18,
+     "min": 42.5,
+     "max": 102
+    },
+    {
+     "age": 24,
+     "min": 47.5,
+     "max": 114
+    },
+    {
+     "age": 36,
+     "min": 50,
+     "max": 120
+    }
+   ]
+  },
+  "sources": [
+   "okstate-breeds"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "angora",
+  "name": "Angora",
+  "altNames": [],
+  "origin": "Anatolia, Turkey (Ankara)",
+  "localRelevance": "Not suited to most of Nigeria; included as the main world fibre goat.",
+  "purpose": [
+   "fibre"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    45,
+    70
+   ],
+   "female": [
+    35,
+    45
+   ]
+  },
+  "heightCm": {
+   "male": [
+    60,
+    70
+   ],
+   "female": [
+    55,
+    65
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Long, lustrous white ringlets of mohair covering the body; spiral horns.",
+  "temperament": "Docile, less hardy than other goats.",
+  "productionTraits": "Mohair, shorn about twice a year.",
+  "healthPredispositions": [
+   "Cold and wet stress after shearing (deaths possible)",
+   "Lice",
+   "Low fertility on poor nutrition",
+   "Internal parasites"
+  ],
+  "careNotes": [
+   "Shelter for several weeks after shearing",
+   "Good nutrition before breeding",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 2,
+     "max": 3
+    },
+    {
+     "age": 1,
+     "min": 5.3,
+     "max": 10.5
+    },
+    {
+     "age": 3,
+     "min": 10.5,
+     "max": 21
+    },
+    {
+     "age": 6,
+     "min": 16.4,
+     "max": 32.9
+    },
+    {
+     "age": 9,
+     "min": 21,
+     "max": 42
+    },
+    {
+     "age": 12,
+     "min": 24.5,
+     "max": 49
+    },
+    {
+     "age": 18,
+     "min": 29.8,
+     "max": 59.5
+    },
+    {
+     "age": 24,
+     "min": 33.3,
+     "max": 66.5
+    },
+    {
+     "age": 36,
+     "min": 35,
+     "max": 70
+    }
+   ]
+  },
+  "sources": [
+   "okstate-breeds"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "damascus",
+  "name": "Damascus",
+  "altNames": [
+   "Shami",
+   "Baladi (local name in parts of the Levant)"
+  ],
+  "origin": "Syria, Lebanon and Cyprus",
+  "localRelevance": "Hot-climate dairy breed used in Middle Eastern and North African crossbreeding.",
+  "purpose": [
+   "milk",
+   "meat"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    70,
+    90
+   ],
+   "female": [
+    50,
+    65
+   ]
+  },
+  "heightCm": {
+   "male": [
+    75,
+    90
+   ],
+   "female": [
+    70,
+    80
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Usually red-brown, long legs, strongly convex face in adults, long pendulous ears; often polled.",
+  "temperament": "Docile.",
+  "productionTraits": "Good milk yield for a hot climate; twins common.",
+  "healthPredispositions": [
+   "Mastitis",
+   "Haemonchosis"
+  ],
+  "careNotes": [
+   "Good feeding in lactation",
+   "Milking hygiene",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 3,
+     "max": 4
+    },
+    {
+     "age": 1,
+     "min": 7.5,
+     "max": 13.5
+    },
+    {
+     "age": 3,
+     "min": 15,
+     "max": 27
+    },
+    {
+     "age": 6,
+     "min": 23.5,
+     "max": 42.3
+    },
+    {
+     "age": 9,
+     "min": 30,
+     "max": 54
+    },
+    {
+     "age": 12,
+     "min": 35,
+     "max": 63
+    },
+    {
+     "age": 18,
+     "min": 42.5,
+     "max": 76.5
+    },
+    {
+     "age": 24,
+     "min": 47.5,
+     "max": 85.5
+    },
+    {
+     "age": 36,
+     "min": 50,
+     "max": 90
+    }
+   ]
+  },
+  "sources": [
+   "okstate-breeds"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "jamnapari",
+  "name": "Jamnapari",
+  "altNames": [
+   "Jamunapari"
+  ],
+  "origin": "Uttar Pradesh, India (Jamuna river region)",
+  "localRelevance": "Major Asian dual-purpose breed; ancestor of the Indonesian Etawah and contributor to Anglo-Nubian.",
+  "purpose": [
+   "milk",
+   "meat"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    65,
+    90
+   ],
+   "female": [
+    45,
+    60
+   ]
+  },
+  "heightCm": {
+   "male": [
+    80,
+    100
+   ],
+   "female": [
+    70,
+    85
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Tall, mostly white with tan patches on head/neck, very long pendulous ears, strongly Roman nose, feathering on the hind legs.",
+  "temperament": "Docile.",
+  "productionTraits": "Dual-purpose milk and meat; mostly single kids.",
+  "healthPredispositions": [
+   "Haemonchosis",
+   "Ear injuries on long ears",
+   "Mastitis"
+  ],
+  "careNotes": [
+   "Worm control",
+   "Check long ears for wounds and ticks",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 2.5,
+     "max": 4
+    },
+    {
+     "age": 1,
+     "min": 6.8,
+     "max": 13.5
+    },
+    {
+     "age": 3,
+     "min": 13.5,
+     "max": 27
+    },
+    {
+     "age": 6,
+     "min": 21.1,
+     "max": 42.3
+    },
+    {
+     "age": 9,
+     "min": 27,
+     "max": 54
+    },
+    {
+     "age": 12,
+     "min": 31.5,
+     "max": 63
+    },
+    {
+     "age": 18,
+     "min": 38.3,
+     "max": 76.5
+    },
+    {
+     "age": 24,
+     "min": 42.8,
+     "max": 85.5
+    },
+    {
+     "age": 36,
+     "min": 45,
+     "max": 90
+    }
+   ]
+  },
+  "sources": [
+   "okstate-breeds"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "beetal",
+  "name": "Beetal",
+  "altNames": [
+   "Amritsari"
+  ],
+  "origin": "Punjab (India and Pakistan)",
+  "localRelevance": "Popular South Asian dairy/meat breed.",
+  "purpose": [
+   "milk",
+   "meat"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    55,
+    75
+   ],
+   "female": [
+    35,
+    50
+   ]
+  },
+  "heightCm": {
+   "male": [
+    80,
+    95
+   ],
+   "female": [
+    70,
+    85
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Black or red-brown, often spotted, long drooping ears, Roman nose, twisted horns.",
+  "temperament": "Docile.",
+  "productionTraits": "Good milk yield for a tropical breed; twins common.",
+  "healthPredispositions": [
+   "Mastitis",
+   "Haemonchosis",
+   "PPR"
+  ],
+  "careNotes": [
+   "Milking hygiene",
+   "Vaccinate against PPR",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 2.5,
+     "max": 3.5
+    },
+    {
+     "age": 1,
+     "min": 5.3,
+     "max": 11.3
+    },
+    {
+     "age": 3,
+     "min": 10.5,
+     "max": 22.5
+    },
+    {
+     "age": 6,
+     "min": 16.4,
+     "max": 35.3
+    },
+    {
+     "age": 9,
+     "min": 21,
+     "max": 45
+    },
+    {
+     "age": 12,
+     "min": 24.5,
+     "max": 52.5
+    },
+    {
+     "age": 18,
+     "min": 29.8,
+     "max": 63.8
+    },
+    {
+     "age": 24,
+     "min": 33.3,
+     "max": 71.3
+    },
+    {
+     "age": 36,
+     "min": 35,
+     "max": 75
+    }
+   ]
+  },
+  "sources": [
+   "okstate-breeds"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "black-bengal",
+  "name": "Black Bengal",
+  "altNames": [],
+  "origin": "Bangladesh and eastern India",
+  "localRelevance": "Small tropical meat goat comparable to West African Dwarf in size and prolificacy.",
+  "purpose": [
+   "meat"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    20,
+    30
+   ],
+   "female": [
+    15,
+    20
+   ]
+  },
+  "heightCm": {
+   "male": [
+    45,
+    55
+   ],
+   "female": [
+    40,
+    50
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Small, usually black (also brown, white or grey), short coat, small horns.",
+  "temperament": "Hardy and adaptable.",
+  "productionTraits": "Very prolific, early maturing; tender meat and excellent skins.",
+  "healthPredispositions": [
+   "PPR",
+   "Pneumonia in kids",
+   "Haemonchosis"
+  ],
+  "careNotes": [
+   "Vaccinate against PPR",
+   "Dry, raised housing",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 1,
+     "max": 1.5
+    },
+    {
+     "age": 1,
+     "min": 2.3,
+     "max": 4.5
+    },
+    {
+     "age": 3,
+     "min": 4.5,
+     "max": 9
+    },
+    {
+     "age": 6,
+     "min": 7,
+     "max": 14.1
+    },
+    {
+     "age": 9,
+     "min": 9,
+     "max": 18
+    },
+    {
+     "age": 12,
+     "min": 10.5,
+     "max": 21
+    },
+    {
+     "age": 18,
+     "min": 12.8,
+     "max": 25.5
+    },
+    {
+     "age": 24,
+     "min": 14.3,
+     "max": 28.5
+    },
+    {
+     "age": 36,
+     "min": 15,
+     "max": 30
+    }
+   ]
+  },
+  "sources": [
+   "okstate-breeds"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "savanna",
+  "name": "Savanna",
+  "altNames": [
+   "Savannah"
+  ],
+  "origin": "South Africa",
+  "localRelevance": "Heat-tolerant white meat breed, sometimes considered for West African crossbreeding.",
+  "purpose": [
+   "meat"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    90,
+    120
+   ],
+   "female": [
+    60,
+    80
+   ]
+  },
+  "heightCm": {
+   "male": [
+    70,
+    85
+   ],
+   "female": [
+    65,
+    75
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Short white coat over black pigmented skin, black horns and hooves, long ears, heavily muscled.",
+  "temperament": "Hardy, calm.",
+  "productionTraits": "Meat goat selected under harsh veld conditions; good mothering.",
+  "healthPredispositions": [
+   "Heat stress less than Boer but still possible",
+   "Haemonchosis"
+  ],
+  "careNotes": [
+   "Shade and water",
+   "Worm monitoring",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 3,
+     "max": 4.5
+    },
+    {
+     "age": 1,
+     "min": 9,
+     "max": 18
+    },
+    {
+     "age": 3,
+     "min": 18,
+     "max": 36
+    },
+    {
+     "age": 6,
+     "min": 28.2,
+     "max": 56.4
+    },
+    {
+     "age": 9,
+     "min": 36,
+     "max": 72
+    },
+    {
+     "age": 12,
+     "min": 42,
+     "max": 84
+    },
+    {
+     "age": 18,
+     "min": 51,
+     "max": 102
+    },
+    {
+     "age": 24,
+     "min": 57,
+     "max": 114
+    },
+    {
+     "age": 36,
+     "min": 60,
+     "max": 120
+    }
+   ]
+  },
+  "sources": [
+   "okstate-breeds"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "small-east-african",
+  "name": "Small East African",
+  "altNames": [
+   "SEA goat"
+  ],
+  "origin": "East Africa (Kenya, Tanzania, Uganda)",
+  "localRelevance": "East African counterpart of the West African indigenous goats; included for comparison.",
+  "purpose": [
+   "meat"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    25,
+    35
+   ],
+   "female": [
+    20,
+    30
+   ]
+  },
+  "heightCm": {
+   "male": [
+    50,
+    65
+   ],
+   "female": [
+    45,
+    60
+   ]
+  },
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "appearance": "Small, compact; variable coat colour; short hair; both sexes usually horned.",
+  "temperament": "Hardy, adapted to low-input systems.",
+  "productionTraits": "Meat and skins; moderate twinning.",
+  "healthPredispositions": [
+   "PPR",
+   "CCPP",
+   "Haemonchosis",
+   "Heartwater"
+  ],
+  "careNotes": [
+   "Vaccinate against PPR",
+   "Tick control",
+   "Growth band is approximate, derived from typical birth and adult weights for the breed; local conditions (feed, worms, season) shift it a lot."
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 1.5,
+     "max": 2.2
+    },
+    {
+     "age": 1,
+     "min": 3,
+     "max": 5.3
+    },
+    {
+     "age": 3,
+     "min": 6,
+     "max": 10.5
+    },
+    {
+     "age": 6,
+     "min": 9.4,
+     "max": 16.4
+    },
+    {
+     "age": 9,
+     "min": 12,
+     "max": 21
+    },
+    {
+     "age": 12,
+     "min": 14,
+     "max": 24.5
+    },
+    {
+     "age": 18,
+     "min": 17,
+     "max": 29.8
+    },
+    {
+     "age": 24,
+     "min": 19,
+     "max": 33.3
+    },
+    {
+     "age": 36,
+     "min": 20,
+     "max": 35
+    }
+   ]
+  },
+  "sources": [
+   "fao-dad-is"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

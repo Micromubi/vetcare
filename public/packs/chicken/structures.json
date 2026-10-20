@@ -1,0 +1,3360 @@
+[
+ {
+  "id": "feathers",
+  "name": "Feathers & plumage",
+  "latin": "Pennae",
+  "system": "integumentary",
+  "function": "Feathers insulate, shed rain, protect the skin and allow short flight. They grow in tracts (pterylae) with bare skin between, and are replaced each year during the moult.",
+  "commonConditions": [
+   "Lice and mites (red mite, northern fowl mite, scaly-leg mite is separate)",
+   "Feather pecking and vent pecking",
+   "Annual moult (normal, laying stops)",
+   "Feather loss from mating damage on hens' backs"
+  ],
+  "careTips": [
+   "Part the feathers around the vent and under the wings weekly to look for lice, eggs at the feather base, or mites.",
+   "Provide a dry dust-bath area; dust bathing is how chickens control parasites naturally.",
+   "Raise protein in the feed during the moult to help new feathers grow."
+  ],
+  "vetNotes": [
+   "Feather pecking is usually a management sign: overcrowding, boredom, too much light, or low protein/salt in the diet.",
+   "Red mites hide in perches and cracks by day and feed at night — inspect the coop at night with a torch."
+  ],
+  "traditionalNotes": [
+   "Many farmers add wood ash or fine dry sand to dust-bath areas; this is generally low risk and supports natural dust-bathing behaviour."
+  ],
+  "safetyFlags": [
+   "Only use insecticides labelled for poultry and follow the label, including any egg/meat withdrawal period.",
+   "Do not use engine oil, kerosene or petrol on birds — they burn skin and are toxic."
+  ],
+  "seeVetIf": [
+   "Bleeding wounds from pecking (isolate the bird — others will keep pecking red areas)",
+   "Heavy mite load with pale comb and weakness",
+   "Feather loss with weight loss or sickness"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "feathers"
+  ],
+  "color": "#e9dcc3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.02,
+     0.64,
+     0
+    ],
+    "scale": [
+     0.36,
+     0.28,
+     0.34
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.58,
+     1.04,
+     0
+    ],
+    "scale": [
+     0.12,
+     0.18,
+     0.1
+    ]
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.33,
+     0.95,
+     0
+    ],
+    "to": [
+     0.5,
+     1.15,
+     0
+    ],
+    "radius": 0.1
+   }
+  ]
+ },
+ {
+  "id": "comb-wattles",
+  "name": "Comb & wattles",
+  "latin": "Crista et palearia",
+  "system": "integumentary",
+  "function": "Fleshy, blood-rich skin on the head that helps shed heat and signals health and laying status. A bright red, full comb usually means a hen is in lay.",
+  "commonConditions": [
+   "Fowl pox (dry form: wart-like scabs)",
+   "Frostbite in cold climates",
+   "Pale comb (anaemia, mites, not laying, illness)",
+   "Purple/dark comb (poor circulation, heart or serious disease)",
+   "Swollen wattles (fowl cholera, infection)"
+  ],
+  "careTips": [
+   "Check comb colour daily — it is your quickest health signal.",
+   "Look for pox scabs and peck wounds.",
+   "In hot weather, ensure shade and cool water; a pale, floppy comb with panting signals heat stress."
+  ],
+  "vetNotes": [
+   "Swelling and darkening of comb and wattles with sudden deaths is a warning sign of highly pathogenic avian influenza or acute fowl cholera — report urgently.",
+   "Fowl pox lesions dry and fall off in 2–4 weeks; vaccination prevents outbreaks."
+  ],
+  "traditionalNotes": [
+   "Some farmers dab pox scabs with iodine or traditional antiseptic herbs; this does not cure the virus but may reduce secondary infection."
+  ],
+  "safetyFlags": [
+   "Do not pick off pox scabs — they bleed and spread virus.",
+   "A suddenly purple comb with deaths in the flock may be a notifiable disease — do not move or sell birds."
+  ],
+  "seeVetIf": [
+   "Comb turns blue/purple or very dark",
+   "Swollen head, comb or wattles",
+   "Several birds with scabs or sudden deaths"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "comb-wattles"
+  ],
+  "color": "#c62a2f",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.57,
+     1.34,
+     0
+    ],
+    "scale": [
+     0.08,
+     0.04,
+     0.015
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.58,
+     1.14,
+     0.02
+    ],
+    "scale": [
+     0.03,
+     0.04,
+     0.012
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "beak",
+  "name": "Beak",
+  "latin": "Rostrum (rhamphotheca)",
+  "system": "integumentary",
+  "function": "A keratin sheath over the jaw bones, used to pick up food, preen, peck and drink. It grows continuously and is worn down by pecking and foraging.",
+  "commonConditions": [
+   "Overgrown or crossed beak (scissor beak)",
+   "Injury or bleeding after fighting",
+   "Wet pox lesions inside the mouth",
+   "Effects of beak trimming in commercial flocks"
+  ],
+  "careTips": [
+   "Check the upper and lower beak meet neatly.",
+   "Provide hard ground, grit and pecking objects to help natural wear.",
+   "Look inside the mouth for yellow plaques if a bird struggles to eat."
+  ],
+  "vetNotes": [
+   "Beak trimming in commercial layers should only be done by trained staff at the right age with proper equipment.",
+   "Yellow cheesy plaques in the mouth may be wet pox, canker (trichomoniasis) or candidiasis — a vet can tell them apart."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not trim a beak yourself with ordinary scissors — the beak has a blood and nerve supply."
+  ],
+  "seeVetIf": [
+   "Beak injury that bleeds or prevents eating",
+   "Bird cannot close its beak",
+   "Plaques or swelling inside the mouth"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "beak"
+  ],
+  "color": "#e3b448",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.66,
+     1.24,
+     0
+    ],
+    "to": [
+     0.72,
+     1.23,
+     0
+    ],
+    "radius": 0.018
+   }
+  ]
+ },
+ {
+  "id": "shanks-scales",
+  "name": "Shanks & leg scales",
+  "latin": "Podotheca",
+  "system": "integumentary",
+  "function": "Overlapping keratin scales protect the lower legs (shanks) and toes. Shank colour (yellow, white, slate) depends on breed and on pigments from the feed.",
+  "commonConditions": [
+   "Scaly-leg mite (raised, crusty scales)",
+   "Pale shanks in layers (pigment used for egg yolks — normal)",
+   "Injuries and wire cuts"
+  ],
+  "careTips": [
+   "Look at the legs weekly: scales should lie flat and smooth.",
+   "Treat the whole flock and clean perches if scaly-leg mite is found."
+  ],
+  "vetNotes": [
+   "Scaly-leg mite burrows under the scales; untreated it causes lameness and lost toes.",
+   "Yellow shanks fading over weeks is a normal sign that a hen is laying well."
+  ],
+  "traditionalNotes": [
+   "Smothering scaly legs with plant oil or petroleum jelly is a common traditional method; it may help by blocking the mites but works slowly and needs repeating."
+  ],
+  "safetyFlags": [
+   "Never use kerosene, diesel or petrol on legs — they burn the skin and are toxic.",
+   "Do not pull off raised scales; they bleed."
+  ],
+  "seeVetIf": [
+   "Lameness or swelling of the leg or toes",
+   "Scales very raised and crusted, with bleeding",
+   "Several birds affected"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "shanks-scales"
+  ],
+  "color": "#e3b448",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.01,
+     0.05,
+     0.115
+    ],
+    "to": [
+     -0.02,
+     0.22,
+     0.12
+    ],
+    "radius": 0.018,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "spurs",
+  "name": "Spurs",
+  "latin": "Calcar metatarsale",
+  "system": "integumentary",
+  "function": "A bony core covered with keratin on the inside of the back of the shank. Large in mature cocks, used for fighting and defence; small or absent in most hens.",
+  "commonConditions": [
+   "Overlong or curled spurs that injure hens during mating",
+   "Broken, bleeding spurs",
+   "Spur injuries in fights between cocks"
+  ],
+  "careTips": [
+   "Check cock spurs every few months; if they curl into the leg or hurt hens, have them blunted safely.",
+   "Separate fighting cocks; give enough space and hens per cock (roughly 1 cock to 8–12 hens)."
+  ],
+  "vetNotes": [
+   "A vet or experienced keeper can file or blunt a spur; the core contains blood vessels."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not twist or pull off spurs — this tears the bony core and can bleed heavily."
+  ],
+  "seeVetIf": [
+   "Broken spur that keeps bleeding",
+   "Swelling or infection at the spur base"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "spurs"
+  ],
+  "color": "#d9c79a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.03,
+     0.1,
+     0.12
+    ],
+    "scale": [
+     0.012,
+     0.008,
+     0.008
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "feet-footpads",
+  "name": "Feet, toes & footpads",
+  "latin": "Pes, digiti et pulvini",
+  "system": "integumentary",
+  "function": "Four toes (most breeds) with tough footpads that grip perches and scratch for food. Some breeds (e.g. Silkie) have five toes.",
+  "commonConditions": [
+   "Bumblefoot (pododermatitis: swollen pad with a black scab)",
+   "Footpad dermatitis from wet litter",
+   "Cuts from wire or sharp objects",
+   "Curled toes (nutritional, riboflavin deficiency in chicks)"
+  ],
+  "careTips": [
+   "Lift each bird's foot and look at the pads for black scabs or swelling.",
+   "Keep litter dry and change wet patches around drinkers promptly.",
+   "Use smooth, rounded perches not too high off the ground for heavy birds."
+  ],
+  "vetNotes": [
+   "Bumblefoot is usually a Staphylococcus infection entering through a small wound; deep cases need a vet.",
+   "Footpad lesions in broilers are a welfare and wet-litter indicator."
+  ],
+  "traditionalNotes": [
+   "Soaking the foot in warm salty water before cleaning is a common home first step; it softens the scab but does not replace proper treatment of deep infection."
+  ],
+  "safetyFlags": [
+   "Do not cut into a swollen foot with unclean tools — risk of severe infection and bleeding."
+  ],
+  "seeVetIf": [
+   "Foot hot, swollen or the bird will not stand",
+   "Swelling spreading up the leg",
+   "Many birds with foot sores"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "feet-footpads"
+  ],
+  "color": "#d9a43c",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "box",
+    "pos": [
+     0.1,
+     0.015,
+     0.115
+    ],
+    "size": [
+     0.26,
+     0.02,
+     0.12
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "uropygial-gland",
+  "name": "Preen (uropygial) gland",
+  "latin": "Glandula uropygialis",
+  "system": "integumentary",
+  "function": "An oil gland on the top of the tail base. The bird squeezes oil out with its beak while preening, to waterproof and condition the feathers.",
+  "commonConditions": [
+   "Blocked or impacted preen gland",
+   "Infection or abscess",
+   "Tumours (older birds, rare)"
+  ],
+  "careTips": [
+   "Watch preening: a healthy bird preens many times a day.",
+   "Feel the tail base for a hard lump or swelling during health checks."
+  ],
+  "vetNotes": [
+   "A swollen, red gland should be examined; do not squeeze it hard."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not cut or lance a swollen preen gland at home."
+  ],
+  "seeVetIf": [
+   "Swelling, redness or discharge at the tail base",
+   "Feathers look dull, ragged or soak through in rain"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "uropygial-gland"
+  ],
+  "color": "#d9b38c",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.42,
+     0.94,
+     0
+    ],
+    "scale": [
+     0.03,
+     0.03,
+     0.03
+    ]
+   }
+  ]
+ },
+ {
+  "id": "skull",
+  "name": "Skull",
+  "latin": "Cranium",
+  "system": "skeletal",
+  "function": "Light skull with very large eye sockets that protects the brain and carries the beak. The jaw bones support the beak sheath.",
+  "commonConditions": [
+   "Head injuries from predators or fighting",
+   "Swollen sinuses below the eyes (infectious coryza, mycoplasma)"
+  ],
+  "careTips": [
+   "Check for symmetry of the face and swelling under the eyes.",
+   "Predator-proof the coop at night to prevent head attacks."
+  ],
+  "vetNotes": [
+   "Facial swelling with smelly discharge suggests infectious coryza; swelling with foamy eyes suggests mycoplasma (CRD)."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "A bird with a head wound should be isolated; flockmates peck at blood."
+  ],
+  "seeVetIf": [
+   "Swelling of the face or under the eyes",
+   "Head tilt, circling or unable to stand after injury"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "skull"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.14,
+     1.075,
+     0.13
+    ],
+    "scale": [
+     0.075,
+     0.045,
+     0.05
+    ]
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.22,
+     1.06,
+     0.16
+    ],
+    "to": [
+     0.32,
+     1.05,
+     0.2
+    ],
+    "radius": 0.018
+   }
+  ]
+ },
+ {
+  "id": "cervical-vertebrae",
+  "name": "Neck vertebrae",
+  "latin": "Vertebrae cervicales",
+  "system": "skeletal",
+  "function": "About 14 neck vertebrae give the chicken a long, very flexible S-shaped neck for pecking, preening and looking around.",
+  "commonConditions": [
+   "Twisted neck (torticollis) from Newcastle disease, vitamin E/selenium or B-vitamin deficiency",
+   "Neck injuries from predators"
+  ],
+  "careTips": [
+   "Note any bird holding its head twisted or star-gazing — isolate and seek advice."
+  ],
+  "vetNotes": [
+   "Twisted neck is a common sign of Newcastle disease in unvaccinated flocks; other causes include vitamin deficiency and ear infection."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "A twisted neck in several birds may be Newcastle disease, a notifiable disease — report and stop bird movements."
+  ],
+  "seeVetIf": [
+   "Twisted neck, star-gazing or paralysis",
+   "Several birds with nervous signs"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cervical-vertebrae"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.08,
+      1,
+      0.1
+     ],
+     [
+      0.07,
+      0.95,
+      0.09
+     ],
+     [
+      0.1,
+      0.9,
+      0.1
+     ],
+     [
+      0.13,
+      0.86,
+      0.1
+     ],
+     [
+      0.17,
+      0.82,
+      0.08
+     ],
+     [
+      0.2,
+      0.78,
+      0.06
+     ]
+    ],
+    "radius": 0.022
+   }
+  ]
+ },
+ {
+  "id": "notarium",
+  "name": "Back (fused thoracic vertebrae)",
+  "latin": "Notarium",
+  "system": "skeletal",
+  "function": "Several thoracic vertebrae fuse into one rigid bone that keeps the back stiff during flapping. Ribs attach along it.",
+  "commonConditions": [
+   "Spinal problems in fast-growing broilers (kinky back, spondylolisthesis)"
+  ],
+  "careTips": [
+   "Avoid over-rapid growth in broilers by following the breeder's feeding and lighting programme."
+  ],
+  "vetNotes": [
+   "Broilers that sit on their hocks and fall backwards may have a spinal lesion at the back of the notarium."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not keep a paralysed bird that cannot reach food and water — seek advice on humane care or euthanasia."
+  ],
+  "seeVetIf": [
+   "Bird cannot stand or walk",
+   "Sudden paralysis"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "notarium"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.16,
+     0.77,
+     0.03
+    ],
+    "to": [
+     0.04,
+     0.75,
+     0
+    ],
+    "radius": 0.022
+   }
+  ]
+ },
+ {
+  "id": "synsacrum",
+  "name": "Synsacrum",
+  "latin": "Synsacrum",
+  "system": "skeletal",
+  "function": "The lower back and hip vertebrae fused together and joined to the pelvis, forming a strong rigid base for walking. The kidneys sit in hollows on its underside.",
+  "commonConditions": [
+   "Fractures from trauma (rare)"
+  ],
+  "careTips": [
+   "Handle birds by supporting the body, never by the legs or wings alone."
+  ],
+  "vetNotes": [
+   "The kidneys lie tucked into the underside of the synsacrum, so they are well protected but hard to examine."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not carry birds upside down by the legs for long periods."
+  ],
+  "seeVetIf": [
+   "Lameness on both legs or inability to stand after injury"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "synsacrum"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.02,
+     0.73,
+     0
+    ],
+    "to": [
+     -0.14,
+     0.7,
+     0
+    ],
+    "radius": 0.03
+   }
+  ]
+ },
+ {
+  "id": "pygostyle",
+  "name": "Pygostyle (tail bone)",
+  "latin": "Pygostylus",
+  "system": "skeletal",
+  "function": "The last tail vertebrae fused into a small plough-shaped bone that anchors the large tail feathers and the preen gland.",
+  "commonConditions": [
+   "Injury from being trodden or grabbed by the tail",
+   "Missing tail (rumpless breeds — normal)"
+  ],
+  "careTips": [
+   "Never lift a bird by its tail feathers."
+  ],
+  "vetNotes": [
+   "Tail feathers grow from follicles anchored on the pygostyle; damage can stop regrowth."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Lifting by the tail can tear out feathers and injure the tail base."
+  ],
+  "seeVetIf": [
+   "Swelling or wound at the tail base"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pygostyle"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.18,
+     0.67,
+     0
+    ],
+    "scale": [
+     0.02,
+     0.03,
+     0.015
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ribs",
+  "name": "Ribs",
+  "latin": "Costae",
+  "system": "skeletal",
+  "function": "Ribs link the backbone to the keel. Each has a backward hook (uncinate process) that overlaps the next rib to strengthen the cage. Birds have no diaphragm, so the ribs and keel must move for the bird to breathe.",
+  "commonConditions": [
+   "Rib fractures from rough handling",
+   "Soft, bent ribs from calcium/vitamin D3 deficiency (rickets) in young birds"
+  ],
+  "careTips": [
+   "Hold birds gently — never squeeze the body, because pressure on the ribs and keel stops breathing.",
+   "Feed a complete ration with correct calcium and vitamin D3 for the bird's age."
+  ],
+  "vetNotes": [
+   "Beaded ribs in growing chicks suggest rickets."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Restraining a bird by tightly squeezing its body can suffocate it."
+  ],
+  "seeVetIf": [
+   "Breathing with the mouth open after handling or injury",
+   "Soft, bendy bones in young birds"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "ribs"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.1,
+     0.74,
+     0.08
+    ],
+    "to": [
+     0.12,
+     0.56,
+     0.1
+    ],
+    "radius": 0.008,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.04,
+     0.73,
+     0.09
+    ],
+    "to": [
+     0.07,
+     0.54,
+     0.1
+    ],
+    "radius": 0.008,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.02,
+     0.72,
+     0.08
+    ],
+    "to": [
+     0.02,
+     0.54,
+     0.08
+    ],
+    "radius": 0.008,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "keel",
+  "name": "Keel (breastbone)",
+  "latin": "Sternum (carina)",
+  "system": "skeletal",
+  "function": "A large breastbone with a central ridge (keel) that anchors the powerful breast muscles. The keel is the best place to judge body condition by hand.",
+  "commonConditions": [
+   "Keel fractures and deviation in layers (very common in cage-free and perch systems)",
+   "Breast blisters in heavy broilers"
+  ],
+  "careTips": [
+   "Feel the keel weekly: in a good-condition bird the muscle on both sides is rounded and the keel ridge is just felt. A sharp, prominent keel means weight loss.",
+   "Use low perches and ramps to reduce crash landings."
+  ],
+  "vetNotes": [
+   "Keel bone damage is a major welfare issue in laying hens; good calcium nutrition and housing design reduce it."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "A sharp keel in a bird that looks normal under its feathers often means hidden illness — investigate."
+  ],
+  "seeVetIf": [
+   "Keel suddenly sharp (rapid weight loss)",
+   "Swelling or a lump on the breastbone"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "keel"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.13,
+     0.42,
+     0.01
+    ],
+    "to": [
+     0.14,
+     0.68,
+     0.01
+    ],
+    "radius": 0.02
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.1,
+     0.58,
+     0
+    ],
+    "scale": [
+     0.04,
+     0.12,
+     0.07
+    ]
+   }
+  ]
+ },
+ {
+  "id": "furcula",
+  "name": "Wishbone",
+  "latin": "Furcula (fused clavicles)",
+  "system": "skeletal",
+  "function": "The two collarbones fused into a springy V-shaped bone that braces the shoulders apart and flexes during wing beats. With the coracoids it forms the shoulder girdle that links each wing to the breastbone.",
+  "commonConditions": [
+   "Fractures from trauma (rare)"
+  ],
+  "careTips": [
+   "Restrain birds by holding both wings against the body to avoid shoulder injuries."
+  ],
+  "vetNotes": [
+   "Shoulder girdle injury shows as a drooping wing; the coracoid is the bone most often broken in collisions."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not hold a bird by one wing."
+  ],
+  "seeVetIf": [
+   "Wing drooping after an injury"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "furcula"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.2,
+      0.76,
+      0.07
+     ],
+     [
+      0.23,
+      0.68,
+      0
+     ],
+     [
+      0.2,
+      0.76,
+      -0.07
+     ]
+    ],
+    "radius": 0.008
+   }
+  ]
+ },
+ {
+  "id": "humerus",
+  "name": "Humerus (upper wing bone)",
+  "latin": "Humerus",
+  "system": "skeletal",
+  "function": "The upper wing bone. It is a pneumatic bone — hollow and connected to the air sacs — making the bird lighter.",
+  "commonConditions": [
+   "Wing fractures",
+   "Spread of air-sac infection into hollow bones"
+  ],
+  "careTips": [
+   "Carry birds with wings folded and supported.",
+   "Avoid catching birds by the wings during depopulation."
+  ],
+  "vetNotes": [
+   "Because the humerus connects to the air sacs, a bird with an open fracture of it can have air-sac contamination; and liquid entering such a wound can reach the respiratory system."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never pour liquids into a wound on the upper wing — it can enter the air sacs and drown the bird."
+  ],
+  "seeVetIf": [
+   "Wing hanging or swinging abnormally",
+   "Open wound over the wing bone"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "humerus"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.19,
+     0.74,
+     0.14
+    ],
+    "to": [
+     0,
+     0.72,
+     0.14
+    ],
+    "radius": 0.015
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.24,
+     0.7,
+     -0.16
+    ],
+    "to": [
+     0.04,
+     0.66,
+     -0.2
+    ],
+    "radius": 0.015
+   }
+  ]
+ },
+ {
+  "id": "wing-bones",
+  "name": "Forearm & hand (wing) bones",
+  "latin": "Radius, ulna et carpometacarpus",
+  "system": "skeletal",
+  "function": "The radius and ulna form the forearm; the fused hand bones (carpometacarpus) and reduced digits carry the long flight feathers. The thin skin flap at the front of the elbow (wing web) is the site for fowl pox vaccination.",
+  "commonConditions": [
+   "Fractures",
+   "Angel wing (twisted carpus, more common in ducks)",
+   "Injury from wing clipping done badly"
+  ],
+  "careTips": [
+   "If you clip wings, cut only the primary flight feathers of one wing, well clear of the blood-filled \"pin\" feathers.",
+   "Fowl pox vaccine is given by stabbing the wing web with the applicator — avoid feathers and vessels."
+  ],
+  "vetNotes": [
+   "Growing (blood) feathers bleed heavily if cut or broken."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never cut a feather that still has a dark, blood-filled shaft."
+  ],
+  "seeVetIf": [
+   "Bleeding from a broken feather that does not stop with pressure",
+   "Wing held abnormally"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "wing-bones"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.06,
+     0.74,
+     0.2
+    ],
+    "to": [
+     -0.14,
+     0.55,
+     0.18
+    ],
+    "radius": 0.014
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.04,
+     0.64,
+     -0.21
+    ],
+    "to": [
+     -0.16,
+     0.5,
+     -0.24
+    ],
+    "radius": 0.014
+   }
+  ]
+ },
+ {
+  "id": "pelvis",
+  "name": "Pelvis & pubic bones",
+  "latin": "Os coxae (ilium, ischium, pubis)",
+  "system": "skeletal",
+  "function": "The hip bones are fused to the synsacrum. In birds the pelvis is open underneath so that eggs can pass. The two thin pubic bone tips just above the vent are used to judge if a hen is laying.",
+  "commonConditions": [
+   "Egg binding",
+   "Narrow pubic gap in non-laying or immature hens"
+  ],
+  "careTips": [
+   "Lay check: in a laying hen, two or three fingers fit between the pubic bones; in a non-layer the gap is about one finger and the bones are stiff.",
+   "Use the lay check to cull non-productive hens in a commercial flock."
+  ],
+  "vetNotes": [
+   "A hen straining with a firm egg felt between the pubic bones may be egg-bound."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not push hard on the abdomen to force out an egg — a broken egg inside can cause fatal infection."
+  ],
+  "seeVetIf": [
+   "Hen straining, tail pumping and not passing an egg",
+   "Swollen, fluid-filled belly between the pubic bones"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pelvis"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.08,
+     0.65,
+     0.07
+    ],
+    "scale": [
+     0.1,
+     0.06,
+     0.03
+    ],
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.05,
+     0.58,
+     0.07
+    ],
+    "to": [
+     -0.17,
+     0.5,
+     0.06
+    ],
+    "radius": 0.008,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "femur",
+  "name": "Femur (thigh bone)",
+  "latin": "Femur",
+  "system": "skeletal",
+  "function": "The thigh bone, held almost horizontally and hidden under the body feathers. The hip joint connects it to the pelvis.",
+  "commonConditions": [
+   "Femoral head necrosis in broilers (lameness)",
+   "Fractures",
+   "Joint infection (staphylococcal or mycoplasma arthritis)"
+  ],
+  "careTips": [
+   "Watch the flock walk each day; lame birds struggle to reach feed and water.",
+   "Provide good litter and avoid overcrowding."
+  ],
+  "vetNotes": [
+   "Lameness in broilers has many causes (bacterial infection, viral arthritis, skeletal disorders); a vet can examine affected birds."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Lame broilers that cannot reach water should be culled humanely, not left to suffer."
+  ],
+  "seeVetIf": [
+   "Several birds lame",
+   "Hot, swollen joints"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "femur"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.06,
+     0.6,
+     0.09
+    ],
+    "to": [
+     -0.1,
+     0.46,
+     0.1
+    ],
+    "radius": 0.018
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0,
+     0.58,
+     -0.1
+    ],
+    "to": [
+     0.11,
+     0.47,
+     -0.13
+    ],
+    "radius": 0.018
+   }
+  ]
+ },
+ {
+  "id": "tibiotarsus",
+  "name": "Drumstick bone",
+  "latin": "Tibiotarsus",
+  "system": "skeletal",
+  "function": "The main lower-leg bone (tibia fused with upper ankle bones), under the drumstick muscle. The thin fibula lies alongside it.",
+  "commonConditions": [
+   "Tibial dyschondroplasia in broilers (cartilage plug, bowed legs)",
+   "Rickets (bent, rubbery bones)",
+   "Fractures"
+  ],
+  "careTips": [
+   "Feed a complete ration with the right calcium, phosphorus and vitamin D3.",
+   "Let chicks have access to sunlight where safe."
+  ],
+  "vetNotes": [
+   "Leg deformities in growing birds are often nutritional or genetic; check the feed formulation."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not keep birds with severe leg deformities that cannot walk — seek humane options."
+  ],
+  "seeVetIf": [
+   "Bowed legs or swollen hocks in growing birds",
+   "Sudden lameness"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tibiotarsus"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.11,
+     0.24,
+     0.07
+    ],
+    "to": [
+     -0.1,
+     0.45,
+     0.09
+    ],
+    "radius": 0.016
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.115,
+     0.24,
+     -0.135
+    ],
+    "to": [
+     0.12,
+     0.45,
+     -0.14
+    ],
+    "radius": 0.016
+   }
+  ]
+ },
+ {
+  "id": "tarsometatarsus",
+  "name": "Shank bone",
+  "latin": "Tarsometatarsus",
+  "system": "skeletal",
+  "function": "The fused ankle and foot bones forming the visible, scaly shank. The spur grows from its inner rear side in cocks.",
+  "commonConditions": [
+   "Slipped tendon (perosis) from manganese/choline deficiency",
+   "Hock joint swelling",
+   "Fractures"
+  ],
+  "careTips": [
+   "Check that the hock joints are not swollen and the leg tendon sits straight behind them."
+  ],
+  "vetNotes": [
+   "Perosis (twisted leg with the tendon slipped off the hock) is prevented by correct mineral and vitamin supply."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not bind or splint legs tightly yourself — this can cut off circulation."
+  ],
+  "seeVetIf": [
+   "Twisted leg or swollen hock",
+   "Bird cannot bear weight"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tarsometatarsus"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.095,
+     0.03,
+     0.09
+    ],
+    "to": [
+     -0.105,
+     0.22,
+     0.06
+    ],
+    "radius": 0.014
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.15,
+     0.03,
+     -0.05
+    ],
+    "to": [
+     0.115,
+     0.22,
+     -0.13
+    ],
+    "radius": 0.014
+   }
+  ]
+ },
+ {
+  "id": "medullary-bone",
+  "name": "Medullary bone (calcium store)",
+  "latin": "Os medullare",
+  "system": "skeletal",
+  "function": "A special spongy bone that laying hens build inside the hollow of their leg bones (and others) as a quick calcium store for eggshells. It is drained and refilled daily.",
+  "commonConditions": [
+   "Cage layer fatigue / osteoporosis (brittle bones, paralysis)",
+   "Soft or thin-shelled eggs from low calcium"
+  ],
+  "careTips": [
+   "Give layers a layer feed with about 3.5–4% calcium, and offer oyster shell or limestone grit on the side.",
+   "Do not give layer feed to chicks or growers — too much calcium damages their kidneys."
+  ],
+  "vetNotes": [
+   "Layers that suddenly become paralysed but remain alert are often calcium-depleted."
+  ],
+  "traditionalNotes": [
+   "Crushed, dried eggshells are widely fed back to hens as extra calcium; bake or boil them first so hens do not learn to eat fresh eggs."
+  ],
+  "safetyFlags": [
+   "Too much calcium in growing birds causes kidney damage (visceral gout)."
+  ],
+  "seeVetIf": [
+   "Hens suddenly paralysed or with brittle bones",
+   "Many soft-shelled or shell-less eggs"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "medullary-bone"
+  ],
+  "color": "#f3eedc",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.08,
+     0.58,
+     0.09
+    ],
+    "to": [
+     -0.1,
+     0.48,
+     0.1
+    ],
+    "radius": 0.008
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.11,
+     0.27,
+     0.07
+    ],
+    "to": [
+     -0.1,
+     0.43,
+     0.09
+    ],
+    "radius": 0.008
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.02,
+     0.57,
+     -0.1
+    ],
+    "to": [
+     0.1,
+     0.48,
+     -0.13
+    ],
+    "radius": 0.008
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.115,
+     0.27,
+     -0.135
+    ],
+    "to": [
+     0.12,
+     0.43,
+     -0.14
+    ],
+    "radius": 0.008
+   }
+  ]
+ },
+ {
+  "id": "pectoralis",
+  "name": "Breast muscle",
+  "latin": "Musculus pectoralis",
+  "system": "muscular",
+  "function": "The largest muscle, on each side of the keel. It pulls the wing down in flight and is the \"breast meat\". In broilers it is extremely large.",
+  "commonConditions": [
+   "Wooden breast and white striping in fast-growing broilers",
+   "Breast muscle wasting from illness or worms",
+   "Injection-site damage"
+  ],
+  "careTips": [
+   "Use breast muscle cover over the keel to score body condition.",
+   "Give injections only where the vaccine or vet instructions say, with clean needles."
+  ],
+  "vetNotes": [
+   "Intramuscular injections are often given in the breast; poor technique damages meat and can hit the liver or heart."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Follow egg and meat withdrawal times for any injected drug."
+  ],
+  "seeVetIf": [
+   "Visible breast wasting",
+   "Swelling or abscess at an injection site"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pectoralis"
+  ],
+  "color": "#c2504a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.2,
+     0.58,
+     0.07
+    ],
+    "scale": [
+     0.13,
+     0.14,
+     0.07
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "supracoracoideus",
+  "name": "Inner breast muscle (tender)",
+  "latin": "Musculus supracoracoideus",
+  "system": "muscular",
+  "function": "Lies under the main breast muscle against the keel. It lifts the wing using a tendon that runs over the shoulder like a pulley. Known as the \"tender\" in meat cuts.",
+  "commonConditions": [
+   "Deep pectoral myopathy (green muscle) in heavy birds after excessive flapping"
+  ],
+  "careTips": [
+   "Handle heavy birds calmly to prevent panicked wing-flapping."
+  ],
+  "vetNotes": [
+   "Green muscle disease is caused by the muscle swelling inside its tight compartment; it is a carcass-quality and welfare issue."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Avoid chasing and catching heavy broilers roughly."
+  ],
+  "seeVetIf": [
+   "Wing weakness after struggling"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "supracoracoideus"
+  ],
+  "color": "#a8453f",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.18,
+     0.56,
+     0.03
+    ],
+    "scale": [
+     0.1,
+     0.1,
+     0.03
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "wing-muscles",
+  "name": "Wing muscles",
+  "latin": "Musculi alae",
+  "system": "muscular",
+  "function": "Muscles of the upper wing and forearm that fold, extend and control the wing.",
+  "commonConditions": [
+   "Strains and bruising from handling or fights",
+   "Wing droop from Marek's disease (nerve damage) or botulism"
+  ],
+  "careTips": [
+   "Check both wings are held tight and level against the body."
+  ],
+  "vetNotes": [
+   "A drooping wing with a leg held forward and back is a classic sign of Marek's disease; vaccinate chicks at the hatchery."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Wing paralysis in several birds needs a diagnosis — some causes are infectious."
+  ],
+  "seeVetIf": [
+   "Wing drooping without injury",
+   "Paralysis of wing and leg"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "wing-muscles"
+  ],
+  "color": "#c2504a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.18,
+     0.74,
+     0.27
+    ],
+    "to": [
+     -0.05,
+     0.72,
+     0.3
+    ],
+    "radius": 0.035,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "thigh-muscles",
+  "name": "Thigh muscles",
+  "latin": "Musculi femoris",
+  "system": "muscular",
+  "function": "Muscles around the femur that move the hip and knee — the \"thigh\" meat. They power walking, scratching and perching.",
+  "commonConditions": [
+   "Weakness from Marek's disease",
+   "Bruising and scratches from overcrowding"
+  ],
+  "careTips": [
+   "Watch gait and posture daily.",
+   "Allow birds room to exercise and forage."
+  ],
+  "vetNotes": [
+   "Marek's disease can cause tumours and nerve damage that shows as one leg forward, one back (\"splits\")."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Marek's cannot be treated; prevention is vaccination of day-old chicks."
+  ],
+  "seeVetIf": [
+   "Bird lying with one leg forward and one leg back",
+   "Progressive leg weakness"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "thigh-muscles"
+  ],
+  "color": "#c2504a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.03,
+     0.48,
+     0.15
+    ],
+    "scale": [
+     0.1,
+     0.09,
+     0.07
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "drumstick-muscles",
+  "name": "Drumstick (lower leg) muscles",
+  "latin": "Musculus gastrocnemius et al.",
+  "system": "muscular",
+  "function": "Muscles around the tibiotarsus; their long tendons run down the back of the shank to curl the toes and grip perches.",
+  "commonConditions": [
+   "Tendon rupture in heavy broilers (green discoloration behind the hock)",
+   "Viral arthritis/tenosynovitis (reovirus)"
+  ],
+  "careTips": [
+   "Look for swelling behind the hock or above the shank."
+  ],
+  "vetNotes": [
+   "Swollen tendons in broilers or breeders may be viral tenosynovitis; vaccination of breeders helps protect chicks."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Lame birds should get easy access to feed and water or be culled humanely."
+  ],
+  "seeVetIf": [
+   "Swelling behind the hock",
+   "Many birds lame"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "drumstick-muscles"
+  ],
+  "color": "#c2504a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.02,
+     0.42,
+     0.13
+    ],
+    "to": [
+     -0.02,
+     0.27,
+     0.12
+    ],
+    "radius": 0.04,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "brain",
+  "name": "Brain",
+  "latin": "Encephalon",
+  "system": "organs",
+  "function": "Controls behaviour, balance, vision and the hormone signals (via the pituitary) that drive egg laying in response to day length.",
+  "commonConditions": [
+   "Newcastle disease (twisted neck, paralysis)",
+   "Avian encephalomyelitis (tremors in chicks)",
+   "Vitamin E deficiency (crazy chick disease)",
+   "Heat stroke"
+  ],
+  "careTips": [
+   "Keep a steady light programme for layers (about 14–16 hours of light) — sudden changes stop laying.",
+   "Use vaccines against Newcastle disease on schedule."
+  ],
+  "vetNotes": [
+   "Nervous signs in a flock are an alarm: Newcastle disease and avian influenza must be ruled out."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Report suspected Newcastle disease or avian influenza to your state veterinary services; do not sell, move or eat sick birds."
+  ],
+  "seeVetIf": [
+   "Twisted neck, tremors, paralysis or circling",
+   "Several birds affected at once"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "brain"
+  ],
+  "color": "#d8a9a0",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.56,
+     1.27,
+     0
+    ],
+    "scale": [
+     0.04,
+     0.035,
+     0.035
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eyes",
+  "name": "Eyes",
+  "latin": "Oculi",
+  "system": "organs",
+  "function": "Large eyes on the sides of the head give wide, colour vision. A third eyelid (nictitating membrane) sweeps across to clean the eye.",
+  "commonConditions": [
+   "Foamy or watery eyes (mycoplasma/CRD, coryza)",
+   "Swelling and cheesy material under the lids",
+   "Ammonia burns from dirty litter",
+   "Grey, irregular pupil (ocular Marek's disease)"
+  ],
+  "careTips": [
+   "Look for clear, bright eyes and a round pupil.",
+   "Keep litter dry and ventilate the house so it does not smell of ammonia."
+  ],
+  "vetNotes": [
+   "If you can smell ammonia at bird height, it is already damaging eyes and airways."
+  ],
+  "traditionalNotes": [
+   "Rinsing eyes with clean, cool boiled water is a safe first-aid step; it does not treat the infection."
+  ],
+  "safetyFlags": [
+   "Do not put human eye drops or herbal juices in the eye."
+  ],
+  "seeVetIf": [
+   "Swollen, closed or discharging eye",
+   "Several birds with eye or face swelling"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "eyes"
+  ],
+  "color": "#3d3a3a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.6,
+     1.27,
+     0.065
+    ],
+    "scale": [
+     0.022,
+     0.022,
+     0.022
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "trachea",
+  "name": "Windpipe",
+  "latin": "Trachea",
+  "system": "organs",
+  "function": "A tube of complete bony-cartilage rings from the glottis (at the back of the tongue) to the syrinx in the chest.",
+  "commonConditions": [
+   "Infectious bronchitis, infectious laryngotracheitis (ILT)",
+   "Gapeworm (Syngamus — gasping, head shaking)",
+   "Wet fowl pox plaques blocking the airway"
+  ],
+  "careTips": [
+   "Listen to the flock at night when it is quiet: rattles, sneezes or snicks are early signs of respiratory disease.",
+   "Keep dust and ammonia low with good ventilation."
+  ],
+  "vetNotes": [
+   "Gasping with bloody mucus suggests ILT; gapeworm can be seen as red Y-shaped worms in the windpipe."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Respiratory disease spreads quickly — isolate affected birds and limit visitors."
+  ],
+  "seeVetIf": [
+   "Gasping, open-mouth breathing or coughing blood",
+   "Noisy breathing in several birds",
+   "Sudden rise in deaths"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "trachea"
+  ],
+  "color": "#e4c9a8",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.62,
+      1.18,
+      0
+     ],
+     [
+      0.5,
+      1.1,
+      0
+     ],
+     [
+      0.4,
+      1,
+      0
+     ],
+     [
+      0.3,
+      0.88,
+      0
+     ],
+     [
+      0.2,
+      0.76,
+      0
+     ]
+    ],
+    "radius": 0.015
+   }
+  ]
+ },
+ {
+  "id": "syrinx",
+  "name": "Syrinx (voice box)",
+  "latin": "Syrinx",
+  "system": "organs",
+  "function": "The bird voice organ at the base of the windpipe where it splits into the two bronchi. It produces crowing, clucking and alarm calls.",
+  "commonConditions": [
+   "Infections and plugs of mucus at the bronchial fork (aspergillosis, infectious bronchitis)",
+   "Change or loss of voice in respiratory disease"
+  ],
+  "careTips": [
+   "Note changes in crowing or calling as a possible sign of airway disease."
+  ],
+  "vetNotes": [
+   "The syrinx is deep in the chest, at the entrance of the body cavity, so problems here are not visible from outside."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not give mouldy feed or litter — Aspergillus fungus can block the airways at the syrinx."
+  ],
+  "seeVetIf": [
+   "Loss of voice with breathing difficulty"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "syrinx"
+  ],
+  "color": "#e4c9a8",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.18,
+     0.74,
+     0
+    ],
+    "scale": [
+     0.02,
+     0.02,
+     0.02
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lungs",
+  "name": "Lungs",
+  "latin": "Pulmones",
+  "system": "organs",
+  "function": "Small, rigid lungs tucked against the ribs and backbone. Air flows through them in one direction, driven by the air sacs — a very efficient system.",
+  "commonConditions": [
+   "Pneumonia",
+   "Aspergillosis (brooder pneumonia from mouldy litter)",
+   "Avian influenza and Newcastle disease"
+  ],
+  "careTips": [
+   "Never use mouldy litter or feed.",
+   "Ventilate without draughts at bird level; avoid smoke and dust."
+  ],
+  "vetNotes": [
+   "Bird lungs do not expand like mammal lungs; respiratory infections spread easily to the air sacs and bones."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Avoid spraying strong disinfectants or smoke near birds — their airways are very sensitive."
+  ],
+  "seeVetIf": [
+   "Open-mouth breathing at rest in cool weather",
+   "Tail bobbing with each breath",
+   "Sudden deaths with respiratory signs"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lungs"
+  ],
+  "color": "#d98c8c",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.05,
+     0.76,
+     0.07
+    ],
+    "scale": [
+     0.11,
+     0.04,
+     0.05
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "air-sacs",
+  "name": "Air sacs",
+  "latin": "Sacci pneumatici",
+  "system": "organs",
+  "function": "Nine thin, balloon-like sacs that fill much of the body cavity and extend into some bones. They act as bellows moving air through the lungs and help cool the bird.",
+  "commonConditions": [
+   "Airsacculitis (mycoplasma, E. coli — chronic respiratory disease, CRD)",
+   "Aspergillosis"
+  ],
+  "careTips": [
+   "Control mycoplasma by buying from certified mycoplasma-free sources and keeping single-age groups (all-in, all-out).",
+   "Reduce dust and ammonia."
+  ],
+  "vetNotes": [
+   "CRD is often a mix of Mycoplasma gallisepticum and E. coli; antimicrobials reduce signs but carriers remain infected. Observe the egg and meat withdrawal periods on the product label (or as set by your vet) — do not sell or eat eggs or meat from treated birds until they have passed."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never pour water or medicine into a bird's mouth quickly — liquid can enter the airway."
+  ],
+  "seeVetIf": [
+   "Rattling breath, swollen face or foamy eyes",
+   "Poor growth and high deaths in a batch"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "air-sacs"
+  ],
+  "color": "#e9e1d6",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.24,
+     0.8,
+     0.05
+    ],
+    "scale": [
+     0.04,
+     0.04,
+     0.03
+    ],
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.05,
+     0.62,
+     0.13
+    ],
+    "scale": [
+     0.1,
+     0.08,
+     0.05
+    ],
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.15,
+     0.58,
+     0.1
+    ],
+    "scale": [
+     0.12,
+     0.1,
+     0.07
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "esophagus",
+  "name": "Gullet",
+  "latin": "Oesophagus",
+  "system": "organs",
+  "function": "A stretchy tube that carries food from the mouth down the right side of the neck to the crop, and then on to the stomach.",
+  "commonConditions": [
+   "Obstruction by long grass or foreign objects",
+   "Vitamin A deficiency (white pustules in mouth and gullet)",
+   "Candidiasis (sour crop)"
+  ],
+  "careTips": [
+   "Cut grass short before letting birds forage, and keep string and wire out of reach."
+  ],
+  "vetNotes": [
+   "Vitamin A deficiency is common with poor home-mixed feeds; plaques may be mistaken for wet pox."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not push objects down the gullet to clear a blockage."
+  ],
+  "seeVetIf": [
+   "Repeated swallowing or neck stretching without eating",
+   "Fluid coming from the beak"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "esophagus"
+  ],
+  "color": "#d8a07f",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.6,
+      1.2,
+      0.03
+     ],
+     [
+      0.48,
+      1.1,
+      0.04
+     ],
+     [
+      0.38,
+      0.98,
+      0.04
+     ],
+     [
+      0.3,
+      0.86,
+      0.04
+     ],
+     [
+      0.18,
+      0.72,
+      0
+     ],
+     [
+      0.1,
+      0.64,
+      -0.03
+     ]
+    ],
+    "radius": 0.012
+   }
+  ]
+ },
+ {
+  "id": "crop",
+  "name": "Crop",
+  "latin": "Ingluvies",
+  "system": "organs",
+  "function": "A pouch of the gullet at the base of the neck, just in front of the breast on the right side, where food is stored and softened before digestion. It should be full at dusk and empty by morning.",
+  "commonConditions": [
+   "Impacted (hard) crop",
+   "Sour crop (yeast infection, soft and smelly)",
+   "Pendulous crop"
+  ],
+  "careTips": [
+   "Feel the crop in the morning before feeding — it should be empty.",
+   "Provide insoluble grit if birds eat whole grains or forage.",
+   "Avoid long fibrous grass and stringy kitchen waste."
+  ],
+  "vetNotes": [
+   "A crop still full in the morning, especially with a sour smell, needs prompt attention."
+  ],
+  "traditionalNotes": [
+   "Gentle crop massage and short periods off feed with water available are traditional first steps for a mild hard crop; they are not a substitute for a vet when the crop stays full."
+  ],
+  "safetyFlags": [
+   "Do not try to make a bird vomit by turning it upside down — fluid can be inhaled and kill it."
+  ],
+  "seeVetIf": [
+   "Crop still full or squishy and smelly next morning",
+   "Swollen crop with weight loss or fluid from the beak"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "crop"
+  ],
+  "color": "#d8a07f",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.31,
+     0.84,
+     0.06
+    ],
+    "scale": [
+     0.06,
+     0.06,
+     0.06
+    ]
+   }
+  ]
+ },
+ {
+  "id": "proventriculus",
+  "name": "Proventriculus (glandular stomach)",
+  "latin": "Proventriculus",
+  "system": "organs",
+  "function": "The true stomach: a short spindle-shaped organ between the crop and gizzard that secretes acid and digestive enzymes.",
+  "commonConditions": [
+   "Bleeding points in Newcastle disease and avian influenza",
+   "Proventriculitis",
+   "Tumours (Marek's)"
+  ],
+  "careTips": [
+   "Feed a complete ration; avoid mouldy feed (mycotoxins damage the stomach lining)."
+  ],
+  "vetNotes": [
+   "Pinpoint haemorrhages on the proventriculus tips at post-mortem are a classic sign of virulent Newcastle disease — submit dead birds to a lab."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not open dead birds from a flock with sudden deaths yourself — take them sealed to a vet or lab."
+  ],
+  "seeVetIf": [
+   "Sudden deaths in the flock"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "proventriculus"
+  ],
+  "color": "#c9876a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.1,
+     0.64,
+     -0.03
+    ],
+    "to": [
+     0.02,
+     0.58,
+     -0.05
+    ],
+    "radius": 0.025
+   }
+  ]
+ },
+ {
+  "id": "gizzard",
+  "name": "Gizzard",
+  "latin": "Ventriculus",
+  "system": "organs",
+  "function": "A thick-walled muscular stomach that grinds food using grit, acting as the bird's \"teeth\". It lies on the left lower side of the body cavity.",
+  "commonConditions": [
+   "Impaction from fibrous material",
+   "Gizzard erosion (mycotoxins, some fishmeals)",
+   "Roundworms and gizzard worms"
+  ],
+  "careTips": [
+   "Give insoluble grit to birds that eat grain or forage.",
+   "Store feed dry and use it within about 4–6 weeks."
+  ],
+  "vetNotes": [
+   "Deworm on a vet-advised programme based on faecal checks. Observe the egg and meat withdrawal periods on the product label (or as set by your vet) — do not sell or eat eggs or meat from treated birds until they have passed."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not give grit to day-old chicks on mash feed unless advised."
+  ],
+  "seeVetIf": [
+   "Weight loss despite eating",
+   "Undigested grain in droppings"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "gizzard"
+  ],
+  "color": "#9b4b3b",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.04,
+     0.5,
+     -0.05
+    ],
+    "scale": [
+     0.07,
+     0.06,
+     0.05
+    ]
+   }
+  ]
+ },
+ {
+  "id": "liver",
+  "name": "Liver",
+  "latin": "Hepar",
+  "system": "organs",
+  "function": "Large two-lobed organ that cradles the heart. It processes nutrients, stores energy, makes bile, egg-yolk proteins and fats, and breaks down toxins.",
+  "commonConditions": [
+   "Fatty liver haemorrhagic syndrome (overweight layers)",
+   "Aflatoxin poisoning from mouldy groundnut cake or maize",
+   "Marek's and leukosis tumours",
+   "Spotty liver disease"
+  ],
+  "careTips": [
+   "Store feed dry, off the floor, and discard any mouldy feed.",
+   "Avoid overfeeding energy to layers; keep them active."
+  ],
+  "vetNotes": [
+   "Aflatoxin is a serious risk in hot, humid climates and passes into eggs."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not feed mouldy grain, groundnut cake or bread to birds."
+  ],
+  "seeVetIf": [
+   "Sudden deaths of heavy, laying hens with pale combs",
+   "Many birds dull with poor laying"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "liver"
+  ],
+  "color": "#7a3b2e",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.12,
+     0.6,
+     0.07
+    ],
+    "scale": [
+     0.09,
+     0.07,
+     0.06
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "pancreas",
+  "name": "Pancreas",
+  "latin": "Pancreas",
+  "system": "organs",
+  "function": "A pale organ held within the duodenal loop. It produces digestive enzymes and the hormones that control blood sugar.",
+  "commonConditions": [
+   "Damage from selenium/vitamin E deficiency",
+   "Inflammation in some viral diseases"
+  ],
+  "careTips": [
+   "Feed a balanced ration with trace minerals."
+  ],
+  "vetNotes": [
+   "Pancreatic disease is diagnosed mostly at post-mortem."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not add mineral supplements on top of a complete feed without advice — selenium is toxic in excess."
+  ],
+  "seeVetIf": [
+   "Poor growth and bulky, pale droppings in chicks"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pancreas"
+  ],
+  "color": "#e3c3a0",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.02,
+     0.48,
+     0.04
+    ],
+    "to": [
+     -0.08,
+     0.47,
+     0.04
+    ],
+    "radius": 0.012
+   }
+  ]
+ },
+ {
+  "id": "spleen",
+  "name": "Spleen",
+  "latin": "Lien",
+  "system": "organs",
+  "function": "A small, round, red-brown organ near the junction of the proventriculus and gizzard. It filters blood and supports immunity.",
+  "commonConditions": [
+   "Enlargement in Marek's, leukosis, fowl typhoid and other infections"
+  ],
+  "careTips": [
+   "Reduce stress and keep vaccinations up to date to support immunity."
+  ],
+  "vetNotes": [
+   "An enlarged, mottled spleen at post-mortem points to infectious or tumour disease."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Take sealed dead birds to a lab for diagnosis rather than guessing."
+  ],
+  "seeVetIf": [
+   "Repeated deaths in the flock"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "spleen"
+  ],
+  "color": "#8a2f3a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.02,
+     0.6,
+     0.03
+    ],
+    "scale": [
+     0.015,
+     0.015,
+     0.015
+    ]
+   }
+  ]
+ },
+ {
+  "id": "small-intestine",
+  "name": "Small intestine",
+  "latin": "Intestinum tenue",
+  "system": "organs",
+  "function": "Where most digestion and absorption happen: the duodenal loop (holding the pancreas), the jejunum and the ileum. A small remnant of the yolk stalk (Meckel's diverticulum) marks the midpoint.",
+  "commonConditions": [
+   "Coccidiosis (Eimeria — bloody or mucoid droppings)",
+   "Necrotic enteritis",
+   "Roundworms (Ascaridia) and tapeworms",
+   "Salmonella infections"
+  ],
+  "careTips": [
+   "Keep litter dry and drinkers clean; coccidia multiply in wet litter.",
+   "Use coccidiostat-containing starter feed or coccidiosis vaccine as advised."
+  ],
+  "vetNotes": [
+   "Coccidiosis and worms are common in Nigerian flocks; faecal checks help target treatment. Observe the egg and meat withdrawal periods on the product label (or as set by your vet) — do not sell or eat eggs or meat from treated birds until they have passed."
+  ],
+  "traditionalNotes": [
+   "Bitter leaf, pawpaw leaf and garlic are widely given to chickens for gut health; research is limited and they should not replace proven coccidiosis control."
+  ],
+  "safetyFlags": [
+   "Never use antibiotics as routine growth promoters; resistance threatens human and animal health."
+  ],
+  "seeVetIf": [
+   "Bloody or watery droppings",
+   "Huddled, fluffed-up birds not eating",
+   "Rising deaths in young birds"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "small-intestine"
+  ],
+  "color": "#d8a07f",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.04,
+      0.5,
+      0.06
+     ],
+     [
+      -0.06,
+      0.46,
+      0.08
+     ],
+     [
+      -0.14,
+      0.5,
+      0.05
+     ],
+     [
+      -0.08,
+      0.55,
+      0.02
+     ],
+     [
+      -0.18,
+      0.52,
+      -0.04
+     ],
+     [
+      -0.1,
+      0.46,
+      -0.06
+     ]
+    ],
+    "radius": 0.02
+   }
+  ]
+ },
+ {
+  "id": "ceca",
+  "name": "Ceca",
+  "latin": "Caeca",
+  "system": "organs",
+  "function": "Two long blind pouches at the junction of the small and large intestine. They ferment fibre, absorb water and produce a sticky, smelly brown dropping a few times a day (normal).",
+  "commonConditions": [
+   "Caecal coccidiosis (Eimeria tenella — bloody droppings in chicks)",
+   "Blackhead (histomoniasis, more often in turkeys)",
+   "Caecal worms (Heterakis)"
+  ],
+  "careTips": [
+   "Learn what normal caecal droppings look like (dark, pasty, smelly) so you do not mistake them for disease.",
+   "Do not keep chickens with turkeys — chickens carry blackhead."
+  ],
+  "vetNotes": [
+   "Fresh blood in droppings of young chicks usually means caecal coccidiosis; treat promptly. Observe the egg and meat withdrawal periods on the product label (or as set by your vet) — do not sell or eat eggs or meat from treated birds until they have passed."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not mix species; ducks and turkeys need separate housing."
+  ],
+  "seeVetIf": [
+   "Bright red blood in droppings",
+   "Chicks huddled with ruffled feathers"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "ceca"
+  ],
+  "color": "#c98e6a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.22,
+     0.52,
+     0.05
+    ],
+    "to": [
+     -0.04,
+     0.44,
+     0.07
+    ],
+    "radius": 0.018,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "colon-rectum",
+  "name": "Large intestine (rectum)",
+  "latin": "Intestinum crassum (rectum)",
+  "system": "organs",
+  "function": "A short, straight tube that absorbs water and carries waste to the cloaca.",
+  "commonConditions": [
+   "Enteritis",
+   "Prolapse with the cloaca"
+  ],
+  "careTips": [
+   "Check droppings daily: normal faeces are brown/green with a white urate cap."
+  ],
+  "vetNotes": [
+   "Changes in droppings across the flock are an early warning of disease or feed problems."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Wet droppings across the flock in hot weather may be from drinking more — check for heat stress before assuming infection."
+  ],
+  "seeVetIf": [
+   "Watery, green or bloody droppings in several birds"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "colon-rectum"
+  ],
+  "color": "#c98e6a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.18,
+     0.56,
+     0
+    ],
+    "to": [
+     -0.32,
+     0.56,
+     0
+    ],
+    "radius": 0.018
+   }
+  ]
+ },
+ {
+  "id": "cloaca",
+  "name": "Cloaca & vent",
+  "latin": "Cloaca",
+  "system": "organs",
+  "function": "The shared chamber where the gut, urinary and reproductive tracts end. It opens to the outside at the vent. Eggs, faeces and urates all leave through it.",
+  "commonConditions": [
+   "Vent prolapse in layers",
+   "Pasted vent in chicks",
+   "Vent pecking and cannibalism",
+   "Vent gleet (cloacitis)"
+  ],
+  "careTips": [
+   "Check chicks' vents daily in the first week; gently clean off pasted droppings with warm water.",
+   "A healthy laying hen has a moist, large, pale oval vent."
+  ],
+  "vetNotes": [
+   "Prolapse is more common in young or overweight layers; isolate quickly because others peck at red tissue."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Isolate any bird with a red or prolapsed vent immediately — cannibalism follows fast."
+  ],
+  "seeVetIf": [
+   "Pink/red tissue protruding from the vent",
+   "Bleeding vent",
+   "Vent pasted shut"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cloaca"
+  ],
+  "color": "#c7787a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.36,
+     0.55,
+     0
+    ],
+    "scale": [
+     0.03,
+     0.03,
+     0.03
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bursa-fabricius",
+  "name": "Bursa of Fabricius",
+  "latin": "Bursa cloacalis (Fabricii)",
+  "system": "organs",
+  "function": "A small sac on the upper (dorsal) wall of the cloaca in young birds that trains B-cells — the immune cells that make antibodies. It shrinks after sexual maturity.",
+  "commonConditions": [
+   "Gumboro disease (infectious bursal disease) — destroys the bursa",
+   "Immunosuppression leading to vaccine failure"
+  ],
+  "careTips": [
+   "Vaccinate against Gumboro at the right age (often around 10–14 and 21–28 days, depending on chick maternal immunity and the vaccine).",
+   "Clean and rest houses between batches; Gumboro virus survives long in litter."
+  ],
+  "vetNotes": [
+   "Gumboro typically hits chicks 3–6 weeks old: sudden depression, watery white droppings and spike in deaths."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Birds that survive Gumboro may respond poorly to later vaccines, including Newcastle."
+  ],
+  "seeVetIf": [
+   "Sudden deaths of chicks 3–6 weeks old",
+   "Watery white droppings with huddling"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "bursa-fabricius"
+  ],
+  "color": "#d8a9a0",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.33,
+     0.6,
+     0
+    ],
+    "scale": [
+     0.02,
+     0.02,
+     0.02
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kidneys",
+  "name": "Kidneys",
+  "latin": "Renes",
+  "system": "organs",
+  "function": "Three-lobed kidneys sit in hollows under the synsacrum. They make uric acid, which leaves as the white part of the dropping (birds have no bladder).",
+  "commonConditions": [
+   "Visceral and articular gout (urate deposits)",
+   "Kidney damage from excess calcium in growers",
+   "Infectious bronchitis nephritis",
+   "Dehydration"
+  ],
+  "careTips": [
+   "Always provide clean, cool water — kidneys fail quickly without it.",
+   "Feed growers grower ration; save layer feed (high calcium) for laying hens."
+  ],
+  "vetNotes": [
+   "Gout in a flock often means a feed formulation or water supply problem."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Some drugs and mycotoxins damage the kidneys — use only vet-advised medicines at the label dose."
+  ],
+  "seeVetIf": [
+   "Chalky white deposits in joints",
+   "Dull birds with dry combs and little water intake"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "kidneys"
+  ],
+  "color": "#8c3a2f",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0,
+     0.72,
+     0.04
+    ],
+    "to": [
+     -0.18,
+     0.68,
+     0.04
+    ],
+    "radius": 0.022,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "ovary",
+  "name": "Ovary",
+  "latin": "Ovarium sinistrum",
+  "system": "organs",
+  "function": "Only the left ovary develops in hens. In lay it looks like a bunch of yellow yolks of different sizes; it releases about one yolk a day.",
+  "commonConditions": [
+   "Egg peritonitis (yolk released into the body cavity)",
+   "Ovarian tumours (common in older hens)",
+   "Laying stops from stress, moult, short days or illness"
+  ],
+  "careTips": [
+   "Give layers 14–16 hours of light daily for steady laying.",
+   "Reduce stress: steady routine, no sudden feed changes, protection from predators."
+  ],
+  "vetNotes": [
+   "A hen with a swollen, fluid-filled abdomen and upright \"penguin\" stance may have egg peritonitis or a tumour."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not use hormone products to induce laying."
+  ],
+  "seeVetIf": [
+   "Swollen belly with upright stance",
+   "Hen stops laying and becomes dull"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "ovary"
+  ],
+  "color": "#e8c35a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0,
+     0.7,
+     -0.04
+    ],
+    "scale": [
+     0.035,
+     0.035,
+     0.035
+    ]
+   }
+  ]
+ },
+ {
+  "id": "oviduct",
+  "name": "Oviduct",
+  "latin": "Oviductus sinister",
+  "system": "organs",
+  "function": "A long coiled tube on the left side where the egg is formed over about 25 hours: albumen in the magnum, membranes in the isthmus, shell in the shell gland (uterus), then out through the vagina to the cloaca.",
+  "commonConditions": [
+   "Egg binding",
+   "Salpingitis (oviduct infection, \"lash\" eggs)",
+   "Soft-shelled or misshapen eggs (infectious bronchitis, egg drop syndrome, low calcium)"
+  ],
+  "careTips": [
+   "Provide one nest box for every 4–5 hens in a quiet, dark place.",
+   "Collect eggs at least twice daily."
+  ],
+  "vetNotes": [
+   "Infectious bronchitis in young pullets can permanently damage the oviduct, causing poor shell quality later. Vaccinate against IB where advised."
+  ],
+  "traditionalNotes": [
+   "A warm-water bath and quiet, warm spot are a common home first step for a suspected egg-bound hen; call a vet if no egg passes within a few hours."
+  ],
+  "safetyFlags": [
+   "Never try to pull a stuck egg out by force or break it inside the hen without veterinary help."
+  ],
+  "seeVetIf": [
+   "Straining without passing an egg for more than a few hours",
+   "Rubbery, cheesy masses (\"lash eggs\") passed"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "oviduct"
+  ],
+  "color": "#e3b8a0",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0,
+      0.68,
+      -0.06
+     ],
+     [
+      -0.1,
+      0.62,
+      -0.08
+     ],
+     [
+      -0.2,
+      0.6,
+      -0.06
+     ],
+     [
+      -0.3,
+      0.57,
+      -0.03
+     ],
+     [
+      -0.35,
+      0.55,
+      0
+     ]
+    ],
+    "radius": 0.025
+   }
+  ]
+ },
+ {
+  "id": "testes",
+  "name": "Testes (cock)",
+  "latin": "Testes",
+  "system": "organs",
+  "function": "Two bean-shaped testes lie inside the body near the kidneys, not in a scrotum. They produce sperm and the hormones behind crowing, comb growth and spurs.",
+  "commonConditions": [
+   "Poor fertility in old, overweight or heat-stressed cocks"
+  ],
+  "careTips": [
+   "Keep breeding cocks fit, not fat; replace old cocks for best fertility.",
+   "Provide shade and water — heat stress reduces fertility."
+  ],
+  "vetNotes": [
+   "Fertility is checked by candling eggs after about 7 days of incubation."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Keep cocks separated if they fight; injuries become infected."
+  ],
+  "seeVetIf": [
+   "Cock stops mating or crowing and becomes dull"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "testes"
+  ],
+  "color": "#f0d9c0",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.02,
+     0.71,
+     0.035
+    ],
+    "scale": [
+     0.025,
+     0.025,
+     0.025
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "heart",
+  "name": "Heart",
+  "latin": "Cor",
+  "system": "circulatory",
+  "function": "A four-chambered heart in the front of the body cavity, nestled between the liver lobes and just above the front of the keel. It beats about 250–350 times a minute at rest.",
+  "commonConditions": [
+   "Ascites (water belly) in fast-growing broilers",
+   "Sudden death syndrome (flip-over) in broilers",
+   "Heart damage in heat stress"
+  ],
+  "careTips": [
+   "Ventilate broiler houses well and avoid excessive early growth.",
+   "Avoid overheating during transport."
+  ],
+  "vetNotes": [
+   "Ascites starts with low oxygen and very fast growth: the right side of the heart fails and fluid builds up in the belly."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Panting birds in a hot house need cooling immediately — heart failure follows."
+  ],
+  "seeVetIf": [
+   "Swollen, fluid-filled belly with blue comb in broilers",
+   "Sudden deaths of healthy-looking, fast-growing birds"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "heart"
+  ],
+  "color": "#b8323a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.18,
+     0.62,
+     0
+    ],
+    "scale": [
+     0.045,
+     0.06,
+     0.04
+    ]
+   }
+  ]
+ },
+ {
+  "id": "aorta",
+  "name": "Aorta",
+  "latin": "Aorta",
+  "system": "circulatory",
+  "function": "The main artery. In birds it leaves the heart and arches to the right (mammals arch to the left), then runs back along the underside of the spine, giving branches to the body and legs.",
+  "commonConditions": [
+   "Aortic rupture (mainly turkeys; rare in chickens)",
+   "Atherosclerosis in old birds"
+  ],
+  "careTips": [
+   "Avoid sudden fright and rough handling of heavy birds."
+  ],
+  "vetNotes": [
+   "Birds have higher blood pressure than mammals of similar size."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Sudden death with internal bleeding should be examined by a lab."
+  ],
+  "seeVetIf": [
+   "Sudden deaths without signs"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "aorta"
+  ],
+  "color": "#b8323a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.18,
+      0.66,
+      0
+     ],
+     [
+      0.16,
+      0.72,
+      0.02
+     ],
+     [
+      0.08,
+      0.73,
+      0
+     ],
+     [
+      -0.1,
+      0.7,
+      0
+     ],
+     [
+      -0.25,
+      0.64,
+      0
+     ]
+    ],
+    "radius": 0.01
+   }
+  ]
+ },
+ {
+  "id": "carotid-arteries",
+  "name": "Carotid arteries",
+  "latin": "Arteriae carotides communes",
+  "system": "circulatory",
+  "function": "Paired arteries that run up the neck, deep and close together under the neck muscles, carrying blood to the head and brain.",
+  "commonConditions": [
+   "Injury during poor slaughter technique"
+  ],
+  "careTips": [
+   "At slaughter, use a quick, correct cut or approved stunning method for humane bleeding."
+  ],
+  "vetNotes": [
+   "In birds the carotids are protected deep in a canal along the vertebrae for much of the neck."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Learn humane killing methods from a trained person; poor technique causes suffering."
+  ],
+  "seeVetIf": [
+   "Neck wound that bleeds heavily"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "carotid-arteries"
+  ],
+  "color": "#b8323a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.2,
+      0.7,
+      0.01
+     ],
+     [
+      0.3,
+      0.88,
+      0.01
+     ],
+     [
+      0.4,
+      1,
+      0.01
+     ],
+     [
+      0.52,
+      1.14,
+      0.01
+     ]
+    ],
+    "radius": 0.007,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "jugular-vein",
+  "name": "Jugular veins",
+  "latin": "Venae jugulares",
+  "system": "circulatory",
+  "function": "Return blood from the head along both sides of the neck; the right jugular is much larger than the left and lies just under the skin in a featherless strip. Vets use it to take blood from chicks.",
+  "commonConditions": [
+   "Bleeding from neck wounds"
+  ],
+  "careTips": [
+   "Leave blood sampling to trained staff."
+  ],
+  "vetNotes": [
+   "The right jugular vein is the preferred blood-sampling site in young birds; the wing vein is used in adults."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Firm pressure for a few minutes stops most minor neck bleeding; deep wounds need help."
+  ],
+  "seeVetIf": [
+   "Bleeding from the neck that does not stop with pressure"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "jugular-vein"
+  ],
+  "color": "#5a3a8c",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.18,
+      0.68,
+      0.04
+     ],
+     [
+      0.3,
+      0.88,
+      0.06
+     ],
+     [
+      0.4,
+      1,
+      0.07
+     ],
+     [
+      0.52,
+      1.15,
+      0.06
+     ]
+    ],
+    "radius": 0.01,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "wing-vein",
+  "name": "Wing (brachial / ulnar) vein",
+  "latin": "Vena basilica (ulnaris)",
+  "system": "circulatory",
+  "function": "A large vein crossing the inside of the elbow on the underside of the wing, easily visible when the wing is spread. It is the usual blood-sampling site in adult chickens.",
+  "commonConditions": [
+   "Bruising after blood sampling",
+   "Bleeding from wing injuries"
+  ],
+  "careTips": [
+   "Look at the underside of the wing when checking for lice and mites — the vein should be clearly visible, not hidden by blood clots."
+  ],
+  "vetNotes": [
+   "Flock blood tests (for Newcastle, mycoplasma, salmonella or AI antibodies) are taken from this vein by vets or trained technicians."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Apply gentle pressure after any puncture; birds can bruise heavily."
+  ],
+  "seeVetIf": [
+   "Large swelling or bleeding under the wing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "wing-vein"
+  ],
+  "color": "#5a3a8c",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.18,
+     0.72,
+     0.3
+    ],
+    "to": [
+     0,
+     0.7,
+     0.32
+    ],
+    "radius": 0.01,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "caudal-vena-cava",
+  "name": "Caudal vena cava",
+  "latin": "Vena cava caudalis",
+  "system": "circulatory",
+  "function": "The large vein that collects blood from the legs, kidneys, reproductive tract and liver and returns it to the right side of the heart. Birds also have a renal portal system, so blood from the legs can pass through the kidneys first.",
+  "commonConditions": [
+   "Raised pressure and fluid leakage in ascites"
+  ],
+  "careTips": [
+   "Good ventilation and controlled growth reduce strain on the heart and veins in broilers."
+  ],
+  "vetNotes": [
+   "Because of the renal portal system, some drugs injected into the leg may pass through the kidneys first — vets usually choose the breast for injections."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Follow the injection site given on the vaccine or drug label."
+  ],
+  "seeVetIf": [
+   "Swollen belly with breathing difficulty"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "caudal-vena-cava"
+  ],
+  "color": "#5a3a8c",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.17,
+      0.6,
+      0.02
+     ],
+     [
+      0.08,
+      0.62,
+      0.03
+     ],
+     [
+      -0.05,
+      0.66,
+      0.02
+     ],
+     [
+      -0.15,
+      0.66,
+      0
+     ]
+    ],
+    "radius": 0.01
+   }
+  ]
+ }
+]

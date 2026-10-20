@@ -1,0 +1,154 @@
+[
+ {
+  "id": "q1",
+  "prompt": "A male cat is straining in the litter tray and producing little or no urine. What should you do?",
+  "options": [
+   "Wait 24 hours",
+   "Give cranberry juice",
+   "Go to a vet immediately",
+   "Change the litter"
+  ],
+  "correct": 2,
+  "explanation": "He may have a blocked urethra — fatal within 24–48 hours without treatment.",
+  "focus": [
+   "urethra"
+  ]
+ },
+ {
+  "id": "q2",
+  "prompt": "Which plant is so toxic that pollen alone can cause kidney failure in cats?",
+  "options": [
+   "Spider plant",
+   "Lilies",
+   "Cat grass",
+   "Basil"
+  ],
+  "correct": 1,
+  "explanation": "All parts of true lilies and day lilies — including pollen and vase water — can cause fatal kidney failure.",
+  "focus": [
+   "kidneys"
+  ]
+ },
+ {
+  "id": "q3",
+  "prompt": "Why is it dangerous for a cat to stop eating for more than a day or two?",
+  "options": [
+   "Teeth weaken",
+   "Fatty liver disease (hepatic lipidosis) can develop",
+   "Fur falls out",
+   "It isn't dangerous"
+  ],
+  "correct": 1,
+  "explanation": "Cats mobilise fat into the liver when they don't eat, which can cause liver failure.",
+  "focus": [
+   "liver"
+  ]
+ },
+ {
+  "id": "q4",
+  "prompt": "Which human painkiller is lethal to cats even in tiny amounts?",
+  "options": [
+   "Paracetamol (acetaminophen)",
+   "Vitamin C",
+   "Antacid",
+   "Saline"
+  ],
+  "correct": 0,
+  "explanation": "Cats can't process paracetamol; it destroys red blood cells and the liver.",
+  "focus": [
+   "liver"
+  ]
+ },
+ {
+  "id": "q5",
+  "prompt": "Hyperthyroidism in older cats usually causes:",
+  "options": [
+   "Weight gain and laziness",
+   "Weight loss despite a big appetite",
+   "Hair growth",
+   "Lower thirst"
+  ],
+  "correct": 1,
+  "explanation": "An overactive thyroid speeds metabolism — weight loss, hunger, restlessness, vomiting.",
+  "focus": [
+   "thyroid"
+  ]
+ },
+ {
+  "id": "q6",
+  "prompt": "Why must you never use dog flea treatment on a cat?",
+  "options": [
+   "It's too weak",
+   "Permethrin in many dog products can kill cats",
+   "It smells bad",
+   "It's more expensive"
+  ],
+  "correct": 1,
+  "explanation": "Cats can't metabolise permethrin; it causes tremors, seizures and death.",
+  "focus": [
+   "skin-coat"
+  ]
+ },
+ {
+  "id": "q7",
+  "prompt": "How many litter trays should a two-cat household have?",
+  "options": [
+   "One",
+   "Two",
+   "Three",
+   "Four"
+  ],
+  "correct": 2,
+  "explanation": "One per cat plus one, in separate places, to reduce stress and urinary problems.",
+  "focus": [
+   "bladder"
+  ]
+ },
+ {
+  "id": "q8",
+  "prompt": "Open-mouth breathing in a cat at rest means:",
+  "options": [
+   "The cat is happy",
+   "It's normal after eating",
+   "An emergency — go to a vet",
+   "The cat is cold"
+  ],
+  "correct": 2,
+  "explanation": "Cats rarely mouth-breathe; at rest it suggests serious heart or lung trouble.",
+  "focus": [
+   "lungs",
+   "heart"
+  ]
+ },
+ {
+  "id": "q9",
+  "prompt": "What is tooth resorption?",
+  "options": [
+   "Normal tooth growth",
+   "A painful condition where tooth structure is destroyed",
+   "Tartar build-up",
+   "Baby teeth falling out"
+  ],
+  "correct": 1,
+  "explanation": "It's common in adult cats and usually needs extraction; often only visible on X-ray.",
+  "focus": [
+   "teeth"
+  ]
+ },
+ {
+  "id": "q10",
+  "prompt": "Sudden hind-leg paralysis with crying and cold back legs in a cat suggests:",
+  "options": [
+   "Arthritis",
+   "A blood clot from heart disease (aortic thromboembolism)",
+   "Sleepiness",
+   "A sprain"
+  ],
+  "correct": 1,
+  "explanation": "A clot lodges at the end of the aorta — an emergency, often linked to hypertrophic cardiomyopathy.",
+  "focus": [
+   "aorta",
+   "heart"
+  ]
+ }
+]

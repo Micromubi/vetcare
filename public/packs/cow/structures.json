@@ -1,0 +1,3979 @@
+[
+ {
+  "id": "hide-skin",
+  "name": "Hide & skin",
+  "latin": "Integumentum commune",
+  "system": "integumentary",
+  "function": "A tough, waterproof barrier against germs, insects and sun; helps control body temperature through sweating and blood flow, and senses touch and pain. Zebu breeds (White Fulani, Red Bororo, Sokoto Gudali) have loose, pigmented skin with more sweat glands, which helps them cope with heat and ticks.",
+  "commonConditions": [
+   "Ticks and tick-borne diseases",
+   "Dermatophilosis (streptothricosis): scabby, matted tufts of hair, worse in the rainy season",
+   "Lumpy skin disease (firm nodules all over the body; notifiable)",
+   "Ringworm (grey crusty rings — spreads to people)",
+   "Mange and lice",
+   "Warts (papillomas) in young cattle",
+   "Fly-strike and maggot wounds (myiasis)"
+  ],
+  "careTips": [
+   "Run your hands over the whole animal weekly — it is the best way to find ticks, lumps and wounds early.",
+   "Check the ear, dewlap, udder, groin, tail base and between the legs for ticks; these are favourite sites.",
+   "Provide shade and water in the hot season; heat-stressed cattle pant, drool and eat less.",
+   "Avoid hot-iron branding and fire marks: they cause pain, infection risk and lower hide value. Ear tags are kinder and easier to read."
+  ],
+  "vetNotes": [
+   "Skin lumps across the whole body with fever should be reported as possible lumpy skin disease.",
+   "Dermatophilosis is linked to heavy tick burdens (especially the bont tick, Amblyomma) and wet weather; treatment usually needs a vet-prescribed antibiotic plus tick control.",
+   "Ringworm and dermatophilosis can infect people — wear gloves."
+  ],
+  "traditionalNotes": [
+   "Herders commonly hand-pick ticks and burn or crush them; removal is useful but crushing engorged ticks with bare hands can expose people to tick-borne infections such as Crimean–Congo haemorrhagic fever.",
+   "Neem (dogonyaro) leaf washes are used as an insect repellent; some repellent activity is reported, but evidence for tick control in cattle is limited."
+  ],
+  "safetyFlags": [
+   "Never pour used engine oil, petrol or kerosene on the skin — it burns the skin, can be licked and poisoned (lead, hydrocarbons) and does not control ticks reliably.",
+   "Use only acaricides labelled for cattle and follow the label milk/meat withdrawal period."
+  ],
+  "seeVetIf": [
+   "Nodules or lumps over much of the body, especially with fever",
+   "Open, smelly or maggot-infested wounds",
+   "Widespread scabs or hair loss",
+   "Heavy tick burden with weakness or pale gums"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "hide-skin"
+  ],
+  "color": "#a87a55",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.2,
+     0.76,
+     0.02
+    ],
+    "scale": [
+     0.58,
+     0.26,
+     0.2
+    ]
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.36,
+     0.8,
+     0.04
+    ],
+    "to": [
+     0.5,
+     0.95,
+     0
+    ],
+    "radius": 0.08
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.62,
+     0.95,
+     -0.04
+    ],
+    "scale": [
+     0.11,
+     0.13,
+     0.1
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dewlap",
+  "name": "Dewlap",
+  "latin": "Palear",
+  "system": "integumentary",
+  "function": "The loose fold of skin hanging under the neck and brisket. It is large in zebu cattle and increases skin surface for losing heat in hot climates.",
+  "commonConditions": [
+   "Heavy tick infestation in the folds",
+   "Swelling (oedema) of the dewlap and brisket — can signal heart failure from hardware disease",
+   "Lumpy skin disease nodules",
+   "Abscesses"
+  ],
+  "careTips": [
+   "Lift and check the folds for ticks at every herd check.",
+   "Note any soft, cold, pitting swelling under the brisket; press with a finger — a dent that stays is oedema."
+  ],
+  "vetNotes": [
+   "Brisket and dewlap oedema with a swollen jugular vein suggests traumatic pericarditis or heart failure and needs urgent examination."
+  ],
+  "traditionalNotes": [
+   "In some herding cultures the dewlap is cut or notched as an ownership mark; this causes pain and wounds that can attract flies."
+  ],
+  "safetyFlags": [
+   "Do not cut, notch or brand the dewlap — it bleeds heavily and becomes infected easily."
+  ],
+  "seeVetIf": [
+   "Cold, doughy swelling under the neck or brisket",
+   "A hot, painful lump",
+   "Wounds with maggots"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "dewlap"
+  ],
+  "color": "#b88a63",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "box",
+    "pos": [
+     0.33,
+     0.55,
+     0.03
+    ],
+    "size": [
+     0.18,
+     0.16,
+     0.04
+    ],
+    "rot": [
+     0,
+     0,
+     -0.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "horns",
+  "name": "Horns & horn base",
+  "latin": "Cornua (processus cornualis)",
+  "system": "integumentary",
+  "function": "A living bony core (an outgrowth of the frontal bone, hollow and connected to the sinus) covered by a hard keratin sheath that grows from the horn base. Used for defence and social rank.",
+  "commonConditions": [
+   "Broken or split horns (bleed a lot because of the blood supply in the core)",
+   "Sinus infection after dehorning or horn fracture",
+   "Horn-base cancer (squamous cell carcinoma), especially in older zebu animals",
+   "Ingrowing horns pressing into the head or eye",
+   "Maggot wounds at the horn base"
+  ],
+  "careTips": [
+   "Disbud calves when young (ideally under 2 months) with anaesthesia and pain relief from a vet or trained animal health worker.",
+   "Check the horn base for cracks, discharge or a bad smell.",
+   "Trim or tip horns that curl towards the face or eye — only the insensitive tip, never into the core."
+  ],
+  "vetNotes": [
+   "Dehorning of adult cattle is surgery: it opens the frontal sinus and needs local anaesthesia, pain relief and fly control.",
+   "A soft, bleeding or smelly growth at the horn base in an older animal may be cancer and should be examined early."
+  ],
+  "traditionalNotes": [
+   "Hot-iron cauterisation is traditionally used to stop horn bleeding; it does seal vessels but without anaesthesia it is very painful, and burns can get infected."
+  ],
+  "safetyFlags": [
+   "Never cut or saw into the living horn core without anaesthesia.",
+   "Keep people away from the head of horned cattle in crushes."
+  ],
+  "seeVetIf": [
+   "A broken horn that keeps bleeding",
+   "Pus or a foul smell from the horn base or nostril on that side",
+   "Drooping horn or swelling at its base",
+   "A horn growing into the head or eye"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "horns"
+  ],
+  "color": "#5a4a3a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.48,
+      1.12,
+      -0.12
+     ],
+     [
+      0.43,
+      1.2,
+      -0.21
+     ],
+     [
+      0.41,
+      1.28,
+      -0.24
+     ],
+     [
+      0.39,
+      1.34,
+      -0.25
+     ]
+    ],
+    "radius": 0.025
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.7,
+      1.1,
+      0.07
+     ],
+     [
+      0.78,
+      1.16,
+      0.05
+     ],
+     [
+      0.82,
+      1.26,
+      0.02
+     ],
+     [
+      0.86,
+      1.36,
+      0.04
+     ]
+    ],
+    "radius": 0.025
+   }
+  ]
+ },
+ {
+  "id": "hooves",
+  "name": "Hooves & claws",
+  "latin": "Ungulae",
+  "system": "integumentary",
+  "function": "Each foot has two weight-bearing claws (digits 3 and 4) and two small dewclaws behind. The hard keratin wall and sole protect the pedal bone and grow continuously; cattle carry most weight on the outer hind claws.",
+  "commonConditions": [
+   "Overgrown or misshapen claws",
+   "Sole ulcers and bruising",
+   "White line disease and stones/nails in the sole",
+   "Laminitis after grain overload or around calving",
+   "Foot-and-mouth disease blisters along the coronary band (notifiable)"
+  ],
+  "careTips": [
+   "Watch every animal walk on flat ground: a short stride, nodding head or arched back is lameness.",
+   "Keep walkways and holding areas dry and free of stones, wire and nails.",
+   "Have overgrown claws trimmed by a trained hoof trimmer; zero-grazed dairy cattle often need trimming once or twice a year.",
+   "Avoid sudden large grain feeds — rumen acidosis damages the hoof (laminitis)."
+  ],
+  "vetNotes": [
+   "Most lameness is in the hind feet and the outer claw. Paring, a hoof block on the healthy claw and pain relief usually help.",
+   "Lameness in several animals with drooling suggests FMD — stop movements and report."
+  ],
+  "traditionalNotes": [
+   "Herders sometimes pack feet with mud, cow dung or ash; mud can soothe but dung increases infection risk."
+  ],
+  "safetyFlags": [
+   "Do not cut deep into the sole — it causes bleeding and infection.",
+   "Lameness in many animals at once with mouth sores must be reported (possible FMD)."
+  ],
+  "seeVetIf": [
+   "Lameness lasting more than 2 days or a cow that will not stand",
+   "Swelling above the hoof",
+   "Blisters between the claws or on the coronary band",
+   "Smelly discharge from the foot"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "hooves"
+  ],
+  "color": "#3b3029",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.16,
+     0.04,
+     0.17
+    ],
+    "scale": [
+     0.045,
+     0.035,
+     0.04
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.18,
+     0.04,
+     -0.1
+    ],
+    "scale": [
+     0.045,
+     0.035,
+     0.04
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.72,
+     0.04,
+     0.11
+    ],
+    "scale": [
+     0.045,
+     0.035,
+     0.04
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.71,
+     0.04,
+     -0.15
+    ],
+    "scale": [
+     0.045,
+     0.035,
+     0.04
+    ]
+   }
+  ]
+ },
+ {
+  "id": "interdigital-space",
+  "name": "Interdigital space",
+  "latin": "Spatium interdigitale",
+  "system": "integumentary",
+  "function": "The skin cleft between the two claws. It stretches as the claws spread and is a common entry point for bacteria when the skin is wet or damaged.",
+  "commonConditions": [
+   "Foot rot (interdigital phlegmon): sudden lameness, swelling, split skin and a foul smell",
+   "Digital dermatitis (strawberry-like painful sores at the heel)",
+   "Interdigital growth (\"corn\")",
+   "Stones, thorns or wire stuck between the claws",
+   "FMD vesicles (notifiable)"
+  ],
+  "careTips": [
+   "Lift the foot and look between the claws in any lame animal.",
+   "Keep yards dry; reduce mud and standing water around troughs and gates.",
+   "Footbaths (e.g. copper or zinc sulphate, or formalin under supervision) help prevent infectious foot disease in dairy herds — follow product guidance and dispose safely."
+  ],
+  "vetNotes": [
+   "Foot rot responds well to early systemic antibiotic treatment prescribed by a vet; observe milk and meat withdrawal periods.",
+   "Digital dermatitis is contagious within a herd and is treated with topical products after cleaning."
+  ],
+  "traditionalNotes": [
+   "Wood ash or hot ash is traditionally packed into the cleft; it may dry the area but hot ash can burn and does not treat deep infection."
+  ],
+  "safetyFlags": [
+   "Never use used engine oil, battery acid or caustic chemicals on feet.",
+   "Any medicine given to a milking or meat animal has a milk and meat withdrawal period on the label — do not sell or drink the milk, or slaughter the animal, until it has passed."
+  ],
+  "seeVetIf": [
+   "Swelling with split, smelly skin between the claws",
+   "Sudden severe lameness",
+   "Many animals lame at the same time"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "interdigital-space"
+  ],
+  "color": "#7a5a48",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "box",
+    "pos": [
+     0.17,
+     0.03,
+     0.17
+    ],
+    "size": [
+     0.06,
+     0.04,
+     0.006
+    ]
+   },
+   {
+    "type": "box",
+    "pos": [
+     0.19,
+     0.03,
+     -0.1
+    ],
+    "size": [
+     0.06,
+     0.04,
+     0.006
+    ]
+   },
+   {
+    "type": "box",
+    "pos": [
+     -0.71,
+     0.03,
+     0.11
+    ],
+    "size": [
+     0.06,
+     0.04,
+     0.006
+    ]
+   },
+   {
+    "type": "box",
+    "pos": [
+     -0.7,
+     0.03,
+     -0.15
+    ],
+    "size": [
+     0.06,
+     0.04,
+     0.006
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hump",
+  "name": "Hump (zebu)",
+  "latin": "Gibbus (m. rhomboideus et adeps)",
+  "system": "muscular",
+  "function": "The hump over the withers of zebu (Bos indicus) cattle such as White Fulani, Red Bororo and Sokoto Gudali. It is mostly enlarged rhomboideus muscle with fat, and is an energy reserve. It is larger in bulls.",
+  "commonConditions": [
+   "Shrinking or floppy hump with weight loss (poor feeding, worms, trypanosomiasis)",
+   "Sores and bruises from yokes or ropes in draught animals",
+   "Tick and fly wounds"
+  ],
+  "careTips": [
+   "Use the hump with the ribs, spine and pin bones as part of body condition scoring — a hump that is losing shape is an early sign of poor condition.",
+   "Pad yokes and harnesses on draught oxen and check for rubbing."
+  ],
+  "vetNotes": [
+   "Rapid loss of hump and muscle with fever and anaemia in a tsetse area suggests trypanosomiasis; blood smears confirm it."
+  ],
+  "traditionalNotes": [
+   "Herders often judge animal value by hump size; this is useful for body condition but varies with sex and breed."
+  ],
+  "safetyFlags": [
+   "Do not inject into the hump — use the neck injection site."
+  ],
+  "seeVetIf": [
+   "Hump shrinking with weight loss despite feed",
+   "Open sores from yokes"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "hump"
+  ],
+  "color": "#9c4a42",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.12,
+     1.04,
+     0.02
+    ],
+    "scale": [
+     0.1,
+     0.05,
+     0.07
+    ]
+   }
+  ]
+ },
+ {
+  "id": "neck-muscles",
+  "name": "Neck muscles (injection triangle)",
+  "latin": "Musculi colli",
+  "system": "muscular",
+  "function": "Muscles that lift, lower and turn the head and help move the forelimb. The side of the neck, in front of the shoulder blade, is the recommended site for injections in cattle.",
+  "commonConditions": [
+   "Injection-site abscesses and lumps",
+   "Swelling from irritant drugs",
+   "Bruising from ropes, crushes or rough handling"
+  ],
+  "careTips": [
+   "Give intramuscular and under-the-skin injections in the neck triangle (ahead of the shoulder, below the crest, above the jugular groove) — never in the rump or thigh.",
+   "Use clean, sharp needles: one per animal where possible; change needles when they get blunt or dirty.",
+   "Restrain the head properly so the animal does not jerk and break the needle."
+  ],
+  "vetNotes": [
+   "Neck injections protect expensive hindquarter meat and avoid the sciatic nerve.",
+   "An injection lump that grows, is hot or drains pus needs attention."
+  ],
+  "traditionalNotes": [
+   "None specific; traditional injections by untrained sellers are a common cause of abscesses and drug misuse."
+  ],
+  "safetyFlags": [
+   "Never inject into the milk vein or the rump.",
+   "Any medicine given to a milking or meat animal has a milk and meat withdrawal period on the label — do not sell or drink the milk, or slaughter the animal, until it has passed."
+  ],
+  "seeVetIf": [
+   "Hot, painful swelling at an injection site",
+   "Animal cannot lower its head to eat or drink"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "neck-muscles"
+  ],
+  "color": "#b5524a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.4,
+     0.86,
+     0.09
+    ],
+    "scale": [
+     0.07,
+     0.07,
+     0.03
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.4,
+     0.86,
+     -0.03
+    ],
+    "scale": [
+     0.07,
+     0.07,
+     0.03
+    ]
+   }
+  ]
+ },
+ {
+  "id": "epaxial-muscles",
+  "name": "Back & loin muscles",
+  "latin": "Musculi epaxiales (m. longissimus dorsi)",
+  "system": "muscular",
+  "function": "The long muscles on either side of the spine that hold the back straight and transmit power from the hind legs. The loin (longissimus) is also the most valuable meat cut.",
+  "commonConditions": [
+   "Muscle loss with poor nutrition or chronic disease",
+   "Bruising from mounting during heat or in transport",
+   "Back pain in lame cows (arched back)"
+  ],
+  "careTips": [
+   "Feel along both sides of the spine as part of body condition scoring: sharp, prominent spinous processes mean thin condition.",
+   "Avoid overcrowded transport and sticks — bruises reduce carcass value."
+  ],
+  "vetNotes": [
+   "An arched back is usually a sign of pain elsewhere: feet, abdomen (hardware disease) or kidneys."
+  ],
+  "traditionalNotes": [
+   "Rubbing shea butter or herbal oils on the back is used for stiffness; no evidence of benefit, but low risk if not irritant."
+  ],
+  "safetyFlags": [
+   "Never strike cattle across the back or loins."
+  ],
+  "seeVetIf": [
+   "Arched back with reduced appetite",
+   "Rapid muscle wasting"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "epaxial-muscles"
+  ],
+  "color": "#b24d46",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.62,
+     0.96,
+     0.07
+    ],
+    "to": [
+     0.05,
+     0.96,
+     0.06
+    ],
+    "radius": 0.05,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "hindquarter-muscles",
+  "name": "Hindquarter muscles (round & rump)",
+  "latin": "Musculi glutei, m. biceps femoris, m. semitendinosus",
+  "system": "muscular",
+  "function": "The large muscles of the rump and thigh that power walking, rising and pushing. They are the most valuable meat cuts.",
+  "commonConditions": [
+   "Blackleg (black quarter): sudden lameness, swollen crackling muscle and death in young, well-grown cattle",
+   "Muscle damage in downer cows lying on one side",
+   "Sciatic nerve damage from rump injections",
+   "Bruising"
+  ],
+  "careTips": [
+   "Vaccinate against blackleg (Clostridium chauvoei) as advised by your vet or state veterinary service.",
+   "Never inject into the rump or thigh.",
+   "If a cow is down, move her onto soft bedding and roll her from side to side every few hours to protect the muscles."
+  ],
+  "vetNotes": [
+   "Blackleg causes a gas-filled swelling that crackles when pressed; it is usually rapidly fatal and best prevented by vaccination.",
+   "Sudden death in a well-grown young animal must also be checked for anthrax before any carcass is opened."
+  ],
+  "traditionalNotes": [
+   "Firing (hot-iron cauterisation) over the hip or thigh is used for lameness; it causes pain and scars and has no proven benefit."
+  ],
+  "safetyFlags": [
+   "Do not cut into a swollen, crackling muscle — blackleg spores contaminate pasture.",
+   "Do not open the carcass of a suddenly dead animal (anthrax risk)."
+  ],
+  "seeVetIf": [
+   "Sudden lameness with a hot or crackling swelling of the thigh",
+   "A cow that cannot rise",
+   "Sudden death in young stock"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "hindquarter-muscles"
+  ],
+  "color": "#a8463f",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.68,
+     0.8,
+     0.12
+    ],
+    "scale": [
+     0.11,
+     0.16,
+     0.06
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "abdominal-wall",
+  "name": "Abdominal wall & flank",
+  "latin": "Paries abdominis (fossa paralumbalis)",
+  "system": "muscular",
+  "function": "Layers of muscle that hold the stomachs and intestines in place and help in calving, defecation and coughing. The hollow in the upper left flank (left paralumbar fossa) sits directly over the rumen.",
+  "commonConditions": [
+   "Bloat — the left flank swells and feels tight like a drum",
+   "Umbilical hernia or navel infection in calves",
+   "Flank hernias after injury",
+   "Left displaced abomasum (\"ping\" on the left side)"
+  ],
+  "careTips": [
+   "Look at the left flank daily: in a healthy animal it is slightly hollow after feeding, and you can feel the rumen contract about 1–2 times a minute with a fist pressed in.",
+   "Check calves' navels daily for the first week: they should dry and shrink."
+  ],
+  "vetNotes": [
+   "Vets \"ping\" the flanks (flick and listen with a stethoscope) to find displaced abomasum and other gas-filled organs.",
+   "Emergency release of free-gas bloat through the left flank with a trocar is a vet or trained-worker procedure."
+  ],
+  "traditionalNotes": [
+   "Some herders stab a bloated animal's left flank with a knife; it can save life in severe free-gas bloat as a last resort, but often causes fatal peritonitis and does not help frothy bloat."
+  ],
+  "safetyFlags": [
+   "Only puncture the rumen in a life-threatening emergency when no help can arrive, and always on the LEFT side."
+  ],
+  "seeVetIf": [
+   "Swollen, tight left flank",
+   "A swelling at the navel that is hot, painful or smelly",
+   "Kicking at the belly or reluctance to move"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "abdominal-wall"
+  ],
+  "color": "#c25a52",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.3,
+     0.64,
+     0.19
+    ],
+    "scale": [
+     0.22,
+     0.13,
+     0.03
+    ],
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.25,
+     0.5,
+     0
+    ],
+    "scale": [
+     0.2,
+     0.03,
+     0.14
+    ]
+   }
+  ]
+ },
+ {
+  "id": "diaphragm",
+  "name": "Diaphragm",
+  "latin": "Diaphragma",
+  "system": "muscular",
+  "function": "The dome-shaped muscle separating the chest from the abdomen; the main muscle of breathing. In cattle the reticulum sits directly against it, with the heart just on the other side.",
+  "commonConditions": [
+   "Penetration by swallowed wire or nails (hardware disease)",
+   "Diaphragmatic hernia (rare)"
+  ],
+  "careTips": [
+   "Keep wire, nails and metal scraps out of feed, pens and grazing areas."
+  ],
+  "vetNotes": [
+   "Because the reticulum, diaphragm and heart are so close, a sharp swallowed object can travel forward into the heart sac (traumatic pericarditis)."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Never feed hay or feed that has been near burned buildings, fences or tyres containing wire."
+  ],
+  "seeVetIf": [
+   "Grunting when breathing or walking downhill",
+   "Laboured breathing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "diaphragm"
+  ],
+  "color": "#b0453f",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "box",
+    "pos": [
+     -0.03,
+     0.73,
+     0.01
+    ],
+    "size": [
+     0.03,
+     0.46,
+     0.34
+    ],
+    "rot": [
+     0,
+     0,
+     0.45
+    ]
+   }
+  ]
+ },
+ {
+  "id": "skull",
+  "name": "Skull & jaw",
+  "latin": "Cranium et mandibula",
+  "system": "skeletal",
+  "function": "Protects the brain, eyes and nasal cavity; supports the horns (on the frontal bone) and holds the teeth. The large frontal sinus extends into the horn cores.",
+  "commonConditions": [
+   "Lumpy jaw (actinomycosis): hard, painless bony swelling of the jaw that may burst",
+   "Fractures from fights or trauma",
+   "Sinusitis after dehorning"
+  ],
+  "careTips": [
+   "Feel both sides of the jaw during herd checks; compare left and right for swellings.",
+   "Watch for a calf or cow that cannot chew or drops food."
+  ],
+  "vetNotes": [
+   "Lumpy jaw can be slowed with early treatment; advanced cases deform the bone.",
+   "Wooden tongue (actinobacillosis) affects soft tissue and responds better to treatment than lumpy jaw."
+  ],
+  "traditionalNotes": [
+   "Cauterisation over the jaw or head is used for lumps and \"headache\"; it is painful and does not treat bacterial infection."
+  ],
+  "safetyFlags": [
+   "Do not lance jaw lumps at home — the bacteria spread and the wound becomes chronic."
+  ],
+  "seeVetIf": [
+   "Any lump on the jaw",
+   "Food dropping from the mouth or drooling",
+   "Swelling of the face or a nasal discharge from one side"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "skull"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.56,
+     1.03,
+     -0.06
+    ],
+    "to": [
+     0.83,
+     1,
+     -0.07
+    ],
+    "radius": 0.055
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.58,
+     0.93,
+     -0.06
+    ],
+    "to": [
+     0.82,
+     0.97,
+     -0.07
+    ],
+    "radius": 0.025
+   }
+  ]
+ },
+ {
+  "id": "cervical-vertebrae",
+  "name": "Neck vertebrae",
+  "latin": "Vertebrae cervicales (C1–C7)",
+  "system": "skeletal",
+  "function": "Seven vertebrae supporting the head and neck, giving cattle the reach to graze and groom.",
+  "commonConditions": [
+   "Neck injuries from getting stuck in feeders or fences",
+   "Abscesses near the spine after poor injections"
+  ],
+  "careTips": [
+   "Design feed barriers and head yokes so animals cannot trap their heads."
+  ],
+  "vetNotes": [
+   "A stiff, painful neck with fever can also be a sign of meningitis or tetanus."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Never pull a trapped animal by the head or neck."
+  ],
+  "seeVetIf": [
+   "Animal holds its head low and stiff",
+   "Head stuck at an abnormal angle"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cervical-vertebrae"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.3,
+      0.9,
+      -0.05
+     ],
+     [
+      0.4,
+      0.94,
+      -0.04
+     ],
+     [
+      0.5,
+      0.97,
+      -0.05
+     ]
+    ],
+    "radius": 0.035
+   }
+  ]
+ },
+ {
+  "id": "thoracic-vertebrae",
+  "name": "Back vertebrae (withers)",
+  "latin": "Vertebrae thoracicae (T1–T13)",
+  "system": "skeletal",
+  "function": "Thirteen vertebrae carrying the 13 pairs of ribs. Their tall spines form the withers above the shoulders, the anchor for the hump and back muscles.",
+  "commonConditions": [
+   "Withers injuries and sores in draught animals",
+   "Prominent spines with poor body condition"
+  ],
+  "careTips": [
+   "Fit yokes and saddles so they do not press on the withers."
+  ],
+  "vetNotes": [
+   "Vertebral abscesses in young stock can cause hind-leg weakness."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Do not put heavy loads on thin, young or pregnant animals."
+  ],
+  "seeVetIf": [
+   "Weakness or wobbliness in the hind legs",
+   "Swelling over the withers"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "thoracic-vertebrae"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.25,
+      0.9,
+      -0.01
+     ],
+     [
+      0,
+      0.91,
+      -0.03
+     ],
+     [
+      0.28,
+      0.9,
+      -0.05
+     ]
+    ],
+    "radius": 0.03
+   },
+   {
+    "type": "box",
+    "pos": [
+     0.05,
+     0.97,
+     -0.01
+    ],
+    "size": [
+     0.36,
+     0.06,
+     0.02
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lumbar-vertebrae",
+  "name": "Loin vertebrae",
+  "latin": "Vertebrae lumbales (L1–L6)",
+  "system": "skeletal",
+  "function": "Six vertebrae of the loin with long, flat side processes that roof the abdomen and support the back muscles. Their ends are a key body-condition landmark.",
+  "commonConditions": [
+   "Prominent loin bones with poor condition",
+   "Spinal injury from falls or mounting"
+  ],
+  "careTips": [
+   "When body condition scoring, feel the ends of the loin side processes: if each one is sharp and easy to count, the animal is thin; if you cannot feel them, it is fat."
+  ],
+  "vetNotes": [
+   "Sudden hind-limb paralysis after a fall or mounting needs examination."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Do not force an animal with hind-leg weakness to walk on slippery ground."
+  ],
+  "seeVetIf": [
+   "Inability to use the hind legs",
+   "Swaying or knuckling of the hind feet"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lumbar-vertebrae"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.5,
+     0.9,
+     -0.01
+    ],
+    "to": [
+     -0.26,
+     0.9,
+     -0.01
+    ],
+    "radius": 0.035
+   }
+  ]
+ },
+ {
+  "id": "coccygeal-vertebrae",
+  "name": "Tail vertebrae",
+  "latin": "Vertebrae coccygeae (Cd1–Cd18 to 20)",
+  "system": "skeletal",
+  "function": "Around 18–20 small vertebrae that form the tail, used to swat flies and to signal. The tail vein and artery run along the underside.",
+  "commonConditions": [
+   "Tail fractures from rough handling or tail-twisting",
+   "Tail-tip necrosis and infection",
+   "Tail docking wounds"
+  ],
+  "careTips": [
+   "When lifting the tail for handling or blood sampling, lift it straight up near the base — do not twist or bend sharply.",
+   "Clip long tail switches rather than docking."
+  ],
+  "vetNotes": [
+   "Tail docking is not recommended: it removes the cow's fly defence and offers no proven health benefit."
+  ],
+  "traditionalNotes": [
+   "Tail-twisting to move cattle is common but painful and can break the tail."
+  ],
+  "safetyFlags": [
+   "Never twist or bend the tail to force an animal to move."
+  ],
+  "seeVetIf": [
+   "A limp, swollen or crooked tail",
+   "Smelly wound or skin loss at the tail tip"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "coccygeal-vertebrae"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.7,
+      0.9,
+      0.02
+     ],
+     [
+      -0.77,
+      0.86,
+      0.02
+     ],
+     [
+      -0.82,
+      0.78,
+      0.02
+     ],
+     [
+      -0.88,
+      0.76,
+      0.03
+     ]
+    ],
+    "radius": 0.02
+   }
+  ]
+ },
+ {
+  "id": "ribs",
+  "name": "Ribs",
+  "latin": "Costae (13 pairs)",
+  "system": "skeletal",
+  "function": "Thirteen pairs of ribs form the chest that protects the heart and lungs. The last few ribs also cover much of the liver (right) and the front of the rumen (left).",
+  "commonConditions": [
+   "Rib fractures from trauma or falls (especially calves at birth)",
+   "Visible ribs with poor body condition"
+  ],
+  "careTips": [
+   "Use the ribs in body condition scoring: on a 1–5 scale, individual ribs easily seen means score 1–2, ribs just covered means about 3.",
+   "Aim for body condition score around 3 (out of 5) at calving — not thin, not fat."
+  ],
+  "vetNotes": [
+   "Grunting, shallow breathing and pain on pressing the chest can be fractures, pleurisy or hardware disease."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Do not let calves be trampled in crowded pens."
+  ],
+  "seeVetIf": [
+   "Pain when the chest is pressed",
+   "Ribs showing despite enough feed"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "ribs"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.18,
+      0.9,
+      -0.02
+     ],
+     [
+      -0.19999999999999998,
+      0.8,
+      -0.17
+     ],
+     [
+      -0.19999999999999998,
+      0.68,
+      -0.17
+     ],
+     [
+      -0.19,
+      0.64,
+      -0.17
+     ]
+    ],
+    "radius": 0.015
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.05,
+      0.9,
+      -0.02
+     ],
+     [
+      -0.07,
+      0.8,
+      0.08
+     ],
+     [
+      -0.07,
+      0.68,
+      0.08
+     ],
+     [
+      -0.060000000000000005,
+      0.61,
+      0.08
+     ]
+    ],
+    "radius": 0.015
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.05,
+      0.9,
+      -0.02
+     ],
+     [
+      -0.07,
+      0.8,
+      -0.12
+     ],
+     [
+      -0.07,
+      0.68,
+      -0.12
+     ],
+     [
+      -0.060000000000000005,
+      0.61,
+      -0.12
+     ]
+    ],
+    "radius": 0.015
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.1,
+      0.9,
+      -0.02
+     ],
+     [
+      0.08,
+      0.8,
+      0.02
+     ],
+     [
+      0.08,
+      0.68,
+      0.02
+     ],
+     [
+      0.09000000000000001,
+      0.58,
+      -0.04
+     ]
+    ],
+    "radius": 0.015
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.1,
+      0.9,
+      -0.02
+     ],
+     [
+      0.08,
+      0.8,
+      -0.11
+     ],
+     [
+      0.08,
+      0.68,
+      -0.11
+     ],
+     [
+      0.09000000000000001,
+      0.58,
+      -0.04
+     ]
+    ],
+    "radius": 0.015
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.22,
+      0.9,
+      -0.02
+     ],
+     [
+      0.2,
+      0.8,
+      0.05
+     ],
+     [
+      0.2,
+      0.68,
+      0.05
+     ],
+     [
+      0.21,
+      0.58,
+      -0.04
+     ]
+    ],
+    "radius": 0.015
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.22,
+      0.9,
+      -0.02
+     ],
+     [
+      0.2,
+      0.8,
+      -0.14
+     ],
+     [
+      0.2,
+      0.68,
+      -0.14
+     ],
+     [
+      0.21,
+      0.58,
+      -0.04
+     ]
+    ],
+    "radius": 0.015
+   }
+  ]
+ },
+ {
+  "id": "scapula",
+  "name": "Shoulder blade",
+  "latin": "Scapula",
+  "system": "skeletal",
+  "function": "A flat bone attached to the chest by muscles only (no collar bone), allowing the forelimb to swing and absorb shock.",
+  "commonConditions": [
+   "Shoulder injuries from falls or fights",
+   "Suprascapular nerve injury in draught animals"
+  ],
+  "careTips": [
+   "Check that draught harnesses do not rub over the shoulder."
+  ],
+  "vetNotes": [
+   "Shoulder lameness can be hard to locate; vets compare muscle size on both sides."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Do not give injections into the shoulder muscles — use the neck triangle in front of it."
+  ],
+  "seeVetIf": [
+   "Forelimb lameness with muscle wasting over the shoulder"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "scapula"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "box",
+    "pos": [
+     0.24,
+     0.8,
+     0.06
+    ],
+    "size": [
+     0.08,
+     0.24,
+     0.02
+    ],
+    "rot": [
+     0,
+     0,
+     0.6
+    ]
+   },
+   {
+    "type": "box",
+    "pos": [
+     0.22,
+     0.8,
+     -0.15
+    ],
+    "size": [
+     0.08,
+     0.24,
+     0.02
+    ],
+    "rot": [
+     0,
+     0,
+     0.6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "humerus",
+  "name": "Upper foreleg bone",
+  "latin": "Humerus",
+  "system": "skeletal",
+  "function": "The bone between the shoulder and elbow; the elbow sits close against the chest wall, just behind and below which the heart is heard.",
+  "commonConditions": [
+   "Fractures from trauma",
+   "Radial nerve injury (dropped elbow) after lying for long periods"
+  ],
+  "careTips": [
+   "Downer cows should rest on deep, soft bedding and be turned regularly to protect the nerves of the leg."
+  ],
+  "vetNotes": [
+   "Dropped elbow and knuckled fetlock suggest radial nerve damage; many cases improve with rest."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Do not force a lame animal to walk long distances."
+  ],
+  "seeVetIf": [
+   "Elbow dropped and toe dragging"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "humerus"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.32,
+     0.69,
+     0.06
+    ],
+    "to": [
+     0.19,
+     0.52,
+     0.05
+    ],
+    "radius": 0.03
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.3,
+     0.69,
+     -0.12
+    ],
+    "to": [
+     0.15,
+     0.52,
+     -0.13
+    ],
+    "radius": 0.03
+   }
+  ]
+ },
+ {
+  "id": "radius-ulna",
+  "name": "Forearm bones",
+  "latin": "Radius et ulna",
+  "system": "skeletal",
+  "function": "The radius carries weight between the elbow and the knee (carpus); the ulna is partly fused to it and forms the point of the elbow.",
+  "commonConditions": [
+   "Fractures (often in calves or from falls)",
+   "Angular limb deformity in fast-growing calves"
+  ],
+  "careTips": [
+   "Feed calves enough minerals (calcium, phosphorus) and avoid very slippery floors."
+  ],
+  "vetNotes": [
+   "Many limb fractures in calves can be splinted or cast by a vet if treated early."
+  ],
+  "traditionalNotes": [
+   "Traditional bone setters splint fractures with sticks and cloth; a well-padded splint can help, but tight bandaging cuts off blood supply and causes gangrene."
+  ],
+  "safetyFlags": [
+   "Check any splint every day for swelling, smell or cold toes."
+  ],
+  "seeVetIf": [
+   "Leg at an odd angle or swinging",
+   "Swelling above or below a splint"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "radius-ulna"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.2,
+     0.5,
+     0.05
+    ],
+    "to": [
+     0.22,
+     0.32,
+     0.05
+    ],
+    "radius": 0.022
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.16,
+     0.5,
+     -0.13
+    ],
+    "to": [
+     0.22,
+     0.32,
+     -0.14
+    ],
+    "radius": 0.022
+   }
+  ]
+ },
+ {
+  "id": "carpus",
+  "name": "Knee (carpus)",
+  "latin": "Ossa carpi",
+  "system": "skeletal",
+  "function": "The cattle \"knee\" of the foreleg: two rows of small bones that act like a wrist and absorb shock as the animal kneels to rise and lie down.",
+  "commonConditions": [
+   "Carpal hygroma (fluid swelling on the front of the knee from hard floors)",
+   "Joint infection",
+   "Contracted tendons in newborn calves"
+  ],
+  "careTips": [
+   "Provide soft, dry bedding; concrete without bedding causes knee swellings.",
+   "Check new calves can stand on flat feet."
+  ],
+  "vetNotes": [
+   "Do not drain a knee hygroma at home: infection can spread into the joint.",
+   "Hygromas can also be associated with brucellosis — a zoonosis; vets may test."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Do not lance knee swellings."
+  ],
+  "seeVetIf": [
+   "Hot, painful knee",
+   "Calf walking on the front of its fetlocks"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "carpus"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.22,
+     0.28,
+     0.05
+    ],
+    "scale": [
+     0.03,
+     0.03,
+     0.03
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.22,
+     0.28,
+     -0.14
+    ],
+    "scale": [
+     0.03,
+     0.03,
+     0.03
+    ]
+   }
+  ]
+ },
+ {
+  "id": "metacarpus",
+  "name": "Cannon bones (metacarpus & metatarsus)",
+  "latin": "Os metacarpale III+IV / os metatarsale III+IV",
+  "system": "skeletal",
+  "function": "In cattle, the third and fourth long foot bones are fused into one strong \"cannon\" bone in each leg, between the knee (or hock) and the fetlock.",
+  "commonConditions": [
+   "Fractures, especially in calves pulled too hard with ropes or a calving jack",
+   "Rope burns and injuries from hobbles"
+  ],
+  "careTips": [
+   "When helping a calving, place chains or ropes above the fetlock with a half-hitch below, and pull only with the cow's contractions.",
+   "Use soft, wide hobbles and remove them daily."
+  ],
+  "vetNotes": [
+   "Cannon fractures in calves often heal well with a cast placed early by a vet."
+  ],
+  "traditionalNotes": [
+   "Hobbling animals overnight is common in pastoral herds; tight, thin ropes cut into the skin."
+  ],
+  "safetyFlags": [
+   "Never use a tractor, vehicle or more than two people to pull a calf."
+  ],
+  "seeVetIf": [
+   "Leg bends or swings below the knee or hock",
+   "Deep rope wounds"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "metacarpus"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.22,
+     0.1,
+     0.05
+    ],
+    "to": [
+     0.22,
+     0.24,
+     0.05
+    ],
+    "radius": 0.018
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.2,
+     0.1,
+     -0.15
+    ],
+    "to": [
+     0.22,
+     0.24,
+     -0.14
+    ],
+    "radius": 0.018
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.58,
+     0.1,
+     0.15
+    ],
+    "to": [
+     -0.58,
+     0.35,
+     0.16
+    ],
+    "radius": 0.018
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.66,
+     0.1,
+     -0.12
+    ],
+    "to": [
+     -0.65,
+     0.34,
+     -0.12
+    ],
+    "radius": 0.018
+   }
+  ]
+ },
+ {
+  "id": "digits",
+  "name": "Digits (toe bones)",
+  "latin": "Ossa digitorum manus et pedis (phalanges)",
+  "system": "skeletal",
+  "function": "Each claw contains three toe bones (long pastern, short pastern and pedal bone) plus small sesamoids; the pedal bone sits inside the hoof capsule.",
+  "commonConditions": [
+   "Septic arthritis of the coffin joint after untreated foot rot or sole ulcer",
+   "Pedal bone fracture",
+   "Laminitis"
+  ],
+  "careTips": [
+   "Treat lameness early — infections of the toe joints are very hard to cure once established."
+  ],
+  "vetNotes": [
+   "When infection reaches the coffin joint, vets may need to remove the claw (digit amputation) to save the animal."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Do not dig into a deep foot infection with a knife."
+  ],
+  "seeVetIf": [
+   "Swelling above one claw only",
+   "Lameness that is getting worse despite treatment"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "digits"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.22,
+     0.1,
+     0.05
+    ],
+    "to": [
+     0.23,
+     0.03,
+     0.06
+    ],
+    "radius": 0.022
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.2,
+     0.1,
+     -0.15
+    ],
+    "to": [
+     0.19,
+     0.03,
+     -0.15
+    ],
+    "radius": 0.022
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.58,
+     0.1,
+     0.15
+    ],
+    "to": [
+     -0.58,
+     0.03,
+     0.15
+    ],
+    "radius": 0.022
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.66,
+     0.1,
+     -0.12
+    ],
+    "to": [
+     -0.66,
+     0.03,
+     -0.12
+    ],
+    "radius": 0.022
+   }
+  ]
+ },
+ {
+  "id": "pelvis",
+  "name": "Pelvis (hook & pin bones)",
+  "latin": "Os coxae et os sacrum (tuber coxae, tuber ischiadicum)",
+  "system": "skeletal",
+  "function": "The hip girdle joined to the sacrum. The hook bones (hips, tuber coxae) and pin bones (either side of the tail, tuber ischii) are key body-condition landmarks; the pelvic canal is the birth canal.",
+  "commonConditions": [
+   "Calving difficulty from a small pelvis (heifers bred too young or too small)",
+   "\"Hip down\" (fractured hook bone) from knocks in gateways",
+   "Sacroiliac injury from mounting"
+  ],
+  "careTips": [
+   "Breed heifers by size, not just age: generally when they reach about 60–65% of adult weight.",
+   "Watch the area between hook and pin bones: sunken and sharp = thin; rounded and flat = good to fat.",
+   "Before calving, the ligaments either side of the tail base relax — a sign calving is near."
+  ],
+  "vetNotes": [
+   "Vets measure the pelvis and choose bulls with smaller calves for first-calf heifers."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Do not let heifers mate before they are big enough."
+  ],
+  "seeVetIf": [
+   "A cow that cannot rise after calving",
+   "One hip lower than the other"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pelvis"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "box",
+    "pos": [
+     -0.64,
+     0.87,
+     -0.02
+    ],
+    "size": [
+     0.3,
+     0.06,
+     0.2
+    ],
+    "rot": [
+     0,
+     0,
+     -0.2
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.56,
+     0.88,
+     0.13
+    ],
+    "scale": [
+     0.03,
+     0.03,
+     0.03
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.56,
+     0.88,
+     -0.14
+    ],
+    "scale": [
+     0.03,
+     0.03,
+     0.03
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.8,
+     0.8,
+     0.08
+    ],
+    "scale": [
+     0.025,
+     0.025,
+     0.025
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.8,
+     0.8,
+     -0.04
+    ],
+    "scale": [
+     0.025,
+     0.025,
+     0.025
+    ]
+   }
+  ]
+ },
+ {
+  "id": "femur",
+  "name": "Thigh bone",
+  "latin": "Femur",
+  "system": "skeletal",
+  "function": "The largest bone, between the hip and the stifle (knee of the hind leg).",
+  "commonConditions": [
+   "Hip dislocation in downer cows or after slipping",
+   "Femoral fracture in calves pulled with \"hip lock\" during calving"
+  ],
+  "careTips": [
+   "Give cattle non-slip floors; heat-mounting on smooth concrete causes falls.",
+   "If a calf's hips get stuck during delivery, rotate the calf slightly rather than pulling harder."
+  ],
+  "vetNotes": [
+   "Hip dislocation is serious; some cases can be replaced under sedation if seen early."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Do not drag a downer cow by the legs."
+  ],
+  "seeVetIf": [
+   "Cow unable to bear weight on a hind leg",
+   "Calf with a swollen thigh after assisted birth"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "femur"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.62,
+     0.8,
+     0.1
+    ],
+    "to": [
+     -0.48,
+     0.6,
+     0.16
+    ],
+    "radius": 0.03
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.68,
+     0.76,
+     -0.13
+    ],
+    "to": [
+     -0.52,
+     0.62,
+     -0.11
+    ],
+    "radius": 0.03
+   }
+  ]
+ },
+ {
+  "id": "tibia",
+  "name": "Shin bone & stifle",
+  "latin": "Tibia (et articulatio genus)",
+  "system": "skeletal",
+  "function": "The main bone of the lower hind leg, between the stifle (true knee, with the kneecap) and the hock.",
+  "commonConditions": [
+   "Stifle (cruciate ligament) injury from mounting",
+   "Fractures",
+   "Joint infection in calves after navel infection (joint ill)"
+  ],
+  "careTips": [
+   "Disinfect the navel of newborn calves and make sure they get colostrum to prevent joint ill."
+  ],
+  "vetNotes": [
+   "Swollen joints in a young calf often start from the navel; early antibiotics are needed."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Avoid overcrowding bulls with cows on slippery floors."
+  ],
+  "seeVetIf": [
+   "Swollen stifle or hock joints in a calf",
+   "Sudden hind-leg lameness after mounting"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tibia"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.48,
+     0.6,
+     0.16
+    ],
+    "to": [
+     -0.58,
+     0.42,
+     0.16
+    ],
+    "radius": 0.025
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.52,
+     0.62,
+     -0.11
+    ],
+    "to": [
+     -0.65,
+     0.41,
+     -0.12
+    ],
+    "radius": 0.025
+   }
+  ]
+ },
+ {
+  "id": "tarsus",
+  "name": "Hock (tarsus)",
+  "latin": "Ossa tarsi (articulatio tarsi)",
+  "system": "skeletal",
+  "function": "The joint of the hind leg between the shin and the cannon; the point of the hock (calcaneus) anchors the Achilles tendon.",
+  "commonConditions": [
+   "Hock sores and swelling from hard, bare floors",
+   "Spastic paresis in calves (one hind leg stiff and kicking back)",
+   "Joint infection"
+  ],
+  "careTips": [
+   "Provide bedding or soft ground where animals lie.",
+   "Check hocks for hair loss and swelling."
+  ],
+  "vetNotes": [
+   "Hock injuries that open into the joint need prompt vet treatment."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Do not drain hock swellings at home."
+  ],
+  "seeVetIf": [
+   "Open wound over the hock",
+   "Hot, swollen hock"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tarsus"
+  ],
+  "color": "#eee6d3",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.58,
+     0.39,
+     0.16
+    ],
+    "to": [
+     -0.6,
+     0.42,
+     0.16
+    ],
+    "radius": 0.025
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.65,
+     0.38,
+     -0.12
+    ],
+    "to": [
+     -0.67,
+     0.41,
+     -0.12
+    ],
+    "radius": 0.025
+   }
+  ]
+ },
+ {
+  "id": "teeth-dental-pad",
+  "name": "Teeth & dental pad",
+  "latin": "Dentes et pulvinus dentalis",
+  "system": "organs",
+  "function": "Cattle have no upper front teeth: the lower incisors press grass against a tough upper dental pad, and the tongue wraps and pulls forage. Adults have 32 teeth (8 lower incisor-like teeth and 24 cheek teeth) for grinding cud.",
+  "commonConditions": [
+   "Wear and loss of teeth in old cattle (weight loss)",
+   "Wooden tongue (actinobacillosis) — hard, swollen tongue",
+   "Mouth ulcers and blisters (FMD — notifiable)",
+   "Injuries from thorny or sharp feed"
+  ],
+  "careTips": [
+   "Age cattle roughly by the lower incisors: the first pair of permanent teeth appears at about 2 years, then one new pair about every 6 months until 4 years.",
+   "Look in the mouth of any animal that drools or drops food.",
+   "Soft or chopped feed helps old cows with worn teeth."
+  ],
+  "vetNotes": [
+   "Drooling with blisters on the tongue, dental pad and feet should be treated as suspect FMD and reported.",
+   "Wooden tongue usually responds well to vet treatment."
+  ],
+  "traditionalNotes": [
+   "None specific; mouth sores are sometimes rubbed with salt or kanwa (potash) — painful on open sores and of no proven benefit."
+  ],
+  "safetyFlags": [
+   "Wear gloves when examining a drooling mouth — rabies is possible in any animal with unusual drooling and behaviour."
+  ],
+  "seeVetIf": [
+   "Drooling or frothing",
+   "Blisters or ulcers in the mouth",
+   "Animal hungry but unable to eat"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "teeth-dental-pad"
+  ],
+  "color": "#fbf7ee",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.74,
+     0.78,
+     -0.14
+    ],
+    "scale": [
+     0.04,
+     0.025,
+     0.04
+    ]
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.6,
+     0.86,
+     -0.08
+    ],
+    "to": [
+     0.71,
+     0.8,
+     -0.13
+    ],
+    "radius": 0.022
+   }
+  ]
+ },
+ {
+  "id": "oesophagus",
+  "name": "Oesophagus (gullet)",
+  "latin": "Oesophagus",
+  "system": "organs",
+  "function": "A muscular tube running down the left side of the neck from the throat to the rumen. Cattle also use it in reverse: they belch rumen gas and bring up cud to re-chew.",
+  "commonConditions": [
+   "Choke: round foods such as mangoes, oranges, cassava or yam tubers, potatoes or maize cobs lodging in the gullet",
+   "Bloat caused by choke (the animal cannot belch)",
+   "Injury from rough drenching or stomach tubes"
+  ],
+  "careTips": [
+   "Chop or slice round fruits and tubers before feeding them to cattle.",
+   "Fence animals away from fallen mangoes and cassava heaps.",
+   "Drench slowly with the head only slightly raised so liquid goes down the gullet, not into the lungs."
+  ],
+  "vetNotes": [
+   "Many chokes pass with time or sedation; vets use a stomach tube carefully or remove the object by hand from the mouth."
+  ],
+  "traditionalNotes": [
+   "Herders may push a stick or rope down the throat to clear a choke; this often tears the gullet, leading to fatal infection."
+  ],
+  "safetyFlags": [
+   "Never push a stick, pipe or hose down to force an object — this can rupture the oesophagus.",
+   "A choked animal with bloat is an emergency."
+  ],
+  "seeVetIf": [
+   "Drooling, stretching the neck and coughing after eating",
+   "A lump on the left side of the neck",
+   "Bloat developing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "oesophagus"
+  ],
+  "color": "#d58b7e",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.56,
+      0.88,
+      -0.04
+     ],
+     [
+      0.45,
+      0.86,
+      0.02
+     ],
+     [
+      0.35,
+      0.85,
+      0.03
+     ],
+     [
+      0.15,
+      0.86,
+      0
+     ],
+     [
+      0.03,
+      0.8,
+      -0.03
+     ]
+    ],
+    "radius": 0.018
+   }
+  ]
+ },
+ {
+  "id": "rumen",
+  "name": "Rumen",
+  "latin": "Rumen",
+  "system": "organs",
+  "function": "The huge first stomach (around 100–200 litres in an adult) filling the whole LEFT side of the abdomen. Billions of microbes ferment grass and crop residues into energy and protein; the cow regularly brings food back up to chew the cud.",
+  "commonConditions": [
+   "Bloat (frothy or free-gas)",
+   "Rumen acidosis from too much grain, bread, brewers' waste or cassava peel at once",
+   "Plastic bag and rope impaction — very common in cattle grazing around towns and refuse",
+   "Rumen fluke",
+   "Poor rumen function in sick animals (\"off cud\")"
+  ],
+  "careTips": [
+   "Change diets slowly over 1–2 weeks, especially when adding grain or concentrates.",
+   "Always offer plenty of roughage (grass, hay, crop residue) alongside concentrates.",
+   "Keep cattle away from refuse dumps: swallowed polythene bags do not digest and slowly fill the rumen.",
+   "Check rumen fill in the left flank and rumination daily: a healthy cow spends many hours a day chewing cud."
+  ],
+  "vetNotes": [
+   "Cattle that have eaten a large grain feed can collapse with acidosis within hours; call a vet early.",
+   "Plastic impaction may need surgery (rumenotomy) to empty the rumen.",
+   "Rumen fluid transfer from a healthy cow is a recognised vet treatment to restore microbes."
+  ],
+  "traditionalNotes": [
+   "Many herders give an oil drench (e.g. groundnut oil) for bloat; vegetable oil does break up froth and is a recognised first-aid for frothy bloat, though it does not help free-gas bloat or choke.",
+   "Herbal drenches are widely used for \"stomach\" problems; their effects are largely untested."
+  ],
+  "safetyFlags": [
+   "Drench very slowly and never with the head held high — liquid in the lungs causes fatal pneumonia.",
+   "Do not suddenly feed large amounts of grain, bread, sugar or fermented brewers' waste."
+  ],
+  "seeVetIf": [
+   "Swollen, tight left flank (bloat)",
+   "Not eating or chewing cud for more than 12–24 hours",
+   "Staggering, diarrhoea and collapse after eating grain"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "rumen"
+  ],
+  "color": "#c7867a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.27,
+     0.74,
+     -0.06
+    ],
+    "scale": [
+     0.27,
+     0.2,
+     0.13
+    ]
+   }
+  ]
+ },
+ {
+  "id": "reticulum",
+  "name": "Reticulum (honeycomb)",
+  "latin": "Reticulum",
+  "system": "organs",
+  "function": "The smallest, most forward compartment, lined with a honeycomb pattern. It lies against the diaphragm just behind the heart, mixes food with the rumen and traps heavy objects — including swallowed nails and wire.",
+  "commonConditions": [
+   "Hardware disease (traumatic reticuloperitonitis) from nails, wire and metal fragments",
+   "Traumatic pericarditis when the object reaches the heart sac",
+   "Heavy objects (stones, metal) settling here"
+  ],
+  "careTips": [
+   "Pick up wire, nails and scrap metal from feeding and grazing areas, especially around building sites.",
+   "In high-risk dairy herds, vets may give each cow a rumen magnet by mouth; it stays in the reticulum and holds metal."
+  ],
+  "vetNotes": [
+   "Classic signs are a sudden drop in milk and appetite, an arched back, a grunt when the withers are pinched, and reluctance to walk downhill.",
+   "Swelling under the brisket and a distended jugular vein suggest the heart is involved — prognosis is poor."
+  ],
+  "traditionalNotes": [
+   "None specific; some herders stand the animal with front feet raised, which does reflect the vet practice of keeping the front end higher to limit movement of the object."
+  ],
+  "safetyFlags": [
+   "Do not make an animal with suspected hardware disease walk or run."
+  ],
+  "seeVetIf": [
+   "Sudden drop in appetite and milk with an arched back",
+   "Grunting when lying down or getting up",
+   "Swelling under the jaw or brisket"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "reticulum"
+  ],
+  "color": "#b67368",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.06,
+     0.6,
+     -0.02
+    ],
+    "scale": [
+     0.06,
+     0.07,
+     0.07
+    ]
+   }
+  ]
+ },
+ {
+  "id": "omasum",
+  "name": "Omasum (manyplies)",
+  "latin": "Omasum",
+  "system": "organs",
+  "function": "A round compartment on the right side filled with leaf-like folds (like the pages of a book) that squeeze out water and absorb nutrients before food passes to the true stomach.",
+  "commonConditions": [
+   "Omasal impaction from dry, fibrous feed with little water",
+   "Secondary problems with other stomach disease"
+  ],
+  "careTips": [
+   "Make clean water available at all times, especially when feeding dry crop residues in the dry season."
+  ],
+  "vetNotes": [
+   "Impaction is usually part of wider digestive disease; dry, small droppings are a clue."
+  ],
+  "traditionalNotes": [
+   "Herders sometimes drench salt water or potash (kanwa) for \"constipation\"; too much salt can be dangerous if water is limited."
+  ],
+  "safetyFlags": [
+   "Never restrict water and then give salt."
+  ],
+  "seeVetIf": [
+   "Small, dry, mucus-covered droppings or no droppings for a day",
+   "Animal not eating"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "omasum"
+  ],
+  "color": "#c89080",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.02,
+     0.68,
+     0.11
+    ],
+    "scale": [
+     0.07,
+     0.07,
+     0.07
+    ]
+   }
+  ]
+ },
+ {
+  "id": "abomasum",
+  "name": "Abomasum (true stomach)",
+  "latin": "Abomasum",
+  "system": "organs",
+  "function": "The fourth, true glandular stomach that digests with acid and enzymes, like a human stomach. It lies on the floor of the abdomen, mostly right of centre. In a suckling calf milk goes straight here through the oesophageal groove.",
+  "commonConditions": [
+   "Displaced abomasum (usually to the left, in high-yielding dairy cows soon after calving)",
+   "Abomasal worms (Haemonchus, Ostertagia) causing anaemia and weight loss",
+   "Ulcers",
+   "Abomasal bloat in bucket-fed calves"
+  ],
+  "careTips": [
+   "Feed fresh dairy cows plenty of long fibre and keep them eating after calving; prevent milk fever and ketosis.",
+   "Bucket-fed calves: feed milk at body temperature, at regular times and in clean buckets."
+  ],
+  "vetNotes": [
+   "A \"ping\" on the left side between the last ribs in a cow that has stopped eating after calving is typical of left displaced abomasum; it usually needs vet correction (rolling or surgery)."
+  ],
+  "traditionalNotes": [
+   "Rolling a cow over to relieve \"twisted stomach\" is a traditional practice that vets also use under controlled conditions; done blindly it can make a twist worse."
+  ],
+  "safetyFlags": [
+   "Do not roll a cow without vet advice — a right-sided twist (volvulus) is an emergency.",
+   "Any medicine given to a milking or meat animal has a milk and meat withdrawal period on the label — do not sell or drink the milk, or slaughter the animal, until it has passed."
+  ],
+  "seeVetIf": [
+   "Fresh cow eating poorly and producing less milk",
+   "Calf with a swollen, sloshing belly after feeding",
+   "Black, tarry dung"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "abomasum"
+  ],
+  "color": "#d98880",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.04,
+     0.53,
+     0.03
+    ],
+    "to": [
+     -0.2,
+     0.56,
+     0.11
+    ],
+    "radius": 0.05
+   }
+  ]
+ },
+ {
+  "id": "small-intestine",
+  "name": "Small intestine",
+  "latin": "Intestinum tenue",
+  "system": "organs",
+  "function": "A long tube (about 40 m in an adult) on the right side of the abdomen where digested food is absorbed. Its lining is a target of many calf diarrhoea germs and worms.",
+  "commonConditions": [
+   "Calf scours (E. coli, rotavirus, coronavirus, Cryptosporidium)",
+   "Intestinal worms",
+   "Johne's disease (paratuberculosis): chronic diarrhoea and wasting in adults",
+   "Intussusception or blockage (rare)"
+  ],
+  "careTips": [
+   "Make sure every calf drinks colostrum early, and keep calving areas clean and dry.",
+   "Give scouring calves oral rehydration fluids early and keep feeding milk.",
+   "Deworm on veterinary advice, based on age, season and faecal tests where possible."
+  ],
+  "vetNotes": [
+   "Dehydration, not the germ itself, is what usually kills scouring calves; a calf that can't stand needs intravenous fluids from a vet.",
+   "Johne's disease is incurable and spreads through dung; culling and hygiene control it."
+  ],
+  "traditionalNotes": [
+   "Bitter leaf (Vernonia amygdalina) and neem decoctions are widely used as dewormers; some lab studies show activity but field evidence in cattle is limited."
+  ],
+  "safetyFlags": [
+   "Don't withhold milk from scouring calves for long periods — they need the energy.",
+   "Any medicine given to a milking or meat animal has a milk and meat withdrawal period on the label — do not sell or drink the milk, or slaughter the animal, until it has passed."
+  ],
+  "seeVetIf": [
+   "Calf with diarrhoea that stops sucking, is weak or has sunken eyes",
+   "Blood in the dung",
+   "Adult cow with long-lasting diarrhoea and weight loss"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "small-intestine"
+  ],
+  "color": "#e5a594",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.4,
+     0.63,
+     0.11
+    ],
+    "scale": [
+     0.13,
+     0.08,
+     0.07
+    ]
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.18,
+      0.6,
+      0.12
+     ],
+     [
+      -0.3,
+      0.68,
+      0.15
+     ],
+     [
+      -0.5,
+      0.66,
+      0.13
+     ],
+     [
+      -0.55,
+      0.6,
+      0.06
+     ]
+    ],
+    "radius": 0.025
+   }
+  ]
+ },
+ {
+  "id": "caecum-colon",
+  "name": "Caecum & colon",
+  "latin": "Caecum et colon (colon ascendens spirale)",
+  "system": "organs",
+  "function": "The blind-ended caecum and the coiled spiral colon absorb water and allow some extra fermentation before dung forms. They lie mainly on the right side, behind the omasum.",
+  "commonConditions": [
+   "Coccidiosis: bloody diarrhoea and straining in young calves, especially in crowded wet pens",
+   "Salmonellosis (also infects people)",
+   "Caecal dilatation in dairy cows"
+  ],
+  "careTips": [
+   "Keep calf pens clean, dry and uncrowded; raise feed and water off the ground.",
+   "Wash hands after handling scouring calves."
+  ],
+  "vetNotes": [
+   "Coccidiosis and salmonellosis need laboratory confirmation and vet-prescribed treatment."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Salmonella and Cryptosporidium can infect people — especially children; practise hand hygiene."
+  ],
+  "seeVetIf": [
+   "Blood in the dung",
+   "Straining with little or no dung",
+   "Several calves scouring together"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "caecum-colon"
+  ],
+  "color": "#c98a6b",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.3,
+     0.75,
+     0.12
+    ],
+    "scale": [
+     0.07,
+     0.07,
+     0.06
+    ]
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.38,
+     0.8,
+     0.13
+    ],
+    "to": [
+     -0.6,
+     0.82,
+     0.08
+    ],
+    "radius": 0.03
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.6,
+     0.87,
+     0
+    ],
+    "to": [
+     -0.78,
+     0.87,
+     0
+    ],
+    "radius": 0.025
+   }
+  ]
+ },
+ {
+  "id": "liver",
+  "name": "Liver",
+  "latin": "Hepar",
+  "system": "organs",
+  "function": "A large organ that lies almost entirely on the RIGHT side of the cranial abdomen, under the last ribs. It processes nutrients, stores energy, makes proteins and breaks down toxins.",
+  "commonConditions": [
+   "Liver fluke (Fasciola gigantica): weight loss, anaemia, bottle jaw — common where cattle graze wet, marshy areas",
+   "Liver abscesses after rumen acidosis",
+   "Fatty liver and ketosis in fat cows around calving",
+   "Aflatoxin poisoning from mouldy groundnut cake, maize or cottonseed"
+  ],
+  "careTips": [
+   "Avoid grazing around swamps, river banks and irrigation channels in the wet season where fluke snails live, or plan fluke treatment with your vet.",
+   "Never feed mouldy groundnut cake, maize or other feeds.",
+   "Keep dry cows at a moderate body condition (around 3 out of 5) — fat cows are prone to fatty liver at calving."
+  ],
+  "vetNotes": [
+   "Fluke drugs differ in which stages they kill; vets time treatments to the local season.",
+   "Condemned livers at the abattoir show where fluke is a herd problem."
+  ],
+  "traditionalNotes": [
+   "Bitter leaf and other herbs are used for \"liver\" problems; no evidence that they kill fluke in cattle."
+  ],
+  "safetyFlags": [
+   "Aflatoxin also passes into milk — mouldy feed is a human health risk too.",
+   "Any medicine given to a milking or meat animal has a milk and meat withdrawal period on the label — do not sell or drink the milk, or slaughter the animal, until it has passed."
+  ],
+  "seeVetIf": [
+   "Soft swelling under the jaw (bottle jaw)",
+   "Yellow gums or eyes (jaundice)",
+   "Weight loss despite good feed"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "liver"
+  ],
+  "color": "#7a2a24",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.02,
+     0.8,
+     0.1
+    ],
+    "scale": [
+     0.06,
+     0.13,
+     0.08
+    ],
+    "rot": [
+     0,
+     0,
+     0.4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gallbladder",
+  "name": "Gallbladder",
+  "latin": "Vesica fellea",
+  "system": "organs",
+  "function": "A pear-shaped sac on the right underside of the liver that stores bile to help digest fat. Adult liver flukes live in the bile ducts.",
+  "commonConditions": [
+   "Thickened, calcified bile ducts and an enlarged gallbladder from chronic fluke",
+   "Bile duct blockage (rare)"
+  ],
+  "careTips": [
+   "Fluke control protects the bile ducts and liver."
+  ],
+  "vetNotes": [
+   "Abattoir findings of thick \"pipe-stem\" bile ducts confirm fluke in the herd."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Do not use unlabelled fluke drugs or human medicines."
+  ],
+  "seeVetIf": [
+   "Jaundice (yellow gums or eyes)",
+   "Signs of liver fluke in the herd"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "gallbladder"
+  ],
+  "color": "#5a8a3a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0,
+     0.69,
+     0.15
+    ],
+    "scale": [
+     0.025,
+     0.035,
+     0.025
+    ]
+   }
+  ]
+ },
+ {
+  "id": "spleen",
+  "name": "Spleen",
+  "latin": "Lien (splen)",
+  "system": "organs",
+  "function": "A flat, elongated organ on the LEFT side, attached to the top front of the rumen against the diaphragm. It filters blood, removes old red cells and helps fight infection.",
+  "commonConditions": [
+   "Enlarged, dark spleen in anthrax (do NOT open the carcass)",
+   "Enlargement in anaplasmosis, babesiosis and trypanosomiasis",
+   "Splenic abscess from hardware disease"
+  ],
+  "careTips": [
+   "Control ticks and tsetse flies to protect against blood parasites that damage the spleen.",
+   "Vaccinate against anthrax where it occurs."
+  ],
+  "vetNotes": [
+   "Anthrax causes sudden death, often with dark, unclotted blood from the nose, mouth and anus; the carcass must not be opened — spores contaminate soil for decades and infect people. Report it."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Never open, skin, butcher or eat a suddenly dead animal — anthrax is a deadly zoonosis."
+  ],
+  "seeVetIf": [
+   "Sudden death",
+   "Fever with pale or yellow gums",
+   "Red or dark urine"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "spleen"
+  ],
+  "color": "#6e2c4a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.03,
+     0.82,
+     -0.12
+    ],
+    "scale": [
+     0.03,
+     0.12,
+     0.035
+    ],
+    "rot": [
+     0,
+     0,
+     0.3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kidneys",
+  "name": "Kidneys",
+  "latin": "Renes (lobati)",
+  "system": "organs",
+  "function": "A pair of lobulated kidneys (about 20 lobes each, like a bunch of grapes) high under the loin. The right lies just behind the last rib; the left hangs lower and is pushed to the right of midline by the rumen. They filter blood and make urine.",
+  "commonConditions": [
+   "Pyelonephritis (kidney infection, often after calving)",
+   "Leptospirosis (zoonotic; red urine, abortion)",
+   "Red water in babesiosis (from destroyed blood cells, not a kidney disease itself)",
+   "Poisoning from plants or drugs"
+  ],
+  "careTips": [
+   "Provide clean water at all times; dirty ponds spread leptospirosis.",
+   "Wear gloves when handling aborted calves and afterbirths."
+  ],
+  "vetNotes": [
+   "Red urine has several causes (babesiosis, leptospirosis, kidney infection); urine and blood tests distinguish them."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Leptospirosis spreads to people via urine — wear gloves and boots.",
+   "Do not give unprescribed painkillers (e.g. human NSAIDs) to dehydrated cattle — kidney damage risk."
+  ],
+  "seeVetIf": [
+   "Red, brown or bloody urine",
+   "Straining to urinate or frequent small urinations",
+   "Fever with arched back"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "kidneys"
+  ],
+  "color": "#8c3a2f",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.3,
+     0.87,
+     0.07
+    ],
+    "scale": [
+     0.06,
+     0.04,
+     0.035
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.41,
+     0.82,
+     0.03
+    ],
+    "scale": [
+     0.06,
+     0.04,
+     0.035
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bladder",
+  "name": "Urinary bladder",
+  "latin": "Vesica urinaria",
+  "system": "organs",
+  "function": "Stores urine before it is passed. In males the long, S-shaped urethra (with the sigmoid flexure) makes blockage by stones more likely.",
+  "commonConditions": [
+   "Urinary stones (urolithiasis), especially in steers and bulls fed high-grain/low-roughage rations",
+   "Bladder rupture after blockage (belly fills with fluid)",
+   "Cystitis"
+  ],
+  "careTips": [
+   "Feed plenty of roughage and clean water, and keep the calcium:phosphorus balance correct in concentrate feeds for fattening bulls.",
+   "Watch fattening males for straining or dribbling urine."
+  ],
+  "vetNotes": [
+   "A blocked male cannot pass urine — this is an emergency; a ruptured bladder or urethra causes a swollen belly or swelling under the skin of the belly."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "A male straining with no urine flow is an emergency — do not wait."
+  ],
+  "seeVetIf": [
+   "Male straining or kicking at the belly with no urine",
+   "Dry crystals on the hair of the sheath",
+   "Swelling along the belly in front of the scrotum"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "bladder"
+  ],
+  "color": "#e8d27a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.66,
+     0.68,
+     0
+    ],
+    "scale": [
+     0.05,
+     0.045,
+     0.045
+    ]
+   }
+  ]
+ },
+ {
+  "id": "uterus-ovaries",
+  "name": "Uterus & ovaries",
+  "latin": "Uterus et ovaria",
+  "system": "organs",
+  "function": "The ovaries release an egg about every 21 days (the heat cycle). The two-horned uterus carries the calf for about 9 months (around 283 days; zebu often slightly longer), then must clean out and return to normal within weeks.",
+  "commonConditions": [
+   "Retained afterbirth (placenta not passed within 24 hours)",
+   "Uterine infection (metritis/endometritis) and repeat breeding",
+   "Calving difficulty (dystocia) and uterine prolapse",
+   "Abortion from brucellosis (zoonotic), leptospirosis, trypanosomiasis or BVD",
+   "Silent heats in poorly fed cows"
+  ],
+  "careTips": [
+   "Watch cows for heat (standing to be mounted, restlessness, clear mucus) and record dates.",
+   "Separate cows close to calving into a clean, quiet area.",
+   "Wear gloves when handling afterbirths, aborted calves and fluids — brucellosis infects people.",
+   "Bury or burn afterbirths and aborted calves; keep dogs away."
+  ],
+  "vetNotes": [
+   "Vets diagnose pregnancy by rectal palpation or ultrasound from about 35–60 days.",
+   "Retained afterbirth should not be pulled; treatment is only needed if the cow is sick (fever, off feed, smelly discharge).",
+   "Report clusters of abortions — brucellosis testing protects the herd and the family."
+  ],
+  "traditionalNotes": [
+   "Tying a weight or stone to a hanging afterbirth is a common traditional practice; it can tear the uterus or cause it to turn inside out (prolapse) and is harmful."
+  ],
+  "safetyFlags": [
+   "Never pull out a retained afterbirth by force or tie weights to it.",
+   "A prolapsed uterus is an emergency: keep it clean and moist, lifted in a clean wet cloth, and call a vet.",
+   "Any medicine given to a milking or meat animal has a milk and meat withdrawal period on the label — do not sell or drink the milk, or slaughter the animal, until it has passed."
+  ],
+  "seeVetIf": [
+   "Straining in labour for over 30 minutes with no progress",
+   "Afterbirth retained and the cow has a fever, smelly discharge or is off feed",
+   "A red mass protruding from the vulva (prolapse)",
+   "Abortion — especially several in the herd"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "uterus-ovaries"
+  ],
+  "color": "#d9879a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.74,
+     0.78,
+     0
+    ],
+    "to": [
+     -0.62,
+     0.76,
+     0
+    ],
+    "radius": 0.025
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.62,
+      0.76,
+      0.02
+     ],
+     [
+      -0.55,
+      0.78,
+      0.06
+     ],
+     [
+      -0.52,
+      0.73,
+      0.07
+     ]
+    ],
+    "radius": 0.015,
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.53,
+     0.71,
+     0.08
+    ],
+    "scale": [
+     0.018,
+     0.018,
+     0.018
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "udder",
+  "name": "Udder (mammary gland)",
+  "latin": "Glandula mammaria (uber)",
+  "system": "organs",
+  "function": "Four separate quarters between the hind legs, each producing milk independently and draining through its own teat. It is held up by strong ligaments and has a very large blood supply (hundreds of litres of blood pass through for each litre of milk).",
+  "commonConditions": [
+   "Mastitis (hot, hard, painful quarter; clots or watery milk)",
+   "Subclinical mastitis (no visible signs, detected by CMT)",
+   "Udder oedema in first-calving heifers",
+   "Bruising and injuries",
+   "TB and brucellosis can pass into milk (zoonoses)"
+  ],
+  "careTips": [
+   "Strip the first squirts from each quarter into a dark cup before milking to spot clots.",
+   "Run the California Mastitis Test (CMT) regularly in dairy herds to find hidden mastitis.",
+   "Milk sick cows last, and milk the udder out fully.",
+   "Boil or pasteurise milk before drinking — raw milk can carry brucellosis and tuberculosis."
+  ],
+  "vetNotes": [
+   "Severe mastitis with fever and weakness (toxic mastitis) can kill within hours.",
+   "Antibiotic choices are best based on milk culture; all intramammary and injectable treatments have milk withdrawal periods.",
+   "Dry-cow therapy and teat sealants at the end of lactation are major mastitis prevention tools."
+  ],
+  "traditionalNotes": [
+   "Warm compresses, massage and frequent stripping of an affected quarter are traditional and also supported by vets as supportive care.",
+   "Herbal pastes (e.g. neem, aloe) rubbed on the udder are common; they do not reach infection inside the gland."
+  ],
+  "safetyFlags": [
+   "Discard milk from treated quarters/cows for the full label withdrawal period.",
+   "Never insert sticks, feathers, grass stems or straws into teats."
+  ],
+  "seeVetIf": [
+   "Hot, swollen, hard quarter",
+   "Clots, blood or watery milk",
+   "Cow with mastitis that is off feed, shivering or down"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "udder"
+  ],
+  "color": "#e2a9a0",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.55,
+     0.6,
+     0.01
+    ],
+    "scale": [
+     0.08,
+     0.05,
+     0.09
+    ]
+   }
+  ]
+ },
+ {
+  "id": "teats",
+  "name": "Teats",
+  "latin": "Papillae mammae",
+  "system": "organs",
+  "function": "Each teat ends in a streak canal closed by a muscle ring and a keratin plug — the udder's main defence against bacteria. The canal stays open for 30 minutes or more after milking.",
+  "commonConditions": [
+   "Teat injuries and cut teats",
+   "Teat-end damage from poor milking technique",
+   "Warts, pseudocowpox and cowpox (some spread to milkers)",
+   "Blind or blocked quarters",
+   "Extra (supernumerary) teats"
+  ],
+  "careTips": [
+   "Wash and dry teats before milking; use one clean cloth or paper per cow.",
+   "Milk with full-hand squeezing, not pulling or stripping with finger and thumb.",
+   "Dip teats in a teat disinfectant after milking.",
+   "Offer fresh feed after milking so cows stand while the teat canal closes."
+  ],
+  "vetNotes": [
+   "Teat injuries that reach the milk canal need early repair by a vet.",
+   "Extra teats are best removed in young calves by a vet."
+  ],
+  "traditionalNotes": [
+   "Shea butter (ori/kade) or petroleum jelly is used to soften cracked teats; this is reasonable on clean, dry skin between milkings."
+  ],
+  "safetyFlags": [
+   "Never put sticks, straws or quills into the teat canal to open it — this carries infection deep into the udder."
+  ],
+  "seeVetIf": [
+   "Teat cut or torn",
+   "Hard lump in the teat or no milk from a quarter",
+   "Painful sores on several cows' teats (also check milkers' hands)"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "teats"
+  ],
+  "color": "#e9b9ae",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.5,
+     0.58,
+     0.05
+    ],
+    "to": [
+     -0.5,
+     0.55,
+     0.05
+    ],
+    "radius": 0.012,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.6,
+     0.58,
+     0.05
+    ],
+    "to": [
+     -0.6,
+     0.55,
+     0.05
+    ],
+    "radius": 0.012,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "lungs",
+  "name": "Lungs",
+  "latin": "Pulmones",
+  "system": "organs",
+  "function": "Cattle lungs are small for their body size and divided into many separate lobules, which makes them prone to pneumonia. They lie in the upper chest, well forward of the last rib.",
+  "commonConditions": [
+   "Contagious bovine pleuropneumonia (CBPP) — notifiable, common in Nigerian herds",
+   "Calf pneumonia (shipping fever)",
+   "Bovine tuberculosis (zoonotic; spread by coughing and raw milk)",
+   "Aspiration pneumonia after poor drenching",
+   "Lungworm"
+  ],
+  "careTips": [
+   "Count breaths at rest: about 10–30 per minute is normal for an adult; faster than 40 at rest in cool conditions is abnormal.",
+   "Vaccinate against CBPP and haemorrhagic septicaemia following your state veterinary service schedule.",
+   "Ventilate housing well and avoid crowding young calves with older stock."
+  ],
+  "vetNotes": [
+   "CBPP is spread by close contact and moving infected cattle. Suspect cases must be reported; treatment is not a substitute for vaccination and control.",
+   "TB is a disease of people as well as cattle — test herds where possible, and boil milk."
+  ],
+  "traditionalNotes": [
+   "Branding or firing the chest with hot irons is a common traditional \"treatment\" for cough and CBPP; it causes severe pain and burns and does not cure lung disease."
+  ],
+  "safetyFlags": [
+   "Do not drench an animal that is coughing or struggling to breathe.",
+   "Report suspected CBPP; do not sell or move coughing cattle."
+  ],
+  "seeVetIf": [
+   "Fast or laboured breathing, open-mouth breathing",
+   "Cough with fever",
+   "Several animals coughing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lungs"
+  ],
+  "color": "#ef9fa6",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.12,
+     0.82,
+     0.09
+    ],
+    "scale": [
+     0.17,
+     0.1,
+     0.07
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "trachea",
+  "name": "Windpipe",
+  "latin": "Trachea",
+  "system": "organs",
+  "function": "A stiff tube of cartilage rings carrying air from the throat to the lungs. It lies under the neck muscles, close to the oesophagus and jugular veins.",
+  "commonConditions": [
+   "Infectious bovine rhinotracheitis (IBR)",
+   "Inhaled liquid from forced drenching",
+   "Heat-stress panting"
+  ],
+  "careTips": [
+   "When drenching, stand at the side, keep the head level or only slightly raised, and give liquid in small amounts allowing the animal to swallow."
+  ],
+  "vetNotes": [
+   "Coughing during or after drenching means some liquid has gone into the windpipe — watch for pneumonia over the next days."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Never pour liquid into the nose or hold the head high to drench."
+  ],
+  "seeVetIf": [
+   "Coughing after drenching",
+   "Noisy breathing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "trachea"
+  ],
+  "color": "#e7c9b5",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.56,
+      0.9,
+      -0.05
+     ],
+     [
+      0.46,
+      0.82,
+      0.03
+     ],
+     [
+      0.36,
+      0.77,
+      0.03
+     ],
+     [
+      0.24,
+      0.79,
+      0
+     ]
+    ],
+    "radius": 0.02
+   }
+  ]
+ },
+ {
+  "id": "eyes",
+  "name": "Eyes",
+  "latin": "Oculi",
+  "system": "organs",
+  "function": "Wide-set eyes give cattle a near-panoramic view but a blind spot directly behind. A third eyelid protects the surface.",
+  "commonConditions": [
+   "Pinkeye (infectious bovine keratoconjunctivitis): tears, squinting, a white spot or cloudy eye",
+   "Eye cancer (squamous cell carcinoma), more in animals with unpigmented eyelids",
+   "Eyeworms (Thelazia)",
+   "Foreign bodies such as grass seeds",
+   "Night blindness from vitamin A deficiency"
+  ],
+  "careTips": [
+   "Control flies around the face; isolate affected animals from the herd.",
+   "Approach cattle from the front or side, not from behind.",
+   "Ensure access to green forage or a vitamin supplement in the long dry season."
+  ],
+  "vetNotes": [
+   "Early pinkeye responds well to vet-prescribed antibiotic treatment; eye patches reduce pain and fly irritation.",
+   "A growth on the eyelid or third eyelid should be checked while small."
+  ],
+  "traditionalNotes": [
+   "Blowing salt, crushed herbs, chewed tobacco, kanwa (potash), sugar or urine into the eye is common; these can cause severe pain, ulceration and permanent blindness.",
+   "Cauterising around the eye is harmful."
+  ],
+  "safetyFlags": [
+   "Never blow powders or put salt, tobacco, urine or chemicals into the eye."
+  ],
+  "seeVetIf": [
+   "Cloudy, white or blue eye",
+   "Squinting with heavy tears",
+   "Growth on the eyelid"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "eyes"
+  ],
+  "color": "#3b4a5c",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.63,
+     0.98,
+     0.07
+    ],
+    "scale": [
+     0.02,
+     0.02,
+     0.02
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.6,
+     0.97,
+     -0.15
+    ],
+    "scale": [
+     0.02,
+     0.02,
+     0.02
+    ]
+   }
+  ]
+ },
+ {
+  "id": "brain",
+  "name": "Brain",
+  "latin": "Encephalon",
+  "system": "organs",
+  "function": "Controls behaviour, movement, balance and the body's automatic functions.",
+  "commonConditions": [
+   "Rabies (zoonotic — usually after a dog bite)",
+   "Heartwater (tick-borne; circling, high-stepping, fits)",
+   "Polioencephalomalacia (thiamine deficiency; blindness, head pressing)",
+   "Lead poisoning (batteries, used engine oil, old paint)",
+   "Grass tetany/low magnesium and tetanus"
+  ],
+  "careTips": [
+   "Keep batteries, engine oil and paint tins out of reach.",
+   "Vaccinate household and herding dogs against rabies and report dog bites on cattle.",
+   "Control ticks — heartwater is spread by the bont tick."
+  ],
+  "vetNotes": [
+   "Any animal with sudden change in behaviour, aggression, abnormal bellowing or drooling should be treated as possible rabies — avoid contact with saliva and call a vet."
+  ],
+  "traditionalNotes": [
+   "None specific; firing the head for \"madness\" is harmful."
+  ],
+  "safetyFlags": [
+   "Do not put your hand in the mouth of a drooling animal with nervous signs (rabies risk)."
+  ],
+  "seeVetIf": [
+   "Circling, head pressing, blindness or fits",
+   "Sudden aggression or bellowing",
+   "Staggering or trembling"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "brain"
+  ],
+  "color": "#e8b8b0",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.54,
+     1.04,
+     -0.04
+    ],
+    "scale": [
+     0.05,
+     0.04,
+     0.045
+    ]
+   }
+  ]
+ },
+ {
+  "id": "heart",
+  "name": "Heart",
+  "latin": "Cor",
+  "system": "circulatory",
+  "function": "A four-chambered muscular pump lying in the lower chest, slightly to the LEFT, between ribs 3 and 6 behind the elbow. Normal adult heart rate is about 48–84 beats per minute (higher in calves).",
+  "commonConditions": [
+   "Traumatic pericarditis from hardware disease",
+   "Heartwater (fluid around the heart, tick-borne)",
+   "Heart failure with brisket oedema",
+   "Endocarditis after chronic infections"
+  ],
+  "careTips": [
+   "Listen to or feel the heartbeat on the lower left chest behind the elbow when the animal is calm to learn its normal rate."
+  ],
+  "vetNotes": [
+   "Muffled heart sounds with \"washing machine\" noises and brisket swelling suggest traumatic pericarditis."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Do not stress, chase or transport animals with signs of heart failure."
+  ],
+  "seeVetIf": [
+   "Swelling under the jaw or brisket with a swollen jugular vein",
+   "Heart rate persistently over 100 in an adult at rest",
+   "Collapse"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "heart"
+  ],
+  "color": "#a3222e",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.2,
+     0.65,
+     0.01
+    ],
+    "scale": [
+     0.08,
+     0.1,
+     0.07
+    ],
+    "rot": [
+     0,
+     0,
+     -0.3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "aorta",
+  "name": "Aorta",
+  "latin": "Aorta",
+  "system": "circulatory",
+  "function": "The main artery carrying oxygen-rich blood from the heart along the roof of the chest and abdomen, just under the spine, branching to all organs and legs.",
+  "commonConditions": [
+   "Rarely diseased on its own",
+   "Large blood vessel injuries in severe trauma"
+  ],
+  "careTips": [
+   "No direct care; good overall health keeps vessels healthy."
+  ],
+  "vetNotes": [
+   "Vets can feel the aorta pulse during rectal examination."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Heavy bleeding from any wound needs firm pressure immediately."
+  ],
+  "seeVetIf": [
+   "Pale gums and weakness after injury"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "aorta"
+  ],
+  "color": "#d1293a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.2,
+      0.74,
+      0
+     ],
+     [
+      0.18,
+      0.84,
+      0
+     ],
+     [
+      0.05,
+      0.87,
+      -0.01
+     ],
+     [
+      -0.3,
+      0.86,
+      -0.01
+     ],
+     [
+      -0.6,
+      0.84,
+      0
+     ]
+    ],
+    "radius": 0.015
+   }
+  ]
+ },
+ {
+  "id": "jugular-vein",
+  "name": "Jugular vein",
+  "latin": "Vena jugularis externa",
+  "system": "circulatory",
+  "function": "A large vein running in the groove on each side of the neck from the jaw to the chest. Vets use it for intravenous drugs, fluids and blood samples.",
+  "commonConditions": [
+   "Swelling and pulsation in heart failure (traumatic pericarditis)",
+   "Thrombophlebitis (hard, painful vein) after irritant injections given outside the vein"
+  ],
+  "careTips": [
+   "Leave intravenous injections to a vet or trained animal health worker — many drugs damage tissue if they leak outside the vein."
+  ],
+  "vetNotes": [
+   "A distended jugular that stays full when the head is raised is a sign of heart problems."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Never inject drugs labelled for intramuscular use into a vein."
+  ],
+  "seeVetIf": [
+   "Hard, hot swelling along the neck groove",
+   "Jugular vein visibly swollen"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "jugular-vein"
+  ],
+  "color": "#3557a8",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.5,
+      0.82,
+      0.08
+     ],
+     [
+      0.42,
+      0.75,
+      0.1
+     ],
+     [
+      0.34,
+      0.7,
+      0.1
+     ]
+    ],
+    "radius": 0.012
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.5,
+      0.82,
+      -0.05
+     ],
+     [
+      0.42,
+      0.75,
+      -0.04
+     ],
+     [
+      0.34,
+      0.7,
+      -0.08
+     ]
+    ],
+    "radius": 0.012
+   }
+  ]
+ },
+ {
+  "id": "milk-vein",
+  "name": "Milk vein (subcutaneous abdominal vein)",
+  "latin": "Vena epigastrica cranialis superficialis",
+  "system": "circulatory",
+  "function": "A large, winding vein under the skin of the belly carrying blood from the udder forward to the chest, entering through openings called \"milk wells\". It is prominent in dairy cows.",
+  "commonConditions": [
+   "Haematoma or bleeding after injury or misguided injections",
+   "Thrombophlebitis"
+  ],
+  "careTips": [
+   "Do not use the milk vein for injections or blood samples.",
+   "Protect the belly from barbed wire and sharp edges."
+  ],
+  "vetNotes": [
+   "Injecting into the milk vein carries a high risk of haematoma, infection and serious reactions; vets use the jugular or tail vein.",
+   "Vein size is a poor predictor of milk yield."
+  ],
+  "traditionalNotes": [
+   "Many farmers believe a large milk vein means a high-yielding cow; it shows good udder blood flow but is not a reliable yield test."
+  ],
+  "safetyFlags": [
+   "Never inject into the milk vein."
+  ],
+  "seeVetIf": [
+   "Swelling or bleeding from the belly vein",
+   "Hard, painful cord along the belly"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "milk-vein"
+  ],
+  "color": "#3557a8",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.45,
+      0.56,
+      0.08
+     ],
+     [
+      -0.25,
+      0.51,
+      0.1
+     ],
+     [
+      -0.05,
+      0.53,
+      0.1
+     ]
+    ],
+    "radius": 0.012,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "coccygeal-vessels",
+  "name": "Tail vein & artery",
+  "latin": "Vasa coccygea (v. et a. coccygea mediana)",
+  "system": "circulatory",
+  "function": "A vein and artery running along the underside of the tail, close to the bone. Vets use the tail vein for blood samples and the artery to feel the pulse.",
+  "commonConditions": [
+   "Damage from tail-twisting or rough sampling",
+   "Tail-tip gangrene after injury"
+  ],
+  "careTips": [
+   "Learn to feel the pulse on the underside of the tail, a hand's width from the base.",
+   "Leave blood sampling to trained people with correct restraint."
+  ],
+  "vetNotes": [
+   "Tail-vein sampling is quick and safe in a crush and is used for brucellosis, TB-related and blood-parasite testing."
+  ],
+  "traditionalNotes": [
+   "None specific."
+  ],
+  "safetyFlags": [
+   "Stand to the side when lifting the tail — cattle kick forward and to the side."
+  ],
+  "seeVetIf": [
+   "Swollen or cold tail",
+   "Bleeding that does not stop"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "coccygeal-vessels"
+  ],
+  "color": "#3557a8",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.84,
+      0.93,
+      -0.02
+     ],
+     [
+      -0.87,
+      0.83,
+      -0.02
+     ],
+     [
+      -0.88,
+      0.76,
+      -0.02
+     ]
+    ],
+    "radius": 0.01
+   }
+  ]
+ },
+ {
+  "id": "lymph-nodes",
+  "name": "Lymph nodes (prescapular & prefemoral)",
+  "latin": "Lymphonodi cervicales superficiales et subiliaci",
+  "system": "circulatory",
+  "function": "Bean-shaped filters of the immune system. The prescapular node sits just in front of the shoulder, the prefemoral node in the flank in front of the stifle; the supramammary nodes are at the top back of the udder.",
+  "commonConditions": [
+   "Enlargement in trypanosomiasis, theileriosis and other blood infections",
+   "Lymphoma (enzootic bovine leukosis)",
+   "Tuberculosis",
+   "Abscesses"
+  ],
+  "careTips": [
+   "Feel the prescapular node in front of the shoulder on both sides at herd checks; compare between animals."
+  ],
+  "vetNotes": [
+   "Generalised enlarged lymph nodes with fever and anaemia in tsetse or tick areas need blood smears for parasites.",
+   "Lymph nodes are inspected at slaughter for TB."
+  ],
+  "traditionalNotes": [
+   "None specific; cutting or burning swollen nodes is harmful."
+  ],
+  "safetyFlags": [
+   "Do not cut into swollen lymph nodes — TB and other infections can spread to people."
+  ],
+  "seeVetIf": [
+   "Several swollen lymph nodes",
+   "Swollen nodes with fever and weight loss"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lymph-nodes"
+  ],
+  "color": "#7a8f3a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.34,
+     0.78,
+     0.13
+    ],
+    "scale": [
+     0.025,
+     0.03,
+     0.02
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.34,
+     0.78,
+     -0.1
+    ],
+    "scale": [
+     0.025,
+     0.03,
+     0.02
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.5,
+     0.66,
+     0.16
+    ],
+    "scale": [
+     0.02,
+     0.04,
+     0.02
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.5,
+     0.66,
+     -0.13
+    ],
+    "scale": [
+     0.02,
+     0.04,
+     0.02
+    ]
+   }
+  ]
+ }
+]

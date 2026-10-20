@@ -1,0 +1,320 @@
+[
+ {
+  "id": "feeding-hydration",
+  "title": "Feeding & hydration",
+  "category": "nutrition",
+  "minutes": 10,
+  "frequency": "Daily",
+  "summary": "Cats are obligate carnivores evolved to get most water from prey — hydration protects the kidneys and bladder.",
+  "steps": [
+   {
+    "title": "Feed a complete cat diet",
+    "body": "Use food labelled 'complete' for cats at the right life stage. Cats need taurine and other nutrients found in animal tissue.",
+    "focus": [
+     "heart",
+     "eyes"
+    ],
+    "why": "Taurine deficiency causes heart disease and blindness."
+   },
+   {
+    "title": "Include wet food",
+    "body": "Wet food greatly increases water intake.",
+    "focus": [
+     "kidneys",
+     "bladder"
+    ]
+   },
+   {
+    "title": "Water stations",
+    "body": "Offer several wide bowls or a fountain, placed away from food and litter trays.",
+    "focus": [
+     "kidneys"
+    ]
+   },
+   {
+    "title": "Small, frequent meals",
+    "body": "Cats naturally eat many small meals. Puzzle feeders slow fast eaters and add enrichment.",
+    "focus": [
+     "stomach"
+    ]
+   },
+   {
+    "title": "Check body condition",
+    "body": "Feel the ribs with light pressure; look for a waist from above and only a small belly pouch.",
+    "focus": [
+     "rib-cage",
+     "abdominal-wall"
+    ]
+   },
+   {
+    "title": "Never skip food for long",
+    "body": "A cat that eats nothing for 24–48 hours needs a vet.",
+    "focus": [
+     "liver"
+    ],
+    "warning": "Not eating can trigger fatal fatty liver (hepatic lipidosis), especially in overweight cats."
+   },
+   {
+    "title": "Dangerous foods & plants",
+    "body": "Keep away lilies (all parts), onion/garlic, chocolate, grapes, alcohol, xylitol and human medicines.",
+    "focus": [
+     "kidneys",
+     "liver"
+    ],
+    "warning": "Lily pollen on fur is enough to cause kidney failure."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "litter-box-health",
+  "title": "Litter-box health check",
+  "category": "monitoring",
+  "minutes": 5,
+  "frequency": "Daily",
+  "summary": "The litter tray is your best early-warning system for kidney, bladder and gut problems.",
+  "steps": [
+   {
+    "title": "Set up enough trays",
+    "body": "One tray per cat plus one, in quiet, separate places. Scoop at least daily.",
+    "focus": [
+     "bladder"
+    ]
+   },
+   {
+    "title": "Count the clumps",
+    "body": "Note the number and size of urine clumps. Bigger or more clumps can mean increased thirst (kidneys, diabetes, thyroid).",
+    "focus": [
+     "kidneys",
+     "thyroid",
+     "pancreas"
+    ]
+   },
+   {
+    "title": "Look at the stool",
+    "body": "Firm, brown and formed is normal. Note diarrhoea, blood, mucus, worms or hard dry pellets.",
+    "focus": [
+     "colon",
+     "small-intestine"
+    ]
+   },
+   {
+    "title": "Watch for straining",
+    "body": "Frequent trips with little output, crying, or peeing outside the tray signal bladder trouble.",
+    "focus": [
+     "bladder",
+     "urethra"
+    ],
+    "warning": "A MALE cat straining with little or no urine is an emergency — he may be blocked. Go to a vet immediately."
+   },
+   {
+    "title": "Spot the difference",
+    "body": "Straining to pee vs. to poo looks similar. Check the tray: no urine clumps + straining = emergency.",
+    "focus": [
+     "urethra",
+     "colon"
+    ]
+   },
+   {
+    "title": "Reduce stress",
+    "body": "Changes at home (new pets, building work, moving furniture) can trigger cystitis. Keep routines steady and give hiding places.",
+    "focus": [
+     "bladder"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "grooming-hairballs",
+  "title": "Grooming & hairball prevention",
+  "category": "grooming",
+  "minutes": 15,
+  "frequency": "2–3× weekly (daily for long-haired cats)",
+  "summary": "Brushing removes loose hair before it's swallowed and lets you check skin, ears and claws.",
+  "steps": [
+   {
+    "title": "Brush gently",
+    "body": "Use a soft brush or rubber grooming mitt for short hair; a wide-toothed comb for long hair. Short, positive sessions.",
+    "focus": [
+     "skin-coat"
+    ]
+   },
+   {
+    "title": "Flea check",
+    "body": "Comb near the tail base and neck. Black specks that turn red on wet paper are flea dirt.",
+    "focus": [
+     "skin-coat"
+    ],
+    "warning": "Never use dog flea treatments on cats — permethrin can kill cats."
+   },
+   {
+    "title": "Ears",
+    "body": "Look inside: pale and clean is normal. Dark crumbly debris suggests ear mites.",
+    "focus": [
+     "ear-pinna",
+     "ear-canal"
+    ]
+   },
+   {
+    "title": "Claws",
+    "body": "Gently press the toe pad to extend the claw; trim only the clear tip.",
+    "focus": [
+     "paw-pads-claws"
+    ]
+   },
+   {
+    "title": "Hairball watch",
+    "body": "Occasional hairballs can happen, but frequent vomiting or retching without producing a hairball needs a vet.",
+    "focus": [
+     "stomach",
+     "esophagus"
+    ],
+    "why": "Retching can be mistaken for coughing from asthma."
+   },
+   {
+    "title": "Check the chin and belly",
+    "body": "Look for blackheads (feline acne) or bald patches from over-grooming (often stress, allergies or pain).",
+    "focus": [
+     "skin-coat"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "dental-care",
+  "title": "Dental care for cats",
+  "category": "dental",
+  "minutes": 5,
+  "frequency": "Daily if tolerated",
+  "summary": "Most adult cats have some dental disease; cats hide mouth pain well.",
+  "steps": [
+   {
+    "title": "Pet toothpaste only",
+    "body": "Use a cat-safe enzymatic toothpaste and a finger brush or small soft brush.",
+    "focus": [
+     "teeth"
+    ],
+    "warning": "Never use human toothpaste."
+   },
+   {
+    "title": "Start slowly",
+    "body": "Let the cat lick the paste, then touch the teeth with your finger over several days.",
+    "focus": [
+     "teeth"
+    ]
+   },
+   {
+    "title": "Brush the outside of the cheek teeth",
+    "body": "Lift the lip at the side; small circles along the gumline. A few seconds per side is fine.",
+    "focus": [
+     "teeth",
+     "mandible"
+    ]
+   },
+   {
+    "title": "Watch for pain signs",
+    "body": "Dropping food, chewing on one side, drooling, pawing the mouth or bad breath.",
+    "focus": [
+     "teeth",
+     "masticatory-muscles"
+    ],
+    "why": "Tooth resorption is painful and common; it's often only visible on dental X-rays."
+   },
+   {
+    "title": "Annual vet dental exam",
+    "body": "Your vet will advise when a cleaning under anaesthesia with X-rays is needed.",
+    "focus": [
+     "teeth"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "vaccination-parasites",
+  "title": "Vaccination & parasite prevention",
+  "category": "prevention",
+  "minutes": 5,
+  "frequency": "Follow your vet's schedule",
+  "summary": "A typical schedule based on WSAVA guidelines; your vet tailors it to indoor/outdoor lifestyle and local law.",
+  "steps": [
+   {
+    "title": "Kitten core vaccines",
+    "body": "Feline panleukopenia, herpesvirus and calicivirus ('FVRCP') start at 6–8 weeks, every 2–4 weeks until 16 weeks or older.",
+    "focus": [
+     "small-intestine",
+     "eyes",
+     "trachea"
+    ],
+    "why": "Panleukopenia attacks the gut and immune system; herpes and calici cause 'cat flu'."
+   },
+   {
+    "title": "Rabies",
+    "body": "Given where required by law or where rabies is present — usually from 12 weeks.",
+    "focus": [
+     "brain"
+    ]
+   },
+   {
+    "title": "FeLV for kittens",
+    "body": "Feline leukaemia vaccination is recommended for kittens and cats that go outdoors.",
+    "focus": [
+     "spleen"
+    ]
+   },
+   {
+    "title": "Booster at 6–12 months",
+    "body": "Then adult boosters every 1–3 years depending on the vaccine and risk.",
+    "focus": []
+   },
+   {
+    "title": "Worming & fleas",
+    "body": "Kittens: frequent worming as directed. Adults: regular worming, especially hunters; monthly flea prevention with a CAT-specific product.",
+    "focus": [
+     "small-intestine",
+     "skin-coat"
+    ],
+    "warning": "Dog flea products containing permethrin can be fatal to cats."
+   },
+   {
+    "title": "Know the emergencies",
+    "body": "Open-mouth breathing, a straining male cat, sudden hind-leg paralysis, not eating for 24+ hours, or lily exposure — go to a vet now.",
+    "focus": [
+     "lungs",
+     "urethra",
+     "aorta",
+     "liver",
+     "kidneys"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

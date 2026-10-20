@@ -1,0 +1,3154 @@
+[
+ {
+  "id": "plumage",
+  "name": "Plumage (contour feathers)",
+  "latin": "Pennae contornae",
+  "system": "integumentary",
+  "function": "Overlapping contour feathers give the body its shape and colour, shed water, trap warm air and protect the skin. Feathers grow from tracts (pterylae) separated by bare skin (apteria). In the African grey they are soft grey with paler edges; a grey parrot moults gradually through the year rather than all at once.",
+  "commonConditions": [
+   "Feather-damaging behaviour (plucking, chewing, over-preening)",
+   "Stress bars (thin lines across feathers grown during illness or poor nutrition)",
+   "Psittacine beak and feather disease (PBFD) — abnormal, pinched or stunted feathers",
+   "Abnormal red feathers appearing in grey plumage (can follow illness, liver or nutritional problems)",
+   "External parasites (uncommon in indoor birds; more common in birds from markets or aviaries)"
+  ],
+  "careTips": [
+   "Offer a bath or gentle mist with clean, lukewarm water several times a week — most parrots preen better afterwards.",
+   "Look at the whole body in good light weekly: feathers should be smooth, clean and lie flat when the bird is relaxed.",
+   "Expect some loose feathers during moult; bald patches are never normal."
+  ],
+  "vetNotes": [
+   "Feather loss has many causes — skin infection, parasites, liver disease, PBFD, poor diet and behavioural stress — so a full work-up (bloods, PCR testing, skin/feather cytology) comes before labelling it \"behavioural\".",
+   "Red feathers in an African grey that is not a red-factor mutation are worth investigating."
+  ],
+  "traditionalNotes": [
+   "Plain water misting and allowing the bird to bathe in light rain or a shallow dish is a long-standing practice and is generally beneficial."
+  ],
+  "safetyFlags": [
+   "Never use oils, shea butter, petroleum jelly or human creams on feathers — oiled feathers lose insulation and the bird can chill or swallow the product while preening.",
+   "Do not spray insecticides directly on a bird; use only avian products recommended by a vet."
+  ],
+  "seeVetIf": [
+   "Bald patches, bleeding or self-inflicted wounds",
+   "Feathers that are misshapen, clubbed, pinched or break easily",
+   "Feathers fluffed up most of the day"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "plumage"
+  ],
+  "color": "#9aa0a6",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.014,
+     0.966,
+     0
+    ],
+    "scale": [
+     0.46,
+     0.22,
+     0.2
+    ],
+    "rot": [
+     0,
+     0,
+     0.785
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.6,
+     1.42,
+     0
+    ],
+    "scale": [
+     0.15,
+     0.13,
+     0.12
+    ]
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.3,
+      0.62,
+      0
+     ],
+     [
+      -0.5,
+      0.38,
+      0
+     ],
+     [
+      -0.66,
+      0.18,
+      0
+     ],
+     [
+      -0.79,
+      0.05,
+      0
+     ]
+    ],
+    "radius": 0.045
+   }
+  ]
+ },
+ {
+  "id": "powder-down",
+  "name": "Powder down",
+  "latin": "Pulviplumae",
+  "system": "integumentary",
+  "function": "Special down feathers that constantly break down into a fine keratin powder. African greys, cockatoos and cockatiels produce a lot of it; the powder waterproofs and conditions the plumage and gives a healthy grey a soft, slightly dusty bloom.",
+  "commonConditions": [
+   "Loss of powder (a shiny beak or glossy, dark plumage in cockatoos and greys can be an early sign of PBFD)",
+   "Respiratory irritation in owners — bird dust can trigger \"bird fancier's lung\" (hypersensitivity pneumonitis) and asthma"
+  ],
+  "careTips": [
+   "Regular bathing and good ventilation keep dust down.",
+   "Owners with asthma or lung problems should keep the bird out of the bedroom and consider an air purifier with a HEPA filter."
+  ],
+  "vetNotes": [
+   "Absence of powder down in a species that normally produces it is a reason to test for PBFD."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not dust birds with talc or any powder to \"dry\" the plumage."
+  ],
+  "seeVetIf": [
+   "A normally dusty bird becomes glossy or its beak becomes shiny",
+   "Anyone in the household develops persistent cough or breathlessness around the bird (see a doctor too)"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "powder-down"
+  ],
+  "color": "#d7d9dc",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.099,
+     0.796,
+     0.14
+    ],
+    "scale": [
+     0.07,
+     0.04,
+     0.03
+    ],
+    "rot": [
+     0,
+     0,
+     0.785
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "remiges",
+  "name": "Flight feathers (primaries & secondaries)",
+  "latin": "Remiges primariae et secundariae",
+  "system": "integumentary",
+  "function": "The long wing feathers that generate lift and thrust. Ten primaries attach to the wing tip (carpometacarpus and digits) and the secondaries attach along the ulna. Growing feathers (\"blood feathers\" or pin feathers) have a live blood supply in the shaft.",
+  "commonConditions": [
+   "Broken blood feather with bleeding",
+   "Poorly done wing clips causing falls, keel injuries and feather chewing",
+   "Damaged feathers from cage wire or crash landings"
+  ],
+  "careTips": [
+   "Learn to recognise blood feathers: a dark, waxy or bluish shaft at the base means it is still growing and has a blood supply.",
+   "If a wing clip is chosen, have a vet or experienced avian handler do it and teach you — only the fully grown primaries are trimmed, below the covert feathers.",
+   "Many vets now favour keeping birds flighted in a bird-safe home; flight is excellent exercise and builds confidence."
+  ],
+  "vetNotes": [
+   "A broken, bleeding blood feather may need to be removed under restraint by a vet with pressure applied to the follicle.",
+   "Young birds clipped before they learn to fly can have lifelong coordination problems; the decision should weigh the home's risks."
+  ],
+  "traditionalNotes": [
+   "Some keepers cut wing feathers very short or \"pinion\" the wing tip; pinioning is a surgical amputation and is not appropriate for companion parrots."
+  ],
+  "safetyFlags": [
+   "Never cut a blood feather — it bleeds heavily.",
+   "Never clip one wing very short \"to unbalance\" the bird; it causes falls and injuries.",
+   "A clipped bird can still glide out of an open door or window."
+  ],
+  "seeVetIf": [
+   "A feather is bleeding and does not stop within a few minutes of gentle pressure",
+   "The bird falls repeatedly or lands on its chest",
+   "Wing droops or is held differently from the other wing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "remiges"
+  ],
+  "color": "#7d848b",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.085,
+     1.178,
+     0.2
+    ],
+    "to": [
+     -0.566,
+     0.669,
+     0.12
+    ],
+    "radius": 0.045,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "rectrices",
+  "name": "Tail feathers",
+  "latin": "Rectrices",
+  "system": "integumentary",
+  "function": "Usually 12 tail feathers anchored on the pygostyle; they steer and brake in flight and help balance on the perch. The African grey's tail is bright scarlet — juveniles have darker red tail tips.",
+  "commonConditions": [
+   "Frayed or broken tail feathers from small cages",
+   "Stress bars",
+   "Soiled tail from diarrhoea"
+  ],
+  "careTips": [
+   "The cage should be big enough that the bird can turn around and spread its wings without the tail touching the bars or floor.",
+   "A tail that is constantly dirty with droppings is a clue to diarrhoea or weakness."
+  ],
+  "vetNotes": [
+   "Tail bobbing with each breath is a sign of breathing difficulty, not a tail problem."
+  ],
+  "traditionalNotes": [
+   "Red tail feathers of African greys are used in traditional medicine and regalia in parts of West and Central Africa; trade in wild-caught birds and their feathers is a major threat to the species."
+  ],
+  "safetyFlags": [
+   "Never pull out tail feathers; plucking a growing feather damages the follicle and bleeds."
+  ],
+  "seeVetIf": [
+   "Tail bobs up and down with every breath",
+   "Tail feathers soiled with droppings for more than a day"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "rectrices"
+  ],
+  "color": "#c0392b",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.3,
+      0.62,
+      0
+     ],
+     [
+      -0.5,
+      0.38,
+      0
+     ],
+     [
+      -0.66,
+      0.18,
+      0
+     ],
+     [
+      -0.79,
+      0.05,
+      0
+     ]
+    ],
+    "radius": 0.04
+   }
+  ]
+ },
+ {
+  "id": "beak",
+  "name": "Beak (rhamphotheca)",
+  "latin": "Rhamphotheca",
+  "system": "integumentary",
+  "function": "The hooked beak is a keratin sheath (rhamphotheca) over bone, with blood vessels and nerves inside. It is used as a third \"hand\" for climbing, cracking nuts, preening and exploring. It grows continuously and is worn down by chewing; the upper beak tip should overlap the lower beak.",
+  "commonConditions": [
+   "Overgrowth or abnormal shape (often a sign of liver disease, PBFD, poor diet or old injury)",
+   "Fractures and splits from falls or fights",
+   "Flaky, layered or soft beak"
+  ],
+  "careTips": [
+   "Give safe chewing materials daily — untreated softwood, cardboard, palm fronds, whole nuts in the shell for larger parrots.",
+   "Look at the beak from the front and side weekly: it should be smooth, symmetrical and close neatly.",
+   "Do not oil the beak."
+  ],
+  "vetNotes": [
+   "A healthy beak rarely needs trimming; overgrowth should prompt a search for the cause.",
+   "Corrective trimming is done by a vet with a rotary burr in stages, avoiding the blood supply."
+  ],
+  "traditionalNotes": [
+   "Home trimming with scissors, nail clippers or razor blades is common but risky."
+  ],
+  "safetyFlags": [
+   "Never cut the beak at home with scissors or clippers — it can bleed heavily, crack and be very painful.",
+   "A bird that cannot use its beak may stop eating."
+  ],
+  "seeVetIf": [
+   "Beak bleeding, cracking or sudden change in shape or colour",
+   "Beak overgrown so the bird struggles to eat",
+   "Upper and lower beak no longer meet properly"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "beak"
+  ],
+  "color": "#2b2b2b",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.76,
+     1.34,
+     0
+    ],
+    "scale": [
+     0.06,
+     0.1,
+     0.055
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.72,
+     1.21,
+     0
+    ],
+    "scale": [
+     0.04,
+     0.035,
+     0.04
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cere",
+  "name": "Cere & nostrils",
+  "latin": "Cera et nares",
+  "system": "integumentary",
+  "function": "The cere is the band of soft skin at the base of the upper beak that contains the two nostrils (nares). In African greys it is bare and pale grey; in some macaws it is feathered and in budgerigars its colour indicates sex.",
+  "commonConditions": [
+   "Nasal discharge or blocked nostrils",
+   "Rhinoliths (hard plugs of debris in the nostril, seen in African greys with chronic rhinitis)",
+   "Enlarged or eroded nostril from long-standing infection or vitamin A deficiency",
+   "Brown thickening of the cere (budgies — hormonal or ageing)"
+  ],
+  "careTips": [
+   "Both nostrils should be the same size, clean and dry, with no staining on the feathers above them.",
+   "Wipe away dried food only with a clean damp cloth."
+  ],
+  "vetNotes": [
+   "Chronic nostril problems usually point to sinus disease or a vitamin A-poor seed diet."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not poke or dig debris out of the nostril — the tissue is delicate."
+  ],
+  "seeVetIf": [
+   "Discharge, bubbles, crusting or one nostril bigger than the other",
+   "Stained feathers above the nostrils",
+   "Sneezing that is frequent or wet"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cere"
+  ],
+  "color": "#c7c3bd",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.73,
+     1.46,
+     0
+    ],
+    "scale": [
+     0.03,
+     0.02,
+     0.04
+    ]
+   }
+  ]
+ },
+ {
+  "id": "feet-nails",
+  "name": "Feet, scales & nails",
+  "latin": "Podotheca et ungues",
+  "system": "integumentary",
+  "function": "Parrot feet are zygodactyl: toes 2 and 3 point forward and toes 1 and 4 point backward, giving a powerful grip for climbing and holding food. The feet are covered in scales and end in curved nails; birds also lose heat through their feet.",
+  "commonConditions": [
+   "Pododermatitis (\"bumblefoot\") — red, flat, thin or ulcerated skin under the feet",
+   "Overgrown nails catching on toys and fabric",
+   "Leg-ring (band) constriction or injury",
+   "Toe injuries from strings, threads or ceiling fans"
+  ],
+  "careTips": [
+   "Offer perches of different diameters and natural textures (untreated branches) so the foot does not rest on the same spot all day.",
+   "Check the soles monthly: they should be pebbly and evenly coloured, not smooth, shiny, red or scabbed.",
+   "Trim only the sharp tip of the nails; ask a vet to show you how."
+  ],
+  "vetNotes": [
+   "Sandpaper perch covers cause abrasions and are not recommended.",
+   "Bumblefoot often reflects obesity, poor perches and a vitamin A-poor diet."
+  ],
+  "traditionalNotes": [
+   "Natural wooden perches from safe, pesticide-free trees are a good traditional practice."
+  ],
+  "safetyFlags": [
+   "Avoid cotton rope and thread toys that can wrap around toes and cut off circulation.",
+   "Never cut nails into the quick — they bleed."
+  ],
+  "seeVetIf": [
+   "Limping, holding a foot up or not gripping",
+   "Swollen toes or a swollen leg above a ring",
+   "Scabs or open sores on the soles"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "feet-nails"
+  ],
+  "color": "#6b6f73",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.15,
+     0.32,
+     0.06
+    ],
+    "scale": [
+     0.08,
+     0.025,
+     0.04
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "uropygial-gland",
+  "name": "Preen gland",
+  "latin": "Glandula uropygialis",
+  "system": "integumentary",
+  "function": "A small two-lobed oil gland on the top of the tail base. The bird squeezes oil from it with its beak and spreads it during preening. Present in African greys and most parrots; absent or vestigial in some species such as Amazon parrots and the hyacinth macaw.",
+  "commonConditions": [
+   "Impaction or swelling",
+   "Abscess or infection",
+   "Tumours (more often in older or obese birds, e.g. budgerigars)"
+  ],
+  "careTips": [
+   "A healthy gland is small, symmetrical and covered by feathers; it should not look red or swollen.",
+   "Good diet (enough vitamin A) supports a healthy gland."
+  ],
+  "vetNotes": [
+   "A swelling here is often mistaken for a tumour or vice versa — a vet should examine any lump."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never squeeze or lance a swollen preen gland at home."
+  ],
+  "seeVetIf": [
+   "Swelling, redness, bleeding or the bird picking constantly at the tail base"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "uropygial-gland"
+  ],
+  "color": "#e0b25b",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.481,
+     0.754,
+     0
+    ],
+    "scale": [
+     0.03,
+     0.025,
+     0.03
+    ]
+   }
+  ]
+ },
+ {
+  "id": "skull",
+  "name": "Skull",
+  "latin": "Cranium",
+  "system": "skeletal",
+  "function": "A light, thin-walled skull with very large eye sockets separated by a thin bony plate. The braincase sits behind the eyes and the ear openings lie just behind and below them.",
+  "commonConditions": [
+   "Head trauma from flying into windows, mirrors or ceiling fans",
+   "Infraorbital sinus infections affecting the soft tissue around the eyes"
+  ],
+  "careTips": [
+   "Make windows and mirrors visible with decals or curtains and switch off ceiling fans when the bird is out."
+  ],
+  "vetNotes": [
+   "After head trauma, look for unequal pupils, blood in the eyes or ears, and balance problems."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Keep a bird that has hit its head warm, dark and quiet and contact a vet; do not give food or water if it cannot hold its head up."
+  ],
+  "seeVetIf": [
+   "Any crash into a window, wall or fan followed by unsteadiness or sleepiness",
+   "Bleeding from the mouth, nostrils or ears"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "skull"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.58,
+     1.44,
+     0
+    ],
+    "scale": [
+     0.12,
+     0.11,
+     0.1
+    ]
+   }
+  ]
+ },
+ {
+  "id": "craniofacial-hinge",
+  "name": "Craniofacial hinge (kinetic skull)",
+  "latin": "Articulatio craniofacialis",
+  "system": "skeletal",
+  "function": "A flexible joint between the upper beak and the skull that lets the upper beak lift independently (cranial kinesis). It gives parrots their powerful, precise bite and lets them crack hard nuts.",
+  "commonConditions": [
+   "Trauma or dislocation from fights or being caught in cage wire",
+   "Arthritis or stiffness in older birds"
+  ],
+  "careTips": [
+   "Watch the bird eat: the upper beak should lift smoothly and evenly."
+  ],
+  "vetNotes": [
+   "Injuries here can stop a bird eating and need early veterinary treatment."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never hold a bird by the beak or pull on it."
+  ],
+  "seeVetIf": [
+   "Upper beak looks crooked, droops or the bird stops cracking food",
+   "Blood at the base of the beak"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "craniofacial-hinge"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.7,
+     1.45,
+     0
+    ],
+    "scale": [
+     0.025,
+     0.025,
+     0.05
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mandible",
+  "name": "Lower jaw",
+  "latin": "Mandibula",
+  "system": "skeletal",
+  "function": "The lower jaw, covered by the lower beak (gnathotheca). It works against the upper beak to crack, scoop and peel food, and moves side to side as well as up and down.",
+  "commonConditions": [
+   "Fractures",
+   "Overgrown or misaligned lower beak",
+   "Infections at the jaw joint"
+  ],
+  "careTips": [
+   "Offer foods of different textures so the bird exercises its jaw."
+  ],
+  "vetNotes": [
+   "Misaligned jaws in chicks (\"scissor beak\") are often corrected best while the bird is young."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Hand-feeding chicks from one side only for long periods has been linked to beak deviation — vary the side."
+  ],
+  "seeVetIf": [
+   "Bird drops food, cannot close its beak or the beak tips cross"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "mandible"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.69,
+     1.25,
+     0
+    ],
+    "scale": [
+     0.06,
+     0.035,
+     0.05
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cervical-vertebrae",
+  "name": "Neck vertebrae",
+  "latin": "Vertebrae cervicales",
+  "system": "skeletal",
+  "function": "Around 12 small, highly mobile neck vertebrae let a parrot turn its head almost backwards to preen and look around without moving its body.",
+  "commonConditions": [
+   "Neck injuries from falls or fan strikes",
+   "Twisted neck or head tilt (often from inner-ear or brain disease rather than the bones)"
+  ],
+  "careTips": [
+   "Support the head gently when handling; never grasp the neck tightly."
+  ],
+  "vetNotes": [
+   "A head tilt is a neurological sign and needs a vet, even if the bird is eating."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never swing or shake a bird to make it let go of a finger."
+  ],
+  "seeVetIf": [
+   "Head tilt, twisted neck or the bird cannot hold its head up"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cervical-vertebrae"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.08,
+      1.25,
+      0
+     ],
+     [
+      0.22,
+      1.31,
+      0
+     ],
+     [
+      0.36,
+      1.36,
+      0
+     ],
+     [
+      0.48,
+      1.4,
+      0
+     ]
+    ],
+    "radius": 0.025
+   }
+  ]
+ },
+ {
+  "id": "synsacrum",
+  "name": "Synsacrum & pelvis",
+  "latin": "Synsacrum et pelvis",
+  "system": "skeletal",
+  "function": "The lower back vertebrae fuse with the pelvic bones into one rigid plate, the synsacrum. It anchors the legs and holds the kidneys in hollows on its underside. Female birds have a wide-open pelvis (no pubic symphysis), which allows eggs to pass.",
+  "commonConditions": [
+   "Kidney swelling or tumours pressing on leg nerves that run through the synsacrum, causing lameness",
+   "Pelvic fractures from trauma"
+  ],
+  "careTips": [
+   "Weight-bearing exercise (climbing, perching) keeps the hips and legs strong."
+  ],
+  "vetNotes": [
+   "Sudden one-sided leg weakness can be caused by an enlarged kidney or gonad pressing on the sciatic nerve."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not press hard on the lower back when holding a bird."
+  ],
+  "seeVetIf": [
+   "Weakness or paralysis of one or both legs"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "synsacrum"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.184,
+     0.994,
+     0
+    ],
+    "to": [
+     -0.396,
+     0.782,
+     0
+    ],
+    "radius": 0.04
+   }
+  ]
+ },
+ {
+  "id": "pygostyle",
+  "name": "Pygostyle (tail bone)",
+  "latin": "Pygostylus",
+  "system": "skeletal",
+  "function": "The last tail vertebrae fused into a small blade-shaped bone that anchors the tail feathers and tail muscles.",
+  "commonConditions": [
+   "Tail-base injuries from being caught by the tail",
+   "Fractures from falls"
+  ],
+  "careTips": [
+   "Never catch or hold a bird by the tail feathers."
+  ],
+  "vetNotes": [
+   "Damage here can stop tail feathers growing back normally."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Pulling the tail can rip out feathers and injure the bone."
+  ],
+  "seeVetIf": [
+   "Tail droops, is held to one side, or feathers do not regrow"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pygostyle"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.46,
+     0.662,
+     0
+    ],
+    "scale": [
+     0.03,
+     0.03,
+     0.025
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ribs",
+  "name": "Ribs",
+  "latin": "Costae",
+  "system": "skeletal",
+  "function": "Two-part ribs with backward-pointing uncinate processes that overlap like braces. Birds have no diaphragm: the ribs and keel move to pump air through the air sacs, so the chest must be free to move for the bird to breathe.",
+  "commonConditions": [
+   "Rib fractures from rough handling or falls",
+   "Breathing difficulty if the body is held too tightly"
+  ],
+  "careTips": [
+   "When holding a bird in a towel, never squeeze the chest — keep your grip on the head/neck area and let the body move."
+  ],
+  "vetNotes": [
+   "A bird restrained too firmly can suffocate within minutes because it cannot move its ribs to breathe."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never wrap or bind a bird's body tightly."
+  ],
+  "seeVetIf": [
+   "Breathing with an open beak or tail bobbing after being handled"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "ribs"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.007,
+     1.185,
+     0.05
+    ],
+    "to": [
+     0.156,
+     0.966,
+     0.11
+    ],
+    "radius": 0.012,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.099,
+     1.277,
+     0.05
+    ],
+    "to": [
+     0.255,
+     1.065,
+     0.1
+    ],
+    "radius": 0.012,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.085,
+     1.093,
+     0.05
+    ],
+    "to": [
+     0.057,
+     0.895,
+     0.1
+    ],
+    "radius": 0.012,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "keel",
+  "name": "Keel (sternum)",
+  "latin": "Carina sterni",
+  "system": "skeletal",
+  "function": "The large breastbone with a central ridge (keel) that anchors the flight muscles. Running a finger along the keel is the best home check of body condition.",
+  "commonConditions": [
+   "Keel fractures or splits (common in clipped birds that fall onto the chest)",
+   "Very prominent keel from muscle loss (illness, poor diet)",
+   "Keel hidden under fat (obesity)"
+  ],
+  "careTips": [
+   "Feel the keel weekly: it should be easy to find, with rounded muscle either side — not sharp like a knife, and not buried under fat.",
+   "Weigh the bird weekly on a kitchen scale (grams) and keep a log; African greys are typically 400–600 g."
+  ],
+  "vetNotes": [
+   "Weight loss of about 10% is significant in a bird and needs investigation."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "A bird that splits its keel when it falls needs a vet; these wounds reopen easily."
+  ],
+  "seeVetIf": [
+   "Keel feels sharp or the bird has lost weight on the scale",
+   "Wound, scab or bruising over the keel"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "keel"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "box",
+    "pos": [
+     0.219,
+     0.931,
+     0
+    ],
+    "size": [
+     0.42,
+     0.08,
+     0.015
+    ],
+    "rot": [
+     0,
+     0,
+     0.785
+    ]
+   }
+  ]
+ },
+ {
+  "id": "furcula",
+  "name": "Wishbone (furcula)",
+  "latin": "Furcula",
+  "system": "skeletal",
+  "function": "The fused collarbones that act as a spring between the shoulders during flight. In African greys it is a slender V-shape; it is reduced or absent in some other parrot species.",
+  "commonConditions": [
+   "Fractures from collisions"
+  ],
+  "careTips": [
+   "Prevent crashes: bird-proof the room before free flight."
+  ],
+  "vetNotes": [
+   "Shoulder-girdle fractures often show as a dropped wing and need X-rays."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not try to splint wing or shoulder injuries at home; confine the bird in a small, padded box and go to a vet."
+  ],
+  "seeVetIf": [
+   "Bird cannot fly or lift one wing after a collision"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "furcula"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.283,
+     1.263,
+     0.08
+    ],
+    "to": [
+     0.354,
+     1.136,
+     0
+    ],
+    "radius": 0.01,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "shoulder-girdle",
+  "name": "Coracoid & scapula",
+  "latin": "Os coracoideum et scapula",
+  "system": "skeletal",
+  "function": "The strong coracoid bones brace the shoulders against the sternum; the thin, blade-like scapula lies along the ribs. Together with the furcula they form the triosseal canal, the \"pulley\" through which the wing-raising muscle tendon runs.",
+  "commonConditions": [
+   "Coracoid fractures from flying into windows or walls"
+  ],
+  "careTips": [
+   "Mark glass doors and windows; use curtains while the bird is learning the room."
+  ],
+  "vetNotes": [
+   "Coracoid fractures are a classic window-strike injury; the bird often cannot gain height."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not throw a bird into the air to \"test\" if it can fly."
+  ],
+  "seeVetIf": [
+   "Wing droop or inability to fly after a crash"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "shoulder-girdle"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.226,
+     1.319,
+     0.09
+    ],
+    "to": [
+     0.318,
+     1.086,
+     0.04
+    ],
+    "radius": 0.015,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.163,
+     1.355,
+     0.07
+    ],
+    "to": [
+     -0.085,
+     1.136,
+     0.05
+    ],
+    "radius": 0.012,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "humerus",
+  "name": "Humerus (upper wing)",
+  "latin": "Humerus",
+  "system": "skeletal",
+  "function": "The upper wing bone. It is pneumatic: hollow and connected to the clavicular air sac, so it is light but part of the breathing system.",
+  "commonConditions": [
+   "Fractures (often from falls or getting a wing caught)",
+   "Air-sac infection spreading into the bone"
+  ],
+  "careTips": [
+   "Remove gaps in cages and furniture where a wing can be trapped."
+  ],
+  "vetNotes": [
+   "Because it connects with the air sacs, an open fracture of the humerus can let infection into the respiratory system."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never pull on a trapped wing — gently free the bird and seek help."
+  ],
+  "seeVetIf": [
+   "Wing hangs, swells or is held at an odd angle"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "humerus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.198,
+     1.319,
+     0.17
+    ],
+    "to": [
+     0.035,
+     1.015,
+     0.2
+    ],
+    "radius": 0.018,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "radius-ulna",
+  "name": "Radius & ulna (forearm)",
+  "latin": "Radius et ulna",
+  "system": "skeletal",
+  "function": "The two forearm bones of the wing. The secondary flight feathers attach along the ulna.",
+  "commonConditions": [
+   "Fractures",
+   "Elbow dislocation"
+  ],
+  "careTips": [
+   "Make sure cage doors and toys have no gaps that can trap a wing."
+  ],
+  "vetNotes": [
+   "The ulna is one of the sites vets may use for an intraosseous (bone) drip in very sick birds."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not attempt home splinting."
+  ],
+  "seeVetIf": [
+   "Swelling or bruising of the forearm, or the bird will not use the wing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "radius-ulna"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.035,
+     1.015,
+     0.2
+    ],
+    "to": [
+     0.191,
+     1.213,
+     0.23
+    ],
+    "radius": 0.014,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "carpometacarpus",
+  "name": "Wing tip (carpometacarpus & digits)",
+  "latin": "Carpometacarpus et phalanges",
+  "system": "skeletal",
+  "function": "Fused hand bones and small digits that form the wing tip and carry the primary flight feathers.",
+  "commonConditions": [
+   "Wing-tip trauma and bleeding (often in clipped birds that fall)",
+   "Swelling of the wrist joint"
+  ],
+  "careTips": [
+   "Check wing tips after falls; small wounds here bleed and scab repeatedly."
+  ],
+  "vetNotes": [
+   "Chronic wing-tip trauma is a common reason vets advise against heavy wing clipping."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "A bleeding wing tip needs pressure and a vet; bandaging at home can be too tight."
+  ],
+  "seeVetIf": [
+   "Wound or bleeding at the wing tip",
+   "Wrist swollen or hot"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "carpometacarpus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.191,
+     1.213,
+     0.23
+    ],
+    "to": [
+     -0.064,
+     1.044,
+     0.22
+    ],
+    "radius": 0.012,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "femur",
+  "name": "Femur (thigh)",
+  "latin": "Femur",
+  "system": "skeletal",
+  "function": "The short thigh bone, hidden inside the body wall and feathers. In laying females, the leg bones and other bones store extra calcium (medullary bone) for eggshell production.",
+  "commonConditions": [
+   "Fractures",
+   "Weak bones from calcium/vitamin D3 deficiency (metabolic bone disease)"
+  ],
+  "careTips": [
+   "Provide a balanced pelleted diet and appropriate sunlight or avian UVB lighting for calcium metabolism."
+  ],
+  "vetNotes": [
+   "Folding or bending bones in young birds point to nutritional bone disease."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Window glass blocks UVB — sunlight through glass does not help vitamin D production."
+  ],
+  "seeVetIf": [
+   "Lameness or the bird cannot perch"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "femur"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.12,
+     0.87,
+     0.09
+    ],
+    "to": [
+     0.08,
+     0.8,
+     0.09
+    ],
+    "radius": 0.022,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "tibiotarsus",
+  "name": "Tibiotarsus (lower leg)",
+  "latin": "Tibiotarsus",
+  "system": "skeletal",
+  "function": "The long, visible lower leg bone (the \"drumstick\"), formed by the tibia fused with some ankle bones. The fibula is only a thin splint.",
+  "commonConditions": [
+   "Fractures (one of the most common bird fractures)",
+   "Injury from a tight or caught leg ring"
+  ],
+  "careTips": [
+   "Check leg rings (bands) monthly: they should move freely and not cut into the skin."
+  ],
+  "vetNotes": [
+   "A swollen leg above a ring is an emergency; the ring may need cutting off by a vet with special tools."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not try to cut a tight ring off yourself — it is easy to break the leg."
+  ],
+  "seeVetIf": [
+   "Leg swelling, especially around a ring",
+   "Bird holds a leg up or the leg dangles"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tibiotarsus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.09,
+     0.79,
+     0.08
+    ],
+    "to": [
+     0.12,
+     0.5,
+     0.07
+    ],
+    "radius": 0.016,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "tarsometatarsus-digits",
+  "name": "Tarsometatarsus & toe bones",
+  "latin": "Tarsometatarsus et phalanges",
+  "system": "skeletal",
+  "function": "The short \"shin\" below the ankle joint and the four toes. In parrots toes 1 and 4 face backwards and 2 and 3 forwards (zygodactyl), allowing the foot to grip branches and hold food like a hand.",
+  "commonConditions": [
+   "Toe fractures",
+   "Arthritis in older birds",
+   "Constriction injuries from threads and fibres"
+  ],
+  "careTips": [
+   "Watch how the bird holds food and perches; most parrots prefer one foot (\"left- or right-footed\")."
+  ],
+  "vetNotes": [
+   "Old birds with arthritis benefit from wider, flatter perches and ramps."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Remove loose threads and frayed rope from toys."
+  ],
+  "seeVetIf": [
+   "Swollen, discoloured or cold toes"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tarsometatarsus-digits"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.12,
+     0.5,
+     0.07
+    ],
+    "to": [
+     0.13,
+     0.36,
+     0.065
+    ],
+    "radius": 0.015,
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.15,
+     0.32,
+     0.065
+    ],
+    "scale": [
+     0.07,
+     0.02,
+     0.03
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "pectoralis",
+  "name": "Pectoral (breast) muscle",
+  "latin": "Musculus pectoralis",
+  "system": "muscular",
+  "function": "The largest muscle in the body, attached to the keel; it pulls the wing down for the power stroke of flight. It is also the main site vets use for injections.",
+  "commonConditions": [
+   "Muscle wasting from illness or lack of exercise",
+   "Fat deposits over the breast in overweight birds",
+   "Bruising after falls"
+  ],
+  "careTips": [
+   "Give daily out-of-cage exercise — flying, climbing or flapping games.",
+   "Use the keel/breast-muscle check weekly together with weighing."
+  ],
+  "vetNotes": [
+   "Breast muscle condition is scored by feeling the keel; loss is an early sign of chronic disease."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never give injections at home unless a vet has trained you."
+  ],
+  "seeVetIf": [
+   "Breast feels sunken, or a lump appears under the breast skin"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pectoralis"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.177,
+     0.973,
+     0.065
+    ],
+    "scale": [
+     0.24,
+     0.08,
+     0.065
+    ],
+    "rot": [
+     0,
+     0,
+     0.785
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "supracoracoideus",
+  "name": "Supracoracoideus (wing-raising muscle)",
+  "latin": "Musculus supracoracoideus",
+  "system": "muscular",
+  "function": "A deep breast muscle under the pectoralis. Its tendon runs up through the triosseal canal at the shoulder like a rope over a pulley, so a muscle on the underside of the body raises the wing.",
+  "commonConditions": [
+   "Injury after shoulder trauma"
+  ],
+  "careTips": [
+   "Flapping exercise in clipped birds helps keep this muscle strong."
+  ],
+  "vetNotes": [
+   "Damage to the shoulder pulley system can leave a bird unable to lift its wing."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Shoulder injuries need X-rays and rest prescribed by a vet."
+  ],
+  "seeVetIf": [
+   "Bird cannot raise one wing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "supracoracoideus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.17,
+     1.022,
+     0.035
+    ],
+    "scale": [
+     0.16,
+     0.05,
+     0.03
+    ],
+    "rot": [
+     0,
+     0,
+     0.785
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "jaw-muscles",
+  "name": "Jaw muscles",
+  "latin": "Musculi adductores mandibulae",
+  "system": "muscular",
+  "function": "Powerful muscles on the sides of the head that close the beak and move the kinetic upper beak. Large macaws can crack palm nuts; an African grey bite can easily injure a finger.",
+  "commonConditions": [
+   "Weakness after neurological disease or trauma"
+  ],
+  "careTips": [
+   "Offer hard foods and chewing toys appropriate to the bird's size.",
+   "Use positive training (target training, step-up) rather than punishment to reduce bites."
+  ],
+  "vetNotes": [
+   "Inability to crack familiar foods can be an early sign of illness."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Children should be supervised — a parrot bite can be serious."
+  ],
+  "seeVetIf": [
+   "Bird drops food or cannot crack foods it normally eats"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "jaw-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.6,
+     1.37,
+     0.08
+    ],
+    "scale": [
+     0.05,
+     0.04,
+     0.03
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "neck-muscles",
+  "name": "Neck muscles",
+  "latin": "Musculi colli",
+  "system": "muscular",
+  "function": "Many small muscles that move the flexible neck for preening, feeding and climbing, and help pump food through the crop when feeding chicks or regurgitating to a mate.",
+  "commonConditions": [
+   "Strains from rough handling"
+  ],
+  "careTips": [
+   "Hold birds so the head is controlled gently between thumb and finger in a towel, never by the neck alone."
+  ],
+  "vetNotes": [
+   "Head bobbing during regurgitation is normal courtship/feeding behaviour; head tremors are not."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Avoid sudden jerking movements while holding the bird."
+  ],
+  "seeVetIf": [
+   "Head tremors or stiff neck"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "neck-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.12,
+     1.27,
+     0
+    ],
+    "to": [
+     0.45,
+     1.38,
+     0
+    ],
+    "radius": 0.07
+   }
+  ]
+ },
+ {
+  "id": "wing-muscles",
+  "name": "Wing & patagial muscles",
+  "latin": "Musculi alae et patagii",
+  "system": "muscular",
+  "function": "Muscles of the arm and forearm fold and extend the wing; the skin web at the front of the elbow (patagium) is held taut by small muscles and an elastic ligament to form the leading edge of the wing.",
+  "commonConditions": [
+   "Tears of the patagium from collisions",
+   "Stiffness after long periods without exercise"
+  ],
+  "careTips": [
+   "Allow full wing stretches every day — the cage should be wide enough to open both wings."
+  ],
+  "vetNotes": [
+   "Patagial wounds heal poorly if the wing is not managed correctly."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never tie or tape wings together at home."
+  ],
+  "seeVetIf": [
+   "Wound at the front edge of the wing",
+   "Bird stops stretching one wing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "wing-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.198,
+     1.291,
+     0.17
+    ],
+    "to": [
+     0.071,
+     1.051,
+     0.19
+    ],
+    "radius": 0.04,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "leg-muscles",
+  "name": "Leg (thigh & drumstick) muscles",
+  "latin": "Musculi membri pelvici",
+  "system": "muscular",
+  "function": "Thigh and drumstick muscles power climbing, walking and the strong grip. Tendons run down to the toes and lock the grip when the leg bends, so a sleeping bird stays on its perch.",
+  "commonConditions": [
+   "Weakness from kidney or gonad enlargement, lead poisoning or calcium deficiency",
+   "Muscle loss in caged, inactive birds"
+  ],
+  "careTips": [
+   "Provide a variety of perches, ladders and swings to encourage climbing."
+  ],
+  "vetNotes": [
+   "A bird that sleeps on the cage floor or cannot grip has a serious problem."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Remove grates and wire floors that trap toes."
+  ],
+  "seeVetIf": [
+   "Bird cannot grip the perch, falls or sits on the floor"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "leg-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0,
+     0.86,
+     0.09
+    ],
+    "scale": [
+     0.09,
+     0.06,
+     0.05
+    ],
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.09,
+     0.76,
+     0.08
+    ],
+    "to": [
+     0.11,
+     0.6,
+     0.07
+    ],
+    "radius": 0.025,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "abdominal-muscles",
+  "name": "Abdominal muscles",
+  "latin": "Musculi abdominis",
+  "system": "muscular",
+  "function": "Thin muscles of the belly wall that help push air out of the air sacs and help lay eggs and pass droppings.",
+  "commonConditions": [
+   "Abdominal hernia (soft swelling of the belly), mostly in chronically egg-laying females",
+   "Swollen abdomen from fluid, egg, tumour or enlarged liver"
+  ],
+  "careTips": [
+   "A gently rounded belly is normal; any swelling or straining is not."
+  ],
+  "vetNotes": [
+   "Abdominal swelling in a bird compresses the air sacs and can cause breathing difficulty."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not press on a swollen abdomen or try to \"squeeze out\" an egg."
+  ],
+  "seeVetIf": [
+   "Swollen belly, straining or tail bobbing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "abdominal-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.049,
+     0.817,
+     0
+    ],
+    "scale": [
+     0.15,
+     0.03,
+     0.11
+    ],
+    "rot": [
+     0,
+     0,
+     0.785
+    ]
+   }
+  ]
+ },
+ {
+  "id": "brain",
+  "name": "Brain",
+  "latin": "Encephalon",
+  "system": "organs",
+  "function": "Controls movement, senses and behaviour. Parrots have a relatively large forebrain; African greys are well known for problem-solving and learning words with meaning.",
+  "commonConditions": [
+   "Seizures (in greys often from low blood calcium; also lead/zinc poisoning, liver disease)",
+   "Head trauma",
+   "Proventricular dilatation disease (avian bornavirus) affecting nerves"
+  ],
+  "careTips": [
+   "Mental stimulation every day: foraging, training, new toys rotated weekly and social time.",
+   "Parrots need about 10–12 hours of quiet darkness for sleep."
+  ],
+  "vetNotes": [
+   "Any seizure in a grey parrot should prompt a blood calcium test."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "During a seizure, place the bird in a padded box in a dark, quiet place and go to a vet; do not put anything in its beak."
+  ],
+  "seeVetIf": [
+   "Seizure, falling off the perch, twitching or head tilt",
+   "Sudden blindness or circling"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "brain"
+  ],
+  "color": "#e8b8b0",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.55,
+     1.48,
+     0
+    ],
+    "scale": [
+     0.07,
+     0.06,
+     0.065
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eyes",
+  "name": "Eyes",
+  "latin": "Oculi",
+  "system": "organs",
+  "function": "Large eyes with excellent colour vision, including ultraviolet. Parrots can rapidly constrict and dilate the pupil voluntarily (\"pinning\") when excited or aroused. African grey irises are dark in juveniles and turn pale yellow as they mature.",
+  "commonConditions": [
+   "Conjunctivitis (red, swollen eyelids)",
+   "Swelling around the eye from sinus infection",
+   "Eye injuries"
+  ],
+  "careTips": [
+   "Eyes should be bright, round, clear and equal; eyelids should not be crusty or swollen."
+  ],
+  "vetNotes": [
+   "Eye and eyelid problems in parrots are often linked to sinus or respiratory disease, including chlamydiosis."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never put human eye drops, breast milk or herbal juices into a bird's eye."
+  ],
+  "seeVetIf": [
+   "Eye closed, cloudy, weeping or swollen",
+   "Rubbing the face on the perch"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "eyes"
+  ],
+  "color": "#3b3b3b",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.64,
+     1.47,
+     0.1
+    ],
+    "scale": [
+     0.035,
+     0.035,
+     0.03
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "ears",
+  "name": "Ear openings",
+  "latin": "Meatus acusticus externus",
+  "system": "organs",
+  "function": "Parrots have no external ear flap; a small round ear opening lies behind and slightly below each eye, hidden under feathers.",
+  "commonConditions": [
+   "Ear infections (uncommon)",
+   "Discharge from head trauma"
+  ],
+  "careTips": [
+   "Normally no care is needed — do not clean inside the ears."
+  ],
+  "vetNotes": [
+   "A head tilt with ear discharge needs a vet examination."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never insert cotton buds or liquids into a bird's ear."
+  ],
+  "seeVetIf": [
+   "Discharge, swelling or feather loss around the ear",
+   "Head tilt"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "ears"
+  ],
+  "color": "#d99a8a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.52,
+     1.42,
+     0.1
+    ],
+    "scale": [
+     0.02,
+     0.02,
+     0.015
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "infraorbital-sinus",
+  "name": "Infraorbital sinus",
+  "latin": "Sinus infraorbitalis",
+  "system": "organs",
+  "function": "A large air-filled sinus with many branches running around the eyes, under the skin of the face and into the upper beak. It connects with the nasal cavity and drains slowly, so infections settle easily.",
+  "commonConditions": [
+   "Sinusitis — swelling around or below the eye, discharge, sneezing",
+   "Sinus abscesses linked to vitamin A deficiency"
+  ],
+  "careTips": [
+   "Feed a diet rich in vitamin A sources (pellets, orange and dark-green vegetables) — the main prevention.",
+   "Keep the bird away from smoke, dust and draughts."
+  ],
+  "vetNotes": [
+   "Treatment often involves sinus flushing and specific medicines; chronic cases can take weeks."
+  ],
+  "traditionalNotes": [
+   "Steam inhalation is a home practice; plain warm humid air may help comfort, but scented oils are dangerous."
+  ],
+  "safetyFlags": [
+   "Do not use menthol, eucalyptus or other aromatic oils near birds."
+  ],
+  "seeVetIf": [
+   "Swelling around the eye or face",
+   "Discharge from nostrils or eyes"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "infraorbital-sinus"
+  ],
+  "color": "#e3c4b8",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.68,
+     1.42,
+     0.065
+    ],
+    "scale": [
+     0.04,
+     0.04,
+     0.03
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "tongue-oropharynx",
+  "name": "Tongue, choana & mouth",
+  "latin": "Lingua, choana et oropharynx",
+  "system": "organs",
+  "function": "The thick, muscular, dry tongue (supported by the entoglossal bone) manipulates food and helps make sounds. The choana is a slit in the roof of the mouth fringed with small papillae that connects the mouth with the nasal cavity. Birds have no soft palate, teeth or epiglottis.",
+  "commonConditions": [
+   "White plaques in the mouth (vitamin A deficiency, candidiasis or trichomoniasis)",
+   "Blunted or missing choanal papillae (a sign of vitamin A deficiency)",
+   "Burns from hot food or electrical cords"
+  ],
+  "careTips": [
+   "Never offer food or drink straight from the cooker or very hot hand-feeding formula.",
+   "Do not let the bird share food from your mouth — human mouth bacteria and yeasts are harmful to birds."
+  ],
+  "vetNotes": [
+   "A vet checks the choanal papillae during routine examination as a nutrition indicator."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Keep electrical cords out of reach — chewing can cause mouth burns and electrocution."
+  ],
+  "seeVetIf": [
+   "White spots, swelling or bad smell in the mouth",
+   "Bird stops eating or flicks food away"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tongue-oropharynx"
+  ],
+  "color": "#d58b8b",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.7,
+     1.3,
+     0
+    ],
+    "scale": [
+     0.06,
+     0.03,
+     0.035
+    ]
+   }
+  ]
+ },
+ {
+  "id": "trachea",
+  "name": "Trachea (windpipe)",
+  "latin": "Trachea",
+  "system": "organs",
+  "function": "A long tube of complete bony-cartilage rings running down the neck to the syrinx. The opening (glottis) is at the base of the tongue and there is no epiglottis, so inhaled seeds and foreign bodies are a risk.",
+  "commonConditions": [
+   "Inhaled seed or other foreign body",
+   "Tracheitis from smoke or infection",
+   "Aspergillosis plaques (fungal)"
+  ],
+  "careTips": [
+   "Hand-feed chicks only with proper training — formula can easily go down the windpipe.",
+   "No smoking indoors near birds."
+  ],
+  "vetNotes": [
+   "Sudden clicking breathing or loss of voice can mean an inhaled foreign body or a fungal plug."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never syringe liquid into a bird's beak quickly — it can be inhaled."
+  ],
+  "seeVetIf": [
+   "Clicking, wheezing or open-mouth breathing",
+   "Change or loss of voice"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "trachea"
+  ],
+  "color": "#e7c9b5",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.64,
+      1.3,
+      0
+     ],
+     [
+      0.48,
+      1.26,
+      0
+     ],
+     [
+      0.34,
+      1.2,
+      0
+     ],
+     [
+      0.247,
+      1.157,
+      0
+     ]
+    ],
+    "radius": 0.015
+   }
+  ]
+ },
+ {
+  "id": "syrinx",
+  "name": "Syrinx (voice box)",
+  "latin": "Syrinx",
+  "system": "organs",
+  "function": "The bird's voice organ, deep in the chest where the trachea divides into the two main bronchi. Membranes and muscles here, with the tongue and beak shaping the sound, let African greys copy speech and whistles.",
+  "commonConditions": [
+   "Fungal granuloma (aspergillosis) at the syrinx",
+   "Inflammation from irritants"
+  ],
+  "careTips": [
+   "Good ventilation and clean, dry, mould-free food and bedding protect the airways."
+  ],
+  "vetNotes": [
+   "A changed, hoarse or lost voice is an important early sign of syringeal aspergillosis in greys."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not assume a quiet bird is \"just sulking\"."
+  ],
+  "seeVetIf": [
+   "Change in voice, clicking or squeaking while breathing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "syrinx"
+  ],
+  "color": "#d9a68f",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.247,
+     1.157,
+     0
+    ],
+    "scale": [
+     0.025,
+     0.025,
+     0.025
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lungs",
+  "name": "Lungs",
+  "latin": "Pulmones",
+  "system": "organs",
+  "function": "Small, rigid lungs fixed against the ribs along the back. Air flows through them in one direction, driven by the air sacs, which makes bird breathing very efficient — and very sensitive to airborne toxins.",
+  "commonConditions": [
+   "Pneumonia (bacterial or fungal)",
+   "Toxic injury from fumes (overheated non-stick cookware, smoke, aerosols, kerosene/generator fumes)",
+   "Hypersensitivity in macaws exposed to cockatoo/grey powder down"
+  ],
+  "careTips": [
+   "Keep birds out of the kitchen and away from cooking smoke, mosquito coils, incense and aerosol sprays.",
+   "Count resting breathing while the bird sleeps or perches calmly; learn what is normal for your bird."
+  ],
+  "vetNotes": [
+   "Birds are so sensitive to airborne toxins that fume exposure can kill within minutes."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Overheated PTFE (non-stick, \"Teflon\") pans release fumes that can kill birds quickly — even in another room."
+  ],
+  "seeVetIf": [
+   "Tail bobbing, open-mouth breathing or breathing noises",
+   "Any exposure to smoke or fumes followed by weakness"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lungs"
+  ],
+  "color": "#ef9fa6",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0,
+     1.192,
+     0.05
+    ],
+    "scale": [
+     0.13,
+     0.04,
+     0.045
+    ],
+    "rot": [
+     0,
+     0,
+     0.785
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "air-sacs",
+  "name": "Air sacs",
+  "latin": "Sacci pneumatici",
+  "system": "organs",
+  "function": "Thin, balloon-like sacs (usually nine) that fill much of the body cavity and extend into some bones. They act as bellows, moving air through the lungs, and help cool the bird. Birds have no diaphragm.",
+  "commonConditions": [
+   "Aspergillosis (fungal infection), especially in African greys and Amazons",
+   "Air-sacculitis from bacteria or chlamydia",
+   "Air-sac rupture causing air under the skin (\"subcutaneous emphysema\")"
+  ],
+  "careTips": [
+   "Avoid mouldy feed, bedding and corn cobs; store seeds, groundnuts and grains dry and use them quickly.",
+   "Clean the cage floor daily so droppings and food do not go mouldy."
+  ],
+  "vetNotes": [
+   "Air-sac infections develop slowly and silently; many birds show signs only when advanced.",
+   "An X-ray, endoscopy and blood tests are used to diagnose."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never block or bandage a bird's body tightly — it needs its body wall to move to breathe."
+  ],
+  "seeVetIf": [
+   "Tail bobbing, open-beak breathing at rest, tiring quickly",
+   "A puffy, air-filled swelling under the skin"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "air-sacs"
+  ],
+  "color": "#f5d7da",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.12,
+     0.888,
+     0.08
+    ],
+    "scale": [
+     0.18,
+     0.07,
+     0.06
+    ],
+    "rot": [
+     0,
+     0,
+     0.785
+    ],
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.311,
+     1.235,
+     0.04
+    ],
+    "scale": [
+     0.05,
+     0.04,
+     0.035
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "crop",
+  "name": "Oesophagus & crop",
+  "latin": "Oesophagus et ingluvies",
+  "system": "organs",
+  "function": "The food pipe runs down the right side of the neck and widens into the crop at the base of the neck, which stores and softens food before digestion. Parents feed chicks, and adults sometimes court, by regurgitating from the crop.",
+  "commonConditions": [
+   "Crop stasis (\"sour crop\") in chicks",
+   "Crop burns from hot hand-feeding formula",
+   "Candidiasis (yeast) and other infections",
+   "Foreign bodies"
+  ],
+  "careTips": [
+   "In hand-fed chicks, check the crop empties between feeds and test formula temperature with a thermometer.",
+   "Regurgitating to a mirror, toy or person is normal hormonal behaviour; vomiting with head-flicking and mess is not."
+  ],
+  "vetNotes": [
+   "A crop that stays full for many hours is a medical problem, not something to wait out."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not massage a full crop vigorously or force-empty it at home — aspiration can be fatal."
+  ],
+  "seeVetIf": [
+   "Crop stays full, smells sour, or the bird vomits",
+   "Wet, food-stained feathers on the head and chest"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "crop"
+  ],
+  "color": "#d58b7e",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.417,
+     1.199,
+     0.04
+    ],
+    "scale": [
+     0.06,
+     0.05,
+     0.06
+    ]
+   }
+  ]
+ },
+ {
+  "id": "proventriculus",
+  "name": "Proventriculus (glandular stomach)",
+  "latin": "Proventriculus",
+  "system": "organs",
+  "function": "The first part of the stomach, which produces acid and digestive enzymes. It lies on the left side of the body cavity above the liver.",
+  "commonConditions": [
+   "Proventricular dilatation disease (PDD, caused by avian bornavirus)",
+   "Macrorhabdus (megabacteria) infection (mainly budgies)",
+   "Ulcers"
+  ],
+  "careTips": [
+   "Watch the droppings for whole undigested seeds — a classic sign of PDD or other stomach disease."
+  ],
+  "vetNotes": [
+   "PDD is diagnosed with X-rays, blood tests and specific testing; there is no cure but some birds are managed long term."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Quarantine new birds — PDD can spread between birds."
+  ],
+  "seeVetIf": [
+   "Whole seeds in droppings",
+   "Regurgitation, weight loss despite eating"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "proventriculus"
+  ],
+  "color": "#d98880",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.028,
+     0.952,
+     -0.03
+    ],
+    "scale": [
+     0.08,
+     0.03,
+     0.03
+    ],
+    "rot": [
+     0,
+     0,
+     0.785
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ventriculus",
+  "name": "Ventriculus (gizzard)",
+  "latin": "Ventriculus",
+  "system": "organs",
+  "function": "The muscular stomach that grinds food, lined by a tough koilin layer. Most parrots hull their seeds and do not need grit.",
+  "commonConditions": [
+   "Grit impaction from offering too much grit",
+   "Swallowed metal (lead, zinc) lodging here and slowly poisoning the bird"
+  ],
+  "careTips": [
+   "Do not offer grit to parrots unless a vet advises it.",
+   "Remove sources of lead and zinc: old paint, curtain weights, fishing weights, galvanised wire and some cheap toys or keys."
+  ],
+  "vetNotes": [
+   "X-rays often show metal pieces in the gizzard in heavy-metal poisoning."
+  ],
+  "traditionalNotes": [
+   "Many keepers believe birds need grit or sand; this is not true for parrots."
+  ],
+  "safetyFlags": [
+   "Never let a bird chew coins, keys, jewellery or old painted surfaces."
+  ],
+  "seeVetIf": [
+   "Weakness, vomiting, green-black or bloody droppings (possible heavy-metal poisoning)"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "ventriculus"
+  ],
+  "color": "#b06a5a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.028,
+     0.839,
+     -0.04
+    ],
+    "scale": [
+     0.05,
+     0.045,
+     0.04
+    ]
+   }
+  ]
+ },
+ {
+  "id": "liver",
+  "name": "Liver",
+  "latin": "Hepar",
+  "system": "organs",
+  "function": "A large two-lobed organ that wraps around the heart in the front of the body cavity. It processes nutrients, stores vitamins and clears toxins. Most parrots, including African greys, have no gall bladder.",
+  "commonConditions": [
+   "Fatty liver disease (hepatic lipidosis) from high-fat seed diets",
+   "Hepatitis from infections (e.g. chlamydia)",
+   "Aflatoxin damage from mouldy groundnuts and grains"
+  ],
+  "careTips": [
+   "Base the diet on pellets and fresh vegetables rather than sunflower seeds and groundnuts.",
+   "Buy groundnuts only for human consumption, store them dry, and throw away any that look mouldy or shrivelled."
+  ],
+  "vetNotes": [
+   "Green urates, overgrown beak and nails, and poor feather quality can all be signs of liver disease."
+  ],
+  "traditionalNotes": [
+   "Milk thistle is popular as a liver supplement; evidence in birds is limited — use only under vet guidance."
+  ],
+  "safetyFlags": [
+   "Do not give human herbal liver tonics without vet advice."
+  ],
+  "seeVetIf": [
+   "Lime-green or yellow urates",
+   "Swollen belly, overgrown beak, bird fluffed and quiet"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "liver"
+  ],
+  "color": "#7a2a24",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.141,
+     1.008,
+     0.05
+    ],
+    "scale": [
+     0.1,
+     0.04,
+     0.05
+    ],
+    "rot": [
+     0,
+     0,
+     0.785
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "spleen",
+  "name": "Spleen",
+  "latin": "Lien",
+  "system": "organs",
+  "function": "A small round organ near the junction of the two stomachs that filters blood and supports immunity.",
+  "commonConditions": [
+   "Enlargement in infections, especially psittacosis (chlamydiosis)"
+  ],
+  "careTips": [
+   "Buy birds from reputable sources and quarantine new birds for at least 30–45 days."
+  ],
+  "vetNotes": [
+   "An enlarged spleen on X-ray in a parrot strongly suggests infection such as chlamydiosis."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Psittacosis can spread to people — wear a mask and gloves when cleaning a sick bird's cage."
+  ],
+  "seeVetIf": [
+   "A quiet bird with green droppings and eye or nasal discharge"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "spleen"
+  ],
+  "color": "#6e2c4a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.035,
+     0.973,
+     0.02
+    ],
+    "scale": [
+     0.015,
+     0.015,
+     0.015
+    ]
+   }
+  ]
+ },
+ {
+  "id": "intestine",
+  "name": "Intestine & pancreas",
+  "latin": "Intestinum et pancreas",
+  "system": "organs",
+  "function": "The intestine absorbs nutrients and water; the pancreas sits in the first loop (duodenum) and makes digestive enzymes and blood-sugar hormones. Parrots have no functional caeca, so their intestine is short and food passes quickly.",
+  "commonConditions": [
+   "Bacterial enteritis (often from contaminated food and water)",
+   "Parasites (Giardia, roundworms in aviary birds)",
+   "Pancreatitis (more common in some species, e.g. cockatiels and Quaker parrots)"
+  ],
+  "careTips": [
+   "Change water and wash bowls daily; remove fresh food after a few hours, sooner in hot weather.",
+   "Wash fruit and vegetables well and use clean drinking water."
+  ],
+  "vetNotes": [
+   "True diarrhoea (unformed faecal part) must be told apart from extra urine (polyuria), which is common with stress or eating juicy fruit."
+  ],
+  "traditionalNotes": [
+   "Bitter leaf (Vernonia amygdalina) water and other herbal drinks are used in parts of Nigeria for gut upsets; there is no good evidence in parrots."
+  ],
+  "safetyFlags": [
+   "Never add garlic, onion or alcohol-based tinctures to a bird's water."
+  ],
+  "seeVetIf": [
+   "Watery droppings for more than a day, blood in droppings, or the bird stops eating"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "intestine"
+  ],
+  "color": "#e5a594",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.198,
+     0.782,
+     0
+    ],
+    "scale": [
+     0.12,
+     0.06,
+     0.08
+    ],
+    "rot": [
+     0,
+     0,
+     0.785
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kidneys",
+  "name": "Kidneys",
+  "latin": "Renes",
+  "system": "organs",
+  "function": "Paired, three-part kidneys lying in hollows of the synsacrum along the back. Birds excrete nitrogen as uric acid, which forms the white \"urates\" part of the dropping, plus clear liquid urine.",
+  "commonConditions": [
+   "Gout (uric acid crystals in joints or organs)",
+   "Kidney damage from dehydration, excess vitamin D3 or calcium, toxins",
+   "Kidney tumours (mainly budgerigars) causing leg weakness"
+  ],
+  "careTips": [
+   "Always provide fresh water; birds dehydrate quickly in Nigerian heat.",
+   "Do not over-supplement vitamins and minerals on top of a pelleted diet."
+  ],
+  "vetNotes": [
+   "Changes in urate colour or texture and increased urine volume are early clues to kidney disease."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Avoid salty human foods (crisps, salted groundnuts, seasoning cubes)."
+  ],
+  "seeVetIf": [
+   "Swollen joints or toes with white nodules",
+   "Large volumes of water in droppings for more than a day",
+   "Leg weakness"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "kidneys"
+  ],
+  "color": "#8c3a2f",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.276,
+     0.902,
+     0.04
+    ],
+    "scale": [
+     0.12,
+     0.025,
+     0.025
+    ],
+    "rot": [
+     0,
+     0,
+     0.785
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "cloaca",
+  "name": "Cloaca & vent",
+  "latin": "Cloaca",
+  "system": "organs",
+  "function": "The shared chamber at the end of the gut, urinary and reproductive tracts. Droppings, urine and eggs all pass out through the vent under the tail.",
+  "commonConditions": [
+   "Cloacal prolapse (pink tissue from the vent) — more common in cockatoos",
+   "Cloacal papillomas (mainly Amazons and macaws)",
+   "Pasted vent from diarrhoea"
+  ],
+  "careTips": [
+   "Look at the vent weekly: feathers should be clean and dry with no swelling or tissue showing.",
+   "Every day, check droppings on a clean paper cage liner — newspaper or plain paper lets you see colour and consistency."
+  ],
+  "vetNotes": [
+   "Prolapse and straining need prompt veterinary care; the cause (egg, hormonal behaviour, infection) must be treated."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not push protruding tissue back in at home; keep it moist with clean saline-soaked gauze and go to a vet."
+  ],
+  "seeVetIf": [
+   "Tissue protruding from the vent",
+   "Straining, blood or a pasted vent"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cloaca"
+  ],
+  "color": "#c98a6b",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.283,
+     0.641,
+     0
+    ],
+    "scale": [
+     0.03,
+     0.03,
+     0.03
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gonads",
+  "name": "Gonads & oviduct",
+  "latin": "Testes; ovarium et oviductus",
+  "system": "organs",
+  "function": "Testes lie inside the body near the front of the kidneys; female parrots have only a left ovary and left oviduct, where the egg is formed and shelled. Male and female African greys look alike — sex is confirmed by a DNA test.",
+  "commonConditions": [
+   "Egg binding (egg stuck in the oviduct)",
+   "Chronic egg laying causing calcium depletion",
+   "Oviduct infection or rupture (egg yolk peritonitis)",
+   "Testicular tumours"
+  ],
+  "careTips": [
+   "Avoid triggering breeding behaviour in single pets: no nest boxes, avoid stroking the back and under the wings, keep 10–12 hours of darkness at night.",
+   "A laying female needs a calcium-rich, balanced diet."
+  ],
+  "vetNotes": [
+   "Hormone implants and environmental changes can be used by vets to stop chronic laying.",
+   "DNA sexing (from a feather or drop of blood) is the safe way to know a grey's sex."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never try to pull or break an egg stuck in the vent."
+  ],
+  "seeVetIf": [
+   "Straining, sitting fluffed on the floor, swollen belly or tail bobbing in a female",
+   "Laying continuously"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "gonads"
+  ],
+  "color": "#e2b0a0",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.127,
+     0.994,
+     0.03
+    ],
+    "scale": [
+     0.025,
+     0.015,
+     0.015
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "heart",
+  "name": "Heart",
+  "latin": "Cor",
+  "system": "circulatory",
+  "function": "A four-chambered heart, proportionally larger than in mammals and beating very fast (often several hundred beats per minute at rest in medium parrots). It sits low in the chest, partly wrapped by the liver.",
+  "commonConditions": [
+   "Atherosclerosis (fatty narrowing of arteries) — African greys and Amazons are predisposed, especially older birds on high-fat diets",
+   "Heart failure with fluid in the belly",
+   "Heart muscle damage from infections or toxins"
+  ],
+  "careTips": [
+   "Feed a low-fat diet; limit sunflower seeds, groundnuts and fatty human foods.",
+   "Daily exercise and flight help keep the heart healthy."
+  ],
+  "vetNotes": [
+   "Atherosclerosis often shows only as sudden weakness, collapse or breathlessness; blood lipids and imaging help vets assess risk."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Stress and rough handling can trigger collapse in birds with heart disease."
+  ],
+  "seeVetIf": [
+   "Collapse, fainting, breathlessness on exertion or swollen belly"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "heart"
+  ],
+  "color": "#a3222e",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.269,
+     1.136,
+     0
+    ],
+    "scale": [
+     0.06,
+     0.045,
+     0.045
+    ],
+    "rot": [
+     0,
+     0,
+     0.785
+    ]
+   }
+  ]
+ },
+ {
+  "id": "aorta",
+  "name": "Aorta",
+  "latin": "Aorta",
+  "system": "circulatory",
+  "function": "The main artery leaving the heart. In birds it arches to the right (in mammals to the left) and carries blood to the body.",
+  "commonConditions": [
+   "Atherosclerosis in older parrots, especially greys and Amazons"
+  ],
+  "careTips": [
+   "A low-fat, vegetable-rich diet and daily exercise reduce risk."
+  ],
+  "vetNotes": [
+   "Advanced arterial disease may cause sudden death without warning signs."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Sudden weakness, collapse or loss of balance"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "aorta"
+  ],
+  "color": "#d1293a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.262,
+      1.185,
+      0.01
+     ],
+     [
+      0.233,
+      1.284,
+      0.02
+     ],
+     [
+      0.078,
+      1.213,
+      0
+     ],
+     [
+      -0.219,
+      0.916,
+      0
+     ]
+    ],
+    "radius": 0.012
+   }
+  ]
+ },
+ {
+  "id": "carotid-arteries",
+  "name": "Carotid arteries",
+  "latin": "Arteriae carotides",
+  "system": "circulatory",
+  "function": "Arteries running up the neck deep in the muscles to supply the head and brain.",
+  "commonConditions": [
+   "Arterial disease in older birds"
+  ],
+  "careTips": [
+   "Handle the neck gently; restraint should never compress the throat."
+  ],
+  "vetNotes": [
+   "The carotids run deep inside the neck muscles, so a pulse cannot easily be felt there; vets assess heart and circulation with a stethoscope and other tests."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never grip a bird around the neck."
+  ],
+  "seeVetIf": [
+   "Weakness, fainting or seizures"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "carotid-arteries"
+  ],
+  "color": "#d1293a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.28,
+      1.2,
+      0.01
+     ],
+     [
+      0.4,
+      1.28,
+      0.015
+     ],
+     [
+      0.52,
+      1.34,
+      0.02
+     ]
+    ],
+    "radius": 0.008,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "jugular-vein",
+  "name": "Jugular veins",
+  "latin": "Venae jugulares",
+  "system": "circulatory",
+  "function": "Veins on each side of the neck; the right jugular is much larger and can be seen under a featherless strip of skin on the right side of the neck. Vets use it to take blood samples.",
+  "commonConditions": [
+   "Bruising after blood sampling"
+  ],
+  "careTips": [
+   "If a bird has a blood sample taken, keep it calm and quiet for a while afterwards."
+  ],
+  "vetNotes": [
+   "A healthy bird has a blood volume of roughly 10% of body weight — a 500 g grey has only about 50 ml, so even small bleeds matter."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Any wound bleeding steadily on a bird is an emergency because of its small blood volume."
+  ],
+  "seeVetIf": [
+   "Swelling or bruising on the neck that grows"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "jugular-vein"
+  ],
+  "color": "#3557a8",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.3,
+      1.22,
+      0.04
+     ],
+     [
+      0.42,
+      1.3,
+      0.05
+     ],
+     [
+      0.52,
+      1.36,
+      0.05
+     ]
+    ],
+    "radius": 0.012
+   }
+  ]
+ },
+ {
+  "id": "basilic-vein",
+  "name": "Basilic (wing) vein",
+  "latin": "Vena basilica (cutanea ulnaris)",
+  "system": "circulatory",
+  "function": "A vein crossing the inside of the elbow just under the thin skin of the wing; used by vets for blood samples and sometimes injections.",
+  "commonConditions": [
+   "Bruising (haematoma) after sampling or trauma"
+  ],
+  "careTips": [
+   "Inspect the underside of the wings during handling for bruises or wounds."
+  ],
+  "vetNotes": [
+   "Bruises here usually resolve but large haematomas need a vet."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Apply gentle direct pressure to any bleeding and seek veterinary help."
+  ],
+  "seeVetIf": [
+   "Spreading bruise or bleeding under the wing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "basilic-vein"
+  ],
+  "color": "#3557a8",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.057,
+     1.037,
+     0.21
+    ],
+    "to": [
+     0.141,
+     1.15,
+     0.225
+    ],
+    "radius": 0.01,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "medial-metatarsal-vein",
+  "name": "Medial metatarsal vein",
+  "latin": "Vena metatarsalis medialis",
+  "system": "circulatory",
+  "function": "A vein on the inner side of the lower leg above the foot, used by vets for sampling in larger parrots.",
+  "commonConditions": [
+   "Bleeding from leg injuries or tight rings"
+  ],
+  "careTips": [
+   "Check legs and rings regularly."
+  ],
+  "vetNotes": [
+   "In larger parrots this vein is a gentle option for blood sampling; small birds are usually sampled from the right jugular."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not apply tourniquets to a bird's leg."
+  ],
+  "seeVetIf": [
+   "Bleeding from the leg or foot that does not stop with gentle pressure"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "medial-metatarsal-vein"
+  ],
+  "color": "#3557a8",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.12,
+     0.48,
+     0.045
+    ],
+    "to": [
+     0.13,
+     0.37,
+     0.045
+    ],
+    "radius": 0.008,
+    "mirror": true
+   }
+  ]
+ }
+]

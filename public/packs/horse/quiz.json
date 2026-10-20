@@ -1,0 +1,158 @@
+[
+ {
+  "id": "q1",
+  "prompt": "What is a normal resting heart rate for an adult horse?",
+  "options": [
+   "10–20 beats/min",
+   "28–44 beats/min",
+   "60–80 beats/min",
+   "100–120 beats/min"
+  ],
+  "correct": 1,
+  "explanation": "An adult horse at rest has a heart rate of about 28–44. Over 60 in a colicky horse is a serious sign.",
+  "focus": [
+   "heart",
+   "facial-artery"
+  ]
+ },
+ {
+  "id": "q2",
+  "prompt": "Where is the easiest place to feel a horse's pulse?",
+  "options": [
+   "Under the jawbone (facial artery)",
+   "Top of the neck",
+   "Middle of the back",
+   "Base of the tail"
+  ],
+  "correct": 0,
+  "explanation": "The facial artery crosses the lower edge of the jaw — two fingers there give a clear pulse.",
+  "focus": [
+   "facial-artery"
+  ]
+ },
+ {
+  "id": "q3",
+  "prompt": "Why is grain overload so dangerous for a horse?",
+  "options": [
+   "Horses cannot vomit, and excess grain causes colic and laminitis",
+   "Grain makes teeth fall out",
+   "Grain blocks the windpipe",
+   "It is not dangerous"
+  ],
+  "correct": 0,
+  "explanation": "A strong valve stops horses vomiting; undigested starch upsets the hind gut, causing colic and laminitis.",
+  "focus": [
+   "stomach",
+   "caecum",
+   "hoof-wall"
+  ]
+ },
+ {
+  "id": "q4",
+  "prompt": "The pelvic flexure is a common site of…",
+  "options": [
+   "Tendon injury",
+   "Impaction colic in the large colon",
+   "Eye infection",
+   "Hoof cracks"
+  ],
+  "correct": 1,
+  "explanation": "The large colon narrows and turns sharply at the pelvic flexure, so dry feed can lodge there.",
+  "focus": [
+   "large-colon"
+  ]
+ },
+ {
+  "id": "q5",
+  "prompt": "Black, foul-smelling material in the grooves of the frog is most likely…",
+  "options": [
+   "Normal hoof horn",
+   "Thrush",
+   "Laminitis",
+   "A stone bruise"
+  ],
+  "correct": 1,
+  "explanation": "Thrush is a bacterial infection of the frog in damp, dirty conditions. Daily picking and dry bedding prevent it.",
+  "focus": [
+   "frog"
+  ]
+ },
+ {
+  "id": "q6",
+  "prompt": "A strong (bounding) digital pulse at the fetlock with warm feet suggests…",
+  "options": [
+   "A healthy fit horse",
+   "Laminitis or a hoof abscess",
+   "Dehydration only",
+   "Worms"
+  ],
+  "correct": 1,
+  "explanation": "The digital pulse is normally faint. A bounding pulse means inflammation in the foot.",
+  "focus": [
+   "digital-vessels",
+   "coffin-bone"
+  ]
+ },
+ {
+  "id": "q7",
+  "prompt": "The horse's \"knee\" on the front leg is equivalent to which human joint?",
+  "options": [
+   "Knee",
+   "Elbow",
+   "Wrist",
+   "Ankle"
+  ],
+  "correct": 2,
+  "explanation": "The carpus is the wrist. The horse's true knee equivalent is the stifle on the hind leg.",
+  "focus": [
+   "carpus",
+   "stifle-patella"
+  ]
+ },
+ {
+  "id": "q8",
+  "prompt": "What are \"wolf teeth\"?",
+  "options": [
+   "Extra canine teeth in mares",
+   "Small first premolars that can interfere with the bit",
+   "Baby incisors",
+   "Broken molars"
+  ],
+  "correct": 1,
+  "explanation": "Wolf teeth sit just in front of the cheek teeth; a vet may remove them if they cause bit problems.",
+  "focus": [
+   "teeth"
+  ]
+ },
+ {
+  "id": "q9",
+  "prompt": "Which organ do horses NOT have?",
+  "options": [
+   "Spleen",
+   "Gallbladder",
+   "Caecum",
+   "Pancreas"
+  ],
+  "correct": 1,
+  "explanation": "Horses have no gallbladder; bile flows continuously from the liver, suiting constant grazing.",
+  "focus": [
+   "liver"
+  ]
+ },
+ {
+  "id": "q10",
+  "prompt": "What is the best treatment for a strained tendon?",
+  "options": [
+   "Firing with a hot iron",
+   "Blistering",
+   "Cold therapy, rest and vet-guided controlled rehabilitation",
+   "Keep working to \"walk it off\""
+  ],
+  "correct": 2,
+  "explanation": "Firing and blistering are painful and unproven. Cold therapy, ultrasound and months of controlled exercise give the best recovery.",
+  "focus": [
+   "flexor-tendons",
+   "suspensory-ligament"
+  ]
+ }
+]

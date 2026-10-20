@@ -1,0 +1,133 @@
+{
+ "schemaVersion": 1,
+ "id": "pig",
+ "version": "0.2.0",
+ "name": "Pig",
+ "species": "Sus scrofa domesticus",
+ "emoji": "🐖",
+ "tagline": "Few sweat glands, a bone in the snout, and a 114-day pregnancy.",
+ "defaultLocale": "en",
+ "locales": {},
+ "systems": [
+  {
+   "id": "integumentary",
+   "name": "Skin & bristles",
+   "color": "#d9b38c",
+   "order": 0,
+   "defaultVisible": true,
+   "defaultOpacity": 1
+  },
+  {
+   "id": "muscular",
+   "name": "Muscles",
+   "color": "#c2504a",
+   "order": 1,
+   "defaultVisible": false,
+   "defaultOpacity": 0.85
+  },
+  {
+   "id": "skeletal",
+   "name": "Skeleton",
+   "color": "#eee6d3",
+   "order": 2,
+   "defaultVisible": false,
+   "defaultOpacity": 1
+  },
+  {
+   "id": "organs",
+   "name": "Organs",
+   "color": "#b5787a",
+   "order": 3,
+   "defaultVisible": false,
+   "defaultOpacity": 1
+  },
+  {
+   "id": "circulatory",
+   "name": "Heart & vessels",
+   "color": "#b8323a",
+   "order": 4,
+   "defaultVisible": false,
+   "defaultOpacity": 1
+  }
+ ],
+ "model": {
+  "type": "layers",
+  "note": "Free CC-licensed models for demo use. Each layer is one unsegmented mesh; taps map to the nearest structure. Replace with segmented, vet-verified models before release (docs/ASSET_SOURCING.md).",
+  "layers": [
+   {
+    "system": "integumentary",
+    "lods": [
+     {
+      "quality": "high",
+      "url": "models/skin_high.glb"
+     },
+     {
+      "quality": "low",
+      "url": "models/skin_low.glb"
+     }
+    ]
+   },
+   {
+    "system": "skeletal",
+    "lods": [
+     {
+      "quality": "high",
+      "url": "models/skeleton_high.glb"
+     },
+     {
+      "quality": "low",
+      "url": "models/skeleton_low.glb"
+     }
+    ]
+   }
+  ]
+ },
+ "camera": {
+  "position": [
+   1.482,
+   1.015,
+   1.89
+  ],
+  "target": [
+   0,
+   0.586,
+   0
+  ],
+  "height": 1.22
+ },
+ "files": {
+  "structures": "structures.json",
+  "playbooks": "playbooks.json",
+  "remedies": "remedies.json",
+  "quiz": "quiz.json",
+  "symptoms": "symptoms.json"
+ },
+ "review": {
+  "status": "draft",
+  "reviewer": null,
+  "reviewedAt": null,
+  "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+ },
+ "credits": [
+  {
+   "usedFor": "Skin & body",
+   "title": "Realistic Domestic Pig - Mottled Barrel Body",
+   "author": "Pigcraft",
+   "authorUrl": "https://sketchfab.com/s8819296",
+   "license": "CC Attribution",
+   "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+   "url": "https://sketchfab.com/3d-models/realistic-domestic-pig-mottled-barrel-body-659af444a45a4740b80b0f437e270356",
+   "changes": "Re-oriented, scaled, stand removed where present, simplified and compressed."
+  },
+  {
+   "usedFor": "Skeleton",
+   "title": "Squelette entier de Porc (Sus domesticus)",
+   "author": "JChanteloupUPS",
+   "authorUrl": "https://sketchfab.com/JChanteloupUPS",
+   "license": "CC Attribution",
+   "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+   "url": "https://sketchfab.com/3d-models/squelette-entier-de-porc-sus-domesticus-970c7b9479034bdd92622041ca2b2096",
+   "changes": "Re-oriented, scaled, stand removed where present, simplified and compressed."
+  }
+ ]
+}

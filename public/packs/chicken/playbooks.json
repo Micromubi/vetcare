@@ -1,0 +1,377 @@
+[
+ {
+  "id": "daily-flock-check",
+  "title": "Daily flock health check",
+  "category": "health-check",
+  "minutes": 10,
+  "frequency": "Daily, morning and evening",
+  "summary": "A quick look-listen-feel routine that catches most problems early, before they spread through the flock.",
+  "steps": [
+   {
+    "title": "Watch before you enter",
+    "body": "From the door, look at how birds move, eat and drink. Healthy birds are alert and busy; sick birds stand hunched, fluffed up, with eyes half closed.",
+    "focus": [
+     "feathers",
+     "brain"
+    ],
+    "why": "Birds hide illness; once you can see it, it is often advanced."
+   },
+   {
+    "title": "Check combs and faces",
+    "body": "Combs and wattles should be red and full in laying hens. Note any pale, dark or swollen combs, scabs, or swollen faces and eyes.",
+    "focus": [
+     "comb-wattles",
+     "eyes"
+    ]
+   },
+   {
+    "title": "Listen to breathing",
+    "body": "In a quiet house, listen for sneezing, rattling, gurgling or gasping. Night-time is best.",
+    "focus": [
+     "trachea",
+     "lungs",
+     "air-sacs"
+    ],
+    "warning": "Gasping or sudden deaths with respiratory signs may be avian influenza or Newcastle disease — notifiable. Report to your state veterinary services."
+   },
+   {
+    "title": "Look at the droppings",
+    "body": "Normal droppings are firm, brown/green with a white cap of urates; a few dark, pasty caecal droppings a day are normal. Note blood, white watery or bright green droppings.",
+    "focus": [
+     "small-intestine",
+     "ceca",
+     "kidneys",
+     "cloaca"
+    ]
+   },
+   {
+    "title": "Feel the crop at dawn",
+    "body": "Pick up any bird that looks off and feel its crop before feeding. It should be empty in the morning.",
+    "focus": [
+     "crop"
+    ]
+   },
+   {
+    "title": "Check feed, water and egg numbers",
+    "body": "A drop in water intake is often the first sign of disease. Record egg numbers and deaths daily; a sudden fall is an early warning.",
+    "focus": [
+     "oviduct",
+     "kidneys"
+    ],
+    "why": "Records let you and your vet see trends."
+   },
+   {
+    "title": "Handle a few birds",
+    "body": "Weekly, catch a few birds: feel the keel for condition, look under the wings and around the vent for lice and mites, check feet for sores.",
+    "focus": [
+     "keel",
+     "pectoralis",
+     "feathers",
+     "feet-footpads",
+     "cloaca"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "vaccination-schedule",
+  "title": "Vaccination schedule: Marek's, Newcastle, Gumboro, fowl pox",
+  "category": "vaccination",
+  "minutes": 20,
+  "frequency": "Per batch — follow your vet's programme",
+  "summary": "An example programme for Nigerian flocks. Exact timing depends on the vaccine brand, chick maternal immunity and local disease pressure — always confirm with your vet or hatchery.",
+  "steps": [
+   {
+    "title": "Day-old: Marek's disease",
+    "body": "Buy chicks from a hatchery that vaccinates against Marek's disease at day old (layers and breeders especially). Ask for the vaccination certificate.",
+    "focus": [
+     "brain",
+     "thigh-muscles",
+     "wing-muscles"
+    ],
+    "why": "Marek's cannot be treated; it must be prevented at hatch."
+   },
+   {
+    "title": "Newcastle disease — early dose",
+    "body": "A lentogenic Newcastle vaccine (e.g. Hitchner B1 or LaSota) is commonly given by eye drop or drinking water in the first 1–3 weeks, with a booster a few weeks later as advised.",
+    "focus": [
+     "trachea",
+     "eyes",
+     "brain"
+    ],
+    "warning": "Newcastle disease is notifiable. If unvaccinated birds show twisted necks, green diarrhoea or sudden deaths, report it."
+   },
+   {
+    "title": "Gumboro (IBD)",
+    "body": "Gumboro vaccine is usually given in drinking water around 10–14 days, often boosted around 21–28 days, depending on the vaccine and maternal antibodies.",
+    "focus": [
+     "bursa-fabricius"
+    ]
+   },
+   {
+    "title": "Fowl pox — wing web",
+    "body": "Around 6–8 weeks (or as advised), fowl pox vaccine is applied by stabbing the wing web with a two-pronged applicator. Check for a small swelling (\"take\") at the site 7–10 days later.",
+    "focus": [
+     "wing-bones",
+     "comb-wattles"
+    ]
+   },
+   {
+    "title": "Layers: later boosters",
+    "body": "Layers usually get a stronger Newcastle booster (e.g. Komarov or LaSota, per vet advice) before point of lay and repeats during lay; infectious bronchitis vaccine may also be advised.",
+    "focus": [
+     "oviduct",
+     "trachea"
+    ]
+   },
+   {
+    "title": "Give water vaccines correctly",
+    "body": "Withhold water 1–2 hours before (shorter in hot weather), use clean chlorine-free water (add skimmed milk powder or a vaccine stabiliser as directed), and make sure all vaccine water is drunk within about 1–2 hours.",
+    "focus": [
+     "crop"
+    ],
+    "warning": "Chlorine, disinfectants, heat and sunlight kill live vaccines."
+   },
+   {
+    "title": "Keep the cold chain and records",
+    "body": "Transport and store vaccines cold (2–8°C), never frozen unless labelled; record date, batch number and route for every vaccination.",
+    "focus": [
+     "bursa-fabricius",
+     "brain"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "biosecurity-coop-hygiene",
+  "title": "Biosecurity & coop hygiene",
+  "category": "biosecurity",
+  "minutes": 30,
+  "frequency": "Daily habits; deep clean between batches",
+  "summary": "Keeping germs out of the farm is cheaper and more reliable than treating disease once it arrives.",
+  "steps": [
+   {
+    "title": "Control who comes in",
+    "body": "Limit visitors. Use a footbath with fresh disinfectant at the house entrance and dedicated boots and clothing for the poultry house.",
+    "focus": [
+     "lungs",
+     "small-intestine"
+    ]
+   },
+   {
+    "title": "Quarantine new birds",
+    "body": "Keep new or returning birds (e.g. from market) separate for at least 2–3 weeks and watch for illness before mixing.",
+    "focus": [
+     "trachea",
+     "eyes"
+    ],
+    "warning": "Live-bird markets are a major source of Newcastle disease and avian influenza."
+   },
+   {
+    "title": "Keep wild birds and rodents out",
+    "body": "Use wire mesh on openings, store feed in closed containers, and control rats and mice.",
+    "focus": [
+     "small-intestine",
+     "liver"
+    ]
+   },
+   {
+    "title": "Keep litter dry",
+    "body": "Fix leaking drinkers, turn litter and remove caked areas. Dry litter reduces coccidiosis, foot sores and ammonia.",
+    "focus": [
+     "feet-footpads",
+     "ceca",
+     "eyes"
+    ]
+   },
+   {
+    "title": "Clean drinkers and feeders",
+    "body": "Wash drinkers daily and feeders weekly; never let feed get wet or mouldy.",
+    "focus": [
+     "crop",
+     "liver"
+    ]
+   },
+   {
+    "title": "All-in, all-out cleaning",
+    "body": "Between batches remove all litter, wash with detergent, disinfect, fix cracks (where red mites hide) and rest the house for about 2 weeks before new chicks.",
+    "focus": [
+     "bursa-fabricius",
+     "feathers"
+    ]
+   },
+   {
+    "title": "Deal with dead birds safely",
+    "body": "Remove dead birds promptly, wear gloves, and bury deeply, burn or use an approved disposal pit. Report unusual deaths.",
+    "focus": [
+     "brain"
+    ],
+    "warning": "Sudden high deaths: stop all bird and egg movement and call your state veterinary services — avian influenza must be ruled out."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "feeding-water",
+  "title": "Feeding & water for layers and broilers",
+  "category": "nutrition",
+  "minutes": 15,
+  "frequency": "Daily feeding, weekly review",
+  "summary": "Feed the right ration for the bird's age and purpose, and never let water run out.",
+  "steps": [
+   {
+    "title": "Use the right feed for each stage",
+    "body": "Chick starter (0–6/8 weeks), grower (to about 16–18 weeks), then layer feed from first eggs. Broilers get broiler starter then finisher.",
+    "focus": [
+     "gizzard",
+     "small-intestine"
+    ],
+    "why": "Each stage needs different protein, energy and calcium."
+   },
+   {
+    "title": "Calcium for layers only",
+    "body": "Layer feed is high in calcium for eggshells. Offer oyster shell or limestone grit separately. Do not feed layer ration to chicks or growers.",
+    "focus": [
+     "medullary-bone",
+     "oviduct",
+     "kidneys"
+    ],
+    "warning": "Excess calcium in young birds damages kidneys."
+   },
+   {
+    "title": "Plenty of clean water",
+    "body": "Chickens drink about twice as much water as feed by weight, more in heat. Provide enough drinkers and clean them daily; keep water cool and shaded.",
+    "focus": [
+     "kidneys",
+     "crop"
+    ],
+    "warning": "Birds without water for a day in hot weather can die; laying drops sharply."
+   },
+   {
+    "title": "Grit for whole grains",
+    "body": "If birds forage or eat whole grain, provide insoluble grit so the gizzard can grind it.",
+    "focus": [
+     "gizzard"
+    ]
+   },
+   {
+    "title": "Store feed safely",
+    "body": "Keep feed dry, off the floor, away from rats and use within about 4–6 weeks. Never feed mouldy maize, groundnut cake or bread.",
+    "focus": [
+     "liver"
+    ],
+    "why": "Aflatoxin from mould damages the liver and passes into eggs."
+   },
+   {
+    "title": "Kitchen scraps in moderation",
+    "body": "Vegetable scraps and greens are fine as small extras; avoid salty, spoiled or mouldy food and meat waste (disease risk).",
+    "focus": [
+     "crop",
+     "small-intestine"
+    ]
+   },
+   {
+    "title": "Check body condition",
+    "body": "Weigh a sample of birds weekly (broilers and pullets) or feel the keel to see that birds are on target.",
+    "focus": [
+     "keel",
+     "pectoralis"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "egg-laying-problems",
+  "title": "Egg-laying problems & safe handling",
+  "category": "reproduction",
+  "minutes": 10,
+  "frequency": "As needed; check nests daily",
+  "summary": "Recognise common laying problems early and handle hens safely.",
+  "steps": [
+   {
+    "title": "Handle hens correctly",
+    "body": "Approach calmly, hold both wings against the body, support the breast with one hand and the legs between your fingers. Never squeeze the body or lift by one leg, wing or the tail.",
+    "focus": [
+     "keel",
+     "ribs",
+     "humerus",
+     "pygostyle"
+    ],
+    "why": "Birds breathe by moving their keel and ribs; squeezing stops breathing."
+   },
+   {
+    "title": "Lay check using the pubic bones",
+    "body": "Feel the two pubic bone tips beside the vent. Two to three fingers between them and a moist, large vent means laying; one finger and a small dry vent means not laying.",
+    "focus": [
+     "pelvis",
+     "cloaca"
+    ]
+   },
+   {
+    "title": "Spot an egg-bound hen",
+    "body": "Signs: straining, tail pumping, sitting fluffed in the nest for hours, penguin-like stance. Move her to a warm, quiet place with water.",
+    "focus": [
+     "oviduct",
+     "cloaca",
+     "pelvis"
+    ],
+    "warning": "Do not pull or break the egg inside her. Call a vet if no egg passes within a few hours."
+   },
+   {
+    "title": "Watch for vent prolapse",
+    "body": "Red tissue sticking out of the vent needs immediate isolation, gentle cleaning and veterinary help.",
+    "focus": [
+     "cloaca",
+     "oviduct"
+    ],
+    "warning": "Others will peck at the tissue — cannibalism can kill her."
+   },
+   {
+    "title": "Read the eggs",
+    "body": "Soft, thin or wrinkled shells can mean low calcium, heat stress, age, or diseases such as infectious bronchitis or egg drop syndrome.",
+    "focus": [
+     "oviduct",
+     "medullary-bone"
+    ]
+   },
+   {
+    "title": "Collect and store eggs hygienically",
+    "body": "Collect at least twice daily, keep nests clean, store eggs cool and pointed end down; do not wash eggs unless needed and then only with warm (not cold) water.",
+    "focus": [
+     "oviduct",
+     "cloaca"
+    ],
+    "warning": "Do not sell or eat eggs during the withdrawal period after medicines."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

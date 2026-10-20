@@ -1,0 +1,24 @@
+name: Bug report
+description: Something in the app is broken
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open Dog → Explore\n2. Turn on Skeleton\n3. Tap the knee"
+    validations: { required: true }
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: "Tecno Spark 10, Chrome 129"
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshots or console errors

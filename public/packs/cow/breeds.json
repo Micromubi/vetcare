@@ -1,0 +1,2689 @@
+[
+ {
+  "localRelevance": "The most numerous cattle breed in Nigeria; kept by Fulani pastoralists across the north and middle belt",
+  "id": "white-fulani",
+  "name": "White Fulani",
+  "altNames": [
+   "Bunaji",
+   "Akuji",
+   "Yakanaji",
+   "White Kano"
+  ],
+  "origin": "Nigeria / West Africa (Sahel and Sudan savanna)",
+  "purpose": [
+   "milk",
+   "meat",
+   "work"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    400,
+    600
+   ],
+   "female": [
+    250,
+    350
+   ]
+  },
+  "heightCm": {
+   "male": [
+    130,
+    145
+   ],
+   "female": [
+    120,
+    135
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Humped zebu (Bos indicus), white or cream coat with black skin, black muzzle, ears and switch; long lyre-shaped horns and a well-developed dewlap.",
+  "temperament": "Generally docile and easily handled; used to herding by people on foot.",
+  "productionTraits": "Traditional milk yield roughly 1–3 L/day over the herder's share; first calving often at 3.5–4.5 years under pastoral management; good draught and beef animal.",
+  "healthPredispositions": [
+   "Susceptible to trypanosomiasis when moved into tsetse areas of the south",
+   "Tick-borne diseases and dermatophilosis in the wet season",
+   "Dry-season weight loss and mineral deficiency"
+  ],
+  "careNotes": [
+   "Provide shade and water at least twice daily in the hot season; zebu tolerate heat well but still lose weight without water.",
+   "Dry-season supplementation (crop residues, legume hay, concentrates, salt/mineral licks) prevents the typical dry-season weight loss.",
+   "Vaccinate against CBPP, anthrax, blackleg and haemorrhagic septicaemia as advised by the state veterinary service.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "fao-dad-is",
+   "dagris-ilri",
+   "rege-1999",
+   "blench-1999",
+   "hall-1991",
+   "buvanendran-1980"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 20,
+     "max": 27
+    },
+    {
+     "age": 3,
+     "min": 43,
+     "max": 83
+    },
+    {
+     "age": 6,
+     "min": 61,
+     "max": 120
+    },
+    {
+     "age": 12,
+     "min": 89,
+     "max": 169
+    },
+    {
+     "age": 18,
+     "min": 112,
+     "max": 214
+    },
+    {
+     "age": 24,
+     "min": 140,
+     "max": 258
+    },
+    {
+     "age": 36,
+     "min": 193,
+     "max": 333
+    },
+    {
+     "age": 48,
+     "min": 239,
+     "max": 400
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "Second most common Nigerian zebu, kept by Wodaabe and other Fulani pastoralists in the north",
+  "id": "red-bororo",
+  "name": "Red Bororo",
+  "altNames": [
+   "Rahaji",
+   "Red Fulani",
+   "Red Long-horn",
+   "M'Bororo"
+  ],
+  "origin": "Nigeria, Niger, Chad, Cameroon (Sahel)",
+  "purpose": [
+   "meat",
+   "milk",
+   "work"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    400,
+    600
+   ],
+   "female": [
+    250,
+    350
+   ]
+  },
+  "heightCm": {
+   "male": [
+    135,
+    150
+   ],
+   "female": [
+    125,
+    140
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Tall, rangy zebu with a deep red to mahogany coat, very long upturned lyre horns and a medium hump.",
+  "temperament": "Alert and nervous; can be difficult to handle away from its own herders.",
+  "productionTraits": "Hardy walker suited to long transhumance; low milk yield (around 1–2 L/day); slower maturing than White Fulani.",
+  "healthPredispositions": [
+   "Trypanosomiasis in tsetse areas",
+   "Ticks and dermatophilosis",
+   "Horn injuries and fractures"
+  ],
+  "careNotes": [
+   "Provide shade and water at least twice daily in the hot season; zebu tolerate heat well but still lose weight without water.",
+   "Dry-season supplementation (crop residues, legume hay, concentrates, salt/mineral licks) prevents the typical dry-season weight loss.",
+   "Handle calmly in a strong crush; the long horns can injure handlers.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "fao-dad-is",
+   "dagris-ilri",
+   "rege-1999",
+   "blench-1999",
+   "hall-1991",
+   "njap-2024-morphometrics"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 20,
+     "max": 27
+    },
+    {
+     "age": 3,
+     "min": 43,
+     "max": 83
+    },
+    {
+     "age": 6,
+     "min": 61,
+     "max": 120
+    },
+    {
+     "age": 12,
+     "min": 89,
+     "max": 169
+    },
+    {
+     "age": 18,
+     "min": 112,
+     "max": 214
+    },
+    {
+     "age": 24,
+     "min": 140,
+     "max": 258
+    },
+    {
+     "age": 36,
+     "min": 193,
+     "max": 333
+    },
+    {
+     "age": 48,
+     "min": 239,
+     "max": 400
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "Important dual-purpose zebu in Sokoto, Kebbi, Zamfara and Kano; widely sold in Nigerian cattle markets",
+  "id": "sokoto-gudali",
+  "name": "Sokoto Gudali",
+  "altNames": [
+   "Bokoloji",
+   "Sokoto",
+   "Sokoto Zebu"
+  ],
+  "origin": "North-west Nigeria and Niger",
+  "purpose": [
+   "milk",
+   "meat",
+   "work"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    450,
+    600
+   ],
+   "female": [
+    300,
+    400
+   ]
+  },
+  "heightCm": {
+   "male": [
+    130,
+    140
+   ],
+   "female": [
+    120,
+    130
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Short-horned zebu, white to cream or grey, with a large hump, very large dewlap and pendulous sheath; loose skin.",
+  "temperament": "Docile and quiet; easy to manage in small holdings.",
+  "productionTraits": "One of the better Nigerian dairy zebus (traditionally around 2–4 L/day, more with good feeding); heavy, well-muscled beef animal.",
+  "healthPredispositions": [
+   "Trypanosomiasis outside the tsetse-free north",
+   "Ticks and tick-borne disease",
+   "Umbilical and sheath injuries (pendulous sheath)"
+  ],
+  "careNotes": [
+   "Provide shade and water at least twice daily in the hot season; zebu tolerate heat well but still lose weight without water.",
+   "Dry-season supplementation (crop residues, legume hay, concentrates, salt/mineral licks) prevents the typical dry-season weight loss.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "fao-dad-is",
+   "dagris-ilri",
+   "rege-1999",
+   "blench-1999",
+   "hall-1991",
+   "buvanendran-1980"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 22,
+     "max": 28
+    },
+    {
+     "age": 3,
+     "min": 50,
+     "max": 91
+    },
+    {
+     "age": 6,
+     "min": 72,
+     "max": 134
+    },
+    {
+     "age": 12,
+     "min": 105,
+     "max": 188
+    },
+    {
+     "age": 18,
+     "min": 133,
+     "max": 239
+    },
+    {
+     "age": 24,
+     "min": 167,
+     "max": 290
+    },
+    {
+     "age": 36,
+     "min": 231,
+     "max": 374
+    },
+    {
+     "age": 48,
+     "min": 286,
+     "max": 450
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "Kept on the Mambilla and Adamawa highlands of Nigeria",
+  "id": "adamawa-gudali",
+  "name": "Adamawa Gudali",
+  "altNames": [
+   "Banyo Gudali",
+   "Ngaoundéré Gudali",
+   "Fulbe"
+  ],
+  "origin": "Adamawa plateau (Cameroon) and north-east Nigeria (Adamawa, Taraba, Mambilla)",
+  "purpose": [
+   "meat",
+   "milk"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    450,
+    600
+   ],
+   "female": [
+    300,
+    400
+   ]
+  },
+  "heightCm": {
+   "male": [
+    130,
+    140
+   ],
+   "female": [
+    120,
+    130
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Short-horned humped zebu, often pied, red, black or white; deep body with a large dewlap.",
+  "temperament": "Docile.",
+  "productionTraits": "Good beef conformation; moderate milk yield; adapted to highland grazing.",
+  "healthPredispositions": [
+   "Trypanosomiasis at lower altitudes",
+   "Ticks and tick-borne disease",
+   "Foot-and-mouth disease outbreaks along trade routes"
+  ],
+  "careNotes": [
+   "Provide shade and water at least twice daily in the hot season; zebu tolerate heat well but still lose weight without water.",
+   "Dry-season supplementation (crop residues, legume hay, concentrates, salt/mineral licks) prevents the typical dry-season weight loss.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "fao-dad-is",
+   "dagris-ilri",
+   "rege-1999"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 22,
+     "max": 28
+    },
+    {
+     "age": 3,
+     "min": 50,
+     "max": 91
+    },
+    {
+     "age": 6,
+     "min": 72,
+     "max": 134
+    },
+    {
+     "age": 12,
+     "min": 105,
+     "max": 188
+    },
+    {
+     "age": 18,
+     "min": 133,
+     "max": 239
+    },
+    {
+     "age": 24,
+     "min": 167,
+     "max": 290
+    },
+    {
+     "age": 36,
+     "min": 231,
+     "max": 374
+    },
+    {
+     "age": 48,
+     "min": 286,
+     "max": 450
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "Kept by Shuwa Arab herders in Borno and Yobe",
+  "id": "wadara",
+  "name": "Wadara",
+  "altNames": [
+   "Shuwa",
+   "Shuwa Arab",
+   "Choa"
+  ],
+  "origin": "Lake Chad basin (Borno, Nigeria; Chad; Cameroon)",
+  "purpose": [
+   "milk",
+   "meat",
+   "work"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    350,
+    450
+   ],
+   "female": [
+    250,
+    300
+   ]
+  },
+  "heightCm": {
+   "male": [
+    120,
+    135
+   ],
+   "female": [
+    115,
+    125
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Medium-sized zebu with medium horns, usually red, black or pied; small hump.",
+  "temperament": "Calm.",
+  "productionTraits": "Reasonable milk yield for a zebu; valued for draught and transport.",
+  "healthPredispositions": [
+   "Drought and dry-season weight loss",
+   "Ticks",
+   "CBPP and other diseases spread by cross-border movement"
+  ],
+  "careNotes": [
+   "Provide shade and water at least twice daily in the hot season; zebu tolerate heat well but still lose weight without water.",
+   "Dry-season supplementation (crop residues, legume hay, concentrates, salt/mineral licks) prevents the typical dry-season weight loss.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "fao-dad-is",
+   "dagris-ilri",
+   "rege-1999",
+   "blench-1999",
+   "hall-1991"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 18,
+     "max": 24
+    },
+    {
+     "age": 3,
+     "min": 41,
+     "max": 73
+    },
+    {
+     "age": 6,
+     "min": 60,
+     "max": 106
+    },
+    {
+     "age": 12,
+     "min": 88,
+     "max": 148
+    },
+    {
+     "age": 18,
+     "min": 111,
+     "max": 187
+    },
+    {
+     "age": 24,
+     "min": 139,
+     "max": 226
+    },
+    {
+     "age": 36,
+     "min": 192,
+     "max": 291
+    },
+    {
+     "age": 48,
+     "min": 238,
+     "max": 350
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "Found in north-west Nigeria near the Niger border; used to improve dairy yield",
+  "id": "azawak",
+  "name": "Azawak",
+  "altNames": [
+   "Azaouak",
+   "Tuareg"
+  ],
+  "origin": "Niger (Azawak valley); also Mali, Burkina Faso and northern Nigeria",
+  "purpose": [
+   "milk",
+   "meat"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    350,
+    500
+   ],
+   "female": [
+    250,
+    350
+   ]
+  },
+  "heightCm": {
+   "male": [
+    125,
+    140
+   ],
+   "female": [
+    115,
+    130
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Short-horned zebu, usually fawn to red-brown, sometimes pied; fine bone, medium hump.",
+  "temperament": "Quiet and easy to milk.",
+  "productionTraits": "Regarded as the best dairy zebu of the Sahel; improved herds can give 3–5 L/day (more on station).",
+  "healthPredispositions": [
+   "Not trypanotolerant",
+   "Mastitis in hand-milked herds",
+   "Ticks"
+  ],
+  "careNotes": [
+   "Provide shade and water at least twice daily in the hot season; zebu tolerate heat well but still lose weight without water.",
+   "Dry-season supplementation (crop residues, legume hay, concentrates, salt/mineral licks) prevents the typical dry-season weight loss.",
+   "Milk hygiene (clean hands, teat dipping) matters more as yield rises.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "fao-dad-is",
+   "dagris-ilri",
+   "rege-1999"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 20,
+     "max": 26
+    },
+    {
+     "age": 3,
+     "min": 43,
+     "max": 75
+    },
+    {
+     "age": 6,
+     "min": 61,
+     "max": 107
+    },
+    {
+     "age": 12,
+     "min": 89,
+     "max": 149
+    },
+    {
+     "age": 18,
+     "min": 112,
+     "max": 188
+    },
+    {
+     "age": 24,
+     "min": 140,
+     "max": 227
+    },
+    {
+     "age": 36,
+     "min": 193,
+     "max": 292
+    },
+    {
+     "age": 48,
+     "min": 239,
+     "max": 350
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "Rare Nigerian breed of the Lake Chad shores in Borno; threatened by crossbreeding and conflict",
+  "id": "kuri",
+  "name": "Kuri",
+  "altNames": [
+   "Buduma",
+   "Baharié",
+   "Bornu Kuri",
+   "White Lake Chad"
+  ],
+  "origin": "Islands and shores of Lake Chad (Nigeria, Niger, Chad, Cameroon)",
+  "purpose": [
+   "milk",
+   "meat",
+   "work"
+  ],
+  "sizeClass": "giant",
+  "adultWeightKg": {
+   "male": [
+    500,
+    650
+   ],
+   "female": [
+    350,
+    450
+   ]
+  },
+  "heightCm": {
+   "male": [
+    140,
+    165
+   ],
+   "female": [
+    130,
+    150
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Humpless or slightly humped taurine-type cattle, mostly white or light grey, with enormous swollen bulbous horns (light, spongy horn cores) that help it float.",
+  "temperament": "Calm; swims readily between islands.",
+  "productionTraits": "Good milk yield for indigenous cattle; heavy carcass; adapted to marshy, humid lake shores.",
+  "healthPredispositions": [
+   "Poor heat and drought tolerance away from the lake",
+   "Liver fluke and other water-borne parasites",
+   "Foot problems on dry, hard ground"
+  ],
+  "careNotes": [
+   "Needs access to water and green forage; does poorly on dry rangeland.",
+   "Consider conservation programmes before crossbreeding.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "fao-dad-is",
+   "dagris-ilri",
+   "rege-1999",
+   "blench-1999",
+   "hall-1991",
+   "njap-2024-morphometrics"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 22,
+     "max": 30
+    },
+    {
+     "age": 3,
+     "min": 55,
+     "max": 101
+    },
+    {
+     "age": 6,
+     "min": 81,
+     "max": 148
+    },
+    {
+     "age": 12,
+     "min": 120,
+     "max": 209
+    },
+    {
+     "age": 18,
+     "min": 153,
+     "max": 265
+    },
+    {
+     "age": 24,
+     "min": 193,
+     "max": 321
+    },
+    {
+     "age": 36,
+     "min": 268,
+     "max": 415
+    },
+    {
+     "age": 48,
+     "min": 334,
+     "max": 500
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "Trypanotolerant taurine kept in southern and middle-belt Nigeria (e.g. ranches in Oyo, Kwara and the south-east)",
+  "id": "ndama",
+  "name": "N'Dama",
+  "altNames": [
+   "Fouta Djallon",
+   "Boenca"
+  ],
+  "origin": "Fouta Djallon highlands, Guinea; now across West and Central Africa",
+  "purpose": [
+   "meat",
+   "work"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    300,
+    400
+   ],
+   "female": [
+    220,
+    300
+   ]
+  },
+  "heightCm": {
+   "male": [
+    100,
+    120
+   ],
+   "female": [
+    95,
+    110
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Humpless longhorn, compact, usually fawn to red-brown with darker extremities; lyre-shaped horns.",
+  "temperament": "Lively and sometimes aggressive; needs careful handling.",
+  "productionTraits": "Trypanotolerant and tick-resistant; good beef quality for its size; low milk yield (around 1–2 L/day).",
+  "healthPredispositions": [
+   "Still becomes ill from trypanosomes under heavy challenge or poor feeding",
+   "Less tolerant of the dry Sahel",
+   "Heartwater and dermatophilosis less common than in zebu"
+  ],
+  "careNotes": [
+   "Trypanotolerance is lost when animals are starved or overworked; keep them well fed.",
+   "Strong fencing and a crush are needed for handling.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "fao-dad-is",
+   "dagris-ilri",
+   "rege-1999",
+   "blench-1999",
+   "hall-1991",
+   "lrrd-2014-growth"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 14,
+     "max": 20
+    },
+    {
+     "age": 3,
+     "min": 35,
+     "max": 62
+    },
+    {
+     "age": 6,
+     "min": 51,
+     "max": 90
+    },
+    {
+     "age": 12,
+     "min": 76,
+     "max": 126
+    },
+    {
+     "age": 18,
+     "min": 96,
+     "max": 160
+    },
+    {
+     "age": 24,
+     "min": 121,
+     "max": 194
+    },
+    {
+     "age": 36,
+     "min": 169,
+     "max": 250
+    },
+    {
+     "age": 48,
+     "min": 210,
+     "max": 300
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "Native Nigerian dwarf breed of the south; culturally important (ceremonies, bride price) and endangered",
+  "id": "muturu",
+  "name": "Muturu",
+  "altNames": [
+   "West African Dwarf Shorthorn",
+   "Nigerian Shorthorn",
+   "Mutturu"
+  ],
+  "origin": "Southern Nigeria (humid forest zone)",
+  "purpose": [
+   "meat",
+   "work"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    150,
+    250
+   ],
+   "female": [
+    120,
+    200
+   ]
+  },
+  "heightCm": {
+   "male": [
+    90,
+    105
+   ],
+   "female": [
+    85,
+    100
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Small, compact, humpless shorthorn; black, black-and-white or brown; short horns.",
+  "temperament": "Hardy and can be wild or shy when free-ranging; tame when hand-reared.",
+  "productionTraits": "Highly trypanotolerant and tolerant of humid heat; low milk yield; slow growth but good meat.",
+  "healthPredispositions": [
+   "Inbreeding in small isolated herds",
+   "Internal parasites in wet pastures",
+   "Stops thriving if moved to the dry north"
+  ],
+  "careNotes": [
+   "Keep a written breeding record to avoid close inbreeding.",
+   "Conservation programmes exist; contact a university or research institute before crossbreeding.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "fao-dad-is",
+   "dagris-ilri",
+   "rege-1999",
+   "blench-1999",
+   "hall-1991"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 10,
+     "max": 16
+    },
+    {
+     "age": 3,
+     "min": 21,
+     "max": 36
+    },
+    {
+     "age": 6,
+     "min": 30,
+     "max": 50
+    },
+    {
+     "age": 12,
+     "min": 43,
+     "max": 67
+    },
+    {
+     "age": 18,
+     "min": 54,
+     "max": 83
+    },
+    {
+     "age": 24,
+     "min": 67,
+     "max": 99
+    },
+    {
+     "age": 36,
+     "min": 93,
+     "max": 126
+    },
+    {
+     "age": 48,
+     "min": 115,
+     "max": 150
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "Stabilised zebu x shorthorn cross of western and middle-belt Nigeria",
+  "id": "keteku",
+  "name": "Keteku",
+  "altNames": [
+   "Borgu",
+   "Ketekou"
+  ],
+  "origin": "Western Nigeria (Kwara, Niger, Oyo) and Benin",
+  "purpose": [
+   "meat",
+   "work"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    300,
+    400
+   ],
+   "female": [
+    220,
+    300
+   ]
+  },
+  "heightCm": {
+   "male": [
+    110,
+    125
+   ],
+   "female": [
+    105,
+    120
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Small hump, medium horns, very variable colour (white, black, pied, red).",
+  "temperament": "Generally docile.",
+  "productionTraits": "Intermediate size and some trypanotolerance from its shorthorn ancestry; moderate milk.",
+  "healthPredispositions": [
+   "Partial trypanotolerance only",
+   "Ticks and dermatophilosis",
+   "Internal parasites"
+  ],
+  "careNotes": [
+   "Provide shade and water at least twice daily in the hot season; zebu tolerate heat well but still lose weight without water.",
+   "Dry-season supplementation (crop residues, legume hay, concentrates, salt/mineral licks) prevents the typical dry-season weight loss.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "fao-dad-is",
+   "dagris-ilri",
+   "rege-1999",
+   "blench-1999",
+   "hall-1991"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 16,
+     "max": 22
+    },
+    {
+     "age": 3,
+     "min": 36,
+     "max": 64
+    },
+    {
+     "age": 6,
+     "min": 53,
+     "max": 92
+    },
+    {
+     "age": 12,
+     "min": 77,
+     "max": 128
+    },
+    {
+     "age": 18,
+     "min": 98,
+     "max": 161
+    },
+    {
+     "age": 24,
+     "min": 122,
+     "max": 194
+    },
+    {
+     "age": 36,
+     "min": 169,
+     "max": 250
+    },
+    {
+     "age": 48,
+     "min": 210,
+     "max": 300
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "West African dwarf shorthorn closely related to the Muturu",
+  "id": "lagune",
+  "name": "Lagune",
+  "altNames": [
+   "Dahomey",
+   "Dwarf Lagoon cattle"
+  ],
+  "origin": "Coastal Benin, Togo, Ghana, Côte d'Ivoire",
+  "purpose": [
+   "meat"
+  ],
+  "sizeClass": "toy",
+  "adultWeightKg": {
+   "male": [
+    120,
+    180
+   ],
+   "female": [
+    100,
+    150
+   ]
+  },
+  "heightCm": {
+   "male": [
+    80,
+    95
+   ],
+   "female": [
+    75,
+    90
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Very small humpless shorthorn, usually black or black-and-white.",
+  "temperament": "Active; often kept free-ranging around villages.",
+  "productionTraits": "Highly trypanotolerant; adapted to humid coastal zones; low milk.",
+  "healthPredispositions": [
+   "Inbreeding in small herds",
+   "Internal parasites"
+  ],
+  "careNotes": [
+   "Endangered in parts of its range; record pedigrees.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "fao-dad-is",
+   "dagris-ilri",
+   "rege-1999"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 9,
+     "max": 14
+    },
+    {
+     "age": 3,
+     "min": 18,
+     "max": 30
+    },
+    {
+     "age": 6,
+     "min": 25,
+     "max": 41
+    },
+    {
+     "age": 12,
+     "min": 36,
+     "max": 54
+    },
+    {
+     "age": 18,
+     "min": 45,
+     "max": 67
+    },
+    {
+     "age": 24,
+     "min": 56,
+     "max": 80
+    },
+    {
+     "age": 36,
+     "min": 77,
+     "max": 101
+    },
+    {
+     "age": 48,
+     "min": 95,
+     "max": 120
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "West African shorthorn, trypanotolerant",
+  "id": "baoule",
+  "name": "Baoulé",
+  "altNames": [
+   "Baoule",
+   "Lobi"
+  ],
+  "origin": "Côte d'Ivoire and Burkina Faso",
+  "purpose": [
+   "meat",
+   "work"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    200,
+    300
+   ],
+   "female": [
+    160,
+    240
+   ]
+  },
+  "heightCm": {
+   "male": [
+    95,
+    110
+   ],
+   "female": [
+    90,
+    105
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Humpless shorthorn, usually black, black-pied or brown.",
+  "temperament": "Hardy, can be nervous.",
+  "productionTraits": "Trypanotolerant; small but efficient beef animal.",
+  "healthPredispositions": [
+   "Trypanosomiasis under heavy challenge",
+   "Internal parasites"
+  ],
+  "careNotes": [
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "fao-dad-is",
+   "dagris-ilri",
+   "rege-1999"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 12,
+     "max": 18
+    },
+    {
+     "age": 3,
+     "min": 27,
+     "max": 45
+    },
+    {
+     "age": 6,
+     "min": 39,
+     "max": 64
+    },
+    {
+     "age": 12,
+     "min": 56,
+     "max": 87
+    },
+    {
+     "age": 18,
+     "min": 71,
+     "max": 109
+    },
+    {
+     "age": 24,
+     "min": 89,
+     "max": 131
+    },
+    {
+     "age": 36,
+     "min": 123,
+     "max": 167
+    },
+    {
+     "age": 48,
+     "min": 153,
+     "max": 200
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "",
+  "id": "ankole",
+  "name": "Ankole",
+  "altNames": [
+   "Ankole-Watusi",
+   "Inyambo",
+   "Watusi"
+  ],
+  "origin": "East Africa (Uganda, Rwanda, Burundi, Tanzania)",
+  "purpose": [
+   "milk",
+   "meat",
+   "show"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    450,
+    730
+   ],
+   "female": [
+    400,
+    550
+   ]
+  },
+  "heightCm": {
+   "male": [
+    130,
+    150
+   ],
+   "female": [
+    120,
+    135
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Sanga (taurine x zebu) cattle with enormous, thick lyre-shaped horns; usually red-brown, sometimes pied. This is the type shown in the 3D model.",
+  "temperament": "Generally calm but protective of calves; the horns are dangerous in crowded pens.",
+  "productionTraits": "Low milk yield with high butterfat; hardy on poor forage; the horns help shed heat.",
+  "healthPredispositions": [
+   "East Coast fever and other tick-borne disease",
+   "Horn fractures and horn-base infection",
+   "Trypanosomiasis"
+  ],
+  "careNotes": [
+   "Give extra space at feeders and in transport because of the horn span.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "osu-breeds",
+   "fao-dad-is",
+   "dagris-ilri"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 20,
+     "max": 28
+    },
+    {
+     "age": 3,
+     "min": 58,
+     "max": 91
+    },
+    {
+     "age": 6,
+     "min": 88,
+     "max": 134
+    },
+    {
+     "age": 12,
+     "min": 134,
+     "max": 188
+    },
+    {
+     "age": 18,
+     "min": 172,
+     "max": 239
+    },
+    {
+     "age": 24,
+     "min": 218,
+     "max": 290
+    },
+    {
+     "age": 36,
+     "min": 305,
+     "max": 374
+    },
+    {
+     "age": 48,
+     "min": 381,
+     "max": 450
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "Imported for beef improvement in some Nigerian ranches",
+  "id": "boran",
+  "name": "Boran",
+  "altNames": [
+   "Borana"
+  ],
+  "origin": "Southern Ethiopia, Kenya, Somalia",
+  "purpose": [
+   "meat"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    550,
+    850
+   ],
+   "female": [
+    380,
+    500
+   ]
+  },
+  "heightCm": {
+   "male": [
+    130,
+    145
+   ],
+   "female": [
+    120,
+    135
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Short-horned East African zebu, usually white or grey, with a prominent hump.",
+  "temperament": "Docile and good mothers.",
+  "productionTraits": "Hardy beef zebu with good fertility and tick resistance.",
+  "healthPredispositions": [
+   "Trypanosomiasis",
+   "Tick-borne diseases"
+  ],
+  "careNotes": [
+   "Provide shade and water at least twice daily in the hot season; zebu tolerate heat well but still lose weight without water.",
+   "Dry-season supplementation (crop residues, legume hay, concentrates, salt/mineral licks) prevents the typical dry-season weight loss.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "osu-breeds",
+   "fao-dad-is",
+   "dagris-ilri"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 24,
+     "max": 30
+    },
+    {
+     "age": 3,
+     "min": 60,
+     "max": 108
+    },
+    {
+     "age": 6,
+     "min": 88,
+     "max": 160
+    },
+    {
+     "age": 12,
+     "min": 131,
+     "max": 228
+    },
+    {
+     "age": 18,
+     "min": 166,
+     "max": 290
+    },
+    {
+     "age": 24,
+     "min": 209,
+     "max": 352
+    },
+    {
+     "age": 36,
+     "min": 291,
+     "max": 456
+    },
+    {
+     "age": 48,
+     "min": 362,
+     "max": 550
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "Main exotic dairy breed in Nigerian commercial dairies (Plateau, Kaduna, Ogun, Oyo) and in Friesian x White Fulani crossbreeding",
+  "id": "holstein-friesian",
+  "name": "Holstein Friesian",
+  "altNames": [
+   "Friesian",
+   "Holstein",
+   "Black-and-white"
+  ],
+  "origin": "Netherlands / Germany; developed in North America and Europe",
+  "purpose": [
+   "milk"
+  ],
+  "sizeClass": "giant",
+  "adultWeightKg": {
+   "male": [
+    900,
+    1100
+   ],
+   "female": [
+    580,
+    750
+   ]
+  },
+  "heightCm": {
+   "male": [
+    150,
+    165
+   ],
+   "female": [
+    140,
+    150
+   ]
+  },
+  "lifespanYears": [
+   15,
+   22
+  ],
+  "appearance": "Large humpless dairy cow, black-and-white (sometimes red-and-white) patches, wedge-shaped body, large udder.",
+  "temperament": "Docile; bulls are dangerous.",
+  "productionTraits": "Highest milk yield of any breed (temperate herds commonly 25–40 L/day); in hot climates yields fall sharply without cooling and good feed.",
+  "healthPredispositions": [
+   "Heat stress in the tropics",
+   "Mastitis, milk fever, ketosis and displaced abomasum",
+   "Lameness",
+   "Very susceptible to trypanosomes and tick-borne disease (East Coast fever not present in Nigeria, but redwater, anaplasmosis and heartwater are)"
+  ],
+  "careNotes": [
+   "Needs shade, fans or sprinklers and plenty of water in Nigerian heat.",
+   "Productive life is usually 3–4 lactations; natural lifespan is longer.",
+   "Strict tick control and vaccination are essential for imported animals.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "osu-breeds",
+   "fao-dad-is"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 38,
+     "max": 48
+    },
+    {
+     "age": 3,
+     "min": 92,
+     "max": 176
+    },
+    {
+     "age": 6,
+     "min": 136,
+     "max": 261
+    },
+    {
+     "age": 12,
+     "min": 201,
+     "max": 372
+    },
+    {
+     "age": 18,
+     "min": 255,
+     "max": 474
+    },
+    {
+     "age": 24,
+     "min": 320,
+     "max": 576
+    },
+    {
+     "age": 36,
+     "min": 445,
+     "max": 747
+    },
+    {
+     "age": 48,
+     "min": 553,
+     "max": 900
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "Common dairy crossbred in Nigerian peri-urban dairies",
+  "id": "friesian-x-bunaji",
+  "name": "Friesian x White Fulani crossbred",
+  "altNames": [
+   "F1 dairy cross",
+   "Friesian x Bunaji"
+  ],
+  "origin": "Nigeria (research institutes and commercial dairies)",
+  "purpose": [
+   "milk",
+   "meat"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    500,
+    700
+   ],
+   "female": [
+    350,
+    500
+   ]
+  },
+  "heightCm": {
+   "male": [
+    130,
+    145
+   ],
+   "female": [
+    125,
+    135
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Variable; often black, black-and-white or grey with a small hump.",
+  "temperament": "Usually docile.",
+  "productionTraits": "Milk yield usually several times that of the White Fulani dam with better heat and disease tolerance than pure Friesian; later generations lose some hybrid vigour.",
+  "healthPredispositions": [
+   "Mastitis",
+   "Tick-borne disease",
+   "Trypanosomiasis",
+   "Heat stress at high exotic blood levels"
+  ],
+  "careNotes": [
+   "Keep breeding records of exotic blood level; very high exotic proportions need better housing and feeding.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "fao-dad-is",
+   "blench-1999"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 25,
+     "max": 35
+    },
+    {
+     "age": 3,
+     "min": 58,
+     "max": 105
+    },
+    {
+     "age": 6,
+     "min": 84,
+     "max": 151
+    },
+    {
+     "age": 12,
+     "min": 123,
+     "max": 212
+    },
+    {
+     "age": 18,
+     "min": 155,
+     "max": 268
+    },
+    {
+     "age": 24,
+     "min": 194,
+     "max": 323
+    },
+    {
+     "age": 36,
+     "min": 269,
+     "max": 416
+    },
+    {
+     "age": 48,
+     "min": 334,
+     "max": 500
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "Small dairy breed used in tropical crossbreeding; tolerates heat better than Holstein",
+  "id": "jersey",
+  "name": "Jersey",
+  "altNames": [],
+  "origin": "Jersey, Channel Islands",
+  "purpose": [
+   "milk"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    540,
+    820
+   ],
+   "female": [
+    360,
+    500
+   ]
+  },
+  "heightCm": {
+   "male": [
+    130,
+    145
+   ],
+   "female": [
+    115,
+    125
+   ]
+  },
+  "lifespanYears": [
+   15,
+   22
+  ],
+  "appearance": "Small fawn to brown dairy cow with a dished face, dark muzzle with a light ring and large eyes.",
+  "temperament": "Gentle cows; Jersey bulls are notoriously aggressive.",
+  "productionTraits": "Rich milk (high butterfat and protein); efficient on smaller feed intake.",
+  "healthPredispositions": [
+   "Milk fever (hypocalcaemia) — notably prone",
+   "Dystocia is uncommon, but calves are small and delicate",
+   "Tick-borne disease when imported"
+  ],
+  "careNotes": [
+   "Never trust a Jersey bull — handle with a bull pole and two people.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "osu-breeds",
+   "fao-dad-is"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 22,
+     "max": 30
+    },
+    {
+     "age": 3,
+     "min": 56,
+     "max": 107
+    },
+    {
+     "age": 6,
+     "min": 83,
+     "max": 158
+    },
+    {
+     "age": 12,
+     "min": 123,
+     "max": 224
+    },
+    {
+     "age": 18,
+     "min": 157,
+     "max": 285
+    },
+    {
+     "age": 24,
+     "min": 198,
+     "max": 346
+    },
+    {
+     "age": 36,
+     "min": 276,
+     "max": 448
+    },
+    {
+     "age": 48,
+     "min": 343,
+     "max": 540
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "Used for beef crossbreeding in tropical Africa",
+  "id": "brahman",
+  "name": "Brahman",
+  "altNames": [
+   "American Brahman",
+   "Brahma"
+  ],
+  "origin": "United States, from Indian zebu breeds",
+  "purpose": [
+   "meat"
+  ],
+  "sizeClass": "giant",
+  "adultWeightKg": {
+   "male": [
+    725,
+    1000
+   ],
+   "female": [
+    450,
+    650
+   ]
+  },
+  "heightCm": {
+   "male": [
+    140,
+    155
+   ],
+   "female": [
+    130,
+    140
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Large humped zebu, grey to red, with long drooping ears, loose skin and a big dewlap.",
+  "temperament": "Intelligent and sensitive; calm with gentle handling, flighty with rough handling.",
+  "productionTraits": "Excellent heat, tick and insect tolerance; used to produce hardy beef crossbreds.",
+  "healthPredispositions": [
+   "Trypanosomiasis",
+   "Late puberty"
+  ],
+  "careNotes": [
+   "Provide shade and water at least twice daily in the hot season; zebu tolerate heat well but still lose weight without water.",
+   "Dry-season supplementation (crop residues, legume hay, concentrates, salt/mineral licks) prevents the typical dry-season weight loss.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "osu-breeds",
+   "fao-dad-is"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 28,
+     "max": 35
+    },
+    {
+     "age": 3,
+     "min": 70,
+     "max": 139
+    },
+    {
+     "age": 6,
+     "min": 104,
+     "max": 208
+    },
+    {
+     "age": 12,
+     "min": 155,
+     "max": 297
+    },
+    {
+     "age": 18,
+     "min": 197,
+     "max": 380
+    },
+    {
+     "age": 24,
+     "min": 247,
+     "max": 463
+    },
+    {
+     "age": 36,
+     "min": 345,
+     "max": 601
+    },
+    {
+     "age": 48,
+     "min": 429,
+     "max": 725
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "Dairy zebu used in tropical dairy crossbreeding (e.g. Girolando)",
+  "id": "gir",
+  "name": "Gir",
+  "altNames": [
+   "Gyr",
+   "Gir zebu"
+  ],
+  "origin": "Gujarat, India",
+  "purpose": [
+   "milk"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    550,
+    650
+   ],
+   "female": [
+    380,
+    450
+   ]
+  },
+  "heightCm": {
+   "male": [
+    135,
+    145
+   ],
+   "female": [
+    125,
+    135
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Domed forehead, long pendulous ears, horns curving back; red, speckled or white coat.",
+  "temperament": "Docile.",
+  "productionTraits": "Dairy zebu with good heat and tick tolerance.",
+  "healthPredispositions": [
+   "Teat and udder problems in large-teated cows",
+   "Trypanosomiasis"
+  ],
+  "careNotes": [
+   "Provide shade and water at least twice daily in the hot season; zebu tolerate heat well but still lose weight without water.",
+   "Dry-season supplementation (crop residues, legume hay, concentrates, salt/mineral licks) prevents the typical dry-season weight loss.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "osu-breeds",
+   "fao-dad-is"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 20,
+     "max": 26
+    },
+    {
+     "age": 3,
+     "min": 56,
+     "max": 105
+    },
+    {
+     "age": 6,
+     "min": 85,
+     "max": 157
+    },
+    {
+     "age": 12,
+     "min": 128,
+     "max": 225
+    },
+    {
+     "age": 18,
+     "min": 164,
+     "max": 288
+    },
+    {
+     "age": 24,
+     "min": 207,
+     "max": 351
+    },
+    {
+     "age": 36,
+     "min": 290,
+     "max": 456
+    },
+    {
+     "age": 48,
+     "min": 362,
+     "max": 550
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "Tropical dairy zebu used in African dairy improvement",
+  "id": "sahiwal",
+  "name": "Sahiwal",
+  "altNames": [],
+  "origin": "Punjab, Pakistan / India",
+  "purpose": [
+   "milk"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    450,
+    600
+   ],
+   "female": [
+    300,
+    450
+   ]
+  },
+  "heightCm": {
+   "male": [
+    130,
+    140
+   ],
+   "female": [
+    120,
+    130
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Reddish-brown zebu with loose skin, short horns and a large hump in bulls.",
+  "temperament": "Docile, sometimes lethargic.",
+  "productionTraits": "One of the best dairy zebus; tick- and heat-tolerant.",
+  "healthPredispositions": [
+   "Trypanosomiasis",
+   "Mastitis"
+  ],
+  "careNotes": [
+   "Provide shade and water at least twice daily in the hot season; zebu tolerate heat well but still lose weight without water.",
+   "Dry-season supplementation (crop residues, legume hay, concentrates, salt/mineral licks) prevents the typical dry-season weight loss.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "osu-breeds",
+   "fao-dad-is"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 20,
+     "max": 26
+    },
+    {
+     "age": 3,
+     "min": 48,
+     "max": 90
+    },
+    {
+     "age": 6,
+     "min": 70,
+     "max": 132
+    },
+    {
+     "age": 12,
+     "min": 104,
+     "max": 187
+    },
+    {
+     "age": 18,
+     "min": 132,
+     "max": 238
+    },
+    {
+     "age": 24,
+     "min": 166,
+     "max": 289
+    },
+    {
+     "age": 36,
+     "min": 230,
+     "max": 374
+    },
+    {
+     "age": 48,
+     "min": 286,
+     "max": 450
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "",
+  "id": "simmental",
+  "name": "Simmental",
+  "altNames": [
+   "Fleckvieh"
+  ],
+  "origin": "Switzerland",
+  "purpose": [
+   "meat",
+   "milk"
+  ],
+  "sizeClass": "giant",
+  "adultWeightKg": {
+   "male": [
+    1000,
+    1300
+   ],
+   "female": [
+    600,
+    800
+   ]
+  },
+  "heightCm": {
+   "male": [
+    145,
+    160
+   ],
+   "female": [
+    135,
+    145
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Red or gold-and-white, with a white face; large and muscular.",
+  "temperament": "Generally docile.",
+  "productionTraits": "Dual-purpose; fast growth and good milk.",
+  "healthPredispositions": [
+   "Calving difficulty with large calves",
+   "Heat stress and tick-borne disease in the tropics"
+  ],
+  "careNotes": [
+   "Use calving-ease sires on heifers.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "osu-breeds",
+   "fao-dad-is"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 38,
+     "max": 48
+    },
+    {
+     "age": 3,
+     "min": 94,
+     "max": 191
+    },
+    {
+     "age": 6,
+     "min": 139,
+     "max": 286
+    },
+    {
+     "age": 12,
+     "min": 207,
+     "max": 410
+    },
+    {
+     "age": 18,
+     "min": 263,
+     "max": 524
+    },
+    {
+     "age": 24,
+     "min": 330,
+     "max": 638
+    },
+    {
+     "age": 36,
+     "min": 460,
+     "max": 829
+    },
+    {
+     "age": 48,
+     "min": 572,
+     "max": 1000
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "",
+  "id": "angus",
+  "name": "Aberdeen Angus",
+  "altNames": [
+   "Angus",
+   "Black Angus",
+   "Red Angus"
+  ],
+  "origin": "Scotland",
+  "purpose": [
+   "meat"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    850,
+    1000
+   ],
+   "female": [
+    550,
+    700
+   ]
+  },
+  "heightCm": {
+   "male": [
+    130,
+    145
+   ],
+   "female": [
+    120,
+    130
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Naturally polled (hornless), solid black or red.",
+  "temperament": "Generally calm; protective mothers.",
+  "productionTraits": "Well-marbled beef; easy calving.",
+  "healthPredispositions": [
+   "Heat stress in the tropics (black coat)",
+   "Inherited defects (e.g. arthrogryposis multiplex) — test breeding stock"
+  ],
+  "careNotes": [
+   "Provide shade; black coats absorb heat.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "osu-breeds",
+   "fao-dad-is"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 30,
+     "max": 40
+    },
+    {
+     "age": 3,
+     "min": 82,
+     "max": 162
+    },
+    {
+     "age": 6,
+     "min": 124,
+     "max": 243
+    },
+    {
+     "age": 12,
+     "min": 186,
+     "max": 348
+    },
+    {
+     "age": 18,
+     "min": 238,
+     "max": 445
+    },
+    {
+     "age": 24,
+     "min": 300,
+     "max": 542
+    },
+    {
+     "age": 36,
+     "min": 420,
+     "max": 704
+    },
+    {
+     "age": 48,
+     "min": 524,
+     "max": 850
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "",
+  "id": "hereford",
+  "name": "Hereford",
+  "altNames": [],
+  "origin": "Herefordshire, England",
+  "purpose": [
+   "meat"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    800,
+    1000
+   ],
+   "female": [
+    550,
+    700
+   ]
+  },
+  "heightCm": {
+   "male": [
+    130,
+    145
+   ],
+   "female": [
+    120,
+    130
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "Red body with white face, crest, belly and switch; horned or polled.",
+  "temperament": "Docile.",
+  "productionTraits": "Hardy grazing beef breed.",
+  "healthPredispositions": [
+   "Eye cancer (ocular squamous cell carcinoma) and pinkeye on unpigmented eyelids",
+   "Sunburn"
+  ],
+  "careNotes": [
+   "Check eyes regularly in sunny climates.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "osu-breeds",
+   "fao-dad-is"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 32,
+     "max": 42
+    },
+    {
+     "age": 3,
+     "min": 84,
+     "max": 156
+    },
+    {
+     "age": 6,
+     "min": 125,
+     "max": 232
+    },
+    {
+     "age": 12,
+     "min": 187,
+     "max": 330
+    },
+    {
+     "age": 18,
+     "min": 239,
+     "max": 421
+    },
+    {
+     "age": 24,
+     "min": 301,
+     "max": 512
+    },
+    {
+     "age": 36,
+     "min": 421,
+     "max": 664
+    },
+    {
+     "age": 48,
+     "min": 524,
+     "max": 800
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "",
+  "id": "charolais",
+  "name": "Charolais",
+  "altNames": [],
+  "origin": "Burgundy, France",
+  "purpose": [
+   "meat"
+  ],
+  "sizeClass": "giant",
+  "adultWeightKg": {
+   "male": [
+    1000,
+    1300
+   ],
+   "female": [
+    700,
+    900
+   ]
+  },
+  "heightCm": {
+   "male": [
+    140,
+    155
+   ],
+   "female": [
+    130,
+    145
+   ]
+  },
+  "lifespanYears": [
+   15,
+   20
+  ],
+  "appearance": "White to cream, heavily muscled, often horned.",
+  "temperament": "Usually docile, can be protective.",
+  "productionTraits": "Very fast growth and lean carcass; used as a terminal sire.",
+  "healthPredispositions": [
+   "Calving difficulty",
+   "Heat stress in the tropics"
+  ],
+  "careNotes": [
+   "Not recommended as a sire for small indigenous cows because of calving difficulty.",
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "osu-breeds",
+   "fao-dad-is"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 40,
+     "max": 50
+    },
+    {
+     "age": 3,
+     "min": 106,
+     "max": 193
+    },
+    {
+     "age": 6,
+     "min": 159,
+     "max": 288
+    },
+    {
+     "age": 12,
+     "min": 238,
+     "max": 411
+    },
+    {
+     "age": 18,
+     "min": 304,
+     "max": 525
+    },
+    {
+     "age": 24,
+     "min": 383,
+     "max": 639
+    },
+    {
+     "age": 36,
+     "min": 535,
+     "max": 829
+    },
+    {
+     "age": 48,
+     "min": 667,
+     "max": 1000
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ },
+ {
+  "localRelevance": "",
+  "id": "brown-swiss",
+  "name": "Brown Swiss",
+  "altNames": [
+   "Braunvieh"
+  ],
+  "origin": "Switzerland",
+  "purpose": [
+   "milk",
+   "meat"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    900,
+    1000
+   ],
+   "female": [
+    600,
+    700
+   ]
+  },
+  "heightCm": {
+   "male": [
+    145,
+    155
+   ],
+   "female": [
+    135,
+    145
+   ]
+  },
+  "lifespanYears": [
+   15,
+   22
+  ],
+  "appearance": "Grey-brown with a light muzzle ring and dark nose; large ears.",
+  "temperament": "Very docile.",
+  "productionTraits": "High-protein milk suited to cheese; more heat-tolerant than Holstein.",
+  "healthPredispositions": [
+   "Lameness",
+   "Tick-borne disease in the tropics"
+  ],
+  "careNotes": [
+   "Growth band is approximate: interpolated from typical birth and mature weights with a generic cattle growth curve (sexes combined). Weigh with a scale or girth tape and compare with your own herd records."
+  ],
+  "sources": [
+   "osu-breeds",
+   "fao-dad-is"
+  ],
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 38,
+     "max": 48
+    },
+    {
+     "age": 3,
+     "min": 94,
+     "max": 176
+    },
+    {
+     "age": 6,
+     "min": 139,
+     "max": 261
+    },
+    {
+     "age": 12,
+     "min": 207,
+     "max": 372
+    },
+    {
+     "age": 18,
+     "min": 263,
+     "max": 474
+    },
+    {
+     "age": 24,
+     "min": 330,
+     "max": 576
+    },
+    {
+     "age": 36,
+     "min": 460,
+     "max": 747
+    },
+    {
+     "age": 48,
+     "min": 572,
+     "max": 900
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft breed profile compiled from breed-society, FAO DAD-IS/DAGRIS and published Nigerian data. Weights and heights are typical ranges and vary widely with feeding and management. Must be checked by a licensed veterinarian / animal scientist before release."
+  }
+ }
+]

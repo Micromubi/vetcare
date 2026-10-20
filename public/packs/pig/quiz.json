@@ -1,0 +1,157 @@
+[
+ {
+  "id": "q1",
+  "prompt": "What is a normal rectal temperature for a healthy adult pig?",
+  "options": [
+   "About 36.5 °C",
+   "About 38.5–39.5 °C",
+   "About 41–42 °C",
+   "About 35 °C"
+  ],
+  "correct": 1,
+  "explanation": "Adult pigs are normally about 38.5–39.5 °C; over about 40 °C is a fever.",
+  "focus": [
+   "spiral-colon"
+  ]
+ },
+ {
+  "id": "q2",
+  "prompt": "Why do pigs need shade and a wallow in hot weather?",
+  "options": [
+   "They enjoy the dirt",
+   "They have very few working sweat glands",
+   "Mud prevents worms",
+   "It makes them eat less"
+  ],
+  "correct": 1,
+  "explanation": "Pigs cannot cool by sweating, so they rely on wet skin, shade and panting.",
+  "focus": [
+   "skin",
+   "lungs"
+  ]
+ },
+ {
+  "id": "q3",
+  "prompt": "Why do indoor piglets need iron in the first days of life?",
+  "options": [
+   "Sow milk is low in iron and they cannot root in soil",
+   "To make them grow tusks",
+   "To prevent mange",
+   "To stop tail biting"
+  ],
+  "correct": 0,
+  "explanation": "Without iron, piglets on concrete become anaemic within 2–3 weeks.",
+  "focus": [
+   "neck-muscles",
+   "heart"
+  ]
+ },
+ {
+  "id": "q4",
+  "prompt": "Where should intramuscular injections usually be given in pigs?",
+  "options": [
+   "Into the ham",
+   "Into the belly",
+   "Into the neck just behind the ear",
+   "Into the tail"
+  ],
+  "correct": 2,
+  "explanation": "The neck behind the ear protects the valuable ham from abscesses and carcass damage.",
+  "focus": [
+   "neck-muscles"
+  ]
+ },
+ {
+  "id": "q5",
+  "prompt": "Which practice is a major way African swine fever reaches a farm?",
+  "options": [
+   "Giving pigs clean water",
+   "Feeding swill or pork scraps",
+   "Providing shade",
+   "Weighing pigs"
+  ],
+  "correct": 1,
+  "explanation": "ASF virus survives for months in pork products; never feed swill.",
+  "focus": [
+   "stomach",
+   "tonsils"
+  ]
+ },
+ {
+  "id": "q6",
+  "prompt": "What should you do if you suspect African swine fever?",
+  "options": [
+   "Sell the pigs quickly",
+   "Treat with antibiotics",
+   "Isolate, stop movements and report to the veterinary service",
+   "Wait a week and see"
+  ],
+  "correct": 2,
+  "explanation": "ASF has no treatment; it is notifiable and must be reported at once.",
+  "focus": [
+   "spleen",
+   "lymph-nodes"
+  ]
+ },
+ {
+  "id": "q7",
+  "prompt": "What causes white \"milk spots\" on pig livers?",
+  "options": [
+   "Too much milk",
+   "Migrating roundworm (Ascaris suum) larvae",
+   "Sunburn",
+   "Iron injections"
+  ],
+  "correct": 1,
+  "explanation": "Larvae scar the liver as they migrate; regular deworming and clean pens prevent it.",
+  "focus": [
+   "liver"
+  ]
+ },
+ {
+  "id": "q8",
+  "prompt": "How do people get pork tapeworm (Taenia solium)?",
+  "options": [
+   "By touching pigs",
+   "By eating undercooked pork containing cysts",
+   "From pig bites",
+   "From pig milk"
+  ],
+  "correct": 1,
+  "explanation": "Cook pork thoroughly and buy inspected meat; people can also get cysticercosis from tapeworm eggs in human faeces.",
+  "focus": [
+   "masticatory-muscles",
+   "diaphragm"
+  ]
+ },
+ {
+  "id": "q9",
+  "prompt": "How long does a sow's pregnancy last?",
+  "options": [
+   "About 63 days",
+   "About 114 days",
+   "About 150 days",
+   "About 280 days"
+  ],
+  "correct": 1,
+  "explanation": "\"Three months, three weeks and three days\" — about 114 days.",
+  "focus": [
+   "uterus-ovaries"
+  ]
+ },
+ {
+  "id": "q10",
+  "prompt": "Which feeding practice raises the risk of stomach ulcers in pigs?",
+  "options": [
+   "Very finely ground feed",
+   "Adding chopped grass",
+   "Feeding at regular times",
+   "Clean water"
+  ],
+  "correct": 0,
+  "explanation": "Fine grinding, irregular feeding and stress cause ulcers in the non-glandular part of the stomach.",
+  "focus": [
+   "stomach"
+  ]
+ }
+]

@@ -1,0 +1,159 @@
+[
+ {
+  "id": "q1",
+  "prompt": "How long can a rabbit go without passing droppings before it is an emergency?",
+  "options": [
+   "12 hours",
+   "2 days",
+   "4 days",
+   "A week"
+  ],
+  "correct": 0,
+  "explanation": "No droppings or no eating for 12 hours can mean GI stasis or a blockage — see a vet the same day.",
+  "focus": [
+   "colon",
+   "stomach"
+  ]
+ },
+ {
+  "id": "q2",
+  "prompt": "Can rabbits vomit?",
+  "options": [
+   "Yes, easily",
+   "Only when they eat hair",
+   "No — a strong valve at the stomach entrance prevents it",
+   "Only kits can"
+  ],
+  "correct": 2,
+  "explanation": "Rabbits cannot vomit, so anything harmful must pass through the gut. Never try to make a rabbit sick.",
+  "focus": [
+   "stomach",
+   "esophagus"
+  ]
+ },
+ {
+  "id": "q3",
+  "prompt": "What should make up most (about 80%) of an adult rabbit's diet?",
+  "options": [
+   "Pellets",
+   "Hay or dry grass",
+   "Carrots and fruit",
+   "Bread and grains"
+  ],
+  "correct": 1,
+  "explanation": "Long fibre wears down continuously growing teeth and keeps the caecum healthy.",
+  "focus": [
+   "cheek-teeth",
+   "caecum"
+  ]
+ },
+ {
+  "id": "q4",
+  "prompt": "Why do rabbits need to chew so much fibre?",
+  "options": [
+   "Their teeth grow throughout life",
+   "To sharpen their canines",
+   "To build jaw fat",
+   "They have no saliva"
+  ],
+  "correct": 0,
+  "explanation": "All 28 rabbit teeth grow continuously — the incisors roughly 2–3 mm a week — and must be worn down by grinding.",
+  "focus": [
+   "incisors",
+   "cheek-teeth"
+  ]
+ },
+ {
+  "id": "q5",
+  "prompt": "What is the safest way to lift a rabbit?",
+  "options": [
+   "By the ears",
+   "By the scruff of the neck only",
+   "One hand under the chest, one supporting the hindquarters",
+   "Under the front legs only"
+  ],
+  "correct": 2,
+  "explanation": "Supporting the back end stops a kick that can fracture the lower spine.",
+  "focus": [
+   "lumbar-spine",
+   "hindlimb-muscles"
+  ]
+ },
+ {
+  "id": "q6",
+  "prompt": "Your rabbit eats soft, shiny droppings straight from its bottom. This is…",
+  "options": [
+   "A sign of worms",
+   "Normal — they are caecotrophs full of nutrients",
+   "A behaviour problem to stop",
+   "Caused by boredom"
+  ],
+  "correct": 1,
+  "explanation": "Caecotrophs are made in the caecum and must be re-eaten for vitamins and protein. Uneaten ones stuck to the fur are the warning sign.",
+  "focus": [
+   "caecum"
+  ]
+ },
+ {
+  "id": "q7",
+  "prompt": "Which of these parasite products has caused deaths in rabbits and must never be used?",
+  "options": [
+   "Fipronil (e.g. Frontline)",
+   "Vet-prescribed selamectin",
+   "Vet-prescribed ivermectin",
+   "A flea comb"
+  ],
+  "correct": 0,
+  "explanation": "Fipronil is toxic to rabbits. Use only products a vet has chosen for rabbits.",
+  "focus": [
+   "skin-fur"
+  ]
+ },
+ {
+  "id": "q8",
+  "prompt": "Apart from hearing, what is a major job of a rabbit's large ears?",
+  "options": [
+   "Storing fat",
+   "Releasing body heat",
+   "Smelling",
+   "Producing vitamin D"
+  ],
+  "correct": 1,
+  "explanation": "Rabbits cannot sweat; blood vessels in the ears shed heat, so hot red ears can signal heat stress.",
+  "focus": [
+   "ear-pinna",
+   "marginal-ear-vein"
+  ]
+ },
+ {
+  "id": "q9",
+  "prompt": "Which cancer is very common in older unspayed female rabbits?",
+  "options": [
+   "Bone cancer",
+   "Uterine adenocarcinoma",
+   "Skin cancer",
+   "Brain tumours"
+  ],
+  "correct": 1,
+  "explanation": "Uterine cancer affects a large proportion of entire does over about 4 years; spaying prevents it.",
+  "focus": [
+   "uterus-ovaries"
+  ]
+ },
+ {
+  "id": "q10",
+  "prompt": "A rabbit is breathing with its mouth open. What does this mean?",
+  "options": [
+   "It is relaxed",
+   "It is yawning",
+   "Severe distress — an emergency, since rabbits normally breathe only through the nose",
+   "It is thirsty"
+  ],
+  "correct": 2,
+  "explanation": "Rabbits are nose breathers. Open-mouth breathing suggests severe respiratory disease, heat stroke or collapse.",
+  "focus": [
+   "nasal-cavity",
+   "lungs"
+  ]
+ }
+]

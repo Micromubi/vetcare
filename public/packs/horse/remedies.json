@@ -1,0 +1,1549 @@
+[
+ {
+  "id": "colic",
+  "condition": "Colic (abdominal pain)",
+  "modern": {
+   "approach": "Call a vet at once. Remove feed, keep the horse safe, record heart rate and gut sounds. The vet examines (rectal exam, stomach tube), gives pain relief and fluids, and refers for surgery if needed.",
+   "notes": "Most colics respond to medical treatment, but twists need surgery within hours. Early vet assessment saves lives."
+  },
+  "traditional": {
+   "approach": "Walking the horse; drenches of oil, kanwa (potash), salt water or herbal mixtures; firing or cutting the belly.",
+   "notes": "Gentle walking may comfort a mildly colicky horse but does not treat the cause. Drenching and firing are harmful.",
+   "practices": [
+    {
+     "name": "Walking the horse",
+     "region": "Worldwide, including northern Nigeria",
+     "description": "The horse is led around slowly to stop it rolling and to encourage gut movement while help is sought.",
+     "evidence": "limited",
+     "risks": "Safe in moderation; exhausting a horse by walking for hours is harmful and delays the vet."
+    },
+    {
+     "name": "Kanwa (trona/potash) or salt-water drench",
+     "region": "Northern Nigeria (Hausa, Fulani, Kanuri horse keepers)",
+     "description": "Kanwa or salt dissolved in water, sometimes mixed with oil or herbs, is poured into the mouth by bottle or horn.",
+     "evidence": "none",
+     "risks": "HARMFUL: drenching a horse risks inhaling fluid into the lungs (fatal pneumonia); concentrated salt or alkali can burn the gut and worsen dehydration."
+    },
+    {
+     "name": "Oil drench (groundnut or engine oil)",
+     "region": "West Africa",
+     "description": "Cooking oil or, sometimes, used engine oil is poured down the throat to \"loosen\" the gut.",
+     "evidence": "none",
+     "risks": "HARMFUL: aspiration pneumonia; engine oil is toxic. Only a vet should give oil, by stomach tube."
+    },
+    {
+     "name": "Firing or cutting the belly",
+     "region": "Sahel and northern Nigeria",
+     "description": "A hot iron is applied to the flank or belly skin, or the skin is cut, in the belief that it draws out the pain.",
+     "evidence": "none",
+     "risks": "HARMFUL: severe pain, burns, infection and tetanus; no effect on the cause of colic."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "HARMFUL: never drench a horse by mouth or nose — fluid can enter the lungs and cause fatal pneumonia.",
+   "HARMFUL: firing or cutting the belly causes pain and infection and does not help colic.",
+   "Do not give painkillers before the vet sees the horse unless the vet advises — they can mask a surgical colic.",
+   "Stay safe — colicky horses may throw themselves down suddenly.",
+   "Food safety: if the horse may ever be eaten, medicines need their withdrawal period before slaughter, and many horse medicines are not permitted in food animals at all — ask the vet and keep treatment records."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "seeVetIf": [
+   "Any signs of colic: pawing, rolling, looking at the flank, sweating, no droppings",
+   "Heart rate above 60 or pain that does not settle",
+   "Fluid from the nostrils"
+  ],
+  "focus": [
+   "stomach",
+   "small-intestine",
+   "caecum",
+   "large-colon",
+   "small-colon"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Call the vet first. Remove all feed (leave water unless the vet says otherwise), move the horse to a safe, soft area away from walls and other horses, and record heart rate, breathing rate, temperature, gum colour and gut sounds every 15–30 minutes for the vet.",
+   "notes": "Gentle hand-walking for 10–15 minutes may settle a horse that is trying to roll violently, but do not walk a horse to exhaustion. Keep yourself safe — stand to the side, never kneel beside a colicky horse."
+  },
+  "references": [
+   "msd-vet-manual",
+   "mccorkle-1986"
+  ]
+ },
+ {
+  "id": "laminitis",
+  "condition": "Laminitis (founder)",
+  "modern": {
+   "approach": "Emergency vet call. Cold therapy of the feet (ice water) in early or at-risk cases, frog and sole support, deep soft bedding, prescribed pain relief, X-rays, low-sugar forage diet, and testing for insulin dysregulation (EMS) or Cushing's (PPID).",
+   "notes": "Prevention is key: keep horses lean, avoid lush grass and grain overload."
+  },
+  "traditional": {
+   "approach": "Standing the horse in cool mud, a stream or cold water; bloodletting; firing the coronets.",
+   "notes": "Cooling the feet agrees with modern evidence for early cases. Bleeding and firing are harmful and have no benefit.",
+   "practices": [
+    {
+     "name": "Standing in cold water, a stream or cold mud",
+     "region": "Worldwide; also used in West Africa",
+     "description": "The horse is stood with its feet and lower legs in cold running water or cool mud for long periods.",
+     "evidence": "moderate",
+     "risks": "Continuous icing of the lower limb in early laminitis has research support; plain stream water is less cold. Wet, dirty feet can soften the hoof and invite infection."
+    },
+    {
+     "name": "Bloodletting",
+     "region": "Historical European and West African practice",
+     "description": "A vein (often the neck or above the hoof) is opened to release blood.",
+     "evidence": "none",
+     "risks": "HARMFUL: blood loss, infection and no proven benefit."
+    },
+    {
+     "name": "Firing the coronet",
+     "region": "Sahel and northern Nigeria",
+     "description": "A hot iron is applied above the hoof.",
+     "evidence": "none",
+     "risks": "HARMFUL: burns the coronary band, which grows the hoof wall; may permanently damage the hoof."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "HARMFUL: do not bleed a laminitic horse — it weakens it and risks infection.",
+   "HARMFUL: firing the coronet destroys the tissue that grows the hoof.",
+   "Do not force the horse to walk or trot on hard ground.",
+   "Food safety: if the horse may ever be eaten, medicines need their withdrawal period before slaughter, and many horse medicines are not permitted in food animals at all — ask the vet and keep treatment records."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Reluctance to walk or standing rocked back on the heels",
+   "Bounding digital pulse or warm feet",
+   "Any horse that has eaten large amounts of grain"
+  ],
+  "focus": [
+   "hoof-wall",
+   "coffin-bone",
+   "digital-vessels",
+   "coronary-band"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Call the vet. Remove grain and lush grass, move the horse to deep soft bedding (sand or shavings) and do not force it to walk. If the vet agrees, cool the lower legs and feet in iced water.",
+   "notes": "Offer soaked hay only. Do not give painkillers unless prescribed — they can hide worsening damage."
+  },
+  "references": [
+   "van Eps AW, Pollitt CC. Equine laminitis: cryotherapy reduces the severity of the acute lesion. Equine Veterinary Journal 2004;36(3):255–260.",
+   "msd-vet-manual"
+  ]
+ },
+ {
+  "id": "thrush",
+  "condition": "Thrush (frog infection)",
+  "modern": {
+   "approach": "Daily picking out, trimming away diseased frog by a farrier, dry clean bedding, and a vet- or farrier-recommended topical antiseptic.",
+   "notes": "Thrush is caused mainly by anaerobic bacteria in damp, dirty conditions; fixing the environment is essential."
+  },
+  "traditional": {
+   "approach": "Wood (Stockholm) tar, salt, or copper sulphate (\"bluestone\") packed into the frog grooves.",
+   "notes": "Tar may help keep moisture out; harsh caustics like copper sulphate can burn live tissue.",
+   "practices": [
+    {
+     "name": "Stockholm (pine) tar",
+     "region": "Europe, used by farriers worldwide",
+     "description": "Tar is painted into clean, dry frog grooves to seal them.",
+     "evidence": "limited",
+     "risks": "Generally safe on the hoof; it should not be used to seal in an untreated infection."
+    },
+    {
+     "name": "Copper sulphate (bluestone) packing",
+     "region": "Farrier practice worldwide, including Nigeria",
+     "description": "Crystals or a paste are packed into the frog grooves.",
+     "evidence": "limited",
+     "risks": "Caustic — can burn healthy tissue and is toxic if eaten; keep away from children and other animals."
+    },
+    {
+     "name": "Salt packing",
+     "region": "West Africa",
+     "description": "Common salt is pressed into the cleaned grooves to dry them.",
+     "evidence": "none",
+     "risks": "Painful on raw tissue; does not replace trimming and dry conditions."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Do not apply caustics to a bleeding or deep, sensitive frog.",
+   "Copper sulphate is poisonous if eaten — store safely."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Lameness or bleeding from the frog",
+   "Thrush that does not improve within a week of daily care",
+   "Deep cracks into the sensitive tissue"
+  ],
+  "focus": [
+   "frog",
+   "sole"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Pick out the hoof daily, scrub the frog grooves gently with clean water, let them dry and keep the horse on clean, dry standing. Ask the farrier to trim away loose, diseased frog.",
+   "notes": "If the horse is lame, the frog bleeds, or the infection goes deep into the heel, call the vet."
+  },
+  "references": [
+   "msd-vet-manual"
+  ]
+ },
+ {
+  "id": "wounds",
+  "condition": "Wounds & cuts",
+  "modern": {
+   "approach": "Control bleeding with firm pressure; rinse with plenty of clean water or saline; cover with a clean dressing; vet for deep wounds, wounds near joints, tendons or eyes, and to confirm tetanus vaccination.",
+   "notes": "Horses are extremely susceptible to tetanus. Leg wounds heal slowly and can form proud flesh."
+  },
+  "traditional": {
+   "approach": "Honey; shea butter; wood ash; cow dung; used engine oil or kerosene against flies and maggots.",
+   "notes": "Medical-grade honey has moderate evidence for wound healing. Ash, dung, engine oil and kerosene are harmful.",
+   "practices": [
+    {
+     "name": "Honey dressing",
+     "region": "Worldwide, including Nigeria",
+     "description": "Clean honey is spread on a cleaned wound and covered.",
+     "evidence": "moderate",
+     "risks": "Medical-grade honey has some evidence for wound healing in horses; raw honey can be contaminated and attracts flies if not covered."
+    },
+    {
+     "name": "Shea butter (man kadanya) on healing wounds",
+     "region": "Northern Nigeria and the Sahel",
+     "description": "Shea butter is smeared on healing wounds and cracked skin to soften them and keep flies off.",
+     "evidence": "limited",
+     "risks": "May help keep skin supple; should not be put on fresh, deep or dirty wounds."
+    },
+    {
+     "name": "Wood ash or cow dung on wounds",
+     "region": "West Africa",
+     "description": "Ash or fresh dung is packed into a wound to stop bleeding.",
+     "evidence": "none",
+     "risks": "HARMFUL: dung and soil carry tetanus spores and bacteria; risk of severe infection."
+    },
+    {
+     "name": "Used engine oil or kerosene against flies and maggots",
+     "region": "West Africa",
+     "description": "Oil or kerosene is poured on wounds to kill maggots and repel flies.",
+     "evidence": "none",
+     "risks": "HARMFUL: burns tissue, toxic, delays healing."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "HARMFUL: never put dung, mud or ash on wounds — they carry tetanus and other bacteria.",
+   "HARMFUL: engine oil, kerosene and petrol burn tissue and are toxic.",
+   "Every wound needs a check that tetanus vaccination is up to date.",
+   "Food safety: if the horse may ever be eaten, medicines need their withdrawal period before slaughter, and many horse medicines are not permitted in food animals at all — ask the vet and keep treatment records."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "seeVetIf": [
+   "Wound near a joint, tendon, eye or in the foot",
+   "Bleeding that does not stop with 10 minutes of pressure",
+   "Deep, gaping or dirty wounds",
+   "Lameness with a wound"
+  ],
+  "focus": [
+   "skin-coat",
+   "flexor-tendons",
+   "carpus",
+   "hock"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Control bleeding with firm pressure using a clean pad. Rinse the wound gently with lots of clean water or saline, cover large wounds with a clean dressing, keep flies off, and call the vet — especially for wounds near joints, tendons, the eye or the chest/abdomen.",
+   "notes": "Check that the horse is vaccinated against tetanus; the vet may give tetanus antitoxin."
+  },
+  "references": [
+   "Bischofberger AS, Dart CM, Perkins NR, et al. The effect of short- and long-term treatment with manuka honey on second intention healing of contaminated and noncontaminated wounds on the distal aspect of the forelimbs in horses. Veterinary Surgery 2013;42(2):154–160.",
+   "msd-vet-manual",
+   "nwude-ibrahim-1980"
+  ]
+ },
+ {
+  "id": "strangles",
+  "condition": "Strangles (Streptococcus equi)",
+  "modern": {
+   "approach": "Isolate the horse immediately; vet diagnosis (swabs/PCR); hot compresses to help abscesses mature and drain; supportive care with soft wet feed and water; antibiotics only as the vet decides; strict hygiene; screening of recovered horses for carriers.",
+   "notes": "Highly contagious through nasal discharge, shared water and equipment. Reportable in some countries."
+  },
+  "traditional": {
+   "approach": "Warm compresses on swollen throat glands; lancing abscesses with a hot knife; inhaling smoke or steam from herbs.",
+   "notes": "Warm compresses agree with modern care. Lancing by untrained people and smoke inhalation are harmful.",
+   "practices": [
+    {
+     "name": "Warm compresses",
+     "region": "Worldwide",
+     "description": "Cloths soaked in warm water are held on swollen throat glands.",
+     "evidence": "limited",
+     "risks": "Safe if not too hot; does not treat the infection or the spread to other horses."
+    },
+    {
+     "name": "Lancing with a hot knife",
+     "region": "Northern Nigeria and the Sahel",
+     "description": "A heated blade is used to cut swollen glands open.",
+     "evidence": "none",
+     "risks": "HARMFUL when done by untrained people: risk of cutting the jugular vein or nerves, burns and spreading pus."
+    },
+    {
+     "name": "Smoke or herbal steam inhalation",
+     "region": "West Africa",
+     "description": "The horse's head is held over smoke or steam from burning or boiled leaves.",
+     "evidence": "none",
+     "risks": "HARMFUL: smoke damages airways; burns are possible."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "HARMFUL: do not lance abscesses yourself — major blood vessels and nerves run through the throat.",
+   "Smoke damages the airways.",
+   "Clean hands, buckets and tack between horses; do not share water troughs.",
+   "Food safety: if the horse may ever be eaten, medicines need their withdrawal period before slaughter, and many horse medicines are not permitted in food animals at all — ask the vet and keep treatment records."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Fever with nasal discharge and swollen glands under the jaw",
+   "Noisy or difficult breathing",
+   "Difficulty swallowing"
+  ],
+  "focus": [
+   "guttural-pouches",
+   "larynx",
+   "trachea",
+   "lungs"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Isolate the horse straight away with its own buckets, feed and grooming kit; one person cares for it last. Offer soft, soaked feed from the ground so it can drain, and record temperature twice a day.",
+   "notes": "Warm compresses may help abscesses mature; the vet decides whether to lance. Wash hands and change clothes after handling."
+  },
+  "references": [
+   "msd-vet-manual"
+  ]
+ },
+ {
+  "id": "skin-infections",
+  "condition": "Rain scald (dermatophilosis) & ringworm",
+  "modern": {
+   "approach": "Vet diagnosis; keep the horse dry and sheltered; soften and gently remove scabs; antiseptic washes (e.g. chlorhexidine or iodine) for rain scald and antifungal washes for ringworm as advised; systemic antibiotics for severe rain scald.",
+   "notes": "Rain scald thrives in the wet season and on tick-bitten skin. Ringworm spreads to people."
+  },
+  "traditional": {
+   "approach": "Neem leaf washes; shea butter; used engine oil, kerosene or battery acid on patches.",
+   "notes": "Neem has some antimicrobial activity in lab studies; evidence in horses is limited. Engine oil, kerosene and acids are harmful.",
+   "practices": [
+    {
+     "name": "Neem leaf wash",
+     "region": "West Africa and South Asia",
+     "description": "Neem (dogon yaro) leaves are boiled, cooled and used to wash affected skin.",
+     "evidence": "limited",
+     "risks": "Some antimicrobial and insect-repellent activity in laboratory studies; strong preparations can irritate skin and eyes."
+    },
+    {
+     "name": "Shea butter rubbed on crusts",
+     "region": "Sahel",
+     "description": "Shea butter is rubbed onto scabby patches to soften them.",
+     "evidence": "limited",
+     "risks": "May soften crusts; keeping the skin greasy and wet can favour rain scald."
+    },
+    {
+     "name": "Used engine oil, kerosene or battery acid on patches",
+     "region": "West Africa",
+     "description": "Oil or chemicals are painted on skin patches believed to be mange or ringworm.",
+     "evidence": "none",
+     "risks": "HARMFUL: chemical burns, poisoning and worse skin damage."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "HARMFUL: never use engine oil, kerosene, battery acid or crop chemicals on skin.",
+   "Ringworm is zoonotic — wear gloves and wash hands.",
+   "Do not share brushes or tack until healed.",
+   "Food safety: if the horse may ever be eaten, medicines need their withdrawal period before slaughter, and many horse medicines are not permitted in food animals at all — ask the vet and keep treatment records."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Large areas affected or the lower legs swollen",
+   "Horse is dull or off feed",
+   "No improvement within 2 weeks"
+  ],
+  "focus": [
+   "skin-coat",
+   "mane-tail"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Keep the horse dry and sheltered, groom with its own clean brushes, gently soften and remove crusts with mild soapy water, and dry the skin. Wear gloves — ringworm and rain scald can spread to people.",
+   "notes": "Wash saddle cloths and girths; do not share tack."
+  },
+  "references": [
+   "nwude-ibrahim-1980",
+   "msd-vet-manual"
+  ]
+ },
+ {
+  "id": "internal-parasites",
+  "condition": "Internal parasites (worms)",
+  "modern": {
+   "approach": "Faecal egg counts to decide who needs deworming; vet-recommended dewormers; follow-up egg count to check effectiveness; dung removal and pasture management.",
+   "notes": "Small strongyles, large strongyles, roundworms in foals and tapeworms can cause weight loss and colic."
+  },
+  "traditional": {
+   "approach": "Neem leaves, tobacco, garlic, pumpkin seeds or salt fed as dewormers.",
+   "notes": "No reliable evidence these control worms in horses; tobacco and large amounts of garlic are toxic.",
+   "practices": [
+    {
+     "name": "Neem leaves",
+     "region": "West Africa",
+     "description": "Neem leaves are fed or given as a drink in the belief they expel worms.",
+     "evidence": "none",
+     "risks": "No reliable evidence in horses; large amounts may be toxic."
+    },
+    {
+     "name": "Tobacco leaf",
+     "region": "West Africa",
+     "description": "Tobacco is mixed into feed or water as a dewormer.",
+     "evidence": "none",
+     "risks": "HARMFUL: nicotine poisoning (trembling, collapse)."
+    },
+    {
+     "name": "Garlic",
+     "region": "Worldwide",
+     "description": "Garlic is added to feed to \"keep worms and flies away\".",
+     "evidence": "none",
+     "risks": "Garlic and onions can cause anaemia in horses when fed regularly."
+    },
+    {
+     "name": "Bitter leaf (Vernonia amygdalina) or pawpaw (papaya) seeds",
+     "region": "Nigeria",
+     "description": "Leaves or seeds are crushed and mixed into feed.",
+     "evidence": "limited",
+     "risks": "Some laboratory and small-ruminant studies; no proven effect or safe use in horses."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "HARMFUL: tobacco (nicotine) is poisonous to horses.",
+   "Large amounts of garlic can damage red blood cells in horses.",
+   "Do not rely on herbal dewormers — worm burdens may become dangerous.",
+   "Food safety: if the horse may ever be eaten, medicines need their withdrawal period before slaughter, and many horse medicines are not permitted in food animals at all — ask the vet and keep treatment records."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "seeVetIf": [
+   "Weight loss, dull coat or pot belly",
+   "Colic or diarrhoea",
+   "Foals with cough and poor growth"
+  ],
+  "focus": [
+   "small-intestine",
+   "caecum",
+   "large-colon",
+   "aorta"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Pick up droppings from paddocks and stables at least twice a week, avoid overcrowding, and ask the vet for a faecal egg count before deworming.",
+   "notes": "A thin, pot-bellied foal should be checked by a vet before deworming — killing a heavy roundworm load at once can block the gut."
+  },
+  "references": [
+   "aaep-parasite",
+   "nwude-ibrahim-1980"
+  ]
+ },
+ {
+  "id": "heat-stress",
+  "condition": "Heat stress & heatstroke",
+  "modern": {
+   "approach": "Stop work, move to shade and moving air, apply plenty of cool water all over the body continuously until breathing settles, offer water and electrolytes; vet if temperature is over 40 °C or the horse is weak, stumbling or not sweating.",
+   "notes": "Horses that stop sweating (anhidrosis) in hot, humid seasons need vet management and careful work planning."
+  },
+  "traditional": {
+   "approach": "Resting under shade trees; pouring water over the horse; working in the cool of morning and evening.",
+   "notes": "These match modern guidance. Avoid the old belief that hot horses must not drink.",
+   "practices": [
+    {
+     "name": "Resting under shade trees",
+     "region": "Worldwide, including Nigeria",
+     "description": "Horses are tied or turned out under trees during the hottest hours.",
+     "evidence": "moderate",
+     "risks": "Sound practice; ensure water is available and avoid toxic trees and hedges (oleander)."
+    },
+    {
+     "name": "Pouring water over the horse",
+     "region": "Worldwide",
+     "description": "Buckets of water are poured over the body.",
+     "evidence": "strong",
+     "risks": "Very effective if repeated and the water is scraped off; cold water is safe in heat stress."
+    },
+    {
+     "name": "Working in the cool of the day",
+     "region": "Sahel and northern Nigeria",
+     "description": "Work, travel and durbar practice are planned for early morning and evening.",
+     "evidence": "moderate",
+     "risks": "Sound practice."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Do not leave wet blankets or towels on the horse — they trap heat.",
+   "Do not withhold water from a hot horse.",
+   "Do not give painkillers to a dehydrated horse without vet advice."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "seeVetIf": [
+   "Temperature above 40 °C",
+   "Breathing that does not settle after 15 minutes of cooling",
+   "Stumbling, collapse or not sweating"
+  ],
+  "focus": [
+   "skin-coat",
+   "lungs",
+   "heart",
+   "kidneys"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Move into shade, pour or hose cool water over the whole body continuously, scrape off warm water and keep repeating while fanning or walking in a breeze. Offer small amounts of cool water often.",
+   "notes": "Check temperature every 10–15 minutes; call the vet if it stays above 39.5 °C, the horse is wobbly, or stops sweating."
+  },
+  "references": [
+   "msd-vet-manual"
+  ]
+ },
+ {
+  "id": "tendon-strain",
+  "condition": "Lameness & tendon strain",
+  "modern": {
+   "approach": "Stop work; cold hosing or ice for 15–20 minutes several times a day in the first 48–72 hours; support bandaging by a trained person; vet lameness exam and ultrasound; months of controlled rehabilitation.",
+   "notes": "Tendon injuries are common in polo and racehorses. Returning to work too early often causes re-injury."
+  },
+  "traditional": {
+   "approach": "Firing (hot-iron branding) or blistering the leg; clay poultices; standing in a stream.",
+   "notes": "Cold water and clay poultices may ease swelling. Firing and blistering cause severe pain and scarring and have no proven benefit; many veterinary bodies consider them unethical.",
+   "practices": [
+    {
+     "name": "Firing (hot-iron) or blistering",
+     "region": "Worldwide historically; still common in the Sahel and northern Nigeria",
+     "description": "A hot iron or caustic paste is applied over the swollen tendon.",
+     "evidence": "none",
+     "risks": "HARMFUL: painful burns and scarring; studies found no benefit over rest."
+    },
+    {
+     "name": "Clay or mud poultice",
+     "region": "West Africa and worldwide",
+     "description": "Cool clay or mud is packed on the leg and left to dry.",
+     "evidence": "limited",
+     "risks": "Can cool the leg; keep it clean and do not cover wounds."
+    },
+    {
+     "name": "Standing in a stream",
+     "region": "Worldwide",
+     "description": "The horse is stood in cool running water.",
+     "evidence": "limited",
+     "risks": "Provides cooling; watch for skin softening and infection of the heels."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "HARMFUL: never fire (brand) or blister a horse's leg — it is painful, does not heal tendons and is banned in some countries.",
+   "Poorly applied bandages can damage tendons — learn from a vet.",
+   "Do not give pain relief to keep a lame horse working.",
+   "Food safety: if the horse may ever be eaten, medicines need their withdrawal period before slaughter, and many horse medicines are not permitted in food animals at all — ask the vet and keep treatment records."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Any lameness lasting more than a day",
+   "Heat, swelling or a bowed outline at the back of the cannon",
+   "Non-weight-bearing or a dropped fetlock (emergency)"
+  ],
+  "focus": [
+   "flexor-tendons",
+   "suspensory-ligament",
+   "fetlock-sesamoids",
+   "cannon-splint-bones"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Stop work at once. Cool the leg with cold water or ice wrapped in cloth for 15–20 minutes several times a day, confine to a small clean area and support the leg with a clean, well-padded bandage if you have been shown how.",
+   "notes": "A vet ultrasound scan guides the length of rest — often many months."
+  },
+  "references": [
+   "Silver IA, Brown PN, Goodship AE, et al. A clinical and experimental study of tendon injury, healing and treatment in the horse. Equine Veterinary Journal Supplement 1983;(1):1–43.",
+   "msd-vet-manual"
+  ]
+ },
+ {
+  "id": "trypanosomiasis",
+  "condition": "Trypanosomiasis (tsetse and biting-fly disease)",
+  "modern": {
+   "approach": "Vet diagnosis by blood test; vet-prescribed trypanocidal treatment chosen for horses; fly control (traps, repellents, screened stables); keeping horses away from tsetse areas near rivers and bush.",
+   "notes": "Common in Nigeria. Surra (Trypanosoma evansi) and dourine (T. equiperdum) are WOAH-listed diseases and should be reported. Some trypanocides used in cattle can be toxic to horses."
+  },
+  "traditional": {
+   "approach": "Herbal mixtures; smoke fires to repel flies; moving herds away from fly belts.",
+   "notes": "Avoiding fly areas and smoke repellence can reduce biting; herbal treatments are not proven to cure infection.",
+   "practices": [
+    {
+     "name": "Khaya senegalensis (madaci) bark decoction",
+     "region": "Northern Nigeria",
+     "description": "Bark of the African mahogany is boiled and the liquid given or added to drinking water.",
+     "evidence": "limited",
+     "risks": "Some laboratory activity against trypanosomes has been reported, but no proven cure in horses; delays effective treatment."
+    },
+    {
+     "name": "Smoke fires to repel flies",
+     "region": "Sahel and northern Nigeria",
+     "description": "Fires of dung or green plants are lit near tethered horses at dusk.",
+     "evidence": "limited",
+     "risks": "May reduce biting; smoke can irritate the airways and fire is a burn risk."
+    },
+    {
+     "name": "Moving away from fly belts",
+     "region": "Fulani and other pastoral systems",
+     "description": "Herds and horses are moved away from riverine tsetse areas in the rains.",
+     "evidence": "moderate",
+     "risks": "Sound avoidance practice."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Market trypanocides are often fake or wrongly labelled; some cattle drugs cause severe reactions in horses — use only under vet direction.",
+   "Keep smoky fires away from stables and horses' lungs.",
+   "Do not rely on herbs; untreated infection is often fatal.",
+   "Food safety: if the horse may ever be eaten, medicines need their withdrawal period before slaughter, and many horse medicines are not permitted in food animals at all — ask the vet and keep treatment records.",
+   "NOTIFIABLE: surra (Trypanosoma evansi) and dourine (T. equiperdum) are WOAH-listed — confirmed cases must be reported to the state veterinary services."
+  ],
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Recurring fever, weight loss and weakness",
+   "Pale gums",
+   "Swelling of the lower belly, legs or genitals"
+  ],
+  "focus": [
+   "spleen",
+   "heart",
+   "skin-coat"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Keep the horse in shade with good feed and water, protect it from biting flies (stable at peak times, fly sheets, nets), and arrange a vet blood test.",
+   "notes": "Keep a record of fevers and weight; never share needles between animals."
+  },
+  "references": [
+   "nwude-ibrahim-1980",
+   "woah-list",
+   "msd-vet-manual"
+  ]
+ },
+ {
+  "id": "african-horse-sickness",
+  "condition": "African horse sickness (suspected)",
+  "notifiable": true,
+  "modern": {
+   "approach": "Call the vet and state veterinary services immediately. Diagnosis by laboratory blood tests; there is no specific cure, only supportive care. Prevention is vaccination where approved and protecting horses from midges.",
+   "notes": "Fatal in most unvaccinated horses with the lung form."
+  },
+  "home": {
+   "approach": "Keep the horse quiet in a shaded, screened stable, do not move it off the premises, and stable all horses from dusk to dawn behind fine mesh. Record temperature and breathing rate for the vet.",
+   "notes": "Do not exercise a horse with fever in the rains."
+  },
+  "traditional": {
+   "approach": "Smoke fires and stabling at night to keep away biting insects; various herbal drenches.",
+   "notes": "Stabling and smoke reduce midge bites; drenches are harmful.",
+   "practices": [
+    {
+     "name": "Night stabling and smoke against insects",
+     "region": "Sahel and northern Nigeria",
+     "description": "Horses are brought into enclosed shelters at dusk; dung or leaves are burned nearby.",
+     "evidence": "moderate",
+     "risks": "Stabling is protective; smoke can irritate airways and is a fire risk."
+    },
+    {
+     "name": "Herbal drenches for fever",
+     "region": "West Africa",
+     "description": "Leaf or bark infusions are poured into the mouth.",
+     "evidence": "none",
+     "risks": "HARMFUL: drenching a horse with breathing difficulty can kill it quickly through aspiration."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "NOTIFIABLE: African horse sickness is a WOAH-listed disease — suspected cases must be reported to the state veterinary services.",
+   "Never drench a horse with breathing difficulty.",
+   "Do not move suspected horses to markets, durbars or polo grounds."
+  ],
+  "seeVetIf": [
+   "Fever above 39 °C in the rainy season",
+   "Fast breathing, frothy nasal discharge or cough",
+   "Swelling above the eyes or of the head and neck",
+   "Sudden deaths in horses or donkeys nearby"
+  ],
+  "focus": [
+   "lungs",
+   "heart",
+   "trachea"
+  ],
+  "references": [
+   "woah-ahs",
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "glanders",
+  "condition": "Glanders (suspected)",
+  "notifiable": true,
+  "modern": {
+   "approach": "Report to the vet and state veterinary services. Official testing; positive horses are usually culled under official control because the disease is a serious zoonosis.",
+   "notes": "Treatment is generally not permitted."
+  },
+  "home": {
+   "approach": "Isolate the horse, give it its own water bucket, wear gloves and a mask when near it, and do not move it.",
+   "notes": "Wash hands thoroughly; people can catch glanders."
+  },
+  "traditional": {
+   "approach": "Firing of nodules, smoke inhalation and herbal applications.",
+   "notes": "All delay reporting and spread infection.",
+   "practices": [
+    {
+     "name": "Firing or cutting nodules on the legs",
+     "region": "Sahel",
+     "description": "Hard lumps along the leg are burned or opened.",
+     "evidence": "none",
+     "risks": "HARMFUL: spreads infectious pus to people and horses."
+    },
+    {
+     "name": "Herbal paste on nasal ulcers",
+     "region": "West Africa",
+     "description": "Leaf pastes are rubbed inside the nostrils.",
+     "evidence": "none",
+     "risks": "HARMFUL: handling discharge without protection risks human infection."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "NOTIFIABLE and ZOONOTIC: glanders can kill people — do not touch discharges without gloves.",
+   "Never share water troughs between horses during an outbreak."
+  ],
+  "seeVetIf": [
+   "Thick nasal discharge with ulcers in the nostrils",
+   "Chains of nodules or ulcers along the legs",
+   "Any suspicion of glanders"
+  ],
+  "focus": [
+   "trachea",
+   "lungs",
+   "skin-coat"
+  ],
+  "references": [
+   "woah-glanders",
+   "woah-list"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "equine-influenza",
+  "condition": "Cough and nasal discharge (equine influenza and other respiratory infections)",
+  "notifiable": true,
+  "modern": {
+   "approach": "Vet examination and nasal swab to identify the cause; rest, dust-free feeding and vet treatment of secondary infection. Vaccination of horses that travel and compete.",
+   "notes": "Horses returned to work too soon may develop long-term airway disease."
+  },
+  "home": {
+   "approach": "Isolate, rest completely, feed soaked hay from the ground, keep the stable airy but out of dust and smoke, and record temperature twice daily.",
+   "notes": "A common rule is one week of rest for every day of fever; ask the vet."
+  },
+  "traditional": {
+   "approach": "Steam or smoke inhalation, irritants in the nostrils, herbal drenches.",
+   "notes": "Clean steam may ease breathing; smoke and irritants are harmful.",
+   "practices": [
+    {
+     "name": "Steam inhalation",
+     "region": "Worldwide",
+     "description": "The horse breathes steam from a bucket of hot water (sometimes with herbs) held below its nose.",
+     "evidence": "limited",
+     "risks": "Burn risk; never hold the head over boiling water."
+    },
+    {
+     "name": "Smoke inhalation",
+     "region": "West Africa",
+     "description": "The head is held over burning leaves or dung.",
+     "evidence": "none",
+     "risks": "HARMFUL: smoke damages airways and worsens cough."
+    },
+    {
+     "name": "Herbal drench",
+     "region": "West Africa",
+     "description": "Leaf infusions are poured into the mouth.",
+     "evidence": "none",
+     "risks": "HARMFUL: aspiration pneumonia in a coughing horse."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "NOTIFIABLE: equine influenza is WOAH-listed — report outbreaks.",
+   "Do not take coughing horses to polo, races or durbars.",
+   "Food safety: if the horse may ever be eaten, medicines need their withdrawal period before slaughter, and many horse medicines are not permitted in food animals at all — ask the vet and keep treatment records."
+  ],
+  "seeVetIf": [
+   "Fever above 38.6 °C",
+   "Thick yellow or bloody discharge",
+   "Fast or difficult breathing",
+   "Several horses or donkeys sick at once",
+   "Foals or donkeys affected"
+  ],
+  "focus": [
+   "trachea",
+   "lungs",
+   "larynx"
+  ],
+  "references": [
+   "woah-ei",
+   "aaep-vaccination",
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "ticks-flies",
+  "condition": "Ticks, biting flies and sweet itch",
+  "modern": {
+   "approach": "Vet-approved horse acaricides and repellents, fly sheets and masks, stabling at peak biting times, manure management, and treatment of tick-borne disease (piroplasmosis) when present.",
+   "notes": "Products for cattle may be unsafe for horses."
+  },
+  "home": {
+   "approach": "Check the horse daily (ears, mane, tail, groin, udder/sheath), remove ticks with fine tweezers or a tick hook close to the skin, and clean the site. Use fly masks and fringes and keep manure cleared.",
+   "notes": "Burn or crush removed ticks; do not pull with bare fingers."
+  },
+  "traditional": {
+   "approach": "Hand picking, smoke, neem leaves, engine oil and tobacco infusions.",
+   "notes": "Hand picking and smoke are reasonable; oil and tobacco are harmful.",
+   "practices": [
+    {
+     "name": "Hand picking ticks",
+     "region": "Fulani and Hausa horse keepers, West Africa",
+     "description": "Ticks are picked off by hand during daily grooming.",
+     "evidence": "moderate",
+     "risks": "Effective if done daily and completely; crushing ticks with bare hands risks human infection."
+    },
+    {
+     "name": "Smoke fires at dusk",
+     "region": "Sahel",
+     "description": "Smoky fires are lit near tethered horses to repel flies and midges.",
+     "evidence": "limited",
+     "risks": "Partial protection; burn and respiratory risks."
+    },
+    {
+     "name": "Neem leaf wash or rub",
+     "region": "West Africa",
+     "description": "Neem leaves are crushed and rubbed on the coat or used as a wash.",
+     "evidence": "limited",
+     "risks": "Some repellent effect; can irritate skin."
+    },
+    {
+     "name": "Used engine oil or tobacco infusion on the coat",
+     "region": "West Africa",
+     "description": "Oil or tobacco water is smeared on the skin to kill ticks.",
+     "evidence": "none",
+     "risks": "HARMFUL: skin burns, poisoning (nicotine), and heat stress from oiled coats."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Never use cattle dips or sprays not labelled for horses.",
+   "HARMFUL: engine oil and tobacco on the skin.",
+   "Food safety: if the horse may ever be eaten, medicines need their withdrawal period before slaughter, and many horse medicines are not permitted in food animals at all — ask the vet and keep treatment records."
+  ],
+  "seeVetIf": [
+   "Fever, pale or yellow gums, or red urine (possible piroplasmosis)",
+   "Hair loss and raw itchy skin",
+   "Large numbers of ticks despite treatment"
+  ],
+  "focus": [
+   "skin-coat",
+   "mane-tail"
+  ],
+  "references": [
+   "aaep-parasite",
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "dental-problems",
+  "condition": "Dental problems (quidding, weight loss, bit resistance)",
+  "modern": {
+   "approach": "Oral examination with a gag by a vet or qualified equine dental technician; rasping of sharp points; vet treatment or extraction of diseased teeth.",
+   "notes": "Check every 6–12 months; more often for young and old horses."
+  },
+  "home": {
+   "approach": "Offer soaked, chopped forage or mash while waiting for the dental visit and remove the bit if it causes pain.",
+   "notes": "Watch for dropped feed balls, slow eating and long fibres in droppings."
+  },
+  "traditional": {
+   "approach": "Filing teeth with rough stones or files; pulling loose teeth.",
+   "notes": "Untrained rasping can damage teeth and gums.",
+   "practices": [
+    {
+     "name": "Filing teeth with stones or blacksmith files",
+     "region": "West Africa",
+     "description": "Sharp edges are filed with a stone or file while the mouth is held open by hand.",
+     "evidence": "none",
+     "risks": "HARMFUL when done without a gag and training: injuries to handler and horse, uneven teeth."
+    },
+    {
+     "name": "Soaking feed",
+     "region": "Worldwide",
+     "description": "Hay, bran or grain are soaked for older horses with poor teeth.",
+     "evidence": "moderate",
+     "risks": "Helpful; prevents choke. Soaked feed spoils quickly in heat."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Never put your hand between the cheek teeth without a gag.",
+   "Wolf-tooth removal is a vet procedure."
+  ],
+  "seeVetIf": [
+   "Dropping feed or weight loss",
+   "Swelling of the face or jaw",
+   "Foul smell or one-sided nasal discharge",
+   "Bleeding from the mouth"
+  ],
+  "focus": [
+   "teeth",
+   "skull"
+  ],
+  "references": [
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "choke",
+  "condition": "Choke (feed stuck in the oesophagus)",
+  "modern": {
+   "approach": "Vet sedation and passing a stomach tube with gentle water lavage; antibiotics if aspiration is suspected; diagnosis of underlying dental problems.",
+   "notes": "Most chokes clear with vet treatment, but pneumonia can follow."
+  },
+  "home": {
+   "approach": "Remove all feed and water, keep the horse calm with its head low so saliva drains, and call the vet. Gentle massage along the left side of the neck may help.",
+   "notes": "Do not let it eat until the vet says so."
+  },
+  "traditional": {
+   "approach": "Pouring water or oil down the throat; pushing objects down the throat.",
+   "notes": "Both are dangerous.",
+   "practices": [
+    {
+     "name": "Pouring water or oil into the mouth",
+     "region": "West Africa and worldwide",
+     "description": "Liquid is poured into the mouth to \"wash down\" the blockage.",
+     "evidence": "none",
+     "risks": "HARMFUL: liquid goes into the lungs because the horse cannot swallow."
+    },
+    {
+     "name": "Pushing a stick or hose down the throat",
+     "region": "West Africa",
+     "description": "A stick, rope or hose is pushed into the mouth to force the blockage down.",
+     "evidence": "none",
+     "risks": "HARMFUL: can tear the oesophagus — usually fatal."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "HARMFUL: never pour anything into the mouth of a choking horse.",
+   "Choke is not usually a blocked airway — the horse can breathe; stay calm and wait for the vet."
+  ],
+  "seeVetIf": [
+   "Feed and saliva from the nostrils",
+   "Repeated gagging or neck stretching",
+   "Cough or fever after a choke"
+  ],
+  "focus": [
+   "oesophagus",
+   "teeth"
+  ],
+  "references": [
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "eye-problems",
+  "condition": "Eye injuries and infections",
+  "modern": {
+   "approach": "Vet eye examination with fluorescein stain; treatment depends on cause (ulcer, uveitis, foreign body, Habronema, tumour).",
+   "notes": "Horse corneal ulcers can worsen within hours; some steroid eye drops make ulcers worse."
+  },
+  "home": {
+   "approach": "Keep the horse in a shaded, dust-free place, apply a fly mask, and gently clean discharge from around the eye with clean cooled boiled water and cotton wool (a fresh piece each wipe).",
+   "notes": "Do not put any drops or ointment in the eye without a vet's advice."
+  },
+  "traditional": {
+   "approach": "Breast milk, salt water, plant sap or powders put into the eye; blowing into the eye.",
+   "notes": "Many eye remedies cause damage.",
+   "practices": [
+    {
+     "name": "Salt water or cooled tea rinse",
+     "region": "West Africa",
+     "description": "The eye is rinsed with salted water or cooled tea.",
+     "evidence": "limited",
+     "risks": "Clean, weak saline is safe to flush dust; strong salt or dirty water harms the eye."
+    },
+    {
+     "name": "Plant sap, chilli or powdered substances in the eye",
+     "region": "West Africa",
+     "description": "Leaf juice, pepper, sugar, powdered bark or other material is put into the eye.",
+     "evidence": "none",
+     "risks": "HARMFUL: chemical injury, infection, blindness."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "HARMFUL: never put plant juices, chilli or powders into an eye.",
+   "A closed, weeping eye is an emergency in horses."
+  ],
+  "seeVetIf": [
+   "Eye held closed or squinting",
+   "Cloudy or blue cornea",
+   "Any wound to the eye or eyelid",
+   "Swelling or a growth around the eye"
+  ],
+  "focus": [
+   "eyes"
+  ],
+  "references": [
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "foal-diarrhoea",
+  "condition": "Foal diarrhoea",
+  "modern": {
+   "approach": "Vet examination; fluids and electrolytes, treatment of the cause (bacteria, rotavirus, parasites, foal heat), protection of the skin. Foals dehydrate very fast.",
+   "notes": "Weak newborn foals with diarrhoea may have septicaemia — an emergency."
+  },
+  "home": {
+   "approach": "Keep the foal with its mare so it keeps suckling, clean and dry the hindquarters and apply a barrier cream to stop scalding, and watch how often it nurses. Isolate from other foals.",
+   "notes": "Mild diarrhoea at 5–12 days (foal heat) in a bright, suckling foal is common; any dullness needs a vet."
+  },
+  "traditional": {
+   "approach": "Starving the foal; herbal drenches; charcoal.",
+   "notes": "Starving is harmful; foals must keep nursing.",
+   "practices": [
+    {
+     "name": "Separating foal from the mare",
+     "region": "West Africa",
+     "description": "The foal is kept from suckling to \"rest the gut\".",
+     "evidence": "none",
+     "risks": "HARMFUL: dehydration and low blood sugar kill foals quickly."
+    },
+    {
+     "name": "Charcoal or clay given by mouth",
+     "region": "Worldwide",
+     "description": "Powdered charcoal or clay is mixed with water and given.",
+     "evidence": "limited",
+     "risks": "Only under vet advice; drenching foals risks aspiration."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "HARMFUL: never stop a foal from suckling.",
+   "Wash hands — some foal diarrhoea (e.g. Salmonella) infects people.",
+   "Food safety: if the horse may ever be eaten, medicines need their withdrawal period before slaughter, and many horse medicines are not permitted in food animals at all — ask the vet and keep treatment records."
+  ],
+  "seeVetIf": [
+   "Foal stops suckling (mare's udder full and dripping)",
+   "Foal is dull, weak or lying down a lot",
+   "Watery or bloody diarrhoea",
+   "Fever or very cold legs and mouth"
+  ],
+  "focus": [
+   "small-intestine",
+   "large-colon"
+  ],
+  "references": [
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "hoof-abscess",
+  "condition": "Hoof abscess and nail puncture",
+  "modern": {
+   "approach": "Vet or farrier pares to drain the abscess, foot poultice and bandage, tetanus cover; radiographs for deep punctures near the frog.",
+   "notes": "Punctures in the middle third of the frog can reach the navicular bursa — a surgical emergency."
+  },
+  "home": {
+   "approach": "If a nail or sharp object is in the hoof, leave it in place if possible and call the vet (it helps them see the track); otherwise mark the spot. Keep the foot clean and dry with a bandage or boot.",
+   "notes": "Warm water soaking may help draw an abscess after it has been opened, on vet/farrier advice."
+  },
+  "traditional": {
+   "approach": "Hot poultices, salt soaks, cutting the sole.",
+   "notes": "Clean poultices help; cutting by untrained people is harmful.",
+   "practices": [
+    {
+     "name": "Warm bran or salt poultice / soak",
+     "region": "Worldwide, including Nigeria",
+     "description": "The hoof is soaked in warm salty water or packed with warm bran in a sack.",
+     "evidence": "limited",
+     "risks": "Can help soften and draw an abscess; wet bran spoils quickly — change daily."
+    },
+    {
+     "name": "Cutting deep into the sole with a knife",
+     "region": "West Africa",
+     "description": "A local practitioner digs into the sole to find pus.",
+     "evidence": "none",
+     "risks": "HARMFUL: can open into the coffin bone or joint and cause severe infection."
+    },
+    {
+     "name": "Firing the coronet or hot oil in the hoof",
+     "region": "Sahel",
+     "description": "Hot iron or hot oil is applied to the hoof.",
+     "evidence": "none",
+     "risks": "HARMFUL: burns and permanent hoof damage."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Check tetanus vaccination after any hoof puncture.",
+   "HARMFUL: deep cutting or firing of the hoof.",
+   "Food safety: if the horse may ever be eaten, medicines need their withdrawal period before slaughter, and many horse medicines are not permitted in food animals at all — ask the vet and keep treatment records."
+  ],
+  "seeVetIf": [
+   "Severe lameness, not putting weight on the leg",
+   "A nail or object in the frog",
+   "Swelling going up the leg",
+   "Fever"
+  ],
+  "focus": [
+   "sole",
+   "frog",
+   "hoof-wall",
+   "coffin-bone",
+   "navicular-bone"
+  ],
+  "references": [
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "tetanus",
+  "condition": "Tetanus (lockjaw)",
+  "modern": {
+   "approach": "Emergency vet treatment: tetanus antitoxin, wound cleaning, antibiotics, sedation, fluids and nursing; prevention by vaccination.",
+   "notes": "Survival is better when treatment starts early."
+  },
+  "home": {
+   "approach": "Keep the horse in a dark, quiet stall with deep bedding, put water and soft feed at a height it can reach, and minimise noise while waiting for the vet.",
+   "notes": "Do not force the mouth open."
+  },
+  "traditional": {
+   "approach": "Firing, bleeding, and drenching.",
+   "notes": "All are harmful in a horse that cannot swallow.",
+   "practices": [
+    {
+     "name": "Firing or bleeding",
+     "region": "Sahel",
+     "description": "Hot iron or bloodletting is used for \"stiffness\".",
+     "evidence": "none",
+     "risks": "HARMFUL: pain and stimulation trigger spasms; new wounds."
+    },
+    {
+     "name": "Drenching with herbal mixtures",
+     "region": "West Africa",
+     "description": "Liquids are poured into the mouth.",
+     "evidence": "none",
+     "risks": "HARMFUL: aspiration — the horse cannot swallow properly."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "HARMFUL: never drench a horse with tetanus.",
+   "Keep stimulation to a minimum — noise and light trigger spasms.",
+   "Food safety: if the horse may ever be eaten, medicines need their withdrawal period before slaughter, and many horse medicines are not permitted in food animals at all — ask the vet and keep treatment records."
+  ],
+  "seeVetIf": [
+   "Stiff stance, raised tail, flared nostrils",
+   "Third eyelid flicking across the eye",
+   "Difficulty eating",
+   "Any wound in an unvaccinated horse"
+  ],
+  "focus": [
+   "skin-coat",
+   "teeth",
+   "epaxial-muscles"
+  ],
+  "references": [
+   "msd-vet-manual",
+   "aaep-vaccination"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "snakebite",
+  "condition": "Snakebite",
+  "modern": {
+   "approach": "Emergency vet care: keep airway open (nose bites can block breathing), antivenom where available and appropriate, pain relief, wound care and tetanus cover.",
+   "notes": "Carpet viper bites cause bleeding problems that can appear hours later."
+  },
+  "home": {
+   "approach": "Keep the horse calm and still, remove halters if the head swells (keep a rope around the neck), and get the vet urgently. Note the time and, if safely possible, a photo of the snake.",
+   "notes": "Do not try to catch or kill the snake."
+  },
+  "traditional": {
+   "approach": "Tourniquets, cutting and sucking the bite, black stone, herbal pastes.",
+   "notes": "None removes venom; several cause harm.",
+   "practices": [
+    {
+     "name": "Black (snake) stone",
+     "region": "West Africa and worldwide",
+     "description": "A charred bone \"stone\" is pressed on the bite to \"draw out\" venom.",
+     "evidence": "none",
+     "risks": "No effect on venom; dangerous if it delays vet care."
+    },
+    {
+     "name": "Cutting and sucking or tourniquet",
+     "region": "Worldwide",
+     "description": "The bite is cut open and sucked, or a tight band is tied above it.",
+     "evidence": "none",
+     "risks": "HARMFUL: increases tissue damage, bleeding and infection."
+    },
+    {
+     "name": "Herbal paste on the bite",
+     "region": "West Africa",
+     "description": "Crushed leaves or roots are applied to the wound.",
+     "evidence": "none",
+     "risks": "Risk of infection; no proven effect."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "HARMFUL: do not cut, suck or tie a tourniquet.",
+   "Swelling of the nose can block breathing — emergency.",
+   "Food safety: if the horse may ever be eaten, medicines need their withdrawal period before slaughter, and many horse medicines are not permitted in food animals at all — ask the vet and keep treatment records."
+  ],
+  "seeVetIf": [
+   "Any suspected snakebite",
+   "Swelling of the muzzle or head",
+   "Bleeding from the nose, gums or wound",
+   "Difficulty breathing"
+  ],
+  "focus": [
+   "skin-coat",
+   "facial-artery"
+  ],
+  "references": [
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "poisoning",
+  "condition": "Poisoning (plants, mouldy feed, feed additives)",
+  "modern": {
+   "approach": "Remove the source; vet decontamination (activated charcoal by stomach tube), fluids and specific treatment where an antidote exists. Laboratory testing of feed or plants.",
+   "notes": "Ionophore poisoning (poultry/cattle feeds) has no antidote."
+  },
+  "home": {
+   "approach": "Stop feeding the suspected feed and move horses away from the plant. Keep samples of feed, plants and packaging for the vet, and note how many horses are affected.",
+   "notes": "Do not induce vomiting — horses cannot vomit."
+  },
+  "traditional": {
+   "approach": "Drenching milk, oil, or potash; herbal antidotes.",
+   "notes": "Drenching is dangerous.",
+   "practices": [
+    {
+     "name": "Milk or oil drench",
+     "region": "West Africa",
+     "description": "Milk or oil is poured into the mouth as an \"antidote\".",
+     "evidence": "none",
+     "risks": "HARMFUL: aspiration pneumonia; no proven antidote effect."
+    },
+    {
+     "name": "Clearing toxic plants",
+     "region": "Pastoral and farm communities",
+     "description": "Known toxic shrubs (oleander, castor, lantana) are uprooted near horse areas.",
+     "evidence": "moderate",
+     "risks": "Good prevention; wear gloves and burn or bury the plants safely."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "HARMFUL: never drench a horse.",
+   "Never feed poultry or cattle feed to horses.",
+   "Food safety: if the horse may ever be eaten, medicines need their withdrawal period before slaughter, and many horse medicines are not permitted in food animals at all — ask the vet and keep treatment records."
+  ],
+  "seeVetIf": [
+   "Sudden illness after a feed change or new grazing",
+   "Several horses ill at once",
+   "Colic, sweating, trembling, wobbliness or irregular heartbeat",
+   "Yellow gums or skin peeling on white areas"
+  ],
+  "focus": [
+   "liver",
+   "heart",
+   "stomach"
+  ],
+  "references": [
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "saddle-girth-sores",
+  "condition": "Saddle, girth and bit sores",
+  "modern": {
+   "approach": "Rest from tack until healed, vet treatment of infected sores, and correct saddle fit, padding and bit choice.",
+   "notes": "White hairs over the withers or back show old pressure damage."
+  },
+  "home": {
+   "approach": "Stop using the tack that rubs, clean the sore with clean water, keep flies off and check the saddle, numnah and girth for hard edges, dirt or poor fit. Check lips and bars of the mouth after durbars.",
+   "notes": "A sore that is hot, swollen or discharging needs a vet."
+  },
+  "traditional": {
+   "approach": "Shea butter or ash on sores, thick padded saddle cloths.",
+   "notes": "Padding helps; ash and oil are not recommended.",
+   "practices": [
+    {
+     "name": "Thick woven or felt saddle cloths",
+     "region": "Northern Nigeria (durbar and riding horses)",
+     "description": "Several layers of woven cloth or felt are placed under traditional saddles.",
+     "evidence": "limited",
+     "risks": "Helps if clean and smooth; dirty, sweaty or folded cloths cause sores."
+    },
+    {
+     "name": "Shea butter on rubbed skin",
+     "region": "Sahel",
+     "description": "Shea butter is rubbed on rubbed areas.",
+     "evidence": "limited",
+     "risks": "May protect intact skin; do not apply to open, dirty wounds."
+    },
+    {
+     "name": "Wood ash on sores",
+     "region": "West Africa",
+     "description": "Ash is dusted on wet sores.",
+     "evidence": "none",
+     "risks": "Irritant; contamination risk."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Do not ride a horse with an open saddle or girth sore.",
+   "Harsh or sharp bits cause mouth injuries — check the mouth regularly."
+  ],
+  "seeVetIf": [
+   "Swelling, heat or pus over the withers (possible fistulous withers)",
+   "Sores that do not heal in 1–2 weeks",
+   "Bleeding from the mouth"
+  ],
+  "focus": [
+   "skin-coat",
+   "thoracic-spine",
+   "teeth"
+  ],
+  "references": [
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

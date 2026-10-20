@@ -1,0 +1,1745 @@
+{
+ "vitals": [
+  {
+   "id": "temperature",
+   "label": "Rectal temperature",
+   "unit": "°C",
+   "adult": [
+    38.5,
+    39.7
+   ],
+   "young": [
+    38.5,
+    40
+   ],
+   "howTo": "Lubricated digital thermometer 3–4 cm into the rectum, tilted against the rectal wall, for the time the thermometer needs. Restrain the goat standing; take it in the cool of the morning and before handling stress where possible.",
+   "notes": "Sun, heat, exercise and excitement can raise temperature by about 0.5 °C in the tropics; recheck after 30 minutes in the shade before acting. Below 37.8 °C in a weak goat or kid is an emergency (hypothermia, shock, late-stage disease). Adult range per MSD Veterinary Manual; the kid range is approximate.",
+   "sources": [
+    "msd-vet-manual",
+    "smith-sherman"
+   ]
+  },
+  {
+   "id": "heartRate",
+   "label": "Heart rate",
+   "unit": "beats/min",
+   "adult": [
+    70,
+    90
+   ],
+   "young": [
+    90,
+    150
+   ],
+   "howTo": "Listen with a stethoscope on the left chest wall just behind the elbow, or feel the pulse on the inside of the thigh (femoral artery). Count for 30 seconds and double.",
+   "notes": "Handling stress raises heart rate sharply in goats; count after the goat settles. Kid range approximate.",
+   "sources": [
+    "msd-vet-manual"
+   ]
+  },
+  {
+   "id": "respRate",
+   "label": "Breathing rate (at rest)",
+   "unit": "breaths/min",
+   "adult": [
+    15,
+    30
+   ],
+   "young": [
+    20,
+    40
+   ],
+   "howTo": "Watch the flank rise and fall while the goat stands or lies quietly in the shade; count for 1 minute.",
+   "notes": "Panting is common in heat and after exercise. Open-mouth breathing, grunting or an extended neck at rest is abnormal. Kid range approximate.",
+   "sources": [
+    "msd-vet-manual"
+   ]
+  },
+  {
+   "id": "rumenMotility",
+   "label": "Rumen contractions",
+   "unit": "per minute",
+   "adult": [
+    1,
+    2
+   ],
+   "young": null,
+   "howTo": "Press a fist into the hollow of the LEFT flank (paralumbar fossa) or listen with a stethoscope for 2 minutes; count the rolling contractions and rumbling sounds.",
+   "notes": "Fewer or absent contractions with a full, tight left flank suggests rumen stasis or bloat. Not meaningful in milk-fed kids under about 3–4 weeks.",
+   "sources": [
+    "smith-sherman"
+   ]
+  },
+  {
+   "id": "capillaryRefill",
+   "label": "Gum colour / capillary refill",
+   "unit": "seconds",
+   "adult": [
+    0,
+    2
+   ],
+   "young": [
+    0,
+    2
+   ],
+   "howTo": "Press the gum below the lower incisors and count how long the pink colour takes to return. Check the lower eyelid colour too (FAMACHA).",
+   "notes": "Pale or white eyelids/gums suggest anaemia (often barber’s pole worm); muddy or bluish membranes, or refill over 2 seconds, suggest shock — call a vet.",
+   "sources": [
+    "famacha"
+   ]
+  }
+ ],
+ "haematology": [
+  {
+   "analyte": "PCV (haematocrit)",
+   "unit": "%",
+   "range": [
+    22,
+    38
+   ],
+   "notes": "Below about 15% is severe anaemia (typical of haemonchosis); correlates with FAMACHA score.",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "Haemoglobin",
+   "unit": "g/dL",
+   "range": [
+    8,
+    12
+   ],
+   "notes": "",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "Red blood cells",
+   "unit": "×10¹²/L",
+   "range": [
+    8,
+    18
+   ],
+   "notes": "Goat red cells are very small and numerous.",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "MCV",
+   "unit": "fL",
+   "range": [
+    16,
+    25
+   ],
+   "notes": "Goats have the smallest red cells of the domestic species.",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "MCH",
+   "unit": "pg",
+   "range": [
+    5.2,
+    8
+   ],
+   "notes": "",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "MCHC",
+   "unit": "g/dL",
+   "range": [
+    30,
+    36
+   ],
+   "notes": "",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "White blood cells",
+   "unit": "×10⁹/L",
+   "range": [
+    4,
+    13
+   ],
+   "notes": "Ruminants often show little rise in white cells with infection; fibrinogen is a useful inflammation marker.",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "Neutrophils",
+   "unit": "×10⁹/L",
+   "range": [
+    1.2,
+    7.2
+   ],
+   "notes": "",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "Lymphocytes",
+   "unit": "×10⁹/L",
+   "range": [
+    2,
+    9
+   ],
+   "notes": "Lymphocytes are normally the main white cell in goats.",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "Monocytes",
+   "unit": "×10⁹/L",
+   "range": [
+    0,
+    0.55
+   ],
+   "notes": "",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "Eosinophils",
+   "unit": "×10⁹/L",
+   "range": [
+    0.05,
+    0.65
+   ],
+   "notes": "May rise with parasitism.",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "Basophils",
+   "unit": "×10⁹/L",
+   "range": [
+    0,
+    0.12
+   ],
+   "notes": "",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "Platelets",
+   "unit": "×10⁹/L",
+   "range": [
+    300,
+    600
+   ],
+   "notes": "",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "Fibrinogen",
+   "unit": "g/L",
+   "range": [
+    1,
+    4
+   ],
+   "notes": "Rises with inflammation, abscesses and pneumonia.",
+   "sources": [
+    "msd-haematology"
+   ]
+  }
+ ],
+ "biochemistry": [
+  {
+   "analyte": "Glucose",
+   "unit": "mmol/L",
+   "range": [
+    2.8,
+    4.2
+   ],
+   "notes": "Ruminants run lower glucose than monogastric animals; stress raises it.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Urea (BUN)",
+   "unit": "mmol/L",
+   "range": [
+    3.6,
+    7.1
+   ],
+   "notes": "Depends on dietary protein; high with dehydration, kidney disease or urinary blockage.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Creatinine",
+   "unit": "µmol/L",
+   "range": [
+    88,
+    159
+   ],
+   "notes": "Approximate range — confirm with the laboratory. Raised in urinary obstruction.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Total protein",
+   "unit": "g/L",
+   "range": [
+    64,
+    70
+   ],
+   "notes": "MSD range is narrow; many laboratories quote about 60–80 g/L. Low with heavy worm burdens, liver fluke and Johne’s disease.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Albumin",
+   "unit": "g/L",
+   "range": [
+    27,
+    39
+   ],
+   "notes": "Approximate. Low with haemonchosis, fluke, gut protein loss and starvation.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Globulin",
+   "unit": "g/L",
+   "range": [
+    27,
+    41
+   ],
+   "notes": "Approximate. Rises with chronic infection such as abscesses.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Sodium",
+   "unit": "mmol/L",
+   "range": [
+    142,
+    155
+   ],
+   "notes": "",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Potassium",
+   "unit": "mmol/L",
+   "range": [
+    3.5,
+    6.7
+   ],
+   "notes": "Can become dangerously high with urethral obstruction or bladder rupture.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Chloride",
+   "unit": "mmol/L",
+   "range": [
+    99,
+    110
+   ],
+   "notes": "Approximate. Low chloride suggests abomasal outflow problems.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Calcium (total)",
+   "unit": "mmol/L",
+   "range": [
+    2.2,
+    2.9
+   ],
+   "notes": "Approximate. Low around kidding and early lactation (milk fever).",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Phosphorus",
+   "unit": "mmol/L",
+   "range": [
+    1.4,
+    2.9
+   ],
+   "notes": "Approximate. High-phosphorus grain diets predispose males to urinary stones.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Magnesium",
+   "unit": "mmol/L",
+   "range": [
+    1.1,
+    1.5
+   ],
+   "notes": "Approximate.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "AST",
+   "unit": "U/L",
+   "range": [
+    167,
+    513
+   ],
+   "notes": "As published by MSD; muscle and liver enzyme. Ranges vary widely between laboratories.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "GGT",
+   "unit": "U/L",
+   "range": [
+    20,
+    56
+   ],
+   "notes": "Approximate. Liver/bile duct marker; raised with liver fluke and plant toxins. Kids that drank colostrum have high GGT for several weeks.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Creatine kinase (CK)",
+   "unit": "U/L",
+   "range": [
+    0.8,
+    8.9
+   ],
+   "notes": "Value as printed in the MSD table; it is far lower than many laboratories quote (often up to ~200 U/L). Always use the reporting laboratory’s range.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Beta-hydroxybutyrate (BHB)",
+   "unit": "mmol/L",
+   "range": [
+    0,
+    0.8
+   ],
+   "notes": "Approximate. Higher values in late-pregnant does support pregnancy toxaemia (thresholds vary, roughly >1.6 mmol/L).",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Copper (serum)",
+   "unit": "µmol/L",
+   "range": [
+    9,
+    24
+   ],
+   "notes": "Approximate; liver copper is the better measure. Goats tolerate more copper than sheep but can still be poisoned.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  }
+ ],
+ "reproduction": [
+  {
+   "label": "Puberty",
+   "value": "About 4–8 months (West African Dwarf and other small tropical breeds early, about 4–6 months; large dairy breeds 6–10 months). Bucklings can be fertile from about 4 months — separate them from does."
+  },
+  {
+   "label": "First breeding (does)",
+   "value": "When about 60–70% of expected adult weight (often 7–10 months in well-fed tropical goats, 8–12 months in dairy breeds)."
+  },
+  {
+   "label": "Breeding season",
+   "value": "Tropical breeds breed year-round. Temperate dairy breeds (Saanen, Alpine) are seasonal at high latitudes but much less so near the equator."
+  },
+  {
+   "label": "Oestrous cycle",
+   "value": "About 21 days (18–24); short cycles of 5–7 days occur, especially early in the season."
+  },
+  {
+   "label": "Oestrus (heat)",
+   "value": "24–36 hours (can be up to 48). Signs: tail wagging, bleating, red swollen vulva, clear mucus, mounting, seeking the buck."
+  },
+  {
+   "label": "Gestation",
+   "value": "About 150 days (145–155)."
+  },
+  {
+   "label": "Litter size",
+   "value": "1–3 kids, twins common. West African Dwarf and Red Sokoto average roughly 1.5–2 kids per kidding (approximate; varies with nutrition and parity)."
+  },
+  {
+   "label": "Kidding interval",
+   "value": "About 8–12 months under good management; three kiddings in two years is possible in WAD goats."
+  },
+  {
+   "label": "Colostrum",
+   "value": "Kids should suckle or be fed colostrum within 1–2 hours of birth; roughly 10–20% of birth weight over the first 24 hours (approximate)."
+  },
+  {
+   "label": "Weaning",
+   "value": "Typically 3–4 months; dairy kids can be weaned from about 8–10 weeks when eating solid feed well."
+  },
+  {
+   "label": "Buck : doe ratio",
+   "value": "About 1 mature buck to 25–40 does in a mating season; 1 to 10–15 for a young buck (approximate)."
+  },
+  {
+   "label": "Productive life",
+   "value": "Does usually breed for 6–8 years; lifespan 10–15 years (often shorter in village systems)."
+  }
+ ],
+ "nutrition": [
+  {
+   "label": "Dry matter intake",
+   "value": "About 2.5–4% of body weight per day for maintenance and growth; high-yield dairy does up to 5–6%."
+  },
+  {
+   "label": "Water",
+   "value": "Clean water always available. Roughly 2–5 L/day for an adult meat goat; much more in heat and lactation (about 1.3 L extra per litre of milk). Approximate."
+  },
+  {
+   "label": "Feeding behaviour",
+   "value": "Goats are browsers: they prefer leaves, shrubs and pods (e.g. Gliricidia, Leucaena in moderation, Ficus, groundnut and cowpea haulms) over short grass."
+  },
+  {
+   "label": "Fibre",
+   "value": "At least half the diet as long fibre (grass, hay, browse, crop residues) to keep the rumen working."
+  },
+  {
+   "label": "Concentrates",
+   "value": "Introduce grain, brewers’ grains, cassava peels or oilseed cakes gradually over 10–14 days; sudden grain causes acidosis and enterotoxaemia."
+  },
+  {
+   "label": "Minerals",
+   "value": "Free-choice goat mineral/salt lick. Keep dietary calcium:phosphorus about 2:1 in males to prevent urinary stones. Goats need more copper than sheep — sheep minerals may be too low in copper."
+  },
+  {
+   "label": "Protein",
+   "value": "Roughly 14–18% crude protein for growing kids and lactating does; about 8–10% for maintenance (approximate)."
+  },
+  {
+   "label": "Late pregnancy",
+   "value": "Increase energy in the last 6 weeks of pregnancy, especially for does carrying twins, to prevent pregnancy toxaemia."
+  },
+  {
+   "label": "Kid feeding",
+   "value": "Colostrum first, then dam’s milk or goat/lamb milk replacer; offer creep feed, fresh forage and water from about 2 weeks."
+  },
+  {
+   "label": "Plastic and foreign bodies",
+   "value": "Goats in towns eat polythene bags and rope, which accumulate in the rumen — keep yards clean."
+  }
+ ],
+ "bodyCondition": {
+  "scale": "1–5",
+  "ideal": [
+   2.5,
+   3.5
+  ],
+  "levels": [
+   {
+    "score": 1,
+    "label": "Emaciated",
+    "description": "Spine sharp and prominent with no fat or muscle cover; ribs easily seen; breastbone bony; deep hollows. Needs a vet check and feeding plan."
+   },
+   {
+    "score": 1.5,
+    "label": "Very thin",
+    "description": "Spinous processes and ribs sharp; very little loin muscle."
+   },
+   {
+    "score": 2,
+    "label": "Thin",
+    "description": "Spine visible and easily felt; ribs felt with slight pressure; loin muscle shallow."
+   },
+   {
+    "score": 2.5,
+    "label": "Moderate–lean",
+    "description": "Spine felt as a smooth ridge; ribs felt under a thin fat layer with light pressure; loin full but flat."
+   },
+   {
+    "score": 3,
+    "label": "Good (ideal)",
+    "description": "Spine smooth and rounded, individual bones felt only with pressure; ribs not visible and felt with firm pressure; loin muscle full; some fat over the breastbone."
+   },
+   {
+    "score": 3.5,
+    "label": "Good–fleshy",
+    "description": "Spine barely felt; ribs well covered; breastbone fat thick and movable."
+   },
+   {
+    "score": 4,
+    "label": "Fat",
+    "description": "Spine cannot be felt; ribs hard to feel; thick fat over the breastbone and tail head."
+   },
+   {
+    "score": 4.5,
+    "label": "Very fat",
+    "description": "Back flat or with a groove along the spine; ribs not felt."
+   },
+   {
+    "score": 5,
+    "label": "Obese",
+    "description": "Heavy fat on brisket, flanks and tail head; high risk of pregnancy toxaemia and difficult kidding."
+   }
+  ],
+  "sources": [
+   "villaquiran-bcs"
+  ]
+ },
+ "ageing": [
+  {
+   "label": "Milk (deciduous) incisors",
+   "value": "Lower incisors present at birth or erupting in the first 1–3 weeks; all 4 pairs by about 4 weeks. Goats have no upper incisors (dental pad)."
+  },
+  {
+   "label": "First permanent pair (\"2-tooth\")",
+   "value": "About 12–18 months (often near 12 months in early-maturing West African Dwarf goats)."
+  },
+  {
+   "label": "Second pair (\"4-tooth\")",
+   "value": "About 18–24 months."
+  },
+  {
+   "label": "Third pair (\"6-tooth\")",
+   "value": "About 30–36 months."
+  },
+  {
+   "label": "Corner pair (\"full mouth\")",
+   "value": "About 36–48 months."
+  },
+  {
+   "label": "Older goats",
+   "value": "From about 5–6 years the incisors spread, wear and loosen (\"broken mouth\"); body condition may drop without extra feeding."
+  },
+  {
+   "label": "Note",
+   "value": "Eruption times vary with breed and nutrition; treat dentition as an estimate."
+  }
+ ],
+ "vaccination": [
+  {
+   "disease": "PPR (peste des petits ruminants)",
+   "schedule": "Kids from about 3–4 months of age (after maternal antibody wanes), then as directed by the vaccine label and national campaign; the live attenuated vaccine gives long-lasting immunity, and campaigns usually vaccinate each new crop of young stock.",
+   "core": true,
+   "notes": "The most important goat vaccine in Nigeria. PPR vaccine (Nigeria 75/1 strain) is produced by NVRI Vom and used in state campaigns. PPR is notifiable and targeted for global eradication by 2030. Confirm the schedule with your local vet or state veterinary service."
+  },
+  {
+   "disease": "Clostridial diseases (enterotoxaemia types C and D, tetanus)",
+   "schedule": "Kids: two doses about 4 weeks apart starting around 8–12 weeks (earlier if the dam was not vaccinated); does: booster 4–6 weeks before kidding; adults: boosters at least yearly (often 6-monthly in goats).",
+   "core": true,
+   "notes": "Goats may need more frequent boosters than sheep for enterotoxaemia protection. Availability in Nigeria varies — ask your vet."
+  },
+  {
+   "disease": "Pasteurellosis / Mannheimia pneumonia",
+   "schedule": "Where used: before the rainy season and before transport or market stress, boosters per label.",
+   "core": false,
+   "notes": "Protection is incomplete; dry, ventilated housing and PPR control matter more."
+  },
+  {
+   "disease": "Contagious caprine pleuropneumonia (CCPP)",
+   "schedule": "Only where recommended by the veterinary authorities, per vaccine label.",
+   "core": false,
+   "notes": "WOAH-listed disease; vaccine availability in Nigeria is limited. Report suspected outbreaks."
+  },
+  {
+   "disease": "Sheep and goat pox",
+   "schedule": "In endemic areas or during outbreaks, per national programme.",
+   "core": false,
+   "notes": "WOAH-listed and notifiable; occurs in northern Nigeria and the Sahel."
+  },
+  {
+   "disease": "Anthrax",
+   "schedule": "Yearly in known anthrax areas, as directed by the veterinary service.",
+   "core": false,
+   "notes": "Zoonotic and notifiable. Never open the carcass of an animal that died suddenly with bleeding from body openings."
+  },
+  {
+   "disease": "Orf (contagious ecthyma)",
+   "schedule": "Only on farms already infected (the live vaccine introduces the virus).",
+   "core": false,
+   "notes": "Zoonotic — wear gloves. Do not use on a clean farm."
+  },
+  {
+   "disease": "Rabies",
+   "schedule": "Consider for goats with exposure to stray dogs, on vet advice.",
+   "core": false,
+   "notes": "Rabies is endemic in Nigeria and spread mainly by dogs. Any bite from a suspect animal: see a doctor and vet the same day."
+  }
+ ],
+ "parasiteControl": [
+  {
+   "parasite": "Barber’s pole worm (Haemonchus contortus) and other roundworms",
+   "schedule": "Check FAMACHA eyelid colour every 2–3 weeks in the rainy season (every 4–6 weeks in the dry season) and treat only goats scoring 4–5 (also 3 in kids, late-pregnant and newly kidded does); use faecal egg counts before and after treatment to confirm the dewormer still works.",
+   "notes": "Dewormer resistance is widespread in Nigeria and worldwide. Avoid routine whole-herd dosing; rotate pastures, avoid grazing wet grass early in the morning, feed tannin-rich browse."
+  },
+  {
+   "parasite": "Coccidia (Eimeria spp.)",
+   "schedule": "Prevention in kids 3 weeks–5 months: clean, dry pens, raised feeders and water, no overcrowding. Anticoccidials only under veterinary direction.",
+   "notes": "A major cause of kid diarrhoea and poor growth."
+  },
+  {
+   "parasite": "Ticks (Amblyomma, Rhipicephalus, Hyalomma)",
+   "schedule": "Inspect ears, udder, groin, tail and feet weekly; acaricides approved for goats during heavy tick periods.",
+   "notes": "Amblyomma variegatum transmits heartwater. Observe milk and meat withdrawal periods."
+  },
+  {
+   "parasite": "Mange mites (Sarcoptes, Demodex, Psoroptes)",
+   "schedule": "Treat affected and in-contact goats as directed by a vet; repeated treatments are usually needed.",
+   "notes": "Sarcoptic mange can cause an itchy rash in people."
+  },
+  {
+   "parasite": "Liver fluke (Fasciola gigantica)",
+   "schedule": "Where goats graze river banks, fadama, irrigated or swampy land: strategic treatment, often at the end of the rainy season, as advised by a vet.",
+   "notes": "Many dewormers do not kill fluke; check the product with your vet."
+  },
+  {
+   "parasite": "Tapeworms (Moniezia) and lungworms",
+   "schedule": "Treat on vet advice when segments are seen in droppings or herd coughing occurs.",
+   "notes": "Usually of minor importance compared with Haemonchus."
+  },
+  {
+   "parasite": "Trypanosomes (tsetse and biting flies)",
+   "schedule": "In tsetse areas: vector control and vet-directed trypanocide use.",
+   "notes": "West African Dwarf goats are relatively trypanotolerant; Sahel and exotic breeds less so."
+  },
+  {
+   "parasite": "Lice and keds",
+   "schedule": "Inspect the coat monthly; treat the whole group when found, especially in the cool dry (harmattan) season.",
+   "notes": "Heavy lice burdens cause itching, anaemia and poor condition."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "ppr",
+   "name": "Peste des petits ruminants (PPR, \"goat plague\")",
+   "cause": "Small ruminant morbillivirus spread by close contact, especially through markets and animal movement.",
+   "clinicalSigns": [
+    "High fever and depression",
+    "Watery then pus-like eye and nose discharge",
+    "Mouth sores with a bad smell",
+    "Diarrhoea",
+    "Pneumonia and coughing",
+    "High death rate, especially in kids"
+   ],
+   "diagnosis": [
+    "Typical signs in several goats",
+    "Swabs or tissues for PCR or antigen ELISA at a veterinary laboratory (e.g. NVRI Vom)"
+   ],
+   "treatmentOverview": "No antiviral cure. Vet-supervised supportive care (fluids, treatment of secondary bacterial pneumonia), isolation and movement control.",
+   "prevention": [
+    "Vaccinate all goats and sheep",
+    "Quarantine new stock for 2–3 weeks",
+    "Do not bring market goats straight into the herd"
+   ],
+   "zoonotic": false,
+   "notifiable": true,
+   "urgency": "emergency",
+   "focus": [
+    "lungs",
+    "small-intestine",
+    "eyes-conjunctiva",
+    "dental-pad-incisors"
+   ]
+  },
+  {
+   "id": "ccpp",
+   "name": "Contagious caprine pleuropneumonia (CCPP)",
+   "cause": "Mycoplasma capricolum subsp. capripneumoniae, spread by droplets between goats.",
+   "clinicalSigns": [
+    "High fever",
+    "Coughing and painful, fast breathing",
+    "Standing with neck extended",
+    "Frothy nasal discharge",
+    "Rapid spread with many deaths"
+   ],
+   "diagnosis": [
+    "Post-mortem: fibrinous pleuropneumonia with straw-coloured chest fluid",
+    "Laboratory PCR or culture"
+   ],
+   "treatmentOverview": "Some antibiotics work if given early under veterinary control; outbreaks need movement control and official reporting.",
+   "prevention": [
+    "Quarantine new goats",
+    "Vaccination where available",
+    "Avoid mixing at markets"
+   ],
+   "zoonotic": false,
+   "notifiable": true,
+   "urgency": "emergency",
+   "focus": [
+    "lungs",
+    "rib-cage",
+    "trachea"
+   ]
+  },
+  {
+   "id": "haemonchosis",
+   "name": "Haemonchosis (barber’s pole worm)",
+   "cause": "The blood-sucking abomasal worm Haemonchus contortus; worst in the rainy season.",
+   "clinicalSigns": [
+    "Pale eyelids and gums",
+    "Bottle jaw (soft swelling under the jaw)",
+    "Weakness, weight loss, poor growth",
+    "Sudden death in kids",
+    "Diarrhoea usually absent"
+   ],
+   "diagnosis": [
+    "FAMACHA score",
+    "Faecal egg count",
+    "PCV"
+   ],
+   "treatmentOverview": "Targeted treatment with a dewormer chosen by a vet based on local resistance; severe cases need supportive care.",
+   "prevention": [
+    "FAMACHA-targeted treatment",
+    "Pasture rotation, browse feeding, tannin-rich forages",
+    "Good nutrition"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "abomasum",
+    "eyes-conjunctiva"
+   ]
+  },
+  {
+   "id": "coccidiosis",
+   "name": "Coccidiosis",
+   "cause": "Eimeria protozoa in contaminated, crowded, damp pens.",
+   "clinicalSigns": [
+    "Diarrhoea (may contain mucus or blood) in kids 3 weeks–5 months",
+    "Straining",
+    "Dehydration",
+    "Poor growth, rough coat"
+   ],
+   "diagnosis": [
+    "Faecal oocyst count",
+    "Post-mortem of the intestine"
+   ],
+   "treatmentOverview": "Vet-prescribed anticoccidial treatment of the group and fluids for dehydrated kids.",
+   "prevention": [
+    "Clean, dry bedding",
+    "Raised feeders and water troughs",
+    "Avoid overcrowding and mixing ages"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "small-intestine",
+    "caecum-colon"
+   ]
+  },
+  {
+   "id": "enterotoxaemia",
+   "name": "Enterotoxaemia (\"overeating disease\")",
+   "cause": "Clostridium perfringens type D (and type C in young kids) toxins, usually after a sudden diet change or grain feast.",
+   "clinicalSigns": [
+    "Sudden death of the best-growing kids",
+    "Abdominal pain, diarrhoea",
+    "Convulsions, lying on the side"
+   ],
+   "diagnosis": [
+    "History",
+    "Post-mortem and toxin testing"
+   ],
+   "treatmentOverview": "Often fatal; early vet treatment with antitoxin and supportive care may help.",
+   "prevention": [
+    "Clostridial vaccination",
+    "Change diets slowly"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "small-intestine",
+    "kidneys",
+    "brain"
+   ]
+  },
+  {
+   "id": "pneumonic-pasteurellosis",
+   "name": "Pneumonia (Mannheimia / Pasteurella)",
+   "cause": "Bacteria taking hold after stress, transport, cold rain, dust or viral infection (often after PPR).",
+   "clinicalSigns": [
+    "Fever",
+    "Cough and nasal discharge",
+    "Fast breathing",
+    "Off feed"
+   ],
+   "diagnosis": [
+    "Clinical examination",
+    "Post-mortem and culture"
+   ],
+   "treatmentOverview": "Vet-prescribed antibiotics and anti-inflammatories; observe withdrawal periods.",
+   "prevention": [
+    "Dry, draught-free, well-ventilated housing",
+    "Less stress and overcrowding",
+    "PPR vaccination"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "lungs",
+    "trachea"
+   ]
+  },
+  {
+   "id": "orf",
+   "name": "Orf (contagious ecthyma)",
+   "cause": "Parapoxvirus spread by contact and thorny feed; the virus survives in scabs for months.",
+   "clinicalSigns": [
+    "Scabs on lips and nostrils",
+    "Sores on the teats of nursing does",
+    "Kids reluctant to suckle"
+   ],
+   "diagnosis": [
+    "Typical lesions",
+    "PCR if unclear (rule out PPR, goat pox, FMD)"
+   ],
+   "treatmentOverview": "Usually heals in 3–6 weeks; vet treats secondary infection and supports feeding.",
+   "prevention": [
+    "Isolate affected goats",
+    "Vaccinate only on infected farms",
+    "Gloves for handlers"
+   ],
+   "zoonotic": true,
+   "notifiable": false,
+   "urgency": "monitor",
+   "focus": [
+    "dental-pad-incisors",
+    "udder-teats",
+    "skin-coat"
+   ]
+  },
+  {
+   "id": "goat-pox",
+   "name": "Sheep and goat pox",
+   "cause": "Capripoxvirus spread by contact, aerosols and insects.",
+   "clinicalSigns": [
+    "Fever",
+    "Raised skin nodules, most visible on hairless skin",
+    "Swollen lymph nodes",
+    "Breathing difficulty"
+   ],
+   "diagnosis": [
+    "Clinical signs",
+    "Laboratory PCR"
+   ],
+   "treatmentOverview": "No specific cure; supportive care and official control.",
+   "prevention": [
+    "Vaccination in endemic areas",
+    "Movement control and quarantine"
+   ],
+   "zoonotic": false,
+   "notifiable": true,
+   "urgency": "emergency",
+   "focus": [
+    "skin-coat",
+    "superficial-lymph-nodes",
+    "lungs"
+   ]
+  },
+  {
+   "id": "fmd",
+   "name": "Foot-and-mouth disease (FMD)",
+   "cause": "Aphthovirus, highly contagious between cloven-hoofed animals; goats often show mild signs but spread it.",
+   "clinicalSigns": [
+    "Lameness and fever",
+    "Blisters on feet and mouth",
+    "Drooling",
+    "Deaths of young kids (heart muscle damage)"
+   ],
+   "diagnosis": [
+    "Laboratory confirmation required"
+   ],
+   "treatmentOverview": "No cure; supportive care under official control.",
+   "prevention": [
+    "Movement control",
+    "Keep goats away from affected cattle"
+   ],
+   "zoonotic": false,
+   "notifiable": true,
+   "urgency": "emergency",
+   "focus": [
+    "hooves",
+    "dental-pad-incisors",
+    "heart"
+   ]
+  },
+  {
+   "id": "heartwater",
+   "name": "Heartwater (cowdriosis)",
+   "cause": "Ehrlichia ruminantium transmitted by Amblyomma ticks.",
+   "clinicalSigns": [
+    "High fever",
+    "Nervous signs: high stepping, circling, chewing movements, convulsions",
+    "Sudden death"
+   ],
+   "diagnosis": [
+    "Signs in a tick area",
+    "Brain smear or PCR at post-mortem"
+   ],
+   "treatmentOverview": "Responds to early vet-prescribed antibiotics; usually fatal once convulsions start.",
+   "prevention": [
+    "Tick control",
+    "Care when moving goats into tick areas"
+   ],
+   "zoonotic": false,
+   "notifiable": true,
+   "urgency": "emergency",
+   "focus": [
+    "brain",
+    "heart",
+    "lungs"
+   ]
+  },
+  {
+   "id": "trypanosomosis",
+   "name": "Trypanosomosis",
+   "cause": "Trypanosoma spp. spread by tsetse and biting flies.",
+   "clinicalSigns": [
+    "Anaemia",
+    "Weight loss",
+    "Intermittent fever",
+    "Abortion, infertility"
+   ],
+   "diagnosis": [
+    "Blood smear, buffy coat test, PCR"
+   ],
+   "treatmentOverview": "Vet-directed trypanocide treatment; drug resistance occurs.",
+   "prevention": [
+    "Tsetse and fly control",
+    "Trypanotolerant breeds (WAD) in tsetse zones"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "spleen",
+    "eyes-conjunctiva",
+    "superficial-lymph-nodes"
+   ]
+  },
+  {
+   "id": "brucellosis",
+   "name": "Brucellosis (Brucella melitensis)",
+   "cause": "Brucella melitensis, spread by abortion material, birth fluids and raw milk.",
+   "clinicalSigns": [
+    "Late abortion",
+    "Retained afterbirth",
+    "Swollen testes in bucks",
+    "Often no other signs"
+   ],
+   "diagnosis": [
+    "Blood tests (RBT, CFT, ELISA) and culture"
+   ],
+   "treatmentOverview": "Treatment is not recommended in goats; positive animals are usually removed under official guidance.",
+   "prevention": [
+    "Buy from tested herds",
+    "Gloves and hygiene at kidding and abortions",
+    "Boil or pasteurise milk"
+   ],
+   "zoonotic": true,
+   "notifiable": true,
+   "urgency": "soon",
+   "focus": [
+    "uterus-ovaries",
+    "testes-scrotum",
+    "udder-teats"
+   ]
+  },
+  {
+   "id": "caseous-lymphadenitis",
+   "name": "Caseous lymphadenitis (CL)",
+   "cause": "Corynebacterium pseudotuberculosis entering through skin wounds.",
+   "clinicalSigns": [
+    "Firm then soft swellings at lymph nodes (jaw, shoulder, flank)",
+    "Thick, cheesy, greenish pus",
+    "Weight loss with internal abscesses"
+   ],
+   "diagnosis": [
+    "Culture of pus"
+   ],
+   "treatmentOverview": "Vet drainage with strict isolation, or culling; pus is highly infectious.",
+   "prevention": [
+    "Isolate goats with abscesses",
+    "Disinfect castration and ear-tag tools",
+    "Remove sharp objects and nails"
+   ],
+   "zoonotic": true,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "superficial-lymph-nodes",
+    "skin-coat"
+   ]
+  },
+  {
+   "id": "foot-rot",
+   "name": "Foot rot and foot scald",
+   "cause": "Dichelobacter nodosus with Fusobacterium necrophorum in wet, muddy conditions.",
+   "clinicalSigns": [
+    "Lameness, grazing on the knees",
+    "Moist, foul-smelling grey material between the claws",
+    "Separation of horn"
+   ],
+   "diagnosis": [
+    "Foot examination"
+   ],
+   "treatmentOverview": "Careful trimming, foot baths and vet-prescribed treatment; isolate lame goats.",
+   "prevention": [
+    "Dry standing areas",
+    "Regular hoof trimming",
+    "Quarantine new stock"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "hooves",
+    "digits"
+   ]
+  },
+  {
+   "id": "bloat",
+   "name": "Ruminal tympany (bloat)",
+   "cause": "Frothy bloat from lush legumes or grain; free-gas bloat from obstruction (choke, plastic) or lying on the side.",
+   "clinicalSigns": [
+    "Swollen LEFT flank",
+    "Discomfort, kicking at the belly",
+    "Laboured breathing",
+    "Collapse"
+   ],
+   "diagnosis": [
+    "Clinical; stomach tube by a vet"
+   ],
+   "treatmentOverview": "Emergency: a vet passes a stomach tube, gives anti-foaming agents, or relieves gas surgically in severe cases.",
+   "prevention": [
+    "Introduce legumes and grain slowly",
+    "Feed hay before turnout on lush pasture"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "rumen",
+    "oesophagus",
+    "abdominal-wall"
+   ]
+  },
+  {
+   "id": "urolithiasis",
+   "name": "Urinary stones (obstructive urolithiasis)",
+   "cause": "Mineral stones in castrated and intact males on high-grain, high-phosphorus diets with low water intake.",
+   "clinicalSigns": [
+    "Straining to urinate, dribbling",
+    "Tail flicking, crying out",
+    "Blood or crystals on the prepuce hairs",
+    "Swollen belly if the bladder ruptures"
+   ],
+   "diagnosis": [
+    "Clinical examination, ultrasound, blood tests"
+   ],
+   "treatmentOverview": "Emergency: a vet may remove the urethral process or operate.",
+   "prevention": [
+    "Ca:P about 2:1; salt to increase drinking",
+    "Limit grain for wethers and bucks",
+    "Delay castration where appropriate (on vet advice)"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "urethra",
+    "bladder",
+    "kidneys"
+   ]
+  },
+  {
+   "id": "mastitis",
+   "name": "Mastitis",
+   "cause": "Bacteria (Staphylococcus, Mannheimia and others) entering the teat.",
+   "clinicalSigns": [
+    "Hot, hard, swollen udder half",
+    "Clots or watery milk",
+    "Fever, lameness on that side",
+    "Gangrene (cold, blue udder) in severe cases"
+   ],
+   "diagnosis": [
+    "California mastitis test, milk culture"
+   ],
+   "treatmentOverview": "Vet-prescribed treatment; respect milk withdrawal periods. Gangrenous mastitis is an emergency.",
+   "prevention": [
+    "Clean, dry bedding and milking hygiene",
+    "Cull chronic cases"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "udder-teats",
+    "superficial-lymph-nodes"
+   ]
+  },
+  {
+   "id": "pregnancy-toxaemia",
+   "name": "Pregnancy toxaemia (ketosis)",
+   "cause": "Energy shortage in late pregnancy, especially with twins/triplets in fat or thin does.",
+   "clinicalSigns": [
+    "Off feed",
+    "Dullness, star-gazing, blindness",
+    "Tremors, grinding teeth",
+    "Lying down in the last weeks of pregnancy"
+   ],
+   "diagnosis": [
+    "Ketones in urine or blood"
+   ],
+   "treatmentOverview": "Emergency vet treatment; kidding may need to be induced or a caesarean done.",
+   "prevention": [
+    "Increase energy in the last 6 weeks",
+    "Avoid obesity; monitor body condition"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "liver",
+    "uterus-ovaries",
+    "brain"
+   ]
+  },
+  {
+   "id": "hypocalcaemia",
+   "name": "Milk fever (hypocalcaemia)",
+   "cause": "Low blood calcium around kidding and in early lactation.",
+   "clinicalSigns": [
+    "Weakness, wobbliness",
+    "Cold ears",
+    "Lying down, unable to rise",
+    "Bloat"
+   ],
+   "diagnosis": [
+    "Clinical signs, blood calcium"
+   ],
+   "treatmentOverview": "Emergency vet calcium therapy; usually rapid response.",
+   "prevention": [
+    "Balanced minerals in late pregnancy",
+    "Avoid excess calcium-rich legume hay just before kidding (on vet/nutritionist advice)"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "uterus-ovaries",
+    "udder-teats",
+    "heart"
+   ]
+  },
+  {
+   "id": "polioencephalomalacia",
+   "name": "Polioencephalomalacia (thiamine deficiency / sulphur toxicity)",
+   "cause": "Thiamine deficiency or excess sulphur after diet changes, grain overload or some plants.",
+   "clinicalSigns": [
+    "Star-gazing",
+    "Blindness",
+    "Head pressing",
+    "Convulsions"
+   ],
+   "diagnosis": [
+    "Clinical signs and response to treatment"
+   ],
+   "treatmentOverview": "Emergency vet treatment with thiamine; early cases often recover.",
+   "prevention": [
+    "Gradual diet changes",
+    "Adequate roughage"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "brain"
+   ]
+  },
+  {
+   "id": "listeriosis",
+   "name": "Listeriosis (\"circling disease\")",
+   "cause": "Listeria monocytogenes, often from spoiled silage or soil.",
+   "clinicalSigns": [
+    "Circling to one side",
+    "One-sided facial paralysis, drooping ear and lip",
+    "Abortion"
+   ],
+   "diagnosis": [
+    "Clinical signs, culture"
+   ],
+   "treatmentOverview": "Vet antibiotic treatment if started early.",
+   "prevention": [
+    "Avoid mouldy or spoiled feed"
+   ],
+   "zoonotic": true,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "brain",
+    "ear-pinna"
+   ]
+  },
+  {
+   "id": "tetanus",
+   "name": "Tetanus",
+   "cause": "Clostridium tetani entering wounds, castration or disbudding sites.",
+   "clinicalSigns": [
+    "Stiff gait, \"sawhorse\" stance",
+    "Erect ears and tail",
+    "Locked jaw",
+    "Third eyelid flicking across the eye"
+   ],
+   "diagnosis": [
+    "Clinical signs"
+   ],
+   "treatmentOverview": "Vet treatment is difficult and often unsuccessful; prevention is key.",
+   "prevention": [
+    "Clostridial vaccination including tetanus",
+    "Hygiene during castration and disbudding"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "masticatory-muscles",
+    "neck-muscles"
+   ]
+  },
+  {
+   "id": "mange",
+   "name": "Mange (mites)",
+   "cause": "Sarcoptes scabiei, Demodex caprae, Psoroptes cuniculi (ear mange).",
+   "clinicalSigns": [
+    "Itching and rubbing",
+    "Hair loss and crusts",
+    "Small nodules (demodectic)",
+    "Head shaking (ear mites)"
+   ],
+   "diagnosis": [
+    "Skin scraping"
+   ],
+   "treatmentOverview": "Vet-directed acaricide treatment of the whole group.",
+   "prevention": [
+    "Quarantine new stock",
+    "Good nutrition"
+   ],
+   "zoonotic": true,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "skin-coat",
+    "ear-pinna"
+   ]
+  }
+ ],
+ "toxins": [
+  {
+   "name": "Cassava (fresh leaves and peels)",
+   "source": "Large amounts of fresh, unprocessed cassava leaves or peels.",
+   "signs": "Breathing difficulty, bright red gums, trembling, collapse, sudden death.",
+   "notes": "Cyanide (prussic acid) poisoning. Wilting, sun-drying or ensiling reduces the risk; introduce gradually."
+  },
+  {
+   "name": "Sorghum, millet and Sudan grass regrowth",
+   "source": "Young regrowth after drought, frost or cutting.",
+   "signs": "Breathing difficulty, convulsions, sudden death.",
+   "notes": "Cyanide risk; do not graze stressed young shoots."
+  },
+  {
+   "name": "Lantana camara",
+   "source": "Ornamental hedges and wasteland.",
+   "signs": "Sun-burn-like skin lesions, jaundice, constipation, liver failure.",
+   "notes": "Common in Nigeria."
+  },
+  {
+   "name": "Yellow oleander (Thevetia/Cascabela peruviana) and oleander (Nerium oleander)",
+   "source": "Hedges around homes, schools and roads.",
+   "signs": "Diarrhoea, irregular heartbeat, weakness, sudden death.",
+   "notes": "Cardiac glycosides — very small amounts can be fatal. Never feed hedge trimmings."
+  },
+  {
+   "name": "Castor bean (Ricinus communis) and physic nut (Jatropha curcas)",
+   "source": "Seeds and leaves from hedges and farm boundaries.",
+   "signs": "Severe diarrhoea, abdominal pain, weakness, collapse.",
+   "notes": "Seeds are the most toxic part."
+  },
+  {
+   "name": "Thorn apple (Datura stramonium)",
+   "source": "Weeds in farmland and around homes.",
+   "signs": "Dilated pupils, rapid heartbeat, bloat, constipation, restlessness.",
+   "notes": "Rarely eaten unless forage is scarce or it contaminates hay."
+  },
+  {
+   "name": "Aflatoxin and mouldy feed",
+   "source": "Mouldy groundnut cake, maize or brewers’ grains.",
+   "signs": "Poor appetite and growth, jaundice, liver damage; listeriosis risk from spoiled feed.",
+   "notes": "Store feed dry; never feed visibly mouldy feed."
+  },
+  {
+   "name": "Organophosphate and carbamate pesticides",
+   "source": "Crop sprays, dips, misused acaricides, treated seed.",
+   "signs": "Drooling, tremors, diarrhoea, small pupils, difficult breathing.",
+   "notes": "Emergency — take the product label to the vet."
+  },
+  {
+   "name": "Urea fertiliser / non-protein nitrogen",
+   "source": "Spilled fertiliser or poorly mixed urea-treated feed.",
+   "signs": "Tremors, bloat, frothing, sudden death within hours.",
+   "notes": "Store fertiliser away from goats."
+  },
+  {
+   "name": "Nitrate",
+   "source": "Heavily fertilised crops, weeds near manure heaps.",
+   "signs": "Chocolate-brown blood and gums, breathing difficulty, abortion.",
+   "notes": ""
+  },
+  {
+   "name": "Gossypol (cottonseed cake)",
+   "source": "Excess cottonseed cake, especially in young kids.",
+   "signs": "Breathing difficulty, heart failure, reduced fertility.",
+   "notes": "Limit cottonseed in kid rations; ask a nutritionist."
+  },
+  {
+   "name": "Copper excess",
+   "source": "Cattle or poultry feeds and minerals, pig manure on pasture.",
+   "signs": "Sudden weakness, jaundice, dark red urine.",
+   "notes": "Goats are less sensitive than sheep but can still be poisoned."
+  },
+  {
+   "name": "Lead",
+   "source": "Old batteries, paint, engine oil, mechanic workshops.",
+   "signs": "Blindness, head pressing, convulsions, diarrhoea.",
+   "notes": "Common in urban and peri-urban goats."
+  },
+  {
+   "name": "Plastic bags and rope (foreign bodies)",
+   "source": "Urban refuse and market waste.",
+   "signs": "Poor appetite, recurrent bloat, weight loss, death.",
+   "notes": "Not a chemical poison but a major killer of urban goats in Nigeria."
+  }
+ ],
+ "monitoring": {
+  "metrics": [
+   {
+    "id": "weight",
+    "label": "Body weight",
+    "unit": "kg",
+    "frequency": "monthly",
+    "help": "Use a scale or a heart-girth weigh band at the same time of day."
+   },
+   {
+    "id": "bcs",
+    "label": "Body condition score",
+    "unit": "1–5",
+    "frequency": "monthly",
+    "help": "Feel the spine, ribs and loin behind the last rib."
+   },
+   {
+    "id": "temperature",
+    "label": "Rectal temperature",
+    "unit": "°C",
+    "frequency": "when unwell",
+    "help": "Take in the morning in the shade, before handling stress."
+   },
+   {
+    "id": "heartRate",
+    "label": "Heart rate",
+    "unit": "beats/min",
+    "frequency": "when unwell",
+    "help": "Left chest just behind the elbow."
+   },
+   {
+    "id": "respRate",
+    "label": "Breathing rate",
+    "unit": "breaths/min",
+    "frequency": "weekly",
+    "help": "Count flank movements at rest in the shade."
+   },
+   {
+    "id": "appetite",
+    "label": "Appetite / cud chewing",
+    "frequency": "daily",
+    "help": "Is the goat eating, browsing and chewing its cud?"
+   },
+   {
+    "id": "faeces",
+    "label": "Droppings",
+    "frequency": "daily",
+    "help": "Normal goat droppings are firm, separate pellets."
+   },
+   {
+    "id": "activity",
+    "label": "Alertness",
+    "frequency": "daily",
+    "help": "A goat standing apart with head down is often sick."
+   },
+   {
+    "id": "milk",
+    "label": "Milk yield",
+    "unit": "L/day",
+    "frequency": "daily",
+    "help": "For milking does."
+   },
+   {
+    "id": "feedIntake",
+    "label": "Feed intake",
+    "unit": "kg/day",
+    "frequency": "weekly",
+    "help": "Feed offered minus feed left over."
+   }
+  ],
+  "alerts": [
+   {
+    "id": "weight-loss",
+    "metric": "weight",
+    "rule": {
+     "type": "pctChange",
+     "windowDays": 30,
+     "threshold": -8
+    },
+    "urgency": "soon",
+    "message": "Weight dropped by 8% or more in about a month. Check FAMACHA eyelid colour, teeth and feed, and contact a vet."
+   },
+   {
+    "id": "fever",
+    "metric": "temperature",
+    "rule": {
+     "type": "outOfRange",
+     "range": [
+      38,
+      40
+     ]
+    },
+    "urgency": "soon",
+    "message": "Temperature outside the expected range. Recheck after 30 minutes in the shade; fever with eye/nose discharge, mouth sores or diarrhoea could be PPR — call a vet now."
+   },
+   {
+    "id": "heart-rate",
+    "metric": "heartRate",
+    "rule": {
+     "type": "outOfRange",
+     "range": [
+      60,
+      120
+     ]
+    },
+    "urgency": "soon",
+    "message": "Heart rate is outside the expected range at rest. Recheck when calm and contact a vet if it persists."
+   },
+   {
+    "id": "breathing",
+    "metric": "respRate",
+    "rule": {
+     "type": "outOfRange",
+     "range": [
+      12,
+      40
+     ]
+    },
+    "urgency": "soon",
+    "message": "Breathing too fast or too slow at rest — possible pneumonia, PPR, heat stress or bloat. Contact a vet."
+   },
+   {
+    "id": "appetite",
+    "metric": "appetite",
+    "rule": {
+     "type": "outOfRange",
+     "range": [
+      2,
+      3
+     ]
+    },
+    "urgency": "soon",
+    "message": "Reduced or no appetite. A goat off feed for more than 12–24 hours needs a vet check."
+   },
+   {
+    "id": "droppings",
+    "metric": "faeces",
+    "rule": {
+     "type": "outOfRange",
+     "range": [
+      2,
+      3
+     ]
+    },
+    "urgency": "soon",
+    "message": "Diarrhoea or no droppings. Watch for dehydration, especially in kids, and contact a vet."
+   },
+   {
+    "id": "lethargy",
+    "metric": "activity",
+    "rule": {
+     "type": "outOfRange",
+     "range": [
+      2,
+      3
+     ]
+    },
+    "urgency": "soon",
+    "message": "Less alert than usual — check temperature, eyelids and appetite."
+   },
+   {
+    "id": "milk-drop",
+    "metric": "milk",
+    "rule": {
+     "type": "pctChange",
+     "windowDays": 7,
+     "threshold": -20
+    },
+    "urgency": "soon",
+    "message": "Milk yield dropped by 20% or more in a week — check the udder for mastitis and the doe for illness."
+   },
+   {
+    "id": "growth",
+    "metric": "weight",
+    "rule": {
+     "type": "belowGrowthCurve"
+    },
+    "urgency": "monitor",
+    "message": "Growth is below the typical band for the breed. Check for worms, coccidiosis and feeding problems."
+   },
+   {
+    "id": "no-weight",
+    "metric": "weight",
+    "rule": {
+     "type": "missingLog",
+     "days": 45
+    },
+    "urgency": "monitor",
+    "message": "No weight logged in over 6 weeks."
+   }
+  ]
+ },
+ "sources": [
+  {
+   "id": "msd-vet-manual",
+   "citation": "MSD Veterinary Manual, Merck & Co., Inc. (goat sections and reference guides).",
+   "url": "https://www.msdvetmanual.com/"
+  },
+  {
+   "id": "msd-haematology",
+   "citation": "MSD Veterinary Manual. Hematology (Complete Blood Count) Reference Ranges (table).",
+   "url": "https://www.msdvetmanual.com/multimedia/table/hematology-complete-blood-count-reference-ranges"
+  },
+  {
+   "id": "msd-biochemistry",
+   "citation": "MSD Veterinary Manual. Serum Biochemical Reference Ranges.",
+   "url": "https://www.msdvetmanual.com/special-subjects/reference-guides/serum-biochemical-reference-ranges"
+  },
+  {
+   "id": "smith-sherman",
+   "citation": "Smith MC, Sherman DM. Goat Medicine, 2nd edn. Wiley-Blackwell, 2009.",
+   "url": ""
+  },
+  {
+   "id": "nrc-2007",
+   "citation": "National Research Council. Nutrient Requirements of Small Ruminants: Sheep, Goats, Cervids, and New World Camelids. National Academies Press, 2007.",
+   "url": "https://nap.nationalacademies.org/catalog/11654"
+  },
+  {
+   "id": "famacha",
+   "citation": "van Wyk JA, Bath GF. The FAMACHA system for managing haemonchosis in sheep and goats by clinically identifying individual animals for treatment. Veterinary Research 2002;33:509–529.",
+   "url": ""
+  },
+  {
+   "id": "wormx",
+   "citation": "American Consortium for Small Ruminant Parasite Control (ACSRPC). wormx.info.",
+   "url": "https://www.wormx.info/"
+  },
+  {
+   "id": "woah-diseases",
+   "citation": "World Organisation for Animal Health (WOAH). Animal diseases / WOAH-listed diseases.",
+   "url": "https://www.woah.org/en/what-we-do/animal-health-and-welfare/animal-diseases/"
+  },
+  {
+   "id": "fao-ppr",
+   "citation": "FAO & WOAH. Global Strategy for the Control and Eradication of PPR / PPR Global Eradication Programme.",
+   "url": "https://www.fao.org/ppr/en/"
+  },
+  {
+   "id": "ngere-1984",
+   "citation": "Ngere LO, Adu IF, Okubanjo IO. The indigenous goats of Nigeria. Animal Genetic Resources Information (FAO) 1984;3:1–9.",
+   "url": ""
+  },
+  {
+   "id": "fao-dad-is",
+   "citation": "FAO Domestic Animal Diversity Information System (DAD-IS).",
+   "url": "https://www.fao.org/dad-is/en/"
+  },
+  {
+   "id": "okstate-breeds",
+   "citation": "Oklahoma State University. Breeds of Livestock — Goats.",
+   "url": "https://breeds.okstate.edu/goats/"
+  },
+  {
+   "id": "nwude-ibrahim-1980",
+   "citation": "Nwude N, Ibrahim MA. Plants used in traditional veterinary medical practice in Nigeria. Journal of Veterinary Pharmacology and Therapeutics 1980;3:261–273.",
+   "url": ""
+  },
+  {
+   "id": "alawa-2002",
+   "citation": "Alawa JP, Jokthan GE, Akut K. Ethnoveterinary medical practice for ruminants in the subhumid zone of northern Nigeria. Preventive Veterinary Medicine 2002;54:79–90.",
+   "url": ""
+  },
+  {
+   "id": "hoste-2006",
+   "citation": "Hoste H, Jackson F, Athanasiadou S, Thamsborg SM, Hoskin SO. The effects of tannin-rich plants on parasitic nematodes in ruminants. Trends in Parasitology 2006;22:253–261.",
+   "url": ""
+  },
+  {
+   "id": "githiori-2006",
+   "citation": "Githiori JB, Athanasiadou S, Thamsborg SM. Use of plants in novel approaches for control of gastrointestinal helminths in livestock with emphasis on small ruminants. Veterinary Parasitology 2006;139:308–320.",
+   "url": ""
+  },
+  {
+   "id": "nvri-vom",
+   "citation": "National Veterinary Research Institute (NVRI), Vom, Plateau State, Nigeria — vaccine production and diagnostics.",
+   "url": "https://nvri.gov.ng/"
+  },
+  {
+   "id": "villaquiran-bcs",
+   "citation": "Villaquiran M, Gipson TA, Merkel RC, Goetsch AL, Sahlu T. Body condition scores in goats. E (Kika) de la Garza American Institute for Goat Research, Langston University, 2004.",
+   "url": ""
+  }
+ ],
+ "review": {
+  "status": "draft",
+  "reviewer": null,
+  "reviewedAt": null,
+  "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+ }
+}

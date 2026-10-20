@@ -1,0 +1,204 @@
+[
+ {
+  "id": "bloat",
+  "label": "Swollen left flank, distress",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "rumen",
+   "abdominal-wall"
+  ],
+  "advice": "Call a vet now. Keep the sheep standing and walking gently; remove it from the feed.",
+  "possibleCauses": [
+   "Frothy bloat (lush legumes)",
+   "Free-gas bloat from choke",
+   "Grain overload"
+  ]
+ },
+ {
+  "id": "urine-straining",
+  "label": "Male straining or dribbling urine",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "bladder-urethra",
+   "kidneys"
+  ],
+  "advice": "Go to a vet the same day — blocked males can die within 1–3 days.",
+  "possibleCauses": [
+   "Urinary stones (urolithiasis)",
+   "Urethral blockage at the urethral process"
+  ]
+ },
+ {
+  "id": "mouth-sores-discharge",
+  "label": "Mouth sores with fever, eye/nose discharge or diarrhoea",
+  "urgency": "emergency",
+  "systems": [
+   "integumentary",
+   "organs"
+  ],
+  "focus": [
+   "lips-muzzle",
+   "nasal-cavity",
+   "lungs",
+   "small-intestine"
+  ],
+  "advice": "Isolate the animal and call your vet or state veterinary service — PPR is notifiable. Wear gloves.",
+  "possibleCauses": [
+   "PPR",
+   "Orf (infects people)",
+   "Sheep pox",
+   "Bluetongue",
+   "Foot-and-mouth disease"
+  ]
+ },
+ {
+  "id": "sudden-death",
+  "label": "Sudden death",
+  "urgency": "emergency",
+  "systems": [
+   "organs",
+   "circulatory"
+  ],
+  "focus": [
+   "spleen",
+   "small-intestine",
+   "abomasum",
+   "heart"
+  ],
+  "advice": "Do not open the carcass, especially if blood comes from the nose or anus (anthrax). Call a vet and keep the rest of the flock under watch.",
+  "possibleCauses": [
+   "Enterotoxaemia (pulpy kidney)",
+   "Barber's pole worm",
+   "Anthrax",
+   "Heartwater",
+   "Poisoning (plants, copper)"
+  ]
+ },
+ {
+  "id": "fly-strike",
+  "label": "Maggots in the coat or a wound",
+  "urgency": "emergency",
+  "systems": [
+   "integumentary"
+  ],
+  "focus": [
+   "skin",
+   "fleece",
+   "tail"
+  ],
+  "advice": "Clip and clean the area, remove maggots and get vet treatment today. Do not use dung, oil or pesticides.",
+  "possibleCauses": [
+   "Fly strike in soiled fleece",
+   "Infected wounds",
+   "Screwworm"
+  ]
+ },
+ {
+  "id": "late-pregnancy-dull",
+  "label": "Ewe in late pregnancy dull, blind or not eating",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "liver",
+   "uterus-ovaries",
+   "brain"
+  ],
+  "advice": "Call a vet now. Offer water and feed; pregnant women should not handle the ewe.",
+  "possibleCauses": [
+   "Pregnancy toxaemia",
+   "Low blood calcium",
+   "Listeriosis"
+  ]
+ },
+ {
+  "id": "pale-eyelids",
+  "label": "Pale or white eyelids, bottle jaw",
+  "urgency": "soon",
+  "systems": [
+   "integumentary",
+   "organs"
+  ],
+  "focus": [
+   "eyelids-conjunctiva",
+   "abomasum",
+   "mandible",
+   "liver"
+  ],
+  "advice": "Same day: score with FAMACHA and contact your vet about deworming. White eyelids with weakness are an emergency — handle gently.",
+  "possibleCauses": [
+   "Barber's pole worm (Haemonchus)",
+   "Liver fluke",
+   "Blood parasites"
+  ]
+ },
+ {
+  "id": "abortion",
+  "label": "Abortion or weak, dying newborn lambs",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "uterus-ovaries"
+  ],
+  "advice": "Isolate the ewe, wear gloves, keep pregnant women away and contact a vet for samples; keep the lamb and afterbirth cool in a sealed bag.",
+  "possibleCauses": [
+   "Brucellosis",
+   "Chlamydia (enzootic abortion)",
+   "Toxoplasmosis",
+   "Q fever",
+   "Rift Valley fever"
+  ]
+ },
+ {
+  "id": "lameness",
+  "label": "Limping or grazing on the knees",
+  "urgency": "soon",
+  "systems": [
+   "integumentary",
+   "skeletal"
+  ],
+  "focus": [
+   "hooves",
+   "interdigital-glands",
+   "carpus-metacarpus",
+   "digits-pastern"
+  ],
+  "advice": "Examine the feet within a day; isolate lame sheep and call a vet if several are lame or there is a foul smell.",
+  "possibleCauses": [
+   "Foot rot",
+   "Scald",
+   "Foot abscess",
+   "Joint ill in lambs",
+   "Fracture"
+  ]
+ },
+ {
+  "id": "mild-cough",
+  "label": "Mild cough or nasal discharge, still eating",
+  "urgency": "monitor",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "nasal-cavity",
+   "trachea",
+   "lungs"
+  ],
+  "advice": "Check temperature and breathing rate twice daily. Call a vet if fever, fast breathing, mouth sores or dullness appear, or several sheep are affected.",
+  "possibleCauses": [
+   "Nasal bot fly",
+   "Dust",
+   "Early pneumonia",
+   "Lungworm"
+  ]
+ }
+]

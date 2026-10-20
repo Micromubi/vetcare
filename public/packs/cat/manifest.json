@@ -1,0 +1,133 @@
+{
+ "schemaVersion": 1,
+ "id": "cat",
+ "version": "0.2.0",
+ "name": "Cat",
+ "species": "Felis catus",
+ "emoji": "🐈",
+ "tagline": "Obligate carnivore, master of hiding pain.",
+ "defaultLocale": "en",
+ "locales": {},
+ "systems": [
+  {
+   "id": "integumentary",
+   "name": "Skin & coat",
+   "color": "#d9b38c",
+   "order": 0,
+   "defaultVisible": false,
+   "defaultOpacity": 0.25
+  },
+  {
+   "id": "muscular",
+   "name": "Muscles",
+   "color": "#c2504a",
+   "order": 1,
+   "defaultVisible": true,
+   "defaultOpacity": 1
+  },
+  {
+   "id": "skeletal",
+   "name": "Skeleton",
+   "color": "#eee6d3",
+   "order": 2,
+   "defaultVisible": true,
+   "defaultOpacity": 1
+  },
+  {
+   "id": "organs",
+   "name": "Organs",
+   "color": "#b5787a",
+   "order": 3,
+   "defaultVisible": false,
+   "defaultOpacity": 1
+  },
+  {
+   "id": "circulatory",
+   "name": "Heart & vessels",
+   "color": "#b8323a",
+   "order": 4,
+   "defaultVisible": false,
+   "defaultOpacity": 1
+  }
+ ],
+ "model": {
+  "type": "layers",
+  "note": "Free CC-licensed models for demo use. Each layer is one unsegmented mesh; taps map to the nearest structure. Replace with segmented, vet-verified models before release (docs/ASSET_SOURCING.md).",
+  "layers": [
+   {
+    "system": "muscular",
+    "lods": [
+     {
+      "quality": "high",
+      "url": "models/muscles_high.glb"
+     },
+     {
+      "quality": "low",
+      "url": "models/muscles_low.glb"
+     }
+    ]
+   },
+   {
+    "system": "skeletal",
+    "lods": [
+     {
+      "quality": "high",
+      "url": "models/skeleton_high.glb"
+     },
+     {
+      "quality": "low",
+      "url": "models/skeleton_low.glb"
+     }
+    ]
+   }
+  ]
+ },
+ "camera": {
+  "position": [
+   1.366,
+   0.818,
+   1.743
+  ],
+  "target": [
+   0,
+   0.422,
+   0
+  ],
+  "height": 0.88
+ },
+ "files": {
+  "structures": "structures.json",
+  "playbooks": "playbooks.json",
+  "remedies": "remedies.json",
+  "quiz": "quiz.json",
+  "symptoms": "symptoms.json"
+ },
+ "review": {
+  "status": "draft",
+  "reviewer": null,
+  "reviewedAt": null,
+  "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+ },
+ "credits": [
+  {
+   "usedFor": "Muscles",
+   "title": "Feline Ecorche Dec",
+   "author": "westerly",
+   "authorUrl": "https://sketchfab.com/westerly",
+   "license": "CC Attribution",
+   "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+   "url": "https://sketchfab.com/3d-models/feline-ecorche-dec-4c08824eb4914ff4b6e71b4dc2ba080e",
+   "changes": "Re-oriented, scaled, stand removed where present, simplified and compressed."
+  },
+  {
+   "usedFor": "Skeleton",
+   "title": "Feline Skeleton Dec",
+   "author": "westerly",
+   "authorUrl": "https://sketchfab.com/westerly",
+   "license": "CC Attribution",
+   "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+   "url": "https://sketchfab.com/3d-models/feline-skeleton-dec-a5d0bb8f55dc4f49b103cd20d65e0b17",
+   "changes": "Re-oriented, scaled, stand removed where present, simplified and compressed."
+  }
+ ]
+}

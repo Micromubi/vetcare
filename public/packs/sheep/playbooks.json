@@ -1,0 +1,414 @@
+[
+ {
+  "id": "daily-flock-check",
+  "title": "Daily flock check & FAMACHA",
+  "category": "monitoring",
+  "minutes": 15,
+  "frequency": "Daily look; FAMACHA every 1–2 weeks in the rainy season",
+  "summary": "A quick daily look at the whole flock catches most problems early; FAMACHA eyelid checks spot barber's pole worm before sheep die.",
+  "steps": [
+   {
+    "title": "Watch from a distance first",
+    "body": "Before disturbing them, look for any sheep standing apart, head down, not grazing or not chewing the cud while resting.",
+    "focus": [
+     "brain",
+     "rumen"
+    ],
+    "why": "Sheep hide illness; isolation and dullness are often the first signs."
+   },
+   {
+    "title": "Check the left flank",
+    "body": "A hollow left flank means the sheep has not been eating; a tight, drum-like swelling high on the left is bloat.",
+    "focus": [
+     "rumen",
+     "abdominal-wall"
+    ],
+    "warning": "Bloat is an emergency — call a vet at once."
+   },
+   {
+    "title": "Watch them walk",
+    "body": "Move the flock gently and watch for limping, grazing on the knees or stiffness.",
+    "focus": [
+     "hooves",
+     "carpus-metacarpus"
+    ]
+   },
+   {
+    "title": "Look at breathing and noses",
+    "body": "Count breaths at rest in the shade (roughly 12–30 per minute in adults). Note coughing, thick nasal discharge or eye discharge.",
+    "focus": [
+     "lungs",
+     "nasal-cavity",
+     "eyes"
+    ],
+    "warning": "Discharge with mouth sores, fever and diarrhoea may be PPR — isolate and report."
+   },
+   {
+    "title": "Check dung and the tail area",
+    "body": "Normal dung is firm pellets. Look for diarrhoea, dags and any maggots under the tail.",
+    "focus": [
+     "caecum-colon",
+     "tail",
+     "fleece"
+    ]
+   },
+   {
+    "title": "FAMACHA eyelid score",
+    "body": "Restrain the sheep, push the upper eyelid down and pull the lower lid out. Compare the inner lining to the FAMACHA card: 1–2 red/pink = fine, 3 = borderline, 4–5 pale/white = deworm today.",
+    "focus": [
+     "eyelids-conjunctiva",
+     "abomasum"
+    ],
+    "why": "Treating only anaemic sheep saves money and slows worm drug resistance."
+   },
+   {
+    "title": "Feel under the jaw and check lumps",
+    "body": "Feel for a soft swelling under the jaw (bottle jaw) and for firm lumps at the lymph nodes.",
+    "focus": [
+     "mandible",
+     "lymph-nodes"
+    ]
+   },
+   {
+    "title": "Record and act",
+    "body": "Write down ID, FAMACHA score, condition score and any treatment. Isolate sick sheep and call your vet for anything you are unsure of.",
+    "focus": [
+     "thoracolumbar-spine"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "vaccination-deworming",
+  "title": "Vaccination & smart deworming",
+  "category": "prevention",
+  "minutes": 30,
+  "frequency": "Follow your vet / state veterinary service schedule",
+  "summary": "Vaccines prevent the big flock killers; deworming only the sheep that need it keeps dewormers working.",
+  "steps": [
+   {
+    "title": "Vaccinate against PPR",
+    "body": "PPR (peste des petits ruminants) is notifiable and kills many sheep and goats. A single dose of the live vaccine gives long-lasting protection; vaccinate young stock and all new arrivals as your state veterinary service advises.",
+    "focus": [
+     "lungs",
+     "lips-muzzle",
+     "small-intestine"
+    ],
+    "warning": "Report suspected PPR to the state veterinary service; do not sell or move sick animals."
+   },
+   {
+    "title": "Other core vaccines",
+    "body": "Ask your vet about clostridial vaccines (enterotoxaemia/pulpy kidney and tetanus), sheep pox (notifiable), pasteurella pneumonia and anthrax where it occurs.",
+    "focus": [
+     "kidneys",
+     "masticatory-muscles",
+     "skin",
+     "spleen"
+    ]
+   },
+   {
+    "title": "Give injections correctly",
+    "body": "Use the side of the neck, clean sharp needles and the route on the label. Keep vaccines cool and out of sunlight.",
+    "focus": [
+     "neck-muscles"
+    ],
+    "why": "Leg injections damage meat and nerves; warm vaccines stop working."
+   },
+   {
+    "title": "Decide who needs deworming",
+    "body": "Use FAMACHA, body condition, dags (dirty tail) and, where possible, faecal egg counts. Treat sheep that need it rather than the whole flock every time.",
+    "focus": [
+     "eyelids-conjunctiva",
+     "abomasum",
+     "thoracolumbar-spine"
+    ]
+   },
+   {
+    "title": "Weigh, then dose",
+    "body": "Weigh or tape-measure sheep and dose for the heaviest in each group. Check your drench gun delivers the right amount.",
+    "focus": [
+     "abomasum"
+    ],
+    "warning": "Underdosing breeds resistant worms."
+   },
+   {
+    "title": "Drench safely",
+    "body": "Hold the head level, place the nozzle over the back of the tongue from the side and squeeze slowly.",
+    "focus": [
+     "trachea",
+     "oesophagus"
+    ],
+    "warning": "Fast drenching or a raised head can put liquid into the lungs."
+   },
+   {
+    "title": "Respect pregnancy and withdrawal",
+    "body": "Every dewormer, antibiotic and dip has a meat (and milk) withdrawal period — do not slaughter, sell or drink milk from treated sheep before it ends. Some dewormers (e.g. albendazole) are unsafe in early pregnancy; some flukicides are not allowed in milking ewes.",
+    "focus": [
+     "uterus-ovaries",
+     "liver"
+    ]
+   },
+   {
+    "title": "Quarantine new sheep",
+    "body": "Keep new arrivals apart for 3–4 weeks: check feet, lymph nodes, skin and eyelids, deworm under vet advice and vaccinate before mixing.",
+    "focus": [
+     "hooves",
+     "lymph-nodes",
+     "skin"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "hoof-care",
+  "title": "Hoof care & foot rot prevention",
+  "category": "feet",
+  "minutes": 20,
+  "frequency": "Weekly check; more often in wet weather",
+  "summary": "Lame sheep lose weight and spread foot rot. Check feet early, treat fast and keep ground dry.",
+  "steps": [
+   {
+    "title": "Spot lameness early",
+    "body": "Watch the flock walk at least weekly. Catch and examine any sheep that limps, nods its head or grazes on its knees.",
+    "focus": [
+     "hooves",
+     "carpus-metacarpus"
+    ]
+   },
+   {
+    "title": "Examine the foot",
+    "body": "Sit the sheep on its rump. Clean the foot and look between the claws, at the sole and the interdigital gland opening.",
+    "focus": [
+     "hooves",
+     "interdigital-glands",
+     "digits-pastern"
+    ]
+   },
+   {
+    "title": "Know scald from foot rot",
+    "body": "Scald: red, moist skin between the claws. Foot rot: foul smell and horn separating from the sole. Both need treatment; foot rot spreads fast.",
+    "focus": [
+     "hooves"
+    ]
+   },
+   {
+    "title": "Treat promptly with a vet plan",
+    "body": "Your vet may advise antibiotic injections for foot rot and a zinc sulphate footbath. Isolate treated sheep on clean, dry ground.",
+    "focus": [
+     "hooves"
+    ],
+    "warning": "Every dewormer, antibiotic and dip has a meat (and milk) withdrawal period — do not slaughter, sell or drink milk from treated sheep before it ends."
+   },
+   {
+    "title": "Trim only when needed",
+    "body": "Trim only clearly overgrown toes with sharp shears. Do not cut until it bleeds or pare infected feet heavily.",
+    "focus": [
+     "hooves"
+    ],
+    "why": "Over-trimming delays healing and spreads bacteria on the shears."
+   },
+   {
+    "title": "Keep ground dry",
+    "body": "Avoid muddy areas around water points and troughs; use gravel or move them regularly. Clean pens often.",
+    "focus": [
+     "hooves",
+     "interdigital-glands"
+    ]
+   },
+   {
+    "title": "Cull and quarantine",
+    "body": "Cull sheep that get foot rot again and again; quarantine and inspect feet of every new sheep before mixing.",
+    "focus": [
+     "hooves"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "feeding-grazing-minerals",
+  "title": "Feeding, grazing & minerals",
+  "category": "nutrition",
+  "minutes": 15,
+  "frequency": "Daily feeding; monthly condition score",
+  "summary": "Sheep do best on forage and browse, with clean water and a sheep-specific mineral. Sheep are very sensitive to copper.",
+  "steps": [
+   {
+    "title": "Forage first",
+    "body": "Base the diet on grass, browse and good hay or crop residues (groundnut/cowpea haulms are valuable). The rumen needs fibre to work.",
+    "focus": [
+     "rumen",
+     "reticulum"
+    ]
+   },
+   {
+    "title": "Clean water always",
+    "body": "Provide fresh water every day — more in the dry season, for lactating ewes and for males on concentrates.",
+    "focus": [
+     "kidneys",
+     "bladder-urethra",
+     "omasum"
+    ],
+    "why": "Low water intake causes urinary stones in rams and wethers."
+   },
+   {
+    "title": "Introduce grain slowly",
+    "body": "Increase concentrates, bran or grain over 2–3 weeks. Never let sheep reach a sack of grain or large amounts of bread or kitchen waste.",
+    "focus": [
+     "rumen"
+    ],
+    "warning": "Sudden grain causes acidosis, which can kill within a day."
+   },
+   {
+    "title": "Sheep minerals only — beware copper",
+    "body": "Use a salt lick or mineral mix made for sheep. Do not use cattle, goat, pig or poultry feeds or licks — many contain copper levels that poison sheep.",
+    "focus": [
+     "liver",
+     "kidneys"
+    ],
+    "warning": "Copper poisoning: sudden jaundice, red-brown urine and death."
+   },
+   {
+    "title": "Prepare risky feeds",
+    "body": "Fresh cassava peels and young sorghum regrowth can contain cyanide; sun-dry or ensile peels and avoid wilted or young sorghum. Chop tubers and fruit to prevent choke.",
+    "focus": [
+     "rumen",
+     "oesophagus"
+    ]
+   },
+   {
+    "title": "Keep plastic away",
+    "body": "Clear plastic bags, rope and rubbish from grazing and pens; do not graze sheep on dumps.",
+    "focus": [
+     "rumen",
+     "reticulum"
+    ],
+    "why": "Plastic impaction is a common cause of slow death in urban sheep."
+   },
+   {
+    "title": "Graze to dodge worms and fluke",
+    "body": "Rotate paddocks, avoid grazing grass very short, and keep sheep off wet, snail-infested ground.",
+    "focus": [
+     "abomasum",
+     "liver"
+    ]
+   },
+   {
+    "title": "Condition score monthly",
+    "body": "Feel the loin behind the last rib (score 1 thin – 5 fat). Target about 3 at mating and lambing; adjust feeding by score.",
+    "focus": [
+     "thoracolumbar-spine",
+     "epaxial-muscles"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "lambing-lamb-care",
+  "title": "Lambing & newborn lamb care",
+  "category": "breeding",
+  "minutes": 20,
+  "frequency": "Late pregnancy and lambing season",
+  "summary": "Good feeding in late pregnancy, clean help at lambing and early colostrum save most lambs.",
+  "steps": [
+   {
+    "title": "Feed the ewe in late pregnancy",
+    "body": "In the last 6 weeks lambs grow fast. Increase good-quality feed, especially for ewes carrying twins, and avoid sudden stress.",
+    "focus": [
+     "uterus-ovaries",
+     "liver",
+     "rumen"
+    ],
+    "why": "Underfed ewes get pregnancy toxaemia and have weak lambs."
+   },
+   {
+    "title": "Prepare a clean lambing area",
+    "body": "Dry, sheltered pen with clean bedding, iodine for navels, gloves, lubricant and your vet's phone number.",
+    "focus": [
+     "uterus-ovaries",
+     "pelvis-sacrum"
+    ]
+   },
+   {
+    "title": "Know when to help",
+    "body": "Call for help if the ewe strains for 30 minutes without progress, or an hour after the water bag appears with no lamb.",
+    "focus": [
+     "uterus-ovaries",
+     "pelvis-sacrum"
+    ],
+    "warning": "Wear gloves; pregnant women must stay away from lambing ewes (Chlamydia, toxoplasmosis, Q fever, brucellosis)."
+   },
+   {
+    "title": "Check the newborn",
+    "body": "Clear the nose and mouth, check the lamb is breathing and check eyelids for entropion.",
+    "focus": [
+     "nasal-cavity",
+     "lungs",
+     "eyelids-conjunctiva"
+    ]
+   },
+   {
+    "title": "Colostrum fast",
+    "body": "The lamb must drink colostrum within the first 2 hours if possible — at least about 50 ml per kg body weight in the first 6 hours and around 200 ml/kg in the first 24 hours. Strip each teat and check the udder.",
+    "focus": [
+     "udder-teats",
+     "abomasum"
+    ],
+    "why": "Lambs are born with no antibodies; colostrum is their only early protection."
+   },
+   {
+    "title": "Dip the navel",
+    "body": "Dip the navel in strong iodine soon after birth and again a few hours later.",
+    "focus": [
+     "carpus-metacarpus",
+     "abdominal-wall"
+    ],
+    "why": "Prevents navel and joint ill."
+   },
+   {
+    "title": "Watch the first days",
+    "body": "Lambs should have full bellies and sleep stretched out. Hunched, hollow lambs are starving or ill.",
+    "focus": [
+     "small-intestine",
+     "abomasum"
+    ]
+   },
+   {
+    "title": "Dispose of afterbirths",
+    "body": "Burn or bury afterbirths and dead lambs away from dogs and cats; report any abortion to your vet.",
+    "focus": [
+     "uterus-ovaries"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

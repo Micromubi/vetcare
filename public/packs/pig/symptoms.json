@@ -1,0 +1,192 @@
+[
+ {
+  "id": "asf-signs",
+  "label": "Fever, red/purple skin and sudden deaths",
+  "urgency": "emergency",
+  "systems": [
+   "integumentary",
+   "organs",
+   "circulatory"
+  ],
+  "focus": [
+   "skin",
+   "ear-pinna",
+   "spleen",
+   "lymph-nodes"
+  ],
+  "advice": "Isolate the pen, stop all movement and sales, and report to a vet or the state veterinary service today.",
+  "possibleCauses": [
+   "African swine fever (notifiable)",
+   "Erysipelas",
+   "Salmonellosis or other septicaemia"
+  ]
+ },
+ {
+  "id": "heat-stress",
+  "label": "Open-mouth breathing, panting, lying flat in heat",
+  "urgency": "emergency",
+  "systems": [
+   "organs",
+   "circulatory"
+  ],
+  "focus": [
+   "lungs",
+   "heart",
+   "skin"
+  ],
+  "advice": "Move to shade, wet the neck, back and legs gradually and increase air flow; call a vet if not improving.",
+  "possibleCauses": [
+   "Heat stress",
+   "Porcine stress syndrome",
+   "Severe pneumonia"
+  ]
+ },
+ {
+  "id": "farrowing-difficulty",
+  "label": "Sow straining with no piglet for about an hour",
+  "urgency": "emergency",
+  "systems": [
+   "organs",
+   "skeletal"
+  ],
+  "focus": [
+   "uterus-ovaries",
+   "pelvis"
+  ],
+  "advice": "Call a vet now; only assist with clean, lubricated, gloved hands if trained.",
+  "possibleCauses": [
+   "Large or malpositioned piglet",
+   "Uterine inertia",
+   "Narrow pelvis in a gilt"
+  ]
+ },
+ {
+  "id": "nervous-signs",
+  "label": "Paddling, fits, wobbliness or head tilt",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "brain"
+  ],
+  "advice": "Call a vet the same day; give water gradually if pigs may have been without it; wear gloves.",
+  "possibleCauses": [
+   "Streptococcus suis meningitis (zoonotic)",
+   "Salt poisoning / water deprivation",
+   "Oedema disease",
+   "Aujeszky's disease"
+  ]
+ },
+ {
+  "id": "blisters",
+  "label": "Blisters on snout, mouth or feet with lameness",
+  "urgency": "emergency",
+  "systems": [
+   "integumentary"
+  ],
+  "focus": [
+   "snout",
+   "hooves-dewclaws"
+  ],
+  "advice": "Do not move or sell pigs; report to the veterinary service immediately.",
+  "possibleCauses": [
+   "Foot-and-mouth disease (notifiable)",
+   "Other vesicular diseases"
+  ]
+ },
+ {
+  "id": "piglet-scours",
+  "label": "Diarrhoea in piglets",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "small-intestine",
+   "spiral-colon"
+  ],
+  "advice": "Keep piglets warm, give oral electrolytes and call a vet today — piglets dehydrate in hours.",
+  "possibleCauses": [
+   "E. coli",
+   "Clostridium perfringens",
+   "Coccidiosis",
+   "Rotavirus, PED or TGE"
+  ]
+ },
+ {
+  "id": "pale-black-faeces",
+  "label": "Pale pig with black tarry faeces",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "stomach"
+  ],
+  "advice": "See a vet soon; review feed grind and stress.",
+  "possibleCauses": [
+   "Stomach ulcer",
+   "Severe worm burden"
+  ]
+ },
+ {
+  "id": "coughing",
+  "label": "Coughing or fast breathing in several pigs",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "lungs",
+   "trachea"
+  ],
+  "advice": "Check temperatures and ventilation; ask a vet for a diagnosis before treating.",
+  "possibleCauses": [
+   "Enzootic pneumonia",
+   "Pleuropneumonia",
+   "Swine influenza",
+   "Roundworm or lungworm larvae"
+  ]
+ },
+ {
+  "id": "lameness",
+  "label": "Lameness or swollen joints",
+  "urgency": "soon",
+  "systems": [
+   "integumentary",
+   "skeletal"
+  ],
+  "focus": [
+   "hooves-dewclaws",
+   "foot-bones",
+   "femur"
+  ],
+  "advice": "Check feet for injuries and blisters; see a vet if not bearing weight or not better in a day.",
+  "possibleCauses": [
+   "Foot injury or abscess",
+   "Joint infection",
+   "Osteochondrosis",
+   "Fracture"
+  ]
+ },
+ {
+  "id": "itching",
+  "label": "Scratching, rubbing or crusty skin",
+  "urgency": "monitor",
+  "systems": [
+   "integumentary"
+  ],
+  "focus": [
+   "skin",
+   "ear-pinna",
+   "bristles"
+  ],
+  "advice": "Look inside the ears and in skin folds for crusts and lice; arrange vet-advised treatment for the group.",
+  "possibleCauses": [
+   "Sarcoptic mange",
+   "Lice",
+   "Greasy pig disease"
+  ]
+ }
+]

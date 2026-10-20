@@ -1,0 +1,366 @@
+[
+ {
+  "id": "ppr",
+  "condition": "PPR (peste des petits ruminants) — fever, mouth sores, discharge, diarrhoea",
+  "modern": {
+   "approach": "Prevention by vaccination. Sick animals: isolation, vet-guided supportive care (fluids, soft feed, cleaning eyes and mouth) and antibiotics for secondary pneumonia.",
+   "notes": "There is no cure for the virus itself. PPR is notifiable — the state veterinary service must be told. Every dewormer, antibiotic and dip has a meat (and milk) withdrawal period — do not slaughter, sell or drink milk from treated sheep before it ends."
+  },
+  "traditional": {
+   "approach": "Herbal drenches (e.g. neem leaf infusions), potash (kanwa) mixtures and palm oil; washing mouth sores with clean salt water.",
+   "notes": "Gentle mouth cleaning and shade can make sick sheep more comfortable. No traditional remedy treats PPR, and forced drenching of sheep with pneumonia can kill them."
+  },
+  "safetyFlags": [
+   "PPR is notifiable — report it; do not sell, move or slaughter sick animals.",
+   "Never drench a sheep that is struggling to breathe.",
+   "Orf looks similar on the lips and infects people — wear gloves."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "seeVetIf": [
+   "Fever with eye or nose discharge, mouth sores or diarrhoea",
+   "More than one sheep or goat ill at once",
+   "Any unvaccinated flock showing these signs"
+  ],
+  "focus": [
+   "lips-muzzle",
+   "nasal-cavity",
+   "lungs",
+   "small-intestine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "haemonchosis",
+  "condition": "Barber's pole worm / stomach worms",
+  "modern": {
+   "approach": "Targeted treatment with an effective dewormer chosen with your vet, using FAMACHA, body condition and faecal egg counts; correct weight-based dosing; grazing rotation.",
+   "notes": "Drug resistance is widespread. Every dewormer, antibiotic and dip has a meat (and milk) withdrawal period — do not slaughter, sell or drink milk from treated sheep before it ends. Albendazole should not be used in early pregnancy."
+  },
+  "traditional": {
+   "approach": "Tannin-rich browse and fodder trees; papaya (pawpaw) seeds, neem leaves and other plant materials; tobacco or snuff in some areas.",
+   "notes": "Tannin forages have moderate evidence for reducing worm burdens as part of a plan. Plant materials have limited, inconsistent evidence. Tobacco is toxic (nicotine) and should never be used."
+  },
+  "safetyFlags": [
+   "Never use tobacco, snuff or engine oil as a dewormer.",
+   "Severe anaemia can kill within days — plant remedies are not a substitute for an effective dewormer."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "FAMACHA 4–5 or bottle jaw",
+   "Weakness, collapse when driven or sudden deaths",
+   "Sheep still pale after deworming (possible resistance)"
+  ],
+  "focus": [
+   "abomasum",
+   "eyelids-conjunctiva",
+   "mandible"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "foot-rot",
+  "condition": "Foot rot & scald",
+  "modern": {
+   "approach": "Early vet-prescribed antibiotic injection for foot rot, zinc sulphate footbaths, isolation on dry ground, culling repeat cases, quarantine of new sheep.",
+   "notes": "Avoid heavy paring. Every dewormer, antibiotic and dip has a meat (and milk) withdrawal period — do not slaughter, sell or drink milk from treated sheep before it ends."
+  },
+  "traditional": {
+   "approach": "Applying hot palm oil, wood ash or potash to feet; standing sheep on dry sand; used engine oil in some areas.",
+   "notes": "Dry standing areas genuinely help. Hot oil can burn; engine oil is toxic and contaminates meat. None cure foot rot."
+  },
+  "safetyFlags": [
+   "Never use used engine oil, battery acid or kerosene on feet.",
+   "Copper sulphate footbaths poison sheep if they drink them — use zinc sulphate and keep sheep from drinking."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Lameness over 2 days or several lame sheep",
+   "Foul smell or horn separating",
+   "Swelling above the hoof"
+  ],
+  "focus": [
+   "hooves",
+   "interdigital-glands"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "bloat",
+  "condition": "Bloat (rumen tympany)",
+  "modern": {
+   "approach": "Emergency vet treatment: stomach tube for gas, anti-foaming agents for frothy bloat, trocar or surgery in severe cases; removal of the cause (lush legumes, grain, choke).",
+   "notes": "Prevent by introducing lush pasture and grain gradually and chopping tubers. Every dewormer, antibiotic and dip has a meat (and milk) withdrawal period — do not slaughter, sell or drink milk from treated sheep before it ends."
+  },
+  "traditional": {
+   "approach": "Drenching vegetable oil; tying a stick across the mouth like a bit to encourage chewing and belching; walking the sheep; stabbing the flank with a knife.",
+   "notes": "Oil for frothy bloat has some evidence but must be given slowly. The stick-in-mouth method may help mild gas bloat. Knife stabbing causes fatal peritonitis unless done by a trained person as a last resort."
+  },
+  "safetyFlags": [
+   "Bloat can kill within hours — call a vet immediately.",
+   "Do not stab the rumen except as a last resort by a trained person.",
+   "Drench slowly with the head level to avoid aspiration."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Any swelling of the upper left flank",
+   "Distress, kicking at the belly or open-mouth breathing",
+   "Sheep down and unable to rise"
+  ],
+  "focus": [
+   "rumen",
+   "abdominal-wall",
+   "oesophagus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "pneumonia",
+  "condition": "Pneumonia",
+  "modern": {
+   "approach": "Vet-prescribed antibiotics and anti-inflammatories, shade, good ventilation, water and easy-to-eat feed; pasteurella vaccination; reduce transport and mixing stress.",
+   "notes": "PPR and lungworm can also cause pneumonia and need different control. Every dewormer, antibiotic and dip has a meat (and milk) withdrawal period — do not slaughter, sell or drink milk from treated sheep before it ends."
+  },
+  "traditional": {
+   "approach": "Smoke inhalation from burning herbs; drenching with pepper, ginger, garlic or local gin; keeping sheep warm and sheltered.",
+   "notes": "Shelter from wind and rain helps. Smoke irritates the lungs; drenching a breathless animal risks aspiration; alcohol is harmful."
+  },
+  "safetyFlags": [
+   "Never drench a sheep that is breathing hard.",
+   "Do not give alcohol."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "seeVetIf": [
+   "Fast or laboured breathing at rest",
+   "Fever, dullness or not eating",
+   "Several sheep coughing, or with mouth sores (PPR)"
+  ],
+  "focus": [
+   "lungs",
+   "trachea",
+   "nasal-cavity"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "mange-lice",
+  "condition": "Mange, sheep scab & lice",
+  "modern": {
+   "approach": "Vet diagnosis by skin scrape, then sheep-labelled injectable or pour-on treatments, dips or sprays; treat all in-contact sheep; disinfect rubbing posts and housing.",
+   "notes": "Sarcoptic mange and ringworm infect people. Skin nodules with fever can be sheep pox (notifiable). Every dewormer, antibiotic and dip has a meat (and milk) withdrawal period — do not slaughter, sell or drink milk from treated sheep before it ends."
+  },
+  "traditional": {
+   "approach": "Used engine (sump) oil or kerosene on the skin; neem leaf or neem oil preparations; sulphur mixed with oil.",
+   "notes": "Neem has limited evidence. Engine oil and kerosene burn skin, can poison sheep and contaminate meat."
+  },
+  "safetyFlags": [
+   "Never apply engine oil, kerosene or crop pesticides to sheep.",
+   "Wear gloves — sarcoptic mange and ringworm spread to people."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Intense itching, rubbing or rapid wool/hair loss",
+   "Crusts or nodules spreading through the flock",
+   "Skin lesions with fever"
+  ],
+  "focus": [
+   "skin",
+   "fleece",
+   "ears"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "ticks",
+  "condition": "Ticks & tick-borne disease",
+  "modern": {
+   "approach": "Regular inspection, sheep-labelled acaricide sprays, pour-ons or dips as advised by your vet; pasture management; treatment of heartwater and blood parasites.",
+   "notes": "Bont ticks spread heartwater. Every dewormer, antibiotic and dip has a meat (and milk) withdrawal period — do not slaughter, sell or drink milk from treated sheep before it ends."
+  },
+  "traditional": {
+   "approach": "Hand-picking ticks; smearing kerosene, engine oil or crushed plant material on ticks; burning grass.",
+   "notes": "Careful hand removal with gloves is reasonable for small numbers. Oils and kerosene harm the skin. Burning grass can kill ticks but damages pasture and is a fire risk."
+  },
+  "safetyFlags": [
+   "Never crush ticks with bare hands — Crimean-Congo haemorrhagic fever can infect people through tick or animal blood.",
+   "Never use cattle-only or crop pesticides on sheep."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Fever, nervous signs or sudden deaths in tick season",
+   "Pale or yellow membranes",
+   "Heavy tick burdens despite treatment"
+  ],
+  "focus": [
+   "skin",
+   "ears",
+   "heart",
+   "spleen"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "fly-strike-wounds",
+  "condition": "Fly strike (maggots) & wounds",
+  "modern": {
+   "approach": "Clip the area, remove all maggots, clean and treat with a vet-approved wound spray containing a larvicide; antibiotics and pain relief from a vet; tetanus vaccination; keep tails clean.",
+   "notes": "Fly strike can kill a sheep in days. Screwworm infestations may be reportable in some countries. Every dewormer, antibiotic and dip has a meat (and milk) withdrawal period — do not slaughter, sell or drink milk from treated sheep before it ends."
+  },
+  "traditional": {
+   "approach": "Applying cow dung, ash or soil; engine oil, kerosene or crop insecticide powders; honey; herbal pastes.",
+   "notes": "Medical-grade honey has moderate evidence for wound healing on clean wounds. Dung, soil and ash cause tetanus and infection; crop insecticides (e.g. carbofuran) poison sheep and people."
+  },
+  "safetyFlags": [
+   "Never put dung, soil, ash, engine oil or crop pesticides on wounds.",
+   "Wounds risk tetanus — keep sheep vaccinated."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Any maggots in a wound or under the tail",
+   "Deep, smelly or spreading wounds",
+   "Sheep dull or off feed with a wound"
+  ],
+  "focus": [
+   "skin",
+   "fleece",
+   "tail"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "lamb-diarrhoea",
+  "condition": "Diarrhoea in lambs",
+  "modern": {
+   "approach": "Oral electrolyte solutions while continuing milk; keep the lamb warm; vet diagnosis (E. coli, rotavirus, Cryptosporidium, coccidia, enterotoxaemia) and specific treatment; pen hygiene and colostrum.",
+   "notes": "Cryptosporidium and Salmonella infect people — wash hands. Every dewormer, antibiotic and dip has a meat (and milk) withdrawal period — do not slaughter, sell or drink milk from treated sheep before it ends."
+  },
+  "traditional": {
+   "approach": "Home-made salt and sugar water; charcoal, kaolin or local clays; stopping milk for a day or more.",
+   "notes": "Home-made fluids can help as a stopgap — ask your vet for a safe recipe. Clays have little evidence. Stopping milk for long starves the lamb and is not advised."
+  },
+  "safetyFlags": [
+   "Lambs dehydrate quickly — get vet advice early.",
+   "Do not withhold milk for long periods.",
+   "Wash hands after handling scouring lambs."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Lamb weak, cold or not sucking",
+   "Blood in the dung",
+   "Several lambs affected or any deaths"
+  ],
+  "focus": [
+   "small-intestine",
+   "caecum-colon",
+   "abomasum"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "pregnancy-toxaemia",
+  "condition": "Pregnancy toxaemia (twin lamb disease)",
+  "modern": {
+   "approach": "Urgent vet treatment: energy drenches such as propylene glycol, glucose into the vein, calcium, and often inducing lambing or caesarean. Prevent with good late-pregnancy feeding and condition scoring.",
+   "notes": "Most common in thin or fat ewes carrying twins. Every dewormer, antibiotic and dip has a meat (and milk) withdrawal period — do not slaughter, sell or drink milk from treated sheep before it ends."
+  },
+  "traditional": {
+   "approach": "Drenching honey, sugar water, molasses or palm oil; extra feed.",
+   "notes": "Sugar-based drenches provide some energy and are reasonable first aid while waiting for the vet, but late cases rarely recover without veterinary treatment. Palm oil is not a quick energy source."
+  },
+  "safetyFlags": [
+   "This is an emergency — ewes often die without vet care.",
+   "Wear gloves and keep pregnant women away — abortion-causing infections (brucellosis, Q fever, toxoplasmosis, Chlamydia) infect people."
+  ],
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Ewe in late pregnancy dull, isolated or not eating",
+   "Blindness, trembling, star-gazing or unable to rise",
+   "Sweet (acetone) smell on the breath"
+  ],
+  "focus": [
+   "liver",
+   "uterus-ovaries",
+   "brain"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

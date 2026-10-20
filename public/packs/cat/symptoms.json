@@ -1,0 +1,186 @@
+[
+ {
+  "id": "straining-urine",
+  "label": "Straining in the litter tray",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "urethra",
+   "bladder"
+  ],
+  "advice": "Male cats: go to a vet NOW. Females: same day.",
+  "possibleCauses": [
+   "Urethral blockage",
+   "Cystitis",
+   "Stones"
+  ]
+ },
+ {
+  "id": "open-mouth",
+  "label": "Open-mouth breathing / laboured breathing",
+  "urgency": "emergency",
+  "systems": [
+   "organs",
+   "circulatory"
+  ],
+  "focus": [
+   "lungs",
+   "heart"
+  ],
+  "advice": "Minimise stress; go to a vet immediately.",
+  "possibleCauses": [
+   "Heart failure (HCM)",
+   "Asthma",
+   "Fluid around the lungs"
+  ]
+ },
+ {
+  "id": "hind-paralysis",
+  "label": "Sudden hind-leg paralysis",
+  "urgency": "emergency",
+  "systems": [
+   "circulatory"
+  ],
+  "focus": [
+   "aorta",
+   "heart",
+   "femoral-artery"
+  ],
+  "advice": "Emergency — go now.",
+  "possibleCauses": [
+   "Aortic thromboembolism",
+   "Spinal trauma"
+  ]
+ },
+ {
+  "id": "lily",
+  "label": "Contact with lilies",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "kidneys"
+  ],
+  "advice": "Go to a vet immediately, even with no signs — early treatment saves kidneys.",
+  "possibleCauses": [
+   "Lily toxicity"
+  ]
+ },
+ {
+  "id": "not-eating",
+  "label": "Not eating for 24 hours or more",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "liver",
+   "teeth",
+   "stomach"
+  ],
+  "advice": "Vet within 24 h; risk of fatty liver.",
+  "possibleCauses": [
+   "Dental pain",
+   "Illness of many kinds",
+   "Stress",
+   "Cat flu"
+  ]
+ },
+ {
+  "id": "vomiting",
+  "label": "Vomiting",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "stomach",
+   "small-intestine",
+   "thyroid",
+   "kidneys"
+  ],
+  "advice": "Vet if more than weekly, or with lethargy, blood, or not eating.",
+  "possibleCauses": [
+   "Hairballs",
+   "Hyperthyroidism",
+   "Kidney disease",
+   "Foreign body",
+   "IBD"
+  ]
+ },
+ {
+  "id": "weight-loss",
+  "label": "Weight loss despite eating",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "thyroid",
+   "pancreas",
+   "small-intestine"
+  ],
+  "advice": "Vet visit for blood tests.",
+  "possibleCauses": [
+   "Hyperthyroidism",
+   "Diabetes",
+   "Intestinal disease"
+  ]
+ },
+ {
+  "id": "thirst",
+  "label": "Drinking more",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "kidneys",
+   "thyroid",
+   "pancreas"
+  ],
+  "advice": "Vet visit for blood and urine tests.",
+  "possibleCauses": [
+   "Chronic kidney disease",
+   "Diabetes",
+   "Hyperthyroidism"
+  ]
+ },
+ {
+  "id": "sneezing",
+  "label": "Sneezing, runny eyes",
+  "urgency": "monitor",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "eyes",
+   "trachea"
+  ],
+  "advice": "Gently clean; vet if not eating, eyes squinting, or lasts several days.",
+  "possibleCauses": [
+   "Cat flu (herpes/calicivirus)"
+  ]
+ },
+ {
+  "id": "overgrooming",
+  "label": "Bald patches / over-grooming",
+  "urgency": "monitor",
+  "systems": [
+   "integumentary"
+  ],
+  "focus": [
+   "skin-coat"
+  ],
+  "advice": "Check for fleas; vet if persistent.",
+  "possibleCauses": [
+   "Flea allergy",
+   "Stress",
+   "Pain",
+   "Allergy"
+  ]
+ }
+]

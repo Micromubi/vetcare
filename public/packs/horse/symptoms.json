@@ -1,0 +1,208 @@
+[
+ {
+  "id": "colic",
+  "label": "Pawing, rolling, looking at flank, sweating or no droppings",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "stomach",
+   "small-intestine",
+   "caecum",
+   "large-colon",
+   "small-colon"
+  ],
+  "advice": "Call a vet now. Remove feed, note heart rate and gut sounds, and keep yourself safe. Do not drench.",
+  "possibleCauses": [
+   "Impaction",
+   "Gas colic",
+   "Twisted or displaced gut",
+   "Sand colic",
+   "Grain overload"
+  ]
+ },
+ {
+  "id": "choke",
+  "label": "Feed and saliva coming from the nostrils, coughing, stretched neck",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "oesophagus",
+   "trachea"
+  ],
+  "advice": "Remove all food and water and call a vet. Do not pour water or oil into the mouth.",
+  "possibleCauses": [
+   "Choke from dry pellets or unsoaked beet pulp",
+   "Dental problems",
+   "Eating too fast"
+  ]
+ },
+ {
+  "id": "laminitis-stance",
+  "label": "Rocking back on heels, reluctant to walk, warm feet",
+  "urgency": "emergency",
+  "systems": [
+   "integumentary",
+   "skeletal",
+   "circulatory"
+  ],
+  "focus": [
+   "hoof-wall",
+   "coffin-bone",
+   "digital-vessels"
+  ],
+  "advice": "Call a vet now. Keep the horse still on soft bedding; do not force it to walk.",
+  "possibleCauses": [
+   "Laminitis (grain overload, lush grass, obesity, Cushing's)",
+   "Severe infection elsewhere in the body"
+  ]
+ },
+ {
+  "id": "severe-lameness",
+  "label": "Will not put weight on a leg",
+  "urgency": "emergency",
+  "systems": [
+   "skeletal",
+   "muscular",
+   "integumentary"
+  ],
+  "focus": [
+   "sole",
+   "frog",
+   "fetlock-sesamoids",
+   "flexor-tendons",
+   "pastern-bones"
+  ],
+  "advice": "Keep the horse still and call a vet. Do not remove a nail from the foot if the horse will stand.",
+  "possibleCauses": [
+   "Hoof abscess",
+   "Fracture",
+   "Infected joint or tendon sheath",
+   "Nail puncture"
+  ]
+ },
+ {
+  "id": "breathing-difficulty",
+  "label": "Laboured breathing, frothy nasal discharge or swollen face/eyelids with fever",
+  "urgency": "emergency",
+  "systems": [
+   "organs",
+   "circulatory"
+  ],
+  "focus": [
+   "lungs",
+   "trachea",
+   "heart"
+  ],
+  "advice": "Call a vet immediately. African horse sickness is notifiable — the vet will inform the authorities. Keep the horse in a shaded, fly-protected stable.",
+  "possibleCauses": [
+   "African horse sickness",
+   "Pneumonia",
+   "Severe equine asthma",
+   "Heart failure"
+  ]
+ },
+ {
+  "id": "heatstroke",
+  "label": "Very hot, fast breathing, weak or not sweating after work",
+  "urgency": "emergency",
+  "systems": [
+   "integumentary",
+   "organs"
+  ],
+  "focus": [
+   "skin-coat",
+   "lungs",
+   "heart"
+  ],
+  "advice": "Stop work, move to shade, hose with plenty of cool water continuously and call a vet.",
+  "possibleCauses": [
+   "Heatstroke",
+   "Anhidrosis",
+   "Exhaustion and dehydration"
+  ]
+ },
+ {
+  "id": "eye-pain",
+  "label": "Squinting, watering, cloudy or swollen eye",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "eyes"
+  ],
+  "advice": "See a vet today. Keep out of sun and flies with a fly mask; put nothing in the eye.",
+  "possibleCauses": [
+   "Corneal ulcer",
+   "Conjunctivitis",
+   "Recurrent uveitis",
+   "Foreign body"
+  ]
+ },
+ {
+  "id": "nasal-discharge-glands",
+  "label": "Thick nasal discharge, fever, swollen glands under the jaw",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "guttural-pouches",
+   "larynx",
+   "lungs"
+  ],
+  "advice": "Isolate the horse, use separate buckets and tack, and call a vet within 24 hours (sooner if breathing is noisy).",
+  "possibleCauses": [
+   "Strangles",
+   "Respiratory virus",
+   "Sinusitis",
+   "Glanders (rare, notifiable and zoonotic)"
+  ]
+ },
+ {
+  "id": "weight-loss",
+  "label": "Weight loss, pale gums or dropping feed",
+  "urgency": "soon",
+  "systems": [
+   "organs",
+   "circulatory"
+  ],
+  "focus": [
+   "teeth",
+   "spleen",
+   "small-intestine",
+   "liver"
+  ],
+  "advice": "Book a vet visit this week for a dental check, faecal egg count and blood test.",
+  "possibleCauses": [
+   "Dental disease",
+   "Worms",
+   "Trypanosomiasis",
+   "Liver disease",
+   "Not enough feed"
+  ]
+ },
+ {
+  "id": "skin-scabs",
+  "label": "Crusty scabs, \"paintbrush\" tufts or round bald patches",
+  "urgency": "monitor",
+  "systems": [
+   "integumentary"
+  ],
+  "focus": [
+   "skin-coat",
+   "mane-tail"
+  ],
+  "advice": "Keep the horse dry, do not share brushes, and see a vet if it spreads or the horse is unwell.",
+  "possibleCauses": [
+   "Rain scald (dermatophilosis)",
+   "Ringworm",
+   "Sweet itch",
+   "Lice"
+  ]
+ }
+]

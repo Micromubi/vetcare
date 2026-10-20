@@ -1,0 +1,17 @@
+{
+ "app.tagline": "Explorez le corps de votre animal de l'intérieur — et comprenez pourquoi les soins comptent.",
+ "nav.home": "Animaux", "nav.explore": "Explorer en 3D", "nav.playbooks": "Guides de soins", "nav.remedies": "Traditionnel vs moderne", "nav.symptoms": "Symptômes", "nav.quiz": "Quiz", "nav.progress": "Progrès",
+ "home.choose": "Choisissez un animal", "home.start": "Commencer", "home.structures": "{n} structures", "home.more": "Bientôt : lapin, oiseau, cheval, reptile",
+ "disclaimer.short": "Contenu éducatif uniquement — ne remplace pas un vétérinaire.",
+ "disclaimer.long": "VetCare 3D est un outil éducatif. Il ne pose pas de diagnostic et ne soigne pas. Si votre animal est malade ou blessé, contactez un vétérinaire.",
+ "disclaimer.emergency": "Urgence ? Contactez immédiatement la clinique vétérinaire la plus proche.",
+ "layers.title": "Couches", "viewer.isolate": "Isoler", "viewer.showAll": "Tout afficher", "viewer.reset": "Réinitialiser la vue", "viewer.clip": "Coupe", "viewer.axis": "Axe", "viewer.hint": "Glisser pour tourner · molette/pincer pour zoomer · toucher une structure",
+ "info.function": "Rôle", "info.conditions": "Affections fréquentes", "info.care": "Conseils de soin", "info.vet": "Notes vétérinaires", "info.traditional": "Pratiques traditionnelles", "info.traditionalNote": "À titre informatif — complémentaire, jamais un substitut aux soins vétérinaires.", "info.safety": "Alertes de sécurité", "info.seeVet": "Consultez un vétérinaire si…", "info.close": "Fermer", "info.related": "Guides liés",
+ "review.draft": "Brouillon — en attente de validation vétérinaire",
+ "list.search": "Rechercher…", "list.title": "Liste des structures",
+ "pb.show": "Voir en 3D", "pb.why": "Pourquoi", "pb.complete": "Marquer comme terminé", "pb.done": "Terminé", "pb.back": "Tous les guides",
+ "quiz.start": "Commencer le quiz", "quiz.next": "Suivant", "quiz.finish": "Résultats", "quiz.score": "Score : {score} / {total}", "quiz.retry": "Recommencer", "quiz.correct": "Correct !", "quiz.wrong": "Pas tout à fait.",
+ "settings.title": "Réglages", "settings.text": "Taille du texte", "settings.highlight": "Couleur de surbrillance", "settings.quality": "Qualité 3D", "settings.language": "Langue",
+ "offline.download": "Télécharger hors ligne", "offline.ready": "Disponible hors ligne",
+ "loading": "Chargement…"
+}

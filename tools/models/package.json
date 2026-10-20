@@ -1,0 +1,23 @@
+{
+  "name": "vetcare3d-model-tools",
+  "private": true,
+  "type": "module",
+  "description": "Offline 3D asset pipeline for VetCare 3D (not part of the app bundle). See docs/3D_PIPELINE.md.",
+  "scripts": {
+    "download": "node download.mjs",
+    "process": "node models.config.mjs",
+    "wire": "node wire.mjs",
+    "profiles": "node profile.mjs",
+    "thumbs": "node thumbs.mjs"
+  },
+  "dependencies": {
+    "@gltf-transform/core": "4.1.1",
+    "@gltf-transform/extensions": "4.1.1",
+    "@gltf-transform/functions": "4.1.1",
+    "gl-matrix": "3.4.3",
+    "meshoptimizer": "0.22.0",
+    "puppeteer-core": "23.11.1",
+    "sharp": "0.33.5",
+    "three": "0.169.0"
+  }
+}

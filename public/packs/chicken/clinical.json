@@ -1,0 +1,1666 @@
+{
+ "vitals": [
+  {
+   "id": "temperature",
+   "label": "Body (cloacal) temperature",
+   "unit": "°C",
+   "adult": [
+    40.6,
+    43
+   ],
+   "young": [
+    39.4,
+    41
+   ],
+   "howTo": "Gently insert a lubricated digital thermometer about 1–2 cm into the vent while a helper holds the bird calmly. Most owners do not need to take temperatures; watch behaviour, breathing and droppings instead.",
+   "notes": "Adult range is the MSD daylight value (temperature is lower at night and rises with handling stress and heat). The chick range is approximate: day-old chicks are around 39–40 °C and cannot keep themselves warm for the first 1–2 weeks, so a cold, huddled chick is in danger even if the number looks close to normal. Sources: msd-temperature, auburn-2023."
+  },
+  {
+   "id": "heart-rate",
+   "label": "Heart rate",
+   "unit": "beats/min",
+   "adult": [
+    250,
+    300
+   ],
+   "young": [
+    350,
+    450
+   ],
+   "howTo": "Listen with a stethoscope over the left side of the keel or feel the chest; count for 15 seconds and multiply by 4. Rates are very fast and hard to count without a stethoscope.",
+   "notes": "Handling raises heart rate quickly; measure after the bird has settled. Source: msd-heart-rate."
+  },
+  {
+   "id": "respiratory-rate",
+   "label": "Breathing rate (at rest)",
+   "unit": "breaths/min",
+   "adult": [
+    15,
+    36
+   ],
+   "young": [
+    20,
+    40
+   ],
+   "howTo": "Watch the tail and vent area bob up and down from a distance while the bird is resting in the shade, and count for 30 seconds then double it. Each down-and-up movement is one breath.",
+   "notes": "Approximate: published resting values for adult chickens are about 15–30 breaths/min (cocks at the lower end, hens higher); the upper limit here is set a little wider because handling raises it. Open-beak panting with wings held away from the body means heat stress. The young range is an estimate, not a published reference interval. Source: auburn-2023."
+  }
+ ],
+ "haematology": [
+  {
+   "analyte": "PCV (packed cell volume)",
+   "unit": "%",
+   "range": [
+    25,
+    52
+   ],
+   "notes": "Backyard laying hens, summer reference interval 24.9–51.8 % (winter 31.4–60.4 %). Laying hens normally have a lower PCV than cocks. Nigerian indigenous cocks averaged about 36 % (normally feathered) and 41 % (naked neck). Sources: cummings-2025, ladokun-2008."
+  },
+  {
+   "analyte": "Haemoglobin",
+   "unit": "g/dL",
+   "range": [
+    7,
+    14
+   ],
+   "notes": "Approximate range spanning published means (Thai indigenous chickens about 8.9 g/dL; Nigerian indigenous cocks 11.6–13.7 g/dL). Not a formal reference interval — use your laboratory's range. Sources: simaraks-2004, ladokun-2008."
+  },
+  {
+   "analyte": "Red blood cells (RBC)",
+   "unit": "×10^12/L",
+   "range": [
+    2,
+    5
+   ],
+   "notes": "Approximate span of published means (Thai indigenous about 2.3; Nigerian indigenous cocks 4.2–4.8 ×10^6/µL). Bird red cells are nucleated, so automated mammal counters are unreliable. Sources: simaraks-2004, ladokun-2008."
+  },
+  {
+   "analyte": "MCV (mean cell volume)",
+   "unit": "fL",
+   "range": [
+    90,
+    160
+   ],
+   "notes": "Approximate; Thai indigenous chickens averaged about 145 fL. Varies with age and method. Source: simaraks-2004."
+  },
+  {
+   "analyte": "White blood cells (estimated)",
+   "unit": "×10^9/L",
+   "range": [
+    0.6,
+    28.6
+   ],
+   "notes": "Backyard hens, summer interval (manual estimate method); winter 4.5–18.4. The lower limit is a statistical artefact of the method — very low counts should still be checked. Source: cummings-2025."
+  },
+  {
+   "analyte": "Heterophils",
+   "unit": "×10^9/L",
+   "range": [
+    0,
+    7.4
+   ],
+   "notes": "Summer interval; winter 0.7–8.2. Heterophils are the bird equivalent of neutrophils; they rise with stress and bacterial infection. Source: cummings-2025."
+  },
+  {
+   "analyte": "Lymphocytes",
+   "unit": "×10^9/L",
+   "range": [
+    0,
+    22.5
+   ],
+   "notes": "Summer interval; winter 0–11.4. Lymphocytes are usually the most common white cell in healthy chickens. Source: cummings-2025."
+  },
+  {
+   "analyte": "Monocytes",
+   "unit": "×10^9/L",
+   "range": [
+    0,
+    1.9
+   ],
+   "notes": "Summer and winter upper limits both 1.9. Source: cummings-2025."
+  },
+  {
+   "analyte": "Eosinophils",
+   "unit": "×10^9/L",
+   "range": [
+    0,
+    1.1
+   ],
+   "notes": "Source: cummings-2025."
+  },
+  {
+   "analyte": "Basophils",
+   "unit": "×10^9/L",
+   "range": [
+    0,
+    1
+   ],
+   "notes": "Summer interval; winter 0–0.6. Source: cummings-2025."
+  },
+  {
+   "analyte": "Heterophil : lymphocyte ratio",
+   "unit": "ratio",
+   "range": [
+    0.2,
+    0.5
+   ],
+   "notes": "Approximate guide: about 0.2 in low-stress birds, about 0.5 with moderate stress and about 0.8 or more with high stress. Used as a flock welfare and stress indicator rather than a diagnosis. Source: gross-siegel-1983."
+  }
+ ],
+ "biochemistry": [
+  {
+   "analyte": "Glucose",
+   "unit": "mg/dL",
+   "range": [
+    180,
+    266
+   ],
+   "notes": "Summer interval (winter 223–305 mg/dL). Birds normally have much higher glucose than mammals. ×0.0555 = mmol/L. Source: cummings-2025."
+  },
+  {
+   "analyte": "Total calcium",
+   "unit": "mg/dL",
+   "range": [
+    3.5,
+    22.1
+   ],
+   "notes": "Very wide in laying hens because yolk proteins carry calcium; ionised calcium is more useful for egg-binding or weak-shell problems. ×0.25 = mmol/L. Source: cummings-2025."
+  },
+  {
+   "analyte": "Phosphorus",
+   "unit": "mg/dL",
+   "range": [
+    2.2,
+    7.7
+   ],
+   "notes": "Summer interval (winter 2.0–5.2). Higher in laying hens. Source: cummings-2025."
+  },
+  {
+   "analyte": "Uric acid",
+   "unit": "mg/dL",
+   "range": [
+    2.6,
+    9.1
+   ],
+   "notes": "Main kidney marker in birds (urea and creatinine are of little use). Rises after a meal and with dehydration, kidney damage (infectious bronchitis, mycotoxins, gout). Source: cummings-2025."
+  },
+  {
+   "analyte": "Total protein",
+   "unit": "g/dL",
+   "range": [
+    3.4,
+    6.8
+   ],
+   "notes": "Summer interval (winter 3.4–5.4). Source: cummings-2025."
+  },
+  {
+   "analyte": "Albumin (electrophoresis)",
+   "unit": "g/dL",
+   "range": [
+    1.34,
+    2.18
+   ],
+   "notes": "Measure by protein electrophoresis; the bromocresol-green dye method is unreliable in birds. Source: cummings-2025."
+  },
+  {
+   "analyte": "Albumin : globulin ratio",
+   "unit": "ratio",
+   "range": [
+    0.35,
+    1.14
+   ],
+   "notes": "Low ratio suggests inflammation or infection. Summer interval (winter 0.24–1.40). Source: cummings-2025."
+  },
+  {
+   "analyte": "Alpha-1 globulins",
+   "unit": "g/dL",
+   "range": [
+    0.13,
+    0.44
+   ],
+   "notes": "Summer interval. Source: cummings-2025."
+  },
+  {
+   "analyte": "Alpha-2 globulins",
+   "unit": "g/dL",
+   "range": [
+    0.45,
+    0.97
+   ],
+   "notes": "Summer interval. Source: cummings-2025."
+  },
+  {
+   "analyte": "Beta globulins",
+   "unit": "g/dL",
+   "range": [
+    0,
+    2.66
+   ],
+   "notes": "Summer interval (winter 0.58–1.87). Rises with egg-yolk proteins and inflammation. Source: cummings-2025."
+  },
+  {
+   "analyte": "Gamma globulins",
+   "unit": "g/dL",
+   "range": [
+    0.23,
+    0.67
+   ],
+   "notes": "Antibodies; rise with chronic infection. Source: cummings-2025."
+  },
+  {
+   "analyte": "AST (aspartate aminotransferase)",
+   "unit": "U/L",
+   "range": [
+    65,
+    512
+   ],
+   "notes": "Liver and muscle enzyme; interpret with CK (high AST with normal CK suggests liver damage). Winter interval 80–349. Source: cummings-2025."
+  },
+  {
+   "analyte": "CK (creatine kinase)",
+   "unit": "U/L",
+   "range": [
+    331,
+    2891
+   ],
+   "notes": "Muscle enzyme; rises after handling, injections, trauma and straining to lay. Source: cummings-2025."
+  },
+  {
+   "analyte": "Bile acids",
+   "unit": "µmol/L",
+   "range": [
+    4.1,
+    154.4
+   ],
+   "notes": "Liver function test; very wide interval in hens. Source: cummings-2025."
+  },
+  {
+   "analyte": "Creatinine",
+   "unit": "mg/dL",
+   "range": [
+    0.5,
+    1.2
+   ],
+   "notes": "Approximate only, based on Nigerian indigenous cock means of about 0.9 mg/dL; creatinine is a poor kidney marker in birds. Source: ladokun-2008."
+  }
+ ],
+ "reproduction": [
+  {
+   "label": "Incubation (egg to hatch)",
+   "value": "21 days (range about 20–22 days; small eggs and higher temperature hatch earlier)"
+  },
+  {
+   "label": "Incubator conditions",
+   "value": "About 37.5–37.8 °C with 50–60 % relative humidity, raised to about 65–75 % for the last 3 days; turn eggs several times a day until day 18"
+  },
+  {
+   "label": "Point of lay — commercial layers",
+   "value": "About 18–21 weeks; peak lay about 6–10 weeks after first egg"
+  },
+  {
+   "label": "Point of lay — improved Nigerian dual-purpose strains",
+   "value": "First egg at about 119–133 days on station (Shika-Brown, FUNAAB Alpha, Kuroiler, Noiler, Fulani, Sasso)"
+  },
+  {
+   "label": "Point of lay — village/indigenous hens",
+   "value": "Usually 5–7 months, later on scavenging diets"
+  },
+  {
+   "label": "Egg formation",
+   "value": "About 24–26 hours per egg; most of that time (about 20 h) in the shell gland. Ovulation follows lay within about an hour, so eggs come in sequences with rest days"
+  },
+  {
+   "label": "Egg output",
+   "value": "Commercial brown and white layers 300+ eggs/year; improved dual-purpose 150–200; indigenous village hens about 40–100 in 3–4 clutches of 10–15 eggs, with broodiness"
+  },
+  {
+   "label": "Egg weight",
+   "value": "Commercial layers about 55–65 g; improved Nigerian strains about 49–56 g; Fulani ecotype about 40 g"
+  },
+  {
+   "label": "Broodiness",
+   "value": "Indigenous hens sit for 21 days and then rear chicks for about 6–10 weeks, laying stops meanwhile. Commercial layers have had broodiness bred out"
+  },
+  {
+   "label": "Fertility after mating",
+   "value": "Hens store sperm in glands of the oviduct and can lay fertile eggs for about 2 weeks after a cock is removed"
+  },
+  {
+   "label": "Cock : hen ratio",
+   "value": "About 1 cock to 8–12 hens for breeding flocks (lighter breeds more, heavy breeds fewer)"
+  },
+  {
+   "label": "Moult",
+   "value": "Annual feather moult of about 8–16 weeks, usually after a laying season or when daylight shortens; laying stops"
+  },
+  {
+   "label": "Sexing",
+   "value": "Day-old: feather-sexing or colour-sexing in some commercial strains, vent-sexing by trained staff; adults: comb/wattle size, hackle and saddle feathers, spurs, crowing"
+  }
+ ],
+ "nutrition": [
+  {
+   "label": "Water",
+   "value": "Clean water at all times; birds drink about 1.5–2 times their feed weight, and 2–4 times more in hot weather. A laying hen typically drinks about 200–300 mL/day in the tropics"
+  },
+  {
+   "label": "Feed intake — laying hen",
+   "value": "About 100–130 g of complete layer feed per bird per day (breed, body size, egg output and temperature change this)"
+  },
+  {
+   "label": "Feed intake — broiler",
+   "value": "Rises from about 20–30 g/day in week 1 to 180–220 g/day near market weight; total about 3.5–4.5 kg feed to reach 2.5–3 kg live weight (fast-growing strains)"
+  },
+  {
+   "label": "Protein",
+   "value": "Chick/broiler starter about 20–23 % crude protein; grower about 16–18 %; layer about 16–18 %; maintenance/scavenging birds need a protein supplement (e.g. termites, insects, legume leaf, cooked fish waste)"
+  },
+  {
+   "label": "Calcium for layers",
+   "value": "Layer diets contain about 3.5–4.5 % calcium; offer oyster shell or limestone grit free-choice. Never give layer feed to growing chicks — excess calcium damages young kidneys"
+  },
+  {
+   "label": "Grit",
+   "value": "Insoluble grit (small stones) helps the gizzard grind whole grains and forage; not needed on mash-only diets"
+  },
+  {
+   "label": "Energy",
+   "value": "About 2,750–3,200 kcal ME/kg depending on age and type; in heat, feed during the cool parts of the day"
+  },
+  {
+   "label": "Locally used ingredients",
+   "value": "Maize, sorghum, millet, soybean meal, groundnut cake, palm kernel cake, fish meal, wheat offal, bone meal/limestone, premix. Check groundnut cake and maize for mould (aflatoxin)"
+  },
+  {
+   "label": "Kitchen scraps",
+   "value": "Cooked vegetables, rice and grains in small amounts are acceptable; avoid mouldy, salty, spoiled or raw meat scraps; scraps should not exceed about 10 % of the diet for productive birds"
+  },
+  {
+   "label": "Vitamins",
+   "value": "Complete commercial feeds contain a vitamin/mineral premix; home-mixed rations need one. Deficiencies cause curled-toe paralysis (B2), rickets (D3), encephalomalacia (E) and poor hatchability"
+  }
+ ],
+ "bodyCondition": {
+  "scale": "1–5 (breast-muscle and keel palpation)",
+  "ideal": [
+   3,
+   3.5
+  ],
+  "levels": [
+   {
+    "score": 1,
+    "label": "Emaciated",
+    "description": "Keel bone sharp like a knife edge; breast muscle sunken (concave) on both sides; hip bones and back bones prominent. Urgent: look for disease, parasites, bullying or lack of feed."
+   },
+   {
+    "score": 2,
+    "label": "Thin",
+    "description": "Keel easily felt and prominent; breast muscle flat to slightly concave. Common in heavy-laying hens late in lay or with worms or mites."
+   },
+   {
+    "score": 3,
+    "label": "Ideal",
+    "description": "Keel easily felt but not sharp; breast muscle slightly rounded (convex) on each side. Target for laying hens and breeders."
+   },
+   {
+    "score": 4,
+    "label": "Well-fleshed / overweight",
+    "description": "Keel felt only with firm pressure; breast full and rounded; some fat under the skin of the abdomen. Normal for broilers near market age; too fat for layers."
+   },
+   {
+    "score": 5,
+    "label": "Obese",
+    "description": "Keel cannot be felt; breast bulges beyond the keel; thick abdominal fat pad between the pubic bones. Risk of fatty liver, egg-laying problems and heat stress."
+   }
+  ]
+ },
+ "ageing": [
+  {
+   "label": "Chick (0–6 weeks)",
+   "value": "Down replaced by true feathers from about week 1 (wings first) to week 6; chicks need a heat source for the first 3–4 weeks"
+  },
+  {
+   "label": "Grower / pullet (6–18 weeks)",
+   "value": "Comb small and pale pink in pullets; cockerels develop larger red comb and wattles, and begin to crow from about 8–16 weeks"
+  },
+  {
+   "label": "Keel cartilage",
+   "value": "The tip of the keel bone is soft and flexible in young birds (under about 4–5 months) and becomes hard bone in adults — used in meat grading"
+  },
+  {
+   "label": "Pelvic (pubic) bones",
+   "value": "In a laying hen the pubic bone tips are thin, flexible and about 2–3 finger-widths apart; in a non-laying or immature hen they are close (about 1 finger) and stiff"
+  },
+  {
+   "label": "Comb, vent and pigment",
+   "value": "Laying hens have a large, red, waxy comb and a moist, wide vent; yellow-skinned breeds lose leg and beak pigment as they lay (bleaching) and regain it when laying stops"
+  },
+  {
+   "label": "Spurs in cocks",
+   "value": "Spur bud only in young cocks; a hard spur of about 1 cm by roughly 1 year, growing longer and more curved with age (about 2.5 cm or more in older cocks)"
+  },
+  {
+   "label": "Shanks and feet",
+   "value": "Smooth, bright, small-scaled shanks in young birds; rougher, larger, dull scales and thicker skin in older birds"
+  },
+  {
+   "label": "Bursa of Fabricius (post-mortem)",
+   "value": "Present and large in young birds; regresses after sexual maturity and is very small or absent in adults — useful for age and Gumboro diagnosis at necropsy"
+  },
+  {
+   "label": "Productive life",
+   "value": "Commercial layers are usually kept 72–90 weeks; backyard hens can live 6–10 years, but laying falls sharply after the 2nd–3rd year"
+  }
+ ],
+ "vaccination": [
+  {
+   "disease": "Marek's disease",
+   "schedule": "Day-old at the hatchery (or in ovo); cannot be given effectively later",
+   "core": true,
+   "notes": "Ask the hatchery for proof of vaccination. Keep chicks isolated from older birds for the first weeks while immunity develops."
+  },
+  {
+   "disease": "Newcastle disease",
+   "schedule": "Commonly a live vaccine (e.g. Hitchner B1 or LaSota type) in the first 1–3 weeks with boosters, then a stronger live or inactivated vaccine for growers/layers (in Nigeria often Komarov or inactivated vaccine from about 6–8 weeks), repeated through lay as advised",
+   "core": true,
+   "notes": "The most important vaccine for village and backyard flocks in Nigeria. Thermostable I-2 vaccine is suitable for village use. Use cool, clean, chlorine-free water for drinking-water vaccines and keep vaccine cold. Vaccines are produced locally by NVRI Vom. Sources: nvri-vom, woah-manual."
+  },
+  {
+   "disease": "Infectious bursal disease (Gumboro)",
+   "schedule": "Usually 1–2 doses of live vaccine at about 10–28 days of age; exact timing depends on maternal antibody",
+   "core": true,
+   "notes": "Gumboro is very common in Nigerian commercial flocks; failure is often due to wrong timing — follow your vet or hatchery programme."
+  },
+  {
+   "disease": "Fowl pox",
+   "schedule": "Wing-web stab, often at about 6–10 weeks; check for a \"take\" (small scab) 7–10 days later",
+   "core": true,
+   "notes": "Especially important in the rainy season when mosquitoes are numerous."
+  },
+  {
+   "disease": "Infectious bronchitis",
+   "schedule": "Often given with Newcastle vaccine (combined live vaccines) in chicks, boosted before lay in layers and breeders",
+   "core": false,
+   "notes": "Recommended for commercial layers and breeders; strains vary by region."
+  },
+  {
+   "disease": "Fowl typhoid (Salmonella Gallinarum)",
+   "schedule": "Commonly from about 8 weeks and before lay where the disease is present",
+   "core": false,
+   "notes": "Fowl typhoid is endemic in Nigeria; vaccine is available locally. Biosecurity and buying from tested breeder flocks matter most."
+  },
+  {
+   "disease": "Coccidiosis",
+   "schedule": "Live vaccine at day-old (hatchery or first days), mainly for layer pullets and breeders",
+   "core": false,
+   "notes": "Do not use anticoccidial feed with live coccidiosis vaccine unless the vaccine maker says so."
+  },
+  {
+   "disease": "Infectious laryngotracheitis",
+   "schedule": "Only where the disease is present and on official/vet advice",
+   "core": false,
+   "notes": "Vaccinated birds can become carriers; use only as part of a planned programme."
+  },
+  {
+   "disease": "Mycoplasma gallisepticum",
+   "schedule": "Some breeder and layer farms use live or inactivated vaccines",
+   "core": false,
+   "notes": "Buying MG-free chicks is the main control."
+  },
+  {
+   "disease": "Highly pathogenic avian influenza (HPAI)",
+   "schedule": "Not routinely permitted — use only if authorised by national veterinary authorities",
+   "core": false,
+   "notes": "In Nigeria control relies on biosecurity, reporting, culling and compensation by the Federal Department of Veterinary and Pest Control Services. Report suspected cases immediately."
+  },
+  {
+   "disease": "Schedules — general note",
+   "schedule": "Confirm the complete programme with a local veterinarian or hatchery",
+   "core": true,
+   "notes": "Programmes differ for broilers, layers, breeders and village birds and depend on local disease pressure, vaccine strains and maternal antibodies. Record the vaccine, batch and date."
+  }
+ ],
+ "parasiteControl": [
+  {
+   "parasite": "Roundworms (Ascaridia galli) and caecal worms (Heterakis gallinarum)",
+   "schedule": "Check droppings by faecal egg count or watch for weight loss; deworm strategically (often every 2–3 months for free-range birds, at point of lay, and when worm burden is confirmed)",
+   "notes": "Use only products licensed for poultry and observe egg and meat withdrawal periods. Heterakis carries the blackhead parasite to turkeys."
+  },
+  {
+   "parasite": "Tapeworms",
+   "schedule": "Treat when segments are seen or after vet diagnosis; control intermediate hosts (beetles, snails, flies, earthworms)",
+   "notes": "Common in scavenging village chickens."
+  },
+  {
+   "parasite": "Coccidia (Eimeria)",
+   "schedule": "Prevent with dry litter, anticoccidial feed or vaccine during brooding and growing",
+   "notes": "Wet litter around drinkers is the main risk. Rainy season outbreaks are common in Nigeria."
+  },
+  {
+   "parasite": "Red mite (Dermanyssus) and northern fowl mite",
+   "schedule": "Inspect perches and crevices at night every 1–2 weeks; treat the house and birds with a poultry-licensed product when found, repeating to catch hatching mites",
+   "notes": "Red mites live in the house, not on the bird, by day. Heavy infestation causes anaemia and drops in lay."
+  },
+  {
+   "parasite": "Lice",
+   "schedule": "Inspect around the vent and under the wings monthly; treat all birds at once",
+   "notes": "Provide a dust bath (dry soil, sand, wood ash)."
+  },
+  {
+   "parasite": "Scaly-leg mite (Knemidocoptes)",
+   "schedule": "Check shanks for raised, crusty scales; treat on veterinary advice",
+   "notes": "Spreads by contact and via perches."
+  },
+  {
+   "parasite": "Sticktight fleas, ticks (Argas persicus)",
+   "schedule": "Inspect head/comb (fleas) and house cracks (fowl tick) regularly",
+   "notes": "Fowl ticks transmit spirochaetosis. Clean and seal crevices."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "newcastle-disease",
+   "name": "Newcastle disease",
+   "cause": "Avian paramyxovirus type 1 (virulent strains).",
+   "clinicalSigns": [
+    "Sudden deaths",
+    "Gasping, coughing",
+    "Green watery diarrhoea",
+    "Twisted neck, paralysis, tremors",
+    "Sharp drop in laying, soft or misshapen eggs",
+    "Swelling around the eyes"
+   ],
+   "diagnosis": [
+    "Virus isolation or PCR from swabs or tissues at a veterinary laboratory (e.g. NVRI Vom)",
+    "Post-mortem: haemorrhages in the proventriculus and intestine"
+   ],
+   "treatmentOverview": "No cure. Report to veterinary authorities; supportive care only under official guidance. Vaccinate in-contact flocks as advised.",
+   "prevention": [
+    "Regular vaccination of all birds including village flocks",
+    "Biosecurity: quarantine new birds, control visitors and live-bird market contact",
+    "Safe disposal of dead birds"
+   ],
+   "zoonotic": true,
+   "notifiable": true,
+   "urgency": "emergency",
+   "focus": [
+    "brain",
+    "trachea",
+    "proventriculus",
+    "small-intestine"
+   ]
+  },
+  {
+   "id": "avian-influenza-hpai",
+   "name": "Highly pathogenic avian influenza (bird flu)",
+   "cause": "Influenza A viruses, H5 or H7 highly pathogenic strains, spread by wild birds, live-bird markets, people, crates and vehicles.",
+   "clinicalSigns": [
+    "Very high, sudden mortality",
+    "Swollen, purple comb, wattles and shanks",
+    "Swelling of the head",
+    "Breathing difficulty",
+    "Drop in feed and water intake and egg production"
+   ],
+   "diagnosis": [
+    "Official sampling and PCR by national laboratory (NVRI Vom is the national reference laboratory)"
+   ],
+   "treatmentOverview": "No treatment. Report immediately; authorities apply culling, disinfection, movement control and compensation.",
+   "prevention": [
+    "Strict biosecurity and footbaths",
+    "Keep wild birds and ducks away from feed and water",
+    "Avoid bringing live-market birds back to the farm",
+    "Report unusual deaths"
+   ],
+   "zoonotic": true,
+   "notifiable": true,
+   "urgency": "emergency",
+   "focus": [
+    "comb-wattles",
+    "lungs",
+    "trachea",
+    "shanks-scales"
+   ]
+  },
+  {
+   "id": "gumboro-ibd",
+   "name": "Infectious bursal disease (Gumboro)",
+   "cause": "Birnavirus attacking the bursa of Fabricius in chicks about 3–6 weeks old, causing immune suppression.",
+   "clinicalSigns": [
+    "Sudden onset in young birds",
+    "Ruffled feathers, depression, trembling",
+    "Whitish watery diarrhoea, vent pecking",
+    "Peak deaths over a few days then recovery"
+   ],
+   "diagnosis": [
+    "Post-mortem: swollen, oedematous or bloody bursa, haemorrhages in thigh and breast muscles",
+    "Laboratory PCR or serology"
+   ],
+   "treatmentOverview": "No specific cure. Supportive care (water, electrolytes, warmth) under veterinary guidance; treat secondary infections only on vet advice.",
+   "prevention": [
+    "Correctly timed vaccination",
+    "Thorough cleaning and disinfection between batches",
+    "All-in, all-out management"
+   ],
+   "zoonotic": false,
+   "notifiable": true,
+   "urgency": "emergency",
+   "focus": [
+    "bursa-fabricius",
+    "thigh-muscles",
+    "pectoralis",
+    "kidneys"
+   ]
+  },
+  {
+   "id": "mareks-disease",
+   "name": "Marek's disease",
+   "cause": "Herpesvirus spread in feather dander; causes nerve damage and tumours.",
+   "clinicalSigns": [
+    "Leg or wing paralysis, one leg forward and one back",
+    "Grey, irregular pupils (\"grey eye\") and blindness",
+    "Weight loss",
+    "Tumours in liver, ovary, skin and other organs, usually from 6–30 weeks of age"
+   ],
+   "diagnosis": [
+    "Post-mortem with histopathology",
+    "PCR at a laboratory"
+   ],
+   "treatmentOverview": "No treatment; affected birds should be humanely culled.",
+   "prevention": [
+    "Buy chicks vaccinated at day-old",
+    "Rear chicks apart from adult birds",
+    "Clean housing to reduce dust and dander"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "eyes",
+    "liver",
+    "ovary",
+    "thigh-muscles"
+   ]
+  },
+  {
+   "id": "infectious-bronchitis",
+   "name": "Infectious bronchitis",
+   "cause": "Coronavirus with many strains; spreads very fast by air.",
+   "clinicalSigns": [
+    "Coughing, sneezing, rattling breath in chicks",
+    "Drop in egg production, thin-shelled, wrinkled eggs, watery whites",
+    "Kidney damage with wet droppings in some strains"
+   ],
+   "diagnosis": [
+    "PCR and virus typing",
+    "Serology on paired samples"
+   ],
+   "treatmentOverview": "No specific treatment; warmth, ventilation and vet-directed treatment of secondary bacterial infection.",
+   "prevention": [
+    "Vaccination of layers and breeders",
+    "Biosecurity and single-age sites"
+   ],
+   "zoonotic": false,
+   "notifiable": true,
+   "urgency": "soon",
+   "focus": [
+    "trachea",
+    "kidneys",
+    "oviduct",
+    "lungs"
+   ]
+  },
+  {
+   "id": "ilt",
+   "name": "Infectious laryngotracheitis",
+   "cause": "Gallid herpesvirus 1; recovered birds remain carriers.",
+   "clinicalSigns": [
+    "Gasping with neck stretched upward",
+    "Coughing up blood-stained mucus",
+    "Watery eyes",
+    "Deaths from blocked windpipe"
+   ],
+   "diagnosis": [
+    "PCR and histopathology of the trachea"
+   ],
+   "treatmentOverview": "No specific treatment; vet may advise vaccination of in-contact birds.",
+   "prevention": [
+    "Biosecurity; do not mix with birds of unknown history",
+    "Vaccination only where advised"
+   ],
+   "zoonotic": false,
+   "notifiable": true,
+   "urgency": "emergency",
+   "focus": [
+    "trachea",
+    "syrinx",
+    "eyes"
+   ]
+  },
+  {
+   "id": "crd-mycoplasma",
+   "name": "Chronic respiratory disease (Mycoplasma gallisepticum)",
+   "cause": "Mycoplasma gallisepticum, passed through the egg and by contact; worsened by ammonia, dust and other infections.",
+   "clinicalSigns": [
+    "Nasal discharge, sneezing, foamy eyes",
+    "Swollen face/sinuses",
+    "Rattling breathing",
+    "Slow growth and lower egg output"
+   ],
+   "diagnosis": [
+    "Serology (plate agglutination, ELISA) and PCR"
+   ],
+   "treatmentOverview": "Vet-prescribed antibiotics reduce signs but birds stay carriers; observe withdrawal periods.",
+   "prevention": [
+    "Buy chicks from MG-free breeders",
+    "Good ventilation and dry litter",
+    "All-in, all-out"
+   ],
+   "zoonotic": false,
+   "notifiable": true,
+   "urgency": "soon",
+   "focus": [
+    "air-sacs",
+    "trachea",
+    "eyes",
+    "lungs"
+   ]
+  },
+  {
+   "id": "infectious-coryza",
+   "name": "Infectious coryza",
+   "cause": "Avibacterium paragallinarum bacterium; spread by carrier birds and shared water.",
+   "clinicalSigns": [
+    "Swollen face and wattles",
+    "Foul-smelling nasal discharge",
+    "Closed, sticky eyes",
+    "Drop in feed intake and laying"
+   ],
+   "diagnosis": [
+    "Culture or PCR from sinus swabs"
+   ],
+   "treatmentOverview": "Vet-prescribed antibiotics with withdrawal periods; recovered birds can remain carriers.",
+   "prevention": [
+    "Do not introduce adult birds of unknown history",
+    "Vaccination in problem areas",
+    "All-in, all-out"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "eyes",
+    "comb-wattles",
+    "beak"
+   ]
+  },
+  {
+   "id": "fowl-pox",
+   "name": "Fowl pox",
+   "cause": "Avipoxvirus spread by mosquitoes and through skin wounds.",
+   "clinicalSigns": [
+    "Wart-like scabs on comb, wattles, eyelids (dry form)",
+    "Yellow plaques in mouth and windpipe causing breathing difficulty (wet form)",
+    "Drop in laying"
+   ],
+   "diagnosis": [
+    "Typical lesions; histopathology or PCR"
+   ],
+   "treatmentOverview": "No specific treatment; keep lesions clean and support eating. Vaccinate unaffected birds early in an outbreak on vet advice.",
+   "prevention": [
+    "Vaccination",
+    "Mosquito control in the rainy season"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "comb-wattles",
+    "beak",
+    "trachea",
+    "eyes"
+   ]
+  },
+  {
+   "id": "coccidiosis",
+   "name": "Coccidiosis",
+   "cause": "Eimeria protozoa that multiply in the gut; picked up from droppings in wet litter.",
+   "clinicalSigns": [
+    "Bloody or mucoid droppings",
+    "Huddling, ruffled feathers, pale comb",
+    "Poor growth",
+    "Deaths in chicks and growers"
+   ],
+   "diagnosis": [
+    "Post-mortem gut lesions",
+    "Microscopy of droppings or gut scrapings"
+   ],
+   "treatmentOverview": "Vet-advised anticoccidial treatment of the whole flock with withdrawal periods; dry litter.",
+   "prevention": [
+    "Dry litter, fix leaking drinkers",
+    "Anticoccidial feed or vaccination"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "ceca",
+    "small-intestine"
+   ]
+  },
+  {
+   "id": "necrotic-enteritis",
+   "name": "Necrotic enteritis",
+   "cause": "Clostridium perfringens overgrowth, often after coccidiosis or diet changes.",
+   "clinicalSigns": [
+    "Sudden deaths in broilers",
+    "Dark, foul-smelling droppings",
+    "Depression"
+   ],
+   "diagnosis": [
+    "Post-mortem: thickened gut with \"Turkish towel\" lining"
+   ],
+   "treatmentOverview": "Vet-prescribed antibiotics in water; correct coccidiosis control and diet.",
+   "prevention": [
+    "Good coccidiosis control",
+    "Avoid sudden feed changes and wet litter"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "small-intestine"
+   ]
+  },
+  {
+   "id": "fowl-typhoid-pullorum",
+   "name": "Fowl typhoid and pullorum disease",
+   "cause": "Salmonella Gallinarum (typhoid, all ages) and S. Pullorum (pullorum, mainly chicks), passed through the egg and by contact.",
+   "clinicalSigns": [
+    "Chicks: white pasty vent, huddling, deaths in first 3 weeks",
+    "Adults: depression, greenish-yellow diarrhoea, pale comb, deaths"
+   ],
+   "diagnosis": [
+    "Culture at a laboratory",
+    "Rapid plate agglutination test on breeders",
+    "Post-mortem: bronze-coloured, enlarged liver; enlarged spleen"
+   ],
+   "treatmentOverview": "Antibiotics on vet advice may reduce losses but do not eliminate carriers; eradication programmes cull positive breeders.",
+   "prevention": [
+    "Buy chicks from tested breeder flocks",
+    "Vaccination where endemic",
+    "Rodent control and disinfection"
+   ],
+   "zoonotic": false,
+   "notifiable": true,
+   "urgency": "emergency",
+   "focus": [
+    "liver",
+    "spleen",
+    "heart",
+    "ovary"
+   ]
+  },
+  {
+   "id": "salmonellosis-paratyphoid",
+   "name": "Paratyphoid salmonellosis (S. Enteritidis, S. Typhimurium)",
+   "cause": "Non-host-adapted Salmonella that often cause little illness in chickens but are an important human food-poisoning risk via eggs and meat.",
+   "clinicalSigns": [
+    "Usually none in adults",
+    "Chicks: diarrhoea, dehydration, deaths in the first weeks"
+   ],
+   "diagnosis": [
+    "Culture of litter, droppings or chicks"
+   ],
+   "treatmentOverview": "Vet-directed; focus on flock control and food safety.",
+   "prevention": [
+    "Buy from Salmonella-controlled hatcheries",
+    "Rodent and fly control",
+    "Hand washing after handling birds; keep eggs clean and cool; cook eggs and meat thoroughly"
+   ],
+   "zoonotic": true,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "small-intestine",
+    "ceca",
+    "ovary"
+   ]
+  },
+  {
+   "id": "fowl-cholera",
+   "name": "Fowl cholera",
+   "cause": "Pasteurella multocida bacterium; carried by rodents, wild birds and recovered chickens.",
+   "clinicalSigns": [
+    "Sudden deaths in adults",
+    "Swollen, purple comb and wattles",
+    "Green diarrhoea",
+    "Swollen joints and wattles in chronic form"
+   ],
+   "diagnosis": [
+    "Culture from liver, heart blood"
+   ],
+   "treatmentOverview": "Vet-prescribed antibiotics with withdrawal periods; recurrence common.",
+   "prevention": [
+    "Rodent control",
+    "Remove carriers",
+    "Vaccination on problem farms"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "comb-wattles",
+    "liver",
+    "lungs"
+   ]
+  },
+  {
+   "id": "colibacillosis",
+   "name": "Colibacillosis (E. coli infections)",
+   "cause": "Avian pathogenic E. coli, usually after respiratory infections, poor hygiene or dusty, ammonia-laden air.",
+   "clinicalSigns": [
+    "Navel infection and deaths in young chicks",
+    "Breathing difficulty, depression",
+    "Egg peritonitis in hens"
+   ],
+   "diagnosis": [
+    "Post-mortem: white fibrin over heart, liver and air sacs",
+    "Culture and antibiotic sensitivity testing"
+   ],
+   "treatmentOverview": "Vet-prescribed antibiotics based on sensitivity testing with withdrawal periods; correct ventilation and hygiene.",
+   "prevention": [
+    "Clean hatching eggs and incubators",
+    "Good ventilation, low ammonia",
+    "Control of respiratory viruses and mycoplasma"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "air-sacs",
+    "heart",
+    "liver"
+   ]
+  },
+  {
+   "id": "egg-peritonitis-salpingitis",
+   "name": "Egg peritonitis and salpingitis",
+   "cause": "Yolk or bacteria in the abdomen or oviduct, common in high-producing older hens.",
+   "clinicalSigns": [
+    "Upright \"penguin\" stance",
+    "Swollen, fluid-filled abdomen",
+    "Stops laying",
+    "Lethargy"
+   ],
+   "diagnosis": [
+    "Veterinary examination, ultrasound or post-mortem"
+   ],
+   "treatmentOverview": "Veterinary treatment; outcome often poor in commercial birds.",
+   "prevention": [
+    "Correct body weight and lighting",
+    "Good hygiene in nests",
+    "Control of E. coli and respiratory disease"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "oviduct",
+    "ovary",
+    "cloaca"
+   ]
+  },
+  {
+   "id": "egg-binding",
+   "name": "Egg binding",
+   "cause": "Egg stuck in the oviduct or cloaca, from low calcium, obesity, oversized eggs or young/old hens.",
+   "clinicalSigns": [
+    "Straining, tail pumping",
+    "Sitting hunched or walking like a penguin",
+    "Egg felt near the vent"
+   ],
+   "diagnosis": [
+    "Gentle examination; X-ray by a vet"
+   ],
+   "treatmentOverview": "Warmth, quiet and veterinary help; never force an egg out or break it inside.",
+   "prevention": [
+    "Layer feed with free-choice calcium",
+    "Avoid obesity"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "oviduct",
+    "cloaca",
+    "pelvis"
+   ]
+  },
+  {
+   "id": "roundworm-infestation",
+   "name": "Roundworm and tapeworm burden",
+   "cause": "Ascaridia galli, Heterakis and tapeworms, high in scavenging birds.",
+   "clinicalSigns": [
+    "Weight loss, pale comb",
+    "Reduced laying",
+    "Diarrhoea",
+    "Worms in droppings or eggs (rare)"
+   ],
+   "diagnosis": [
+    "Faecal egg count",
+    "Post-mortem"
+   ],
+   "treatmentOverview": "Poultry-licensed dewormer chosen with a vet, observing withdrawal periods.",
+   "prevention": [
+    "Rotate runs, keep litter dry",
+    "Strategic deworming",
+    "Control beetles and snails"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "monitor",
+   "focus": [
+    "small-intestine",
+    "ceca",
+    "gizzard"
+   ]
+  },
+  {
+   "id": "mites-lice",
+   "name": "External parasites (mites, lice, fowl ticks)",
+   "cause": "Red mite, northern fowl mite, lice, sticktight fleas, fowl tick.",
+   "clinicalSigns": [
+    "Pale comb, anaemia (red mite)",
+    "Feather damage, scabs around vent",
+    "Restless birds at night",
+    "Drop in laying"
+   ],
+   "diagnosis": [
+    "Night-time inspection of perches; examine vent and under wings"
+   ],
+   "treatmentOverview": "Poultry-licensed acaricide/insecticide on birds and house, with egg/meat withdrawal.",
+   "prevention": [
+    "Dust bath",
+    "Regular inspection",
+    "Seal cracks in housing"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "monitor",
+   "focus": [
+    "feathers",
+    "comb-wattles",
+    "shanks-scales"
+   ]
+  },
+  {
+   "id": "aflatoxicosis",
+   "name": "Aflatoxicosis (mouldy feed poisoning)",
+   "cause": "Aflatoxins from Aspergillus moulds on maize and groundnut cake stored damp — common in humid West Africa.",
+   "clinicalSigns": [
+    "Poor growth and feed conversion",
+    "Pale comb and shanks, bruising",
+    "Drop in laying",
+    "Increased disease and vaccine failure"
+   ],
+   "diagnosis": [
+    "Feed testing for aflatoxin",
+    "Post-mortem: pale, enlarged, fatty liver"
+   ],
+   "treatmentOverview": "Remove contaminated feed at once; vet-advised supportive care. Toxin binders are a prevention tool, not a cure.",
+   "prevention": [
+    "Buy dry, clean grain; store feed off the floor in dry, aerated stores",
+    "Do not use mouldy feed"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "liver",
+    "kidneys"
+   ]
+  },
+  {
+   "id": "heat-stress",
+   "name": "Heat stress",
+   "cause": "High temperature and humidity, crowding and poor ventilation, especially in heavy broilers and the dry season in northern Nigeria.",
+   "clinicalSigns": [
+    "Panting, wings held out",
+    "Reduced feeding, increased drinking",
+    "Drop in egg size and shell quality",
+    "Collapse and deaths, often in the afternoon"
+   ],
+   "diagnosis": [
+    "History and signs; rule out infectious disease"
+   ],
+   "treatmentOverview": "Emergency cooling: shade, airflow, cool water; contact vet if birds collapse.",
+   "prevention": [
+    "Ventilation, shade, roof insulation",
+    "Lower stocking density",
+    "Feed in cool hours, plenty of water"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "lungs",
+    "air-sacs",
+    "heart",
+    "comb-wattles"
+   ]
+  },
+  {
+   "id": "ascites",
+   "name": "Ascites (water belly) in broilers",
+   "cause": "Heart and lung failure in fast-growing broilers when oxygen demand exceeds supply; worsened by cold, poor ventilation and high altitude (e.g. Jos Plateau).",
+   "clinicalSigns": [
+    "Swollen, fluid-filled belly",
+    "Breathing difficulty",
+    "Bluish comb",
+    "Sudden deaths of large birds"
+   ],
+   "diagnosis": [
+    "Post-mortem: fluid in abdomen, enlarged right heart"
+   ],
+   "treatmentOverview": "No effective treatment of affected birds; correct management.",
+   "prevention": [
+    "Good ventilation",
+    "Avoid chilling",
+    "Feed and lighting programmes that moderate early growth"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "heart",
+    "lungs",
+    "liver"
+   ]
+  },
+  {
+   "id": "fatty-liver",
+   "name": "Fatty liver haemorrhagic syndrome",
+   "cause": "Excess energy intake and obesity in caged or inactive laying hens, sometimes with mycotoxins.",
+   "clinicalSigns": [
+    "Overweight hens found dead with pale comb",
+    "Drop in laying"
+   ],
+   "diagnosis": [
+    "Post-mortem: yellow, greasy, fragile liver with blood clots"
+   ],
+   "treatmentOverview": "Vet-advised diet correction for the flock.",
+   "prevention": [
+    "Correct body weight",
+    "Balanced energy, avoid excess maize or kitchen fat"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "liver"
+   ]
+  },
+  {
+   "id": "leg-disorders-broilers",
+   "name": "Leg disorders in fast-growing broilers (tibial dyschondroplasia, bacterial lameness)",
+   "cause": "Rapid growth with nutritional imbalance or bone infection.",
+   "clinicalSigns": [
+    "Lameness, sitting a lot",
+    "Bowed legs",
+    "Swollen hocks"
+   ],
+   "diagnosis": [
+    "Post-mortem of tibial growth plate",
+    "Culture of bone infections"
+   ],
+   "treatmentOverview": "Vet assessment; cull severely lame birds humanely.",
+   "prevention": [
+    "Balanced calcium, phosphorus and vitamin D",
+    "Lighting programmes and adequate space"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "tibiotarsus",
+    "femur",
+    "tarsometatarsus"
+   ]
+  },
+  {
+   "id": "bumblefoot",
+   "name": "Bumblefoot (pododermatitis)",
+   "cause": "Staphylococcus and other bacteria entering small wounds on the foot pad; rough perches, wet litter, obesity.",
+   "clinicalSigns": [
+    "Swollen foot pad with black scab",
+    "Limping, reluctance to perch"
+   ],
+   "diagnosis": [
+    "Examination; X-ray in deep infection"
+   ],
+   "treatmentOverview": "Veterinary cleaning or surgery and dressings; antibiotics only on vet advice.",
+   "prevention": [
+    "Smooth, wide perches",
+    "Dry litter"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "monitor",
+   "focus": [
+    "feet-footpads"
+   ]
+  }
+ ],
+ "toxins": [
+  {
+   "name": "Aflatoxin (mouldy maize, groundnut cake)",
+   "source": "Damp-stored maize, sorghum, groundnut cake and compounded feed, especially in the rainy season",
+   "signs": "Slow growth, poor laying, pale birds, bruising, immune suppression, deaths at high levels",
+   "notes": "Smell and look for clumps or mould; buy feed from reputable mills; store on pallets."
+  },
+  {
+   "name": "Salt (sodium chloride) excess",
+   "source": "Salty kitchen waste, bread, fish waste, errors in home-mixed feed, salty water",
+   "signs": "Excessive thirst, wet droppings, weakness, deaths in chicks",
+   "notes": "Chicks are most sensitive. Do not feed salty human food."
+  },
+  {
+   "name": "Organophosphate and carbamate insecticides (e.g. dichlorvos \"Sniper\")",
+   "source": "Misuse on birds, perches or stored grain; treated seed; contaminated water",
+   "signs": "Drooling, tremors, paralysis, sudden deaths",
+   "notes": "Use only products labelled for poultry and their stated withdrawal periods; never spray birds with crop insecticides."
+  },
+  {
+   "name": "Rodenticides",
+   "source": "Rat baits placed where chickens can reach; eating poisoned rodents",
+   "signs": "Bleeding, pale comb, weakness (anticoagulants); convulsions (other types)",
+   "notes": "Place baits in covered bait stations."
+  },
+  {
+   "name": "Ionophore anticoccidials given with incompatible drugs, or ionophore feed meant for other species",
+   "source": "Mixing medicated feeds or drinking water products without veterinary advice",
+   "signs": "Weakness, leg paralysis, deaths",
+   "notes": "Always check with your vet before combining medicines."
+  },
+  {
+   "name": "Gossypol",
+   "source": "Cottonseed cake in rations",
+   "signs": "Discoloured (olive/green) egg yolks, poor growth",
+   "notes": "Limit use in layer diets."
+  },
+  {
+   "name": "Cyanogenic glycosides (raw cassava peels and leaves)",
+   "source": "Unprocessed or poorly dried cassava peel/leaf fed to birds",
+   "signs": "Breathing difficulty, weakness, sudden death",
+   "notes": "Cassava products should be properly processed (sun-dried, fermented or ensiled) before feeding."
+  },
+  {
+   "name": "Castor bean (Ricinus communis) seeds",
+   "source": "Castor plants grown around compounds and farms",
+   "signs": "Depression, diarrhoea, paralysis, death",
+   "notes": "Keep birds away from castor plants and seed."
+  },
+  {
+   "name": "Crotalaria and other toxic weed seeds",
+   "source": "Contaminated grain or scavenging in weedy fields",
+   "signs": "Liver damage, poor growth, deaths",
+   "notes": "Clean grain before feeding."
+  },
+  {
+   "name": "Botulism toxin",
+   "source": "Rotting carcasses, maggots, spoiled food or stagnant water in hot weather",
+   "signs": "Floppy neck (\"limberneck\"), paralysis of legs and wings, deaths",
+   "notes": "Remove dead birds and animals promptly; do not feed spoiled food."
+  },
+  {
+   "name": "Lead and zinc",
+   "source": "Old paint, batteries, galvanised wire and fittings, contaminated soil near mechanic workshops",
+   "signs": "Weakness, weight loss, green diarrhoea, nervous signs",
+   "notes": "Common around scrap metal and battery recycling sites."
+  },
+  {
+   "name": "Ammonia and smoke",
+   "source": "Wet, dirty litter in closed houses; charcoal brooders without ventilation",
+   "signs": "Eye inflammation, breathing problems, carbon monoxide deaths of chicks",
+   "notes": "Ventilate brooders; never brood chicks with an unvented charcoal or kerosene heater in a closed room."
+  },
+  {
+   "name": "Avocado (persin)",
+   "source": "Avocado leaves, skin and pit",
+   "signs": "Breathing difficulty and heart damage are reported in birds (best documented in cage birds)",
+   "notes": "Avoid feeding avocado; evidence in chickens is limited."
+  },
+  {
+   "name": "Chocolate and caffeine",
+   "source": "Chocolate, coffee grounds, tea leaves",
+   "signs": "Restlessness, heart problems",
+   "notes": "Do not feed to birds."
+  },
+  {
+   "name": "Formalin and disinfectant residues",
+   "source": "Fumigation or disinfection with birds present; overdosing water sanitisers",
+   "signs": "Eye and breathing irritation, deaths of chicks",
+   "notes": "Follow label directions; keep birds out until the house is aired."
+  }
+ ],
+ "monitoring": {
+  "metrics": [
+   {
+    "id": "eggs",
+    "label": "Eggs laid",
+    "unit": "per day",
+    "frequency": "daily",
+    "help": "For one hen log 0 or 1; for a flock log the total collected. A healthy hen in lay usually lays on most days; misses are normal now and then, during moult and in broody hens."
+   },
+   {
+    "id": "feedIntake",
+    "label": "Feed intake",
+    "unit": "kg/day",
+    "frequency": "daily",
+    "help": "Weigh feed given minus feed left. A laying hen eats about 0.10–0.13 kg/day; for a flock log the flock total. A sudden fall is often the first sign of disease or heat stress."
+   },
+   {
+    "id": "waterIntake",
+    "label": "Water intake",
+    "unit": "L/day",
+    "frequency": "daily",
+    "help": "Measure what drinkers lose in 24 h (per bird about 0.2–0.3 L/day for a laying hen in the tropics; flock total for flocks). A sudden fall or rise is an early warning."
+   },
+   {
+    "id": "weight",
+    "label": "Body weight",
+    "unit": "kg",
+    "frequency": "weekly",
+    "help": "Weigh the same birds (or a sample of 10 or more from a flock) on the same day each week, before feeding."
+   },
+   {
+    "id": "bcs",
+    "label": "Body condition score",
+    "unit": "1–5",
+    "frequency": "monthly",
+    "help": "Feel the keel and breast muscle: 1 = sharp keel, sunken breast; 3 = ideal; 5 = keel cannot be felt."
+   },
+   {
+    "id": "appetite",
+    "label": "Appetite",
+    "frequency": "daily",
+    "help": "How eagerly birds come to feed."
+   },
+   {
+    "id": "faeces",
+    "label": "Droppings",
+    "frequency": "daily",
+    "help": "Normal droppings are firm brown-grey with a white urate cap; caecal droppings (soft, brown, once a day) are normal. Note blood, green, white watery or foamy droppings."
+   },
+   {
+    "id": "activity",
+    "label": "Activity / alertness",
+    "frequency": "daily",
+    "help": "Sick birds stand hunched with fluffed feathers and closed eyes."
+   },
+   {
+    "id": "respRate",
+    "label": "Breathing rate (at rest)",
+    "unit": "breaths/min",
+    "frequency": "when unwell",
+    "help": "Count tail bobs while the bird rests in the shade. Open-mouth breathing is never normal unless the bird is very hot."
+   }
+  ],
+  "alerts": [
+   {
+    "id": "feed-drop",
+    "metric": "feedIntake",
+    "rule": {
+     "type": "pctChange",
+     "windowDays": 3,
+     "threshold": -20
+    },
+    "urgency": "soon",
+    "message": "Feed intake has fallen sharply. Check water supply, heat, feed quality (mould) and look for sick birds. If birds look ill or are dying, contact a vet today — Newcastle disease and bird flu can start this way."
+   },
+   {
+    "id": "water-drop",
+    "metric": "waterIntake",
+    "rule": {
+     "type": "pctChange",
+     "windowDays": 2,
+     "threshold": -20
+    },
+    "urgency": "soon",
+    "message": "Water intake has dropped. Check drinkers and water lines first; if water is available and birds still drink less, call a vet — a drop in drinking often comes 1–2 days before visible disease."
+   },
+   {
+    "id": "water-rise",
+    "metric": "waterIntake",
+    "rule": {
+     "type": "pctChange",
+     "windowDays": 3,
+     "threshold": 40
+    },
+    "urgency": "monitor",
+    "message": "Water intake is much higher than usual. Common causes are heat, salty feed or kidney damage. Provide shade and ventilation and check feed; contact a vet if droppings are wet or birds are sick."
+   },
+   {
+    "id": "weight-loss",
+    "metric": "weight",
+    "rule": {
+     "type": "pctChange",
+     "windowDays": 14,
+     "threshold": -8
+    },
+    "urgency": "soon",
+    "message": "Weight has fallen over two weeks. Check for worms, mites, bullying at the feeder and feed quality, and ask a vet to examine the bird or flock."
+   },
+   {
+    "id": "weight-loss-month",
+    "metric": "weight",
+    "rule": {
+     "type": "pctChange",
+     "windowDays": 30,
+     "threshold": -12
+    },
+    "urgency": "soon",
+    "message": "Marked weight loss over a month. Chronic diseases (Marek's, worms, mycoplasma, tumours) cause gradual wasting — arrange a veterinary examination."
+   },
+   {
+    "id": "growth",
+    "metric": "weight",
+    "rule": {
+     "type": "belowGrowthCurve"
+    },
+    "urgency": "monitor",
+    "message": "Weight is below the typical band for this breed and age. Check feed type and amount, brooding temperature, water and coccidiosis/worm control."
+   },
+   {
+    "id": "resp-rate",
+    "metric": "respRate",
+    "rule": {
+     "type": "outOfRange",
+     "range": [
+      15,
+      36
+     ]
+    },
+    "urgency": "soon",
+    "message": "Breathing rate is outside the usual resting range. Fast breathing with open beak suggests heat stress — cool the bird now. If breathing is noisy or birds are gasping, contact a vet urgently and keep sick birds separate."
+   },
+   {
+    "id": "no-weight",
+    "metric": "weight",
+    "rule": {
+     "type": "missingLog",
+     "days": 21
+    },
+    "urgency": "monitor",
+    "message": "No weight logged for three weeks. Regular weighing picks up worms, disease and feeding problems early."
+   },
+   {
+    "id": "no-feed-log",
+    "metric": "feedIntake",
+    "rule": {
+     "type": "missingLog",
+     "days": 7
+    },
+    "urgency": "monitor",
+    "message": "No feed intake logged for a week. Daily or weekly feed records are the cheapest early-warning system in a flock."
+   }
+  ]
+ },
+ "sources": [
+  {
+   "id": "msd-vet-manual",
+   "citation": "MSD Veterinary Manual (Merck & Co., Rahway NJ), Poultry section and disease chapters.",
+   "url": "https://www.msdvetmanual.com/poultry"
+  },
+  {
+   "id": "msd-temperature",
+   "citation": "MSD Veterinary Manual. Reference guides: Normal rectal temperature ranges (chicken, daylight).",
+   "url": "https://www.msdvetmanual.com/special-subjects/reference-guides/normal-rectal-temperature-ranges"
+  },
+  {
+   "id": "msd-heart-rate",
+   "citation": "MSD Veterinary Manual. Reference guides: Resting heart rates (adult chicken, chick).",
+   "url": "https://www.msdvetmanual.com/special-subjects/reference-guides/resting-heart-rates"
+  },
+  {
+   "id": "auburn-2023",
+   "citation": "Auburn University College of Veterinary Medicine (2023). Poultry conference proceedings (backyard poultry examination: temperature, respiratory and heart rate).",
+   "url": "https://www.vetmed.auburn.edu/wp-content/uploads/conference/2023/poultry/All%20Combined%20Poultry%20Proceedings.pdf"
+  },
+  {
+   "id": "cummings-2025",
+   "citation": "Cummings A, Cray C, Montiani-Ferreira F, Hess L. Generation of reference intervals and evaluation of seasonal variation in clinical pathology parameters of backyard laying hens. Journal of Avian Medicine and Surgery 39(3):121–131.",
+   "url": "https://doi.org/10.1647/AVIANMS-D-24-00049"
+  },
+  {
+   "id": "ladokun-2008",
+   "citation": "Ladokun AO, Yakubu A, Otite JR, Omeje JN, Sokunbi OA, Onyeji E (2008). Haematological and serum biochemical indices of naked neck and normally feathered Nigerian indigenous chickens in a sub-humid tropical environment. International Journal of Poultry Science 7(1):55–58.",
+   "url": "https://funaab.edu.ng/haematolological-and-serum-biochemical-indices-of-naked-neck-chicken-and-normally-feathered-nigerian-indigenous-chicken-in-a-sub-humid-tropical-environment/"
+  },
+  {
+   "id": "peters-2011",
+   "citation": "Peters SO et al. (2011). Haematological studies on frizzled and naked neck genotypes of Nigerian native chickens. Tropical Animal Health and Production.",
+   "url": "https://funaab.edu.ng/haematological-studies-on-frizzled-and-naked-neck-genotypes-of-nigerian-native-chickens/"
+  },
+  {
+   "id": "simaraks-2004",
+   "citation": "Simaraks S, Chinrasri O, Aengwanich W (2004). Hematological, electrolyte and serum biochemical values of the Thai indigenous chickens (Gallus domesticus) in northeastern Thailand. Songklanakarin Journal of Science and Technology 26(3):425–430.",
+   "url": "https://thaiscience.info/journals/Article/SONG/10462435.pdf"
+  },
+  {
+   "id": "gross-siegel-1983",
+   "citation": "Gross WB, Siegel HS (1983). Evaluation of the heterophil/lymphocyte ratio as a measure of stress in chickens. Avian Diseases 27(4):972–979.",
+   "url": "https://www.jstor.org/journal/avianediseases"
+  },
+  {
+   "id": "bamidele-2020",
+   "citation": "Bamidele O, Sonaiya EB, Adebambo OA, Dessie T (2020). On-station performance evaluation of improved tropically adapted chicken breeds for smallholder poultry production systems in Nigeria. Tropical Animal Health and Production 52(4):1541–1548.",
+   "url": "https://doi.org/10.1007/s11250-019-02158-9"
+  },
+  {
+   "id": "ajayi-2010",
+   "citation": "Ajayi FO (2010). Nigerian indigenous chicken: a valuable genetic resource for meat and egg production. Asian Journal of Poultry Science 4(4):164–172.",
+   "url": "https://doi.org/10.3923/ajpsaj.2010.164.172"
+  },
+  {
+   "id": "funaab-alpha",
+   "citation": "Federal University of Agriculture, Abeokuta (FUNAAB). News release on NACGRAB registration of the FUNAAB Alpha breed (breeder-reported performance figures).",
+   "url": "https://funaab.edu.ng/funaab-is-fabulous-again-records-groundbreaking-research-as-nacgrab-registers-funaab-alpha-breed/"
+  },
+  {
+   "id": "sonaiya-swan-2004",
+   "citation": "Sonaiya EB, Swan SEJ (2004). Small-scale poultry production: technical guide. FAO Animal Production and Health Manual 1. Rome: FAO.",
+   "url": "https://www.fao.org/4/y5169e/y5169e00.htm"
+  },
+  {
+   "id": "nrc-1994",
+   "citation": "National Research Council (1994). Nutrient Requirements of Poultry, 9th revised edition. Washington DC: National Academy Press.",
+   "url": "https://doi.org/10.17226/2114"
+  },
+  {
+   "id": "woah-manual",
+   "citation": "World Organisation for Animal Health (WOAH). Manual of Diagnostic Tests and Vaccines for Terrestrial Animals — chapters on avian influenza, Newcastle disease, infectious bursal disease, fowl typhoid and pullorum, avian mycoplasmosis and others.",
+   "url": "https://www.woah.org/en/what-we-do/standards/codes-and-manuals/terrestrial-manual-online-access/"
+  },
+  {
+   "id": "woah-listed",
+   "citation": "World Organisation for Animal Health (WOAH). Animal diseases, infections and infestations listed by WOAH (birds).",
+   "url": "https://www.woah.org/en/what-we-do/animal-health-and-welfare/animal-diseases/"
+  },
+  {
+   "id": "nvri-vom",
+   "citation": "National Veterinary Research Institute (NVRI), Vom, Plateau State, Nigeria — producer of poultry vaccines used in Nigeria (e.g. Newcastle disease, Gumboro, fowl pox, fowl typhoid).",
+   "url": "https://nvri.gov.ng/"
+  },
+  {
+   "id": "gueye-1999",
+   "citation": "Guèye EF (1999). Ethnoveterinary medicine against poultry diseases in African villages. World's Poultry Science Journal 55(2):187–198.",
+   "url": "https://doi.org/10.1079/WPS19990013"
+  },
+  {
+   "id": "nwude-ibrahim-1980",
+   "citation": "Nwude N, Ibrahim (Ibraheem) MA (1980). Plants used in traditional veterinary medical practice in Nigeria. Journal of Veterinary Pharmacology and Therapeutics 3:261–273.",
+   "url": "https://onlinelibrary.wiley.com/journal/13652885"
+  },
+  {
+   "id": "atiba-ethnovet",
+   "citation": "Ethnoveterinary practices in rural poultry production in Atiba Local Government Area of Oyo State, Nigeria (survey, 2014).",
+   "url": "https://catalog.ihsn.org/citations/65632"
+  },
+  {
+   "id": "ogun-ethnovet",
+   "citation": "A survey of ethnoveterinary botanical remedies in Ogun State and their public health implications. Nigerian Journal of Animal Production.",
+   "url": "https://njap.org.ng/index.php/njap/article/view/1134"
+  },
+  {
+   "id": "tjnpr-ethnovet",
+   "citation": "An overview of ethnoveterinary medicine in Nigeria. Tropical Journal of Natural Product Research 1(4).",
+   "url": "https://doi.org/10.26538/tjnpr/v1i4.6"
+  },
+  {
+   "id": "aviagen-ross308",
+   "citation": "Aviagen. Ross 308 / Ross 308 FF Broiler Performance Objectives.",
+   "url": "https://aviagen.com/eu/brands/ross/products/ross-308"
+  },
+  {
+   "id": "aviagen-arbor-acres",
+   "citation": "Aviagen. Arbor Acres Plus Broiler Performance Objectives.",
+   "url": "https://aviagen.com/eu/brands/arbor-acres/"
+  },
+  {
+   "id": "cobb-500",
+   "citation": "Cobb-Vantress. Cobb500 Broiler Performance & Nutrition Supplement.",
+   "url": "https://www.cobbgenetics.com/products/cobb500"
+  },
+  {
+   "id": "hyline",
+   "citation": "Hy-Line International. Hy-Line Brown and W-36 Commercial Layer Management Guides.",
+   "url": "https://www.hyline.com/"
+  },
+  {
+   "id": "hendrix-isa",
+   "citation": "Hendrix Genetics / ISA. ISA Brown commercial layer product information and management guide.",
+   "url": "https://www.isa-poultry.com/"
+  },
+  {
+   "id": "hendrix-sasso",
+   "citation": "Hendrix Genetics. SASSO coloured slow-growing / dual-purpose product information.",
+   "url": "https://www.sasso-poultry.com/"
+  },
+  {
+   "id": "lohmann",
+   "citation": "Lohmann Breeders. Lohmann Brown-Classic and Lohmann LSL-Classic management guides.",
+   "url": "https://lohmann-breeders.com/"
+  },
+  {
+   "id": "pcgb-standards",
+   "citation": "Poultry Club of Great Britain (2018). British Poultry Standards, 7th edition (ed. V Roberts). Wiley-Blackwell.",
+   "url": "https://www.poultryclub.org/"
+  },
+  {
+   "id": "apa-standard",
+   "citation": "American Poultry Association. American Standard of Perfection.",
+   "url": "https://amerpoultryassn.com/"
+  }
+ ]
+}

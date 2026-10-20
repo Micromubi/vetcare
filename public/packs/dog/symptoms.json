@@ -1,0 +1,195 @@
+[
+ {
+  "id": "bloat",
+  "label": "Retching without vomit, swollen belly",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "stomach"
+  ],
+  "advice": "Go to a vet immediately, calling ahead.",
+  "possibleCauses": [
+   "Gastric dilatation–volvulus (bloat)"
+  ]
+ },
+ {
+  "id": "breathing",
+  "label": "Laboured breathing or blue/grey gums",
+  "urgency": "emergency",
+  "systems": [
+   "organs",
+   "circulatory"
+  ],
+  "focus": [
+   "lungs",
+   "heart",
+   "trachea"
+  ],
+  "advice": "Keep calm and cool; go to a vet now.",
+  "possibleCauses": [
+   "Heart failure",
+   "Airway obstruction",
+   "Chest trauma",
+   "Heatstroke"
+  ]
+ },
+ {
+  "id": "seizure",
+  "label": "Seizure",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "brain"
+  ],
+  "advice": "Time it, keep hands away from the mouth; over 5 minutes or repeated seizures = emergency.",
+  "possibleCauses": [
+   "Epilepsy",
+   "Toxins",
+   "Low blood sugar (xylitol)"
+  ]
+ },
+ {
+  "id": "vomit-diarrhoea",
+  "label": "Vomiting or diarrhoea",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "stomach",
+   "small-intestine",
+   "colon",
+   "pancreas"
+  ],
+  "advice": "Vet within 24 h if it persists, contains blood, or the dog is lethargic; puppies sooner.",
+  "possibleCauses": [
+   "Dietary indiscretion",
+   "Parvovirus",
+   "Pancreatitis",
+   "Parasites",
+   "Foreign body"
+  ]
+ },
+ {
+  "id": "limping",
+  "label": "Limping",
+  "urgency": "soon",
+  "systems": [
+   "skeletal",
+   "muscular"
+  ],
+  "focus": [
+   "tibia-fibula",
+   "pelvis",
+   "femur",
+   "paw-pads-claws"
+  ],
+  "advice": "Rest; check paws for cuts or thorns. Vet if not improving in 24–48 h or not bearing weight.",
+  "possibleCauses": [
+   "Cruciate injury",
+   "Paw injury",
+   "Arthritis",
+   "Fracture"
+  ]
+ },
+ {
+  "id": "head-shaking",
+  "label": "Head shaking / ear scratching",
+  "urgency": "soon",
+  "systems": [
+   "organs",
+   "integumentary"
+  ],
+  "focus": [
+   "ear-canal",
+   "ear-pinna"
+  ],
+  "advice": "Book a vet visit; don't put anything in the ear.",
+  "possibleCauses": [
+   "Ear infection",
+   "Grass seed",
+   "Allergy"
+  ]
+ },
+ {
+  "id": "thirst",
+  "label": "Drinking and urinating much more",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "kidneys",
+   "pancreas",
+   "liver"
+  ],
+  "advice": "Vet visit for blood and urine tests.",
+  "possibleCauses": [
+   "Diabetes",
+   "Kidney disease",
+   "Cushing's disease",
+   "Pyometra (unspayed females)"
+  ]
+ },
+ {
+  "id": "itching",
+  "label": "Itching or hair loss",
+  "urgency": "monitor",
+  "systems": [
+   "integumentary"
+  ],
+  "focus": [
+   "skin-coat"
+  ],
+  "advice": "Check for fleas; vet if persistent or skin is broken.",
+  "possibleCauses": [
+   "Fleas",
+   "Allergy",
+   "Mange",
+   "Infection"
+  ]
+ },
+ {
+  "id": "bad-breath",
+  "label": "Bad breath",
+  "urgency": "monitor",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "teeth",
+   "kidneys"
+  ],
+  "advice": "Schedule a dental check.",
+  "possibleCauses": [
+   "Gum disease",
+   "Tooth root abscess",
+   "Kidney disease (rarely)"
+  ]
+ },
+ {
+  "id": "cough",
+  "label": "Coughing",
+  "urgency": "soon",
+  "systems": [
+   "organs",
+   "circulatory"
+  ],
+  "focus": [
+   "trachea",
+   "lungs",
+   "heart"
+  ],
+  "advice": "Vet if over a few days, or with breathing difficulty (then urgent).",
+  "possibleCauses": [
+   "Kennel cough",
+   "Tracheal collapse",
+   "Heart disease",
+   "Heartworm"
+  ]
+ }
+]

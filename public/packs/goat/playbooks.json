@@ -1,0 +1,411 @@
+[
+ {
+  "id": "daily-herd-check",
+  "title": "Daily herd check & FAMACHA eyelid check",
+  "category": "health-check",
+  "minutes": 15,
+  "frequency": "Daily look; FAMACHA every 2–4 weeks (weekly in peak rains)",
+  "summary": "A quick daily look at every goat, plus a regular eyelid colour check to find barber's pole worm anaemia before it kills.",
+  "steps": [
+   {
+    "title": "Watch from a distance",
+    "body": "Before feeding, watch the herd. Healthy goats are alert, curious and come to feed. Note any goat standing apart, head down, or not eating.",
+    "focus": [
+     "skin-coat"
+    ],
+    "why": "Goats hide illness; a goat that stops eating or stands alone is often already sick."
+   },
+   {
+    "title": "Check cud chewing and the left flank",
+    "body": "At rest most goats chew the cud. Look at the left hunger hollow: bulging means bloat, very sunken means not eating.",
+    "focus": [
+     "rumen",
+     "abdominal-wall"
+    ]
+   },
+   {
+    "title": "Look at droppings and urine",
+    "body": "Normal droppings are firm, separate pellets. Watch males urinate — a steady stream is normal; straining or dribbling is an emergency.",
+    "focus": [
+     "caecum-colon",
+     "urethra"
+    ],
+    "warning": "A male goat straining to urinate may have urinary stones — call a vet the same day."
+   },
+   {
+    "title": "Breathing and nose",
+    "body": "Count flank movements for one minute at rest (about 15–30 is normal). Look for nasal discharge, coughing or eye discharge.",
+    "focus": [
+     "lungs",
+     "eyes-conjunctiva"
+    ],
+    "warning": "Fever, eye/nose discharge, mouth sores and diarrhoea together may be PPR, a notifiable disease — isolate and call a vet."
+   },
+   {
+    "title": "FAMACHA eyelid check",
+    "body": "Hold the head, press the upper lid down and roll the lower lid out. Compare the colour of the inner lid with the FAMACHA card in daylight. Scores 1–2 (red/pink) need no treatment; 3 is borderline; 4–5 (pale/white) need deworming and a vet check.",
+    "focus": [
+     "eyes-conjunctiva"
+    ],
+    "why": "Treating only the goats that need it slows dewormer resistance.",
+    "warning": "FAMACHA detects only barber's pole worm anaemia; other worms and diseases need other checks."
+   },
+   {
+    "title": "Five Point Check",
+    "body": "Add a look at the nose (discharge, nasal bots), the jaw (bottle jaw), the back (body-condition score) and the tail (diarrhoea soiling).",
+    "focus": [
+     "skull",
+     "lumbar-spine",
+     "sacrum-tail"
+    ]
+   },
+   {
+    "title": "Feel for lumps and check feet",
+    "body": "Run your hands over lymph node sites and watch the goats walk. Any limp or lump gets a closer look.",
+    "focus": [
+     "superficial-lymph-nodes",
+     "hooves"
+    ]
+   },
+   {
+    "title": "Record it",
+    "body": "Write each goat's FAMACHA score, body condition and any treatment in a notebook or the app. Goats that need repeated deworming are candidates for culling.",
+    "focus": [
+     "eyes-conjunctiva"
+    ],
+    "why": "Breeding from worm-resilient goats improves the herd over time."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "vaccination-deworming",
+  "title": "Vaccination & smart deworming",
+  "category": "prevention",
+  "minutes": 10,
+  "frequency": "Follow your vet's schedule",
+  "summary": "Protect the herd against PPR and clostridial disease, and deworm in a way that keeps dewormers working.",
+  "steps": [
+   {
+    "title": "PPR vaccination",
+    "body": "Vaccinate all goats over about 3–4 months against peste des petits ruminants (PPR) with an approved vaccine through your state veterinary service or a vet. One dose gives long-lasting immunity; vaccinate new kids and bought-in goats.",
+    "focus": [
+     "lungs",
+     "small-intestine"
+    ],
+    "why": "PPR can kill most of an unvaccinated herd; it is notifiable and targeted for global eradication."
+   },
+   {
+    "title": "Clostridial (CDT) vaccine",
+    "body": "Where available, vaccinate against enterotoxaemia and tetanus: two doses 4–6 weeks apart, then a booster yearly and about a month before kidding so colostrum protects kids.",
+    "focus": [
+     "small-intestine",
+     "kidneys",
+     "masticatory-muscles"
+    ]
+   },
+   {
+    "title": "Other vaccines",
+    "body": "Ask your vet about local needs — e.g. pasteurellosis, anthrax in outbreak areas, CCPP where it occurs, orf only on already-infected farms.",
+    "focus": [
+     "lungs",
+     "spleen"
+    ]
+   },
+   {
+    "title": "Deworm only goats that need it",
+    "body": "Use FAMACHA scores, body condition, diarrhoea and faecal egg counts to choose which goats to treat. Leave healthy goats untreated so some worms stay susceptible (\"refugia\").",
+    "focus": [
+     "abomasum",
+     "eyes-conjunctiva"
+    ],
+    "why": "Treating every goat often is the main cause of dewormer resistance."
+   },
+   {
+    "title": "Dose correctly",
+    "body": "Weigh or tape-measure goats and dose for the heaviest in the group as your vet directs. Goats break down many dewormers faster than sheep, so goat doses can differ from sheep labels. Give oral drenches over the tongue.",
+    "focus": [
+     "oesophagus",
+     "rumen"
+    ],
+    "warning": "Under-dosing breeds resistance. Albendazole should not be given in early pregnancy. Follow milk and meat withdrawal periods."
+   },
+   {
+    "title": "Check it worked",
+    "body": "Ask your vet to do a faecal egg count reduction test once a year: count eggs before and 10–14 days after treatment.",
+    "focus": [
+     "caecum-colon"
+    ]
+   },
+   {
+    "title": "Graze to reduce worms",
+    "body": "Rotate grazing, let goats browse shrubs and trees rather than grazing close to the ground, avoid wet low pasture, and include tanniferous forages where available.",
+    "focus": [
+     "abomasum"
+    ]
+   },
+   {
+    "title": "Quarantine new goats",
+    "body": "Keep new goats apart for 3–4 weeks: deworm and check FAMACHA, feet and lymph nodes, and test if advised (brucellosis, CAE).",
+    "focus": [
+     "superficial-lymph-nodes",
+     "hooves"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "hoof-trimming",
+  "title": "Hoof trimming",
+  "category": "grooming",
+  "minutes": 20,
+  "frequency": "Every 4–8 weeks",
+  "summary": "Regular trimming keeps goats sound, reduces foot rot and lets you spot problems early.",
+  "steps": [
+   {
+    "title": "Prepare",
+    "body": "Use sharp hoof shears, a clean brush and gloves. Trim after rain or in the morning when hooves are softer. Restrain the goat against a wall or on a stand.",
+    "focus": [
+     "hooves"
+    ]
+   },
+   {
+    "title": "Lift the foot",
+    "body": "Lift each foot like a horse's: bend the leg naturally at the knee or hock, do not twist it outward.",
+    "focus": [
+     "carpus",
+     "hock"
+    ]
+   },
+   {
+    "title": "Clean and inspect",
+    "body": "Scrape out mud and stones. Smell the foot — a strong rotten smell or grey, moist skin between the toes suggests scald or foot rot.",
+    "focus": [
+     "hooves",
+     "digits"
+    ]
+   },
+   {
+    "title": "Trim the wall",
+    "body": "Cut overgrown wall that folds over the sole until it is level with the sole. Trim the toe tip so the foot sits flat.",
+    "focus": [
+     "hooves"
+    ],
+    "warning": "Stop as soon as the sole looks pink — the next layer bleeds."
+   },
+   {
+    "title": "Level the heel",
+    "body": "Trim the heels a little so the bottom of the foot is parallel to the hairline.",
+    "focus": [
+     "hooves",
+     "digits"
+    ],
+    "why": "A level foot keeps the toe bones and tendons in line."
+   },
+   {
+    "title": "Manage problems",
+    "body": "If foot rot is found, isolate the goat and ask a vet about treatment, footbaths and whether to cull chronic cases. Disinfect shears between goats.",
+    "focus": [
+     "hooves"
+    ],
+    "warning": "Follow the label milk and meat withdrawal periods for every drug; many products are not licensed for goats, and off-label use needs a vet-set (usually longer) withdrawal."
+   },
+   {
+    "title": "Record",
+    "body": "Note each goat's feet; goats that need repeated treatment may pass weak feet to offspring.",
+    "focus": [
+     "hooves"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "feeding-bloat-prevention",
+  "title": "Feeding, browse & minerals — preventing bloat and enterotoxaemia",
+  "category": "nutrition",
+  "minutes": 10,
+  "frequency": "Daily feeding, weekly condition check",
+  "summary": "Goats are browsers: feed lots of leaves and roughage, change diets slowly and supply goat minerals.",
+  "steps": [
+   {
+    "title": "Roughage first",
+    "body": "Most of the diet should be browse (leaves of trees and shrubs such as Gliricidia, Leucaena, cassava leaves, Ficus), grass and hay. Offer roughage before any concentrate.",
+    "focus": [
+     "rumen",
+     "reticulum"
+    ],
+    "why": "Rumen microbes need fibre; low fibre causes acidosis and bloat."
+   },
+   {
+    "title": "Change slowly",
+    "body": "Introduce grain, brewers' grains, cassava peel or kitchen waste gradually over 2–3 weeks.",
+    "focus": [
+     "rumen",
+     "small-intestine"
+    ],
+    "warning": "Sudden access to grain can cause fatal acidosis and enterotoxaemia."
+   },
+   {
+    "title": "Avoid frothy bloat",
+    "body": "Do not turn hungry goats onto lush legumes or wet young leaves; feed some dry hay first.",
+    "focus": [
+     "rumen",
+     "abdominal-wall"
+    ]
+   },
+   {
+    "title": "Prepare feed safely",
+    "body": "Chop roots and fruits; wilt or dry cassava leaves and peels before feeding to reduce cyanide; never feed mouldy feed.",
+    "focus": [
+     "oesophagus",
+     "liver",
+     "brain"
+    ],
+    "warning": "Fresh cassava leaves/peels, mouldy feed and many ornamental plants can poison goats."
+   },
+   {
+    "title": "Minerals and salt",
+    "body": "Provide a goat mineral lick or loose mineral and salt. Keep the calcium-to-phosphorus balance about 2:1 when feeding grain, especially to males.",
+    "focus": [
+     "urethra",
+     "epaxial-muscles"
+    ],
+    "why": "Prevents urinary stones and deficiencies like white muscle disease."
+   },
+   {
+    "title": "Clean water",
+    "body": "Fresh water all day, cleaned daily, raised so droppings do not fall in.",
+    "focus": [
+     "kidneys",
+     "omasum"
+    ]
+   },
+   {
+    "title": "Body-condition score",
+    "body": "Each week feel the loin and ribs. Aim for 2.5–3.5 out of 5; adjust feed for pregnant and milking does.",
+    "focus": [
+     "lumbar-spine",
+     "rib-cage"
+    ]
+   },
+   {
+    "title": "Vaccinate against enterotoxaemia",
+    "body": "Clostridial (CDT) vaccine is the main protection for goats on rich feed.",
+    "focus": [
+     "small-intestine",
+     "kidneys"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "kidding-kid-care",
+  "title": "Kidding & newborn kid care",
+  "category": "reproduction",
+  "minutes": 30,
+  "frequency": "Each kidding; daily for the first 2 weeks",
+  "summary": "Prepare for kidding, know when to get help, and make sure every kid gets colostrum fast.",
+  "steps": [
+   {
+    "title": "Prepare the doe",
+    "body": "Boost CDT vaccine about a month before kidding, keep the doe in good condition, and move her to a clean, dry kidding pen.",
+    "focus": [
+     "uterus-ovaries",
+     "liver"
+    ],
+    "why": "Good late-pregnancy feeding prevents pregnancy toxaemia."
+   },
+   {
+    "title": "Signs of kidding",
+    "body": "The udder fills, ligaments either side of the tail head soften, the doe is restless and paws bedding, with a string of mucus from the vulva.",
+    "focus": [
+     "sacrum-tail",
+     "udder-teats",
+     "pelvis"
+    ]
+   },
+   {
+    "title": "Normal birth",
+    "body": "Once the water bag appears, a kid usually follows within 30–60 minutes: two front feet and a nose first, or two hind feet first.",
+    "focus": [
+     "uterus-ovaries",
+     "pelvis"
+    ],
+    "warning": "Strong straining over 30 minutes with no progress, a head or single leg only, or a bad smell — get skilled help. Wear gloves: brucellosis and Q fever spread by birth fluids."
+   },
+   {
+    "title": "Clear airway and navel",
+    "body": "Clear mucus from the kid's nose and mouth, let the doe lick it, and dip the navel in iodine.",
+    "focus": [
+     "lungs",
+     "abdominal-wall"
+    ],
+    "why": "Navel dipping prevents joint ill and navel infections."
+   },
+   {
+    "title": "Colostrum fast",
+    "body": "Each kid needs colostrum within the first 1–2 hours and plenty in the first day (as a guide about 10% of body weight in the first 12–18 hours, split into feeds). Check the kid suckles and its belly is full.",
+    "focus": [
+     "abomasum",
+     "udder-teats"
+    ],
+    "why": "Kids are born with no antibodies; colostrum is their only early protection."
+   },
+   {
+    "title": "Check the doe",
+    "body": "The placenta usually passes within a few hours. Check both udder halves milk out. Burn or bury placentas and keep dogs away.",
+    "focus": [
+     "uterus-ovaries",
+     "udder-teats"
+    ],
+    "warning": "Placenta not passed after 12 hours, smelly discharge or doe off feed — call a vet. Do not pull the placenta."
+   },
+   {
+    "title": "First weeks",
+    "body": "Keep kids warm, dry and out of draughts. Watch for diarrhoea, weakness or cold mouth. Disbudding and castration, if needed, by a trained person with pain relief.",
+    "focus": [
+     "small-intestine",
+     "horns",
+     "testes-scrotum"
+    ]
+   },
+   {
+    "title": "Weaning and coccidiosis",
+    "body": "Kids from 3 weeks are at risk of coccidiosis; keep pens clean and feeders raised. Wean gradually around 3–4 months and separate buck kids from does.",
+    "focus": [
+     "caecum-colon",
+     "testes-scrotum"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

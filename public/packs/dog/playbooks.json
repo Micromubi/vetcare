@@ -1,0 +1,335 @@
+[
+ {
+  "id": "feeding-body-condition",
+  "title": "Feeding & body-condition check",
+  "category": "nutrition",
+  "minutes": 10,
+  "frequency": "Weekly check, daily feeding",
+  "summary": "Feed the right amount and learn to judge your dog's shape by touch, not just the scale.",
+  "steps": [
+   {
+    "title": "Pick a complete diet",
+    "body": "Choose a commercial food labelled 'complete and balanced' for your dog's life stage (puppy, adult, senior) or a vet-formulated home recipe.",
+    "focus": [
+     "stomach",
+     "small-intestine"
+    ],
+    "why": "Home-made diets without a recipe are often short of calcium and vitamins."
+   },
+   {
+    "title": "Measure portions",
+    "body": "Use a kitchen scale or measuring cup. Start from the pack guide for your dog's ideal weight, then adjust by 10% based on body condition.",
+    "focus": [
+     "stomach"
+    ]
+   },
+   {
+    "title": "Feel the ribs",
+    "body": "Run flat hands along the chest. You should feel each rib with light pressure, like the back of your hand.",
+    "focus": [
+     "rib-cage"
+    ],
+    "why": "Fat over the ribs is the most reliable home indicator of overweight."
+   },
+   {
+    "title": "Look from above and the side",
+    "body": "From above you should see a waist behind the ribs; from the side the belly should tuck up.",
+    "focus": [
+     "abdominal-wall"
+    ]
+   },
+   {
+    "title": "Check the back muscles",
+    "body": "Feel along both sides of the spine for firm muscle. Sharp, prominent vertebrae suggest muscle loss.",
+    "focus": [
+     "epaxial-muscles"
+    ]
+   },
+   {
+    "title": "Treats and dangerous foods",
+    "body": "Keep treats under 10% of daily calories. Never feed grapes/raisins, chocolate, onion/garlic, xylitol, macadamia nuts or cooked bones.",
+    "focus": [
+     "kidneys",
+     "liver"
+    ],
+    "warning": "Grapes and raisins can cause kidney failure; xylitol causes dangerous low blood sugar and liver damage."
+   },
+   {
+    "title": "Large breeds: split meals",
+    "body": "Deep-chested dogs should eat 2–3 smaller meals and rest for an hour after eating.",
+    "focus": [
+     "stomach"
+    ],
+    "why": "Reduces the risk of bloat (GDV), a life-threatening twist of the stomach."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "dental-care",
+  "title": "Brushing your dog's teeth",
+  "category": "dental",
+  "minutes": 5,
+  "frequency": "Daily (minimum 3× per week)",
+  "summary": "Plaque turns into tartar in about 2–3 days; brushing is the single best home dental care.",
+  "steps": [
+   {
+    "title": "Get the right kit",
+    "body": "Use a pet toothpaste (enzymatic or flavoured) and a soft pet toothbrush or finger brush.",
+    "focus": [
+     "teeth"
+    ],
+    "warning": "Never use human toothpaste — fluoride and xylitol can poison dogs."
+   },
+   {
+    "title": "Start with taste",
+    "body": "For a few days just let your dog lick toothpaste from your finger and reward them.",
+    "focus": [
+     "teeth"
+    ]
+   },
+   {
+    "title": "Lift the lip",
+    "body": "Gently lift the upper lip at the side and touch the gums and teeth with your finger.",
+    "focus": [
+     "teeth",
+     "mandible"
+    ]
+   },
+   {
+    "title": "Brush the outside surfaces",
+    "body": "Use small circles at a 45° angle to the gumline, focusing on the canines and the big back cheek teeth.",
+    "focus": [
+     "teeth"
+    ],
+    "why": "Most tartar builds on the outer surfaces of the upper back teeth, near the salivary ducts."
+   },
+   {
+    "title": "Check the gums",
+    "body": "Healthy gums are pink. Note any red line, bleeding, bad smell or broken teeth.",
+    "focus": [
+     "teeth"
+    ]
+   },
+   {
+    "title": "Reward and repeat",
+    "body": "Keep sessions short and positive. Book a vet dental check yearly.",
+    "focus": [
+     "teeth"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "grooming-ears-nails",
+  "title": "Grooming: coat, ears & nails",
+  "category": "grooming",
+  "minutes": 20,
+  "frequency": "Weekly",
+  "summary": "A weekly once-over catches parasites, ear infections and lumps early.",
+  "steps": [
+   {
+    "title": "Brush the coat",
+    "body": "Brush in the direction of hair growth with a brush suited to the coat type. Part the hair and check the skin.",
+    "focus": [
+     "skin-coat"
+    ]
+   },
+   {
+    "title": "Parasite check",
+    "body": "Look for fleas, flea dirt (black specks that turn red on wet paper) and ticks — around the ears, neck, armpits, groin and tail base.",
+    "focus": [
+     "skin-coat"
+    ]
+   },
+   {
+    "title": "Remove ticks properly",
+    "body": "Use a tick hook or fine tweezers, grip close to the skin and twist/pull steadily. Don't squeeze the body or apply oils or heat.",
+    "focus": [
+     "skin-coat"
+    ]
+   },
+   {
+    "title": "Inspect the ears",
+    "body": "Lift the flap: the canal opening should be clean, pale and odour-free.",
+    "focus": [
+     "ear-pinna",
+     "ear-canal"
+    ],
+    "why": "The L-shaped canal traps moisture — floppy-eared dogs are prone to infection."
+   },
+   {
+    "title": "Clean only what you can see",
+    "body": "Apply a vet-approved ear cleaner, massage the base of the ear, let your dog shake, then wipe the visible part with cotton wool.",
+    "focus": [
+     "ear-canal"
+    ],
+    "warning": "Never push cotton buds into the canal."
+   },
+   {
+    "title": "Trim the nails",
+    "body": "Trim small slivers from the tip; stop when you see a grey/pink oval in the cut surface. Don't forget the dewclaws.",
+    "focus": [
+     "paw-pads-claws",
+     "carpus-forepaw"
+    ],
+    "warning": "Cutting the quick hurts and bleeds — use styptic powder and pressure if it happens."
+   },
+   {
+    "title": "Feel for lumps",
+    "body": "Run your hands over the whole body. Note new lumps and their size for your vet.",
+    "focus": [
+     "pectorals",
+     "skin-coat"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "vaccination-parasites",
+  "title": "Vaccination & parasite prevention",
+  "category": "prevention",
+  "minutes": 5,
+  "frequency": "Follow your vet's schedule",
+  "summary": "A typical schedule based on WSAVA guidelines. Your vet will tailor it to your dog's risk and local disease.",
+  "steps": [
+   {
+    "title": "Puppy core vaccines",
+    "body": "Distemper, adenovirus (hepatitis) and parvovirus (often a combined 'DHP/DHPP' vaccine) start at 6–8 weeks, repeated every 2–4 weeks until at least 16 weeks old.",
+    "focus": [
+     "small-intestine",
+     "brain"
+    ],
+    "why": "Parvovirus destroys the gut lining; distemper attacks the nervous system."
+   },
+   {
+    "title": "Rabies",
+    "body": "Given from around 12 weeks (depending on local law), then boosted as required. Rabies is fatal and transmissible to people.",
+    "focus": [
+     "brain"
+    ],
+    "warning": "Any bite from an unknown animal — wash the wound for 15 minutes and see a doctor/vet the same day."
+   },
+   {
+    "title": "Booster at 6–12 months",
+    "body": "A booster dose at 6–12 months completes the puppy course; adult boosters follow every 1–3 years depending on the vaccine.",
+    "focus": []
+   },
+   {
+    "title": "Lifestyle vaccines",
+    "body": "Leptospirosis, kennel cough and others depend on your dog's exposure — discuss with your vet.",
+    "focus": [
+     "liver",
+     "kidneys",
+     "trachea"
+    ]
+   },
+   {
+    "title": "Worming",
+    "body": "Puppies: every 2 weeks until 12 weeks, then monthly until 6 months. Adults: typically every 3 months, or as advised.",
+    "focus": [
+     "small-intestine"
+    ]
+   },
+   {
+    "title": "Fleas, ticks & heartworm",
+    "body": "Use vet-recommended preventatives regularly. In mosquito regions, heartworm prevention is usually year-round.",
+    "focus": [
+     "heart",
+     "skin-coat"
+    ],
+    "why": "Heartworm is spread by mosquitoes and lives in the heart and lung vessels."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "first-aid-vitals",
+  "title": "First aid: checking vital signs",
+  "category": "first-aid",
+  "minutes": 10,
+  "frequency": "Practise monthly while calm",
+  "summary": "Know your dog's normal numbers so you can recognise an emergency.",
+  "steps": [
+   {
+    "title": "Breathing rate",
+    "body": "While your dog is asleep, count chest rises for 30 seconds and double it. Normal at rest: under 30 breaths/min.",
+    "focus": [
+     "lungs",
+     "diaphragm"
+    ]
+   },
+   {
+    "title": "Pulse",
+    "body": "Place two fingers high on the inner thigh. Count beats for 15 seconds × 4. Typical adult: 60–140 bpm (smaller dogs faster).",
+    "focus": [
+     "femoral-artery"
+    ]
+   },
+   {
+    "title": "Heartbeat",
+    "body": "Put your palm on the left chest just behind the elbow to feel the heartbeat.",
+    "focus": [
+     "heart"
+    ]
+   },
+   {
+    "title": "Gum colour & refill",
+    "body": "Lift the lip: gums should be moist and pink. Press with a finger — colour should return within 2 seconds.",
+    "focus": [
+     "teeth"
+    ],
+    "warning": "Pale, white, blue, grey or brick-red gums are an emergency."
+   },
+   {
+    "title": "Temperature",
+    "body": "A rectal digital thermometer reading of about 38.0–39.2 °C is normal. Above 39.5 °C or below 37.5 °C needs a vet.",
+    "focus": []
+   },
+   {
+    "title": "Bleeding control",
+    "body": "Apply firm, direct pressure with a clean cloth; add layers rather than removing soaked ones.",
+    "focus": [
+     "cephalic-vein",
+     "saphenous-vein"
+    ]
+   },
+   {
+    "title": "Know when to go",
+    "body": "Collapse, seizures over 5 min, bloat signs, heatstroke, poisoning, trouble breathing, or major trauma — go straight to a vet, calling ahead.",
+    "focus": [
+     "stomach",
+     "brain"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

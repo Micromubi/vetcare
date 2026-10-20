@@ -1,0 +1,369 @@
+[
+ {
+  "id": "feather-plucking",
+  "condition": "Feather plucking / feather-damaging behaviour",
+  "modern": {
+   "approach": "Full veterinary work-up (bloods, PBFD PCR, skin and feather checks) to rule out medical causes; then diet improvement, foraging enrichment, sleep routine, reducing hormonal triggers and behaviour modification. Some birds also need vet-prescribed medication.",
+   "notes": "Usually multifactorial and long term; success depends on finding and changing the triggers."
+  },
+  "traditional": {
+   "approach": "Bitter or aloe-based sprays on feathers, cone or tube collars, frequent bathing, and sometimes herbal supplements.",
+   "notes": "Bathing can help skin and feather condition. Sprays and collars only mask the behaviour and collars can cause great stress."
+  },
+  "safetyFlags": [
+   "Never apply oils, shea butter, menthol or essential oils to feathers.",
+   "Do not fit a collar without a vet — birds can injure themselves or stop eating."
+  ],
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Bleeding or open wounds on the skin",
+   "Plucking starts suddenly or spreads quickly",
+   "Feather loss together with weight loss or abnormal droppings"
+  ],
+  "focus": [
+   "plumage",
+   "powder-down",
+   "brain"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "pbfd",
+  "condition": "Psittacine beak and feather disease (PBFD)",
+  "modern": {
+   "approach": "PCR testing of blood or feathers; strict isolation; supportive care (nutrition, treating secondary infections). Test new birds before introducing them; vaccines are not widely available.",
+   "notes": "Caused by a circovirus that survives in dust for a long time. No cure; young African greys can develop a severe, rapidly fatal form; some birds clear the virus."
+  },
+  "traditional": {
+   "approach": "Herbal mixtures and \"immune boosters\" are sometimes sold or used for sick-looking feathered birds.",
+   "notes": "No evidence they affect the virus. Good general care helps comfort but does not cure."
+  },
+  "safetyFlags": [
+   "Highly contagious between parrots — isolate any suspect bird and wash hands and clothes after handling.",
+   "Do not sell or give away a bird showing abnormal feathers until tested."
+  ],
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "none"
+  },
+  "seeVetIf": [
+   "Abnormal, pinched or clubbed feathers",
+   "Loss of powder down or a shiny beak",
+   "Beak or nail deformities",
+   "Young grey that is depressed and not eating"
+  ],
+  "focus": [
+   "plumage",
+   "powder-down",
+   "beak"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "psittacosis",
+  "condition": "Psittacosis / chlamydiosis (can infect people)",
+  "modern": {
+   "approach": "Veterinary testing (PCR, serology) and a prolonged course of vet-prescribed antibiotic, with isolation, cage disinfection and testing of in-contact birds.",
+   "notes": "Caused by Chlamydia psittaci. Birds may carry it without signs and shed it when stressed. People can catch it from dried droppings and feather dust — tell your doctor you keep birds if you have flu-like illness."
+  },
+  "traditional": {
+   "approach": "Herbal drinks, bitter leaf or garlic water, or antibiotics bought over the counter and added to drinking water.",
+   "notes": "Herbal approaches have no evidence against chlamydia. Unprescribed antibiotics at the wrong drug or course length drive resistance and leave birds infectious."
+  },
+  "safetyFlags": [
+   "Zoonotic: wear gloves and a mask when cleaning a sick bird's cage; dampen droppings before removing them.",
+   "Garlic is harmful to birds.",
+   "Never give leftover human or livestock antibiotics."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "seeVetIf": [
+   "Lime-green droppings, eye or nasal discharge, fluffed up",
+   "Any person in the home develops fever, cough or pneumonia",
+   "New bird from a market or unknown source"
+  ],
+  "focus": [
+   "spleen",
+   "liver",
+   "air-sacs",
+   "eyes"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "aspergillosis",
+  "condition": "Aspergillosis (fungal air-sac / lung infection)",
+  "modern": {
+   "approach": "Diagnosis with bloods, X-rays and often endoscopy; long courses of vet-prescribed antifungal medicine, sometimes nebulisation or surgery for granulomas. Prevention: good ventilation, dry mould-free food and bedding, good vitamin A status.",
+   "notes": "African greys and Amazons are particularly susceptible. Often advanced before signs appear."
+  },
+  "traditional": {
+   "approach": "Steam or herbal inhalations, and keeping the bird warm.",
+   "notes": "Warmth is helpful supportive care. Aromatic steams can irritate or damage bird airways."
+  },
+  "safetyFlags": [
+   "Never use menthol balms, eucalyptus or other aromatic oils near birds.",
+   "Throw away mouldy groundnuts, maize and seed — do not wash and re-feed them."
+  ],
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "none"
+  },
+  "seeVetIf": [
+   "Change or loss of voice, clicking breathing",
+   "Tail bobbing or open-mouth breathing",
+   "Weight loss with tiring easily"
+  ],
+  "focus": [
+   "air-sacs",
+   "lungs",
+   "syrinx",
+   "trachea"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "hypovitaminosis-a",
+  "condition": "Vitamin A deficiency (hypovitaminosis A)",
+  "modern": {
+   "approach": "Vet examination; gradual diet conversion to pellets plus orange/dark-green vegetables; vet-prescribed vitamin A in severe cases and treatment of secondary infections and abscesses.",
+   "notes": "Very common in birds on all-seed or groundnut diets. Signs include sinus swellings, white mouth plaques, blunted choanal papillae, poor feathers and bumblefoot."
+  },
+  "traditional": {
+   "approach": "Feeding palm fruit or a little red palm oil, carrots, pumpkin and leafy greens such as ugu.",
+   "notes": "These are genuine sources of beta-carotene (which birds convert to vitamin A), and oil palm fruit is part of the wild grey diet. Helpful as part of a balanced diet, but they will not treat abscesses or infections that have already developed."
+  },
+  "safetyFlags": [
+   "Do not give vitamin A supplements without vet advice — overdose is toxic.",
+   "Palm oil is high in fat; use small amounts only."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "seeVetIf": [
+   "Swelling around the eyes or face",
+   "White spots or lumps in the mouth",
+   "Wheezing or nasal discharge"
+  ],
+  "focus": [
+   "infraorbital-sinus",
+   "tongue-oropharynx",
+   "cere"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "hypocalcaemia",
+  "condition": "Low blood calcium (hypocalcaemia) in African greys",
+  "modern": {
+   "approach": "Emergency vet treatment for seizures (injectable calcium, supportive care); then a balanced pelleted diet, calcium-rich foods, and natural sunlight or avian UVB lighting, with blood calcium checks.",
+   "notes": "A recognised syndrome in African greys: weakness, falling off the perch, tremors and seizures. Also a key problem in chronically laying females."
+  },
+  "traditional": {
+   "approach": "Cuttlebone, baked crushed eggshell, or calcium blocks in the cage; putting the cage in the sun.",
+   "notes": "Cuttlebone and eggshell provide calcium but many birds ignore them and they lack vitamin D3. Direct sunlight (not through glass) is useful, with shade and water always available."
+  },
+  "safetyFlags": [
+   "Eggshell should be thoroughly cooked/baked to reduce Salmonella risk.",
+   "Never leave a bird in full sun without shade — heatstroke is quick in Nigerian heat.",
+   "Excess calcium and vitamin D3 can damage the kidneys."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Any seizure, trembling or falling off the perch",
+   "Weakness in a laying female"
+  ],
+  "focus": [
+   "brain",
+   "femur",
+   "gonads",
+   "kidneys"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "egg-binding",
+  "condition": "Egg binding (dystocia)",
+  "modern": {
+   "approach": "Emergency vet care: warmth, fluids, injectable calcium and sometimes hormone medicines; if needed, the vet assists delivery or removes the egg under anaesthesia. Long term: diet, lighting and hormonal management to prevent repeated laying.",
+   "notes": "Can become fatal within hours. More common in small parrots (budgies, cockatiels, lovebirds) and in birds on low-calcium diets."
+  },
+  "traditional": {
+   "approach": "Keeping the bird warm and in a humid room; putting oil or butter on the vent; trying to massage or squeeze the egg out.",
+   "notes": "Warmth and humidity are reasonable first aid on the way to the vet. Oiling the vent and squeezing are risky."
+  },
+  "safetyFlags": [
+   "Never try to squeeze, pull or break the egg — it can rupture the oviduct or cause fatal bleeding.",
+   "Do not delay a vet visit to try home measures."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Female straining, fluffed up or sitting on the floor",
+   "Tail bobbing or swollen belly",
+   "An egg visible at the vent but not passing"
+  ],
+  "focus": [
+   "gonads",
+   "cloaca",
+   "abdominal-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "overgrown-beak",
+  "condition": "Overgrown or misshapen beak",
+  "modern": {
+   "approach": "Vet examination to find the cause (liver disease, PBFD, malnutrition, old trauma, infection), then careful staged reshaping with a rotary burr and ongoing chewing enrichment.",
+   "notes": "A healthy beak rarely needs trimming. The beak contains blood vessels and nerves."
+  },
+  "traditional": {
+   "approach": "Trimming at home with scissors, clippers, razor blades or files; rubbing on stone.",
+   "notes": "Natural chewing materials and safe mineral or lava stones can help normal wear. Home cutting frequently causes bleeding and cracking."
+  },
+  "safetyFlags": [
+   "Never cut a beak with scissors or clippers.",
+   "A beak that bleeds needs pressure and a vet."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Bird cannot eat normally",
+   "Beak bleeding, cracked or rapidly changing shape",
+   "Overgrowth together with poor feathers or green urates"
+  ],
+  "focus": [
+   "beak",
+   "craniofacial-hinge",
+   "liver"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "droppings-change",
+  "condition": "Diarrhoea and abnormal droppings",
+  "modern": {
+   "approach": "Bring a fresh dropping sample to the vet; tests may include faecal examination, Gram stain, blood work and X-rays. Treatment depends on the cause; supportive fluids and warmth.",
+   "notes": "Extra clear urine (polyuria) is often normal after fruit or stress; true diarrhoea, blood, black or lime-green droppings, or whole seeds are not."
+  },
+  "traditional": {
+   "approach": "Bitter leaf (Vernonia amygdalina) or other herbal water, garlic, charcoal, or withholding water.",
+   "notes": "No good evidence in parrots. Garlic is harmful to birds and withholding water causes dangerous dehydration."
+  },
+  "safetyFlags": [
+   "Never withhold water from a bird with diarrhoea.",
+   "Do not add garlic, onion, alcohol or medicated livestock powders to drinking water."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "seeVetIf": [
+   "Blood in droppings or black, tarry droppings",
+   "Watery droppings for more than 24 hours",
+   "Bird is fluffed up, not eating or vomiting"
+  ],
+  "focus": [
+   "intestine",
+   "cloaca",
+   "kidneys",
+   "liver"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "respiratory-infection",
+  "condition": "Respiratory infection (sneezing, nasal discharge, sinusitis)",
+  "modern": {
+   "approach": "Vet examination with sampling (culture, PCR for chlamydia), X-rays if needed; vet-prescribed antibiotics or antifungals, nebulisation, sinus flushing, warmth and diet correction.",
+   "notes": "Often linked with vitamin A deficiency, poor ventilation, smoke or dust. Birds compensate until infection is advanced."
+  },
+  "traditional": {
+   "approach": "Keeping the bird warm, covering the cage, steam baths, honey or ginger in drinking water.",
+   "notes": "Warmth and reduced stress are useful supportive care. Steam with scented oils, menthol or eucalyptus can harm birds; honey and ginger have no proven effect."
+  },
+  "safetyFlags": [
+   "Never use menthol rubs, eucalyptus oil or vaporisers with scented products near birds.",
+   "Keep a sick bird away from other birds until checked."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Tail bobbing or open-mouth breathing",
+   "Swelling around the eyes",
+   "Bird fluffed up or not eating"
+  ],
+  "focus": [
+   "infraorbital-sinus",
+   "cere",
+   "trachea",
+   "air-sacs"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

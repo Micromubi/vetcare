@@ -1,0 +1,2236 @@
+[
+ {
+  "id": "skin",
+  "name": "Skin",
+  "latin": "Cutis",
+  "system": "integumentary",
+  "function": "A tough protective barrier against germs, parasites and injury. Pigs have very few working sweat glands, so the skin cannot cool them by sweating — they rely on shade, wallowing and wetting. Pale-skinned breeds burn easily in the sun.",
+  "commonConditions": [
+   "Sunburn in white or pale pigs kept without shade",
+   "Sarcoptic mange (Sarcoptes scabiei var. suis) — crusts, intense itch and rubbing",
+   "Greasy pig disease (Staphylococcus hyicus) — brown greasy crusts on piglets",
+   "Swine erysipelas — raised, diamond-shaped red patches; can also infect people",
+   "Red-purple blotching of ears, belly and legs in African swine fever and other septicaemias"
+  ],
+  "careTips": [
+   "Give every pen shade, and pale pigs a mud wallow or wet area in hot weather.",
+   "Look over the skin daily: redness, scabs, wounds and pigs rubbing against walls are early warnings.",
+   "Remove sharp edges, nails and broken concrete that cut the skin."
+  ],
+  "vetNotes": [
+   "Red or purple skin discolouration together with fever and deaths is a red flag for ASF and must be reported — do not treat it as a skin problem.",
+   "Skin scrapings (especially from inside the ear) confirm mange.",
+   "Erysipelas usually responds to penicillin and can be prevented by vaccination; observe meat withdrawal periods."
+  ],
+  "traditionalNotes": [
+   "Mud wallowing is natural behaviour: it cools the pig and protects against sun and biting insects.",
+   "Palm oil is widely rubbed on pig skin; it may soften crusts but is not proven to cure mange."
+  ],
+  "safetyFlags": [
+   "Never apply kerosene, diesel or used engine oil — they burn the skin, are poisonous and contaminate meat.",
+   "Wear gloves when handling pigs with skin lesions; erysipelas and Streptococcus suis can infect people through cuts.",
+   "Fever with red or purple skin and sudden deaths can be African swine fever (ASF): isolate the pen, stop all pig movement and report to a veterinarian or the state veterinary service at once."
+  ],
+  "seeVetIf": [
+   "Red or purple patches with fever or pigs off feed",
+   "Several pigs scratching, losing hair or developing thick crusts",
+   "Greasy brown crusts or skin sores on piglets"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "skin"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "bristles",
+  "name": "Bristles (hair coat)",
+  "latin": "Setae",
+  "system": "integumentary",
+  "function": "Sparse, coarse hairs that give little insulation — pigs keep warm by huddling, bedding and body fat. The look of the coat is a useful health sign: a rough, raised coat often means a cold or sick pig.",
+  "commonConditions": [
+   "Rough, erect bristles in sick, cold or wormy pigs",
+   "Hair loss from mange or from rubbing caused by lice",
+   "Sucking lice (Haematopinus suis) and their eggs (nits) glued to the bristles"
+  ],
+  "careTips": [
+   "Part the bristles behind the ears, on the neck, flanks and inner legs weekly to look for lice and nits.",
+   "Piglets huddling in a pile with hair standing up are too cold — add bedding or a heat source.",
+   "A smooth, glossy coat on growing pigs is a sign of good feeding and health."
+  ],
+  "vetNotes": [
+   "Haematopinus suis is the largest louse of livestock and easily seen; heavy burdens cause anaemia in young pigs and it can spread swinepox.",
+   "Lice treatments must usually be repeated to kill lice that hatch from nits; follow the label, including the meat withdrawal period."
+  ],
+  "traditionalNotes": [
+   "Dusting with wood ash is a traditional lice treatment; evidence is limited and wet ash is caustic."
+  ],
+  "safetyFlags": [
+   "Wood ash and lime are alkaline — keep them out of eyes and off wet or broken skin.",
+   "Do not singe or burn bristles to remove lice."
+  ],
+  "seeVetIf": [
+   "Lice found on many pigs, or piglets looking pale and weak",
+   "Long, dull, rough coat together with poor growth"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "bristles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "snout",
+  "name": "Snout & rostral disc",
+  "latin": "Planum rostrale",
+  "system": "integumentary",
+  "function": "The flat, moist, highly sensitive disc at the tip of the nose, used for rooting and smelling. It is stiffened by a small bone (the rostral bone). A pig's sense of smell is far better than a dog's for finding food in soil.",
+  "commonConditions": [
+   "Atrophic rhinitis — sneezing, nosebleeds and a shortened or twisted snout",
+   "Blisters on the snout (foot-and-mouth disease and other vesicular diseases — notifiable)",
+   "Wounds and infection from nose rings",
+   "Sunburn on pale snouts"
+  ],
+  "careTips": [
+   "A healthy snout is clean and moist.",
+   "Give rooting material (straw, grass, clean soil, chopped forage) — it reduces boredom and tail biting.",
+   "Check the snout and feet together for blisters whenever a pig is lame or off feed."
+  ],
+  "vetNotes": [
+   "Blisters on the snout, mouth or feet must be reported — foot-and-mouth disease and other vesicular diseases cannot be told apart by eye.",
+   "Nose ringing stops rooting but is painful and reduces welfare; consider giving a rooting area instead."
+  ],
+  "traditionalNotes": [
+   "Letting pigs root in clean soil is a traditional practice and gives piglets iron (see Piglet anaemia)."
+  ],
+  "safetyFlags": [
+   "Restrain by the snout only with a proper snout rope or snare, by a trained handler, for as short a time as possible.",
+   "If you see blisters, do not move, sell or slaughter pigs — report first."
+  ],
+  "seeVetIf": [
+   "Blisters or raw patches on the snout or feet",
+   "Sneezing with nosebleeds or a crooked snout in growing pigs",
+   "Swollen, infected nose-ring wound"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "snout"
+  ],
+  "color": "#e3a39b",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "ear-pinna",
+  "name": "Ears",
+  "latin": "Auricula",
+  "system": "integumentary",
+  "function": "Large, mobile ears with thin skin and easily seen veins. Ears are used for identification (tags and notches) and their colour is one of the quickest health checks on a pig.",
+  "commonConditions": [
+   "Blue or purple ears — African swine fever, PRRS (\"blue-ear disease\"), salmonellosis or circulatory failure",
+   "Ear haematoma — a soft, blood-filled swelling after shaking or fighting",
+   "Ear biting and ear-tip necrosis in weaners",
+   "Mange crusts inside the ear flap (where Sarcoptes usually starts)"
+  ],
+  "careTips": [
+   "Look at ear colour every day — healthy ears are the normal skin colour, not dark red or blue.",
+   "Look inside the ear flap for grey crusts, the first place mange shows.",
+   "Tag or notch young pigs with clean, sharp, disinfected tools."
+  ],
+  "vetNotes": [
+   "Scrapings from the inner ear flap are the standard test for sarcoptic mange.",
+   "Ear discolouration in several pigs with fever must be investigated and reported as possible ASF."
+  ],
+  "traditionalNotes": [
+   "Ear notching is a long-standing identification method; it should be done early in life with clean tools."
+  ],
+  "safetyFlags": [
+   "Disinfect tagging and notching tools between pigs — blood carries ASF and other diseases.",
+   "Fever with red or purple skin and sudden deaths can be African swine fever (ASF): isolate the pen, stop all pig movement and report to a veterinarian or the state veterinary service at once."
+  ],
+  "seeVetIf": [
+   "Dark red, blue or purple ears, especially in more than one pig",
+   "Hot, swollen ear flap",
+   "Bitten, bleeding ears in a group"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "ear-pinna"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "hooves-dewclaws",
+  "name": "Hooves & dewclaws",
+  "latin": "Ungulae et paraungulae",
+  "system": "integumentary",
+  "function": "Pigs walk on two main claws (3rd and 4th toes) on each foot, with two smaller dewclaws (2nd and 5th toes) behind that touch the ground on soft surfaces. The hoof wall, sole and heel bear the weight.",
+  "commonConditions": [
+   "Lameness from cracks, bruises and sole ulcers",
+   "Overgrown claws in pigs kept on soft bedding",
+   "Foot abscesses and foot rot after injury on rough or wet floors",
+   "Torn dewclaws on slatted floors",
+   "Blisters at the coronary band (foot-and-mouth disease — notifiable)"
+  ],
+  "careTips": [
+   "Watch each pig walk on a flat surface: short strides or shifting weight mean pain.",
+   "Floors should be non-slip but not abrasive, and kept as dry as possible.",
+   "Claw trimming should be done by a trained person."
+  ],
+  "vetNotes": [
+   "Lameness is one of the main reasons sows are culled early.",
+   "Joint infections (Mycoplasma hyosynoviae, erysipelas, streptococci) also cause lameness and need a vet diagnosis.",
+   "Biotin supplements may improve claw horn quality in breeding herds."
+  ],
+  "traditionalNotes": [
+   "Stockholm (pine) tar is traditionally applied to cracked or bruised claws; evidence is limited."
+  ],
+  "safetyFlags": [
+   "Blisters on feet together with the snout or mouth: do not move pigs — report.",
+   "Don't confuse biosecurity footbaths (for boots) with hoof-treatment baths."
+  ],
+  "seeVetIf": [
+   "Pig not putting weight on a leg",
+   "Swelling or pus above the claws",
+   "Blisters or raw skin around the hooves"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "hooves-dewclaws"
+  ],
+  "color": "#4a3b36",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "teats-mammary",
+  "name": "Teats & mammary glands",
+  "latin": "Glandulae mammariae",
+  "system": "integumentary",
+  "function": "Two rows of teats along the belly, usually 12–16 in total, each with its own gland. Piglets set up a \"teat order\" in the first days; the front teats often give the most milk.",
+  "commonConditions": [
+   "Post-partum dysgalactia syndrome (PPDS, previously called MMA: mastitis–metritis–agalactia)",
+   "Mastitis — a hot, hard, painful gland",
+   "Teat injuries from piglet teeth or rough floors",
+   "Blind or inverted teats that give no milk"
+  ],
+  "careTips": [
+   "When choosing breeding gilts, look for at least 12–14 evenly spaced, well-formed teats.",
+   "After farrowing, feel the udder every day for heat, hardness or pain.",
+   "Watch piglets suckle: restless, squealing, thin piglets mean the sow is short of milk."
+  ],
+  "vetNotes": [
+   "PPDS usually appears in the first 3 days after farrowing: fever, refusing feed and little milk. It needs prompt vet treatment.",
+   "Treatment may include antibiotics, anti-inflammatories and oxytocin — observe meat withdrawal periods."
+  ],
+  "traditionalNotes": [
+   "Warm compresses and gentle hand-stripping of affected glands are traditional practices; they may give comfort but do not cure infection."
+  ],
+  "safetyFlags": [
+   "Piglets can starve within a day or two if the sow has no milk — do not wait.",
+   "Do not inject oxytocin without veterinary advice."
+  ],
+  "seeVetIf": [
+   "Sow refuses feed or has a fever (about 40 °C or more) after farrowing",
+   "Hot, hard or discoloured udder",
+   "Piglets hungry, squealing or losing condition"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "teats-mammary"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "tail",
+  "name": "Tail",
+  "latin": "Cauda",
+  "system": "integumentary",
+  "function": "A thin, often curly tail containing the tail (coccygeal) vertebrae. Tail position is a mood signal: a curled, wagging tail usually means a content pig; a tucked or hanging tail can mean stress, illness or an attack from pen-mates.",
+  "commonConditions": [
+   "Tail biting outbreaks",
+   "Infection spreading from tail wounds along the spine (abscesses, hind-leg paralysis)",
+   "Rectal prolapse just below the tail"
+  ],
+  "careTips": [
+   "Watch for tucked tails in a group — an early warning that tail biting may start.",
+   "Prevent biting with enough space, rooting material, good ventilation and constant access to feed and water.",
+   "Remove and treat any bitten pig, and find the biter."
+  ],
+  "vetNotes": [
+   "Tail-bite wounds can spread infection to the spine and lungs and lead to carcass condemnation.",
+   "Tail docking is regulated or discouraged in many countries; fixing the causes of biting is the long-term answer."
+  ],
+  "traditionalNotes": [
+   "Stockholm tar is traditionally painted on bitten tails; it deters further biting and has reasonable practical support."
+  ],
+  "safetyFlags": [
+   "Biting spreads quickly once blood is drawn — act on the first case.",
+   "Never apply engine oil or kerosene to wounds."
+  ],
+  "seeVetIf": [
+   "Open, bleeding or swollen tail wound",
+   "Weakness or wobbliness in the hind legs after a tail bite",
+   "Several pigs biting tails or ears"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tail"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "backfat",
+  "name": "Backfat (subcutaneous fat)",
+  "latin": "Panniculus adiposus",
+  "system": "integumentary",
+  "function": "A layer of fat under the skin, thickest along the back. It stores energy, insulates and is used to grade carcasses. Newborn piglets have almost no body fat, which is why they chill so quickly.",
+  "commonConditions": [
+   "Thin sows with too little backfat — poor fertility and small litters",
+   "Overfat sows — difficult farrowings and more piglets crushed",
+   "Hypothermia and starvation in newborn piglets"
+  ],
+  "careTips": [
+   "Body-condition-score sows by pressing on the spine, hip bones and ribs; aim for moderate condition at farrowing.",
+   "Adjust feed during pregnancy rather than making big changes late on.",
+   "Keep newborn piglets warm and make sure they suckle early."
+  ],
+  "vetNotes": [
+   "Backfat can be measured with ultrasound at the \"P2\" site, about 6.5 cm from the midline at the last rib.",
+   "Sudden loss of condition in many pigs points to disease, parasites or feed problems."
+  ],
+  "traditionalNotes": [
+   "Many farmers judge condition by eye and hand; this works well with practice when combined with regular weighing."
+  ],
+  "safetyFlags": [
+   "Do not suddenly and severely cut feed for pregnant sows."
+  ],
+  "seeVetIf": [
+   "Sow losing condition rapidly during lactation",
+   "Many thin pigs in a group despite feeding"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "backfat"
+  ],
+  "color": "#f1e3c4",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "skull",
+  "name": "Skull",
+  "latin": "Cranium",
+  "system": "skeletal",
+  "function": "A long, wedge-shaped skull built for rooting, with very large air sinuses over the brain in adult pigs. It protects the brain and carries the teeth and snout.",
+  "commonConditions": [
+   "Skull fractures from falls or fighting",
+   "Deformity of the nasal bones in atrophic rhinitis",
+   "Ear and middle-ear infection causing head tilt"
+  ],
+  "careTips": [
+   "Keep boars separated and introduce new pigs carefully to reduce fighting injuries.",
+   "Report any pig with a head tilt or circling."
+  ],
+  "vetNotes": [
+   "Adult pigs have large frontal sinuses, so the brain lies deeper than it looks — humane stunning requires correct position and training.",
+   "Head tilt is often middle-ear infection or meningitis (Streptococcus suis)."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the skull."
+  ],
+  "safetyFlags": [
+   "Emergency slaughter or euthanasia should be done only by trained people with suitable equipment."
+  ],
+  "seeVetIf": [
+   "Head tilt, circling or a head injury",
+   "Swelling of the face or a twisted snout"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "skull"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "rostral-bone",
+  "name": "Rostral bone",
+  "latin": "Os rostrale",
+  "system": "skeletal",
+  "function": "A small extra bone inside the snout disc, found in pigs but not in dogs, cats or people. It stiffens the snout so the pig can push through soil.",
+  "commonConditions": [
+   "Injury from nose rings or blows to the snout",
+   "Changes in snout shape with atrophic rhinitis"
+  ],
+  "careTips": [
+   "Avoid rough handling of the snout.",
+   "Give a rooting area so pigs use the snout naturally."
+  ],
+  "vetNotes": [
+   "Nose rings are placed through the soft tissue in front of this bone; poorly placed rings cause pain and infection."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to this bone."
+  ],
+  "safetyFlags": [
+   "Do not strike pigs on the snout — it is very sensitive."
+  ],
+  "seeVetIf": [
+   "Swelling, bleeding or a deformed snout"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "rostral-bone"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "mandible",
+  "name": "Lower jaw",
+  "latin": "Mandibula",
+  "system": "skeletal",
+  "function": "The lower jaw carrying the lower teeth and tusks. Strong chewing muscles attach to it; the lymph nodes under the jaw (jowl) are a common site of abscesses.",
+  "commonConditions": [
+   "Jaw fractures",
+   "Abscesses in the jowl area",
+   "Tooth-root infection"
+  ],
+  "careTips": [
+   "Feel under the jaw when handling pigs for lumps.",
+   "Check that pigs can chew and swallow normally."
+  ],
+  "vetNotes": [
+   "Jowl swellings are usually abscessed lymph nodes (streptococci) but can be tuberculosis — vet diagnosis and meat inspection matter."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the jaw."
+  ],
+  "safetyFlags": [
+   "Do not lance swellings yourself — some infections spread to people."
+  ],
+  "seeVetIf": [
+   "Swelling under the jaw",
+   "Drooling, difficulty eating or a jaw that hangs open"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "mandible"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "cervical-spine",
+  "name": "Neck vertebrae",
+  "latin": "Vertebrae cervicales",
+  "system": "skeletal",
+  "function": "Seven short vertebrae making a short, thick, not very flexible neck — pigs cannot easily look up, which affects how they are handled and loaded.",
+  "commonConditions": [
+   "Neck injuries during handling or loading",
+   "Abscesses after dirty injections in the neck"
+  ],
+  "careTips": [
+   "Move pigs with boards rather than by lifting the head.",
+   "Use clean needles for neck injections."
+  ],
+  "vetNotes": [
+   "Pigs see poorly upwards; ramps and loading should be gentle and well lit."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the neck bones."
+  ],
+  "safetyFlags": [
+   "Never lift pigs by the ears or the tail."
+  ],
+  "seeVetIf": [
+   "Pig unable to lift its head or stiff-necked",
+   "Swelling at an injection site"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cervical-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "thoracic-spine",
+  "name": "Back (thoracic) vertebrae",
+  "latin": "Vertebrae thoracicae",
+  "system": "skeletal",
+  "function": "Usually 14–15 vertebrae (varies between breeds) carrying the ribs. The long back of modern pigs comes from extra vertebrae bred for more loin meat.",
+  "commonConditions": [
+   "Spinal abscesses spreading from tail-bite wounds",
+   "Vertebral fractures in sows with weak bones (calcium/phosphorus or vitamin D deficiency)",
+   "Leg weakness (osteochondrosis) in fast-growing pigs"
+  ],
+  "careTips": [
+   "Feed a balanced ration with correct minerals, especially for pregnant and lactating sows.",
+   "Treat tail bites quickly."
+  ],
+  "vetNotes": [
+   "Sudden hind-leg paralysis in a sow late in lactation can be a vertebral fracture from mineral depletion."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the spine."
+  ],
+  "safetyFlags": [
+   "Do not force a paralysed pig to walk; move it on a board or sled."
+  ],
+  "seeVetIf": [
+   "Sudden weakness or paralysis of the hind legs",
+   "Arched back with pain"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "thoracic-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "lumbar-spine",
+  "name": "Loin (lumbar) vertebrae",
+  "latin": "Vertebrae lumbales",
+  "system": "skeletal",
+  "function": "Usually 6–7 vertebrae in the loin with long side processes that support the loin muscles and abdomen.",
+  "commonConditions": [
+   "Back injuries during mating or fighting",
+   "Spinal abscesses",
+   "Arthritis in older breeding animals"
+  ],
+  "careTips": [
+   "Provide non-slip floors in mating areas.",
+   "Match boar and sow size."
+  ],
+  "vetNotes": [
+   "Back pain shows as a stiff, short-stepping gait and reluctance to rise."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the loin bones."
+  ],
+  "safetyFlags": [
+   "Pigs that cannot rise must be given feed and water where they lie and seen by a vet."
+  ],
+  "seeVetIf": [
+   "Pig reluctant to rise or walk",
+   "Paralysis"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lumbar-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "rib-cage",
+  "name": "Ribs & breastbone",
+  "latin": "Costae et sternum",
+  "system": "skeletal",
+  "function": "Usually 14–15 pairs of ribs (matching the thoracic vertebrae) and the breastbone, protecting the heart and lungs and moving with breathing.",
+  "commonConditions": [
+   "Rib fractures",
+   "Beading of rib ends in rickets (vitamin D, calcium or phosphorus deficiency)",
+   "Pleurisy — lungs stuck to the ribs, found at slaughter"
+  ],
+  "careTips": [
+   "Watch the flanks to count breaths at rest.",
+   "Feel the ribs when condition scoring sows."
+  ],
+  "vetNotes": [
+   "Pleurisy at slaughter is a sign of past pneumonia in the herd (e.g. Actinobacillus pleuropneumoniae)."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the ribs."
+  ],
+  "safetyFlags": [
+   "Do not squeeze a pig's chest tightly when catching it."
+  ],
+  "seeVetIf": [
+   "Laboured breathing or pain when the chest is touched",
+   "Lumps on the rib ends in growing pigs"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "rib-cage"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "scapula",
+  "name": "Shoulder blade",
+  "latin": "Scapula",
+  "system": "skeletal",
+  "function": "A flat bone held to the chest only by muscle, linking the front leg to the body.",
+  "commonConditions": [
+   "Shoulder sores in thin sows lying on hard floors",
+   "Shoulder lameness"
+  ],
+  "careTips": [
+   "Give sows bedding or rubber mats and keep them in moderate condition.",
+   "Check the point of the shoulder of lactating sows for sores."
+  ],
+  "vetNotes": [
+   "Shoulder ulcers are a welfare indicator of thin sows on hard floors."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the shoulder blade."
+  ],
+  "safetyFlags": [
+   "Shoulder sores can become deep and infected — treat early."
+  ],
+  "seeVetIf": [
+   "Open sore over the shoulder",
+   "Front-leg lameness"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "scapula"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "humerus",
+  "name": "Upper foreleg bone",
+  "latin": "Humerus",
+  "system": "skeletal",
+  "function": "The upper bone of the front leg, from shoulder to elbow.",
+  "commonConditions": [
+   "Fractures from falls or crushing",
+   "Osteochondrosis of the elbow (leg weakness) in fast-growing pigs"
+  ],
+  "careTips": [
+   "Avoid slippery floors and overcrowded transport."
+  ],
+  "vetNotes": [
+   "Elbow osteochondrosis causes front-leg stiffness and \"buck-kneed\" stance in young breeding stock."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to this bone."
+  ],
+  "safetyFlags": [
+   "Do not splint a suspected fracture yourself — call a vet."
+  ],
+  "seeVetIf": [
+   "Pig not bearing weight on a front leg",
+   "Swollen elbow"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "humerus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "radius-ulna",
+  "name": "Forearm bones",
+  "latin": "Radius et ulna",
+  "system": "skeletal",
+  "function": "The two bones of the front leg between elbow and knee (carpus).",
+  "commonConditions": [
+   "Fractures",
+   "Swollen knees (carpal joints) from kneeling on rough floors, especially piglets"
+  ],
+  "careTips": [
+   "Check piglets' knees for abrasions in the first week; rough floors cause skin wounds that let infection in."
+  ],
+  "vetNotes": [
+   "Knee abrasions in piglets are an entry point for streptococcal joint infections."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to these bones."
+  ],
+  "safetyFlags": [
+   "Keep wounded knees clean and dry."
+  ],
+  "seeVetIf": [
+   "Swollen or hot joints in piglets",
+   "Front-leg lameness"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "radius-ulna"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "foot-bones",
+  "name": "Foot & toe bones",
+  "latin": "Ossa carpi, tarsi et digitorum",
+  "system": "skeletal",
+  "function": "The small bones of the knee (carpus), hock (tarsus), feet and four toes on each leg — two weight-bearing toes and two dewclaws.",
+  "commonConditions": [
+   "Joint infections (arthritis) causing swollen hocks or knees",
+   "Toe fractures on slatted floors"
+  ],
+  "careTips": [
+   "Inspect feet and joints when pigs are lame.",
+   "Repair broken slats and gaps that trap feet."
+  ],
+  "vetNotes": [
+   "Joint infection in piglets often follows navel infection, teeth clipping wounds or knee abrasions."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to these bones."
+  ],
+  "safetyFlags": [
+   "Untreated joint infection leads to permanent lameness — act early."
+  ],
+  "seeVetIf": [
+   "Hot, swollen joint",
+   "Lameness lasting more than a day"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "foot-bones"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "pelvis",
+  "name": "Pelvis",
+  "latin": "Pelvis",
+  "system": "skeletal",
+  "function": "The bony ring joining the hind legs to the spine and forming the birth canal.",
+  "commonConditions": [
+   "Difficult farrowing in small or young gilts",
+   "Pelvic fractures after falls",
+   "Hip lameness"
+  ],
+  "careTips": [
+   "Breed gilts only when they are big enough (weight and age as advised for the breed).",
+   "Watch farrowing sows: long straining without a piglet needs help."
+  ],
+  "vetNotes": [
+   "A narrow pelvis in young gilts is one cause of dystocia; hygienic assisted farrowing should be learned from a vet."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the pelvis."
+  ],
+  "safetyFlags": [
+   "Never pull on piglets with dirty hands or ropes; use a lubricated, gloved hand or call a vet."
+  ],
+  "seeVetIf": [
+   "Sow straining for more than about an hour without a piglet",
+   "Pig dragging hind legs"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pelvis"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "femur",
+  "name": "Thigh bone",
+  "latin": "Femur",
+  "system": "skeletal",
+  "function": "The large upper bone of the hind leg, inside the ham muscles.",
+  "commonConditions": [
+   "Fractures, especially in young sows and boars with weak bones",
+   "Separation of the femoral head growth plate (epiphysiolysis) in young breeding pigs"
+  ],
+  "careTips": [
+   "Provide good footing in mating and loading areas.",
+   "Feed correct minerals to breeding stock."
+  ],
+  "vetNotes": [
+   "Sudden severe hind-leg lameness in a young sow or boar after mating or fighting can be femoral head separation."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the thigh bone."
+  ],
+  "safetyFlags": [
+   "Do not force a pig with a suspected fracture to walk."
+  ],
+  "seeVetIf": [
+   "Sudden severe hind-leg lameness"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "femur"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "tibia-fibula",
+  "name": "Lower hind-leg bones",
+  "latin": "Tibia et fibula",
+  "system": "skeletal",
+  "function": "The bones of the hind leg between the stifle (knee) and the hock.",
+  "commonConditions": [
+   "Fractures",
+   "Osteochondrosis of the stifle and hock in fast-growing pigs"
+  ],
+  "careTips": [
+   "Select breeding stock with correct, sound hind legs."
+  ],
+  "vetNotes": [
+   "Leg weakness (osteochondrosis) is partly inherited and linked to very fast growth."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to these bones."
+  ],
+  "safetyFlags": [
+   "Do not splint fractures yourself."
+  ],
+  "seeVetIf": [
+   "Swollen hock or stifle",
+   "Lameness lasting more than a day"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tibia-fibula"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "masticatory-muscles",
+  "name": "Chewing muscles (masseter)",
+  "latin": "Musculus masseter",
+  "system": "muscular",
+  "function": "Powerful muscles of the cheek that close the jaw for chewing and biting.",
+  "commonConditions": [
+   "Pork tapeworm cysts (Taenia solium cysticercosis) — often found here, in the tongue and heart",
+   "Bite injuries"
+  ],
+  "careTips": [
+   "Have pigs slaughtered where meat is inspected.",
+   "Keep pigs confined so they cannot eat human faeces."
+  ],
+  "vetNotes": [
+   "Meat inspectors cut the masseter muscles to look for cysticercosis cysts (\"measly pork\").",
+   "Pigs get cysts by eating tapeworm eggs in human faeces; people get the tapeworm by eating undercooked infected pork."
+  ],
+  "traditionalNotes": [
+   "Checking the underside of the tongue for cysts is a traditional market practice; it misses light infections."
+  ],
+  "safetyFlags": [
+   "Never eat or sell undercooked pork; cook pork until no pink remains.",
+   "People can develop cysticercosis (including in the brain) by swallowing tapeworm eggs from human faeces — hand washing and latrines are vital."
+  ],
+  "seeVetIf": [
+   "Cysts found in meat or on the tongue — report to the meat inspector and a vet"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "masticatory-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "neck-muscles",
+  "name": "Neck muscles (injection site)",
+  "latin": "Musculi colli",
+  "system": "muscular",
+  "function": "Thick muscles behind the ear that hold up the head. The area just behind the base of the ear is the recommended site for intramuscular injections in pigs.",
+  "commonConditions": [
+   "Injection-site abscesses and broken needles",
+   "Bruising from handling"
+  ],
+  "careTips": [
+   "Give intramuscular injections in the neck just behind the ear, not in the ham.",
+   "Use the right needle length for the pig's size and change needles often."
+  ],
+  "vetNotes": [
+   "Neck injections avoid damage to the valuable ham and loin and reduce carcass blemishes.",
+   "Any medicine given to a pig has a meat withdrawal period on the label — do not slaughter or sell the pig for meat until it has passed."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the neck muscles."
+  ],
+  "safetyFlags": [
+   "Broken needles in meat are a serious food-safety problem — record and report any broken needle.",
+   "Do not use the same needle between pigs during a disease outbreak — needles spread ASF."
+  ],
+  "seeVetIf": [
+   "Hot swelling or abscess at an injection site",
+   "Needle broken off in a pig"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "neck-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "shoulder-muscles",
+  "name": "Shoulder muscles",
+  "latin": "Musculi omi",
+  "system": "muscular",
+  "function": "Muscles that hold the shoulder blade to the chest and swing the front leg.",
+  "commonConditions": [
+   "Bruising from rough handling or fighting",
+   "Muscle wasting with long-term lameness"
+  ],
+  "careTips": [
+   "Handle pigs with boards and avoid hitting them with sticks."
+  ],
+  "vetNotes": [
+   "Bruises found at slaughter often reflect handling and transport problems."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to these muscles."
+  ],
+  "safetyFlags": [
+   "Hitting pigs causes bruising that downgrades the carcass and is a welfare issue."
+  ],
+  "seeVetIf": [
+   "Swelling or lameness after injury"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "shoulder-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "loin-muscle",
+  "name": "Loin muscle",
+  "latin": "Musculus longissimus dorsi",
+  "system": "muscular",
+  "function": "The long muscle on each side of the spine that supports and extends the back — the source of pork chops and loin.",
+  "commonConditions": [
+   "Porcine stress syndrome — collapse, rigid muscles and high fever after stress in susceptible lines",
+   "Pale, soft, watery meat after stress before slaughter",
+   "Back muscle damage after fighting or rough handling"
+  ],
+  "careTips": [
+   "Move and load pigs calmly, avoid fighting before slaughter and give rest and water.",
+   "Feel along the spine as part of condition scoring."
+  ],
+  "vetNotes": [
+   "Porcine stress syndrome is linked to the halothane (RYR1) gene; many breeding companies have removed it."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the loin."
+  ],
+  "safetyFlags": [
+   "A pig collapsing with stiff muscles and very high temperature after stress needs immediate cooling and a vet."
+  ],
+  "seeVetIf": [
+   "Pig collapsing, trembling or very hot after handling or transport"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "loin-muscle"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "abdominal-wall",
+  "name": "Abdominal wall",
+  "latin": "Musculi abdominis",
+  "system": "muscular",
+  "function": "Layers of muscle forming the belly wall, holding the abdominal organs and helping with breathing and farrowing.",
+  "commonConditions": [
+   "Umbilical (navel) hernia in growing pigs",
+   "Inguinal/scrotal hernia in male piglets",
+   "Navel infection in newborn piglets"
+  ],
+  "careTips": [
+   "Dip newborn piglets' navels in disinfectant if advised by your vet, and keep farrowing pens clean.",
+   "Check male piglets for scrotal swelling before castration."
+  ],
+  "vetNotes": [
+   "Castrating a piglet with an undetected scrotal hernia can let the gut fall out — a vet should handle hernias."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the belly wall."
+  ],
+  "safetyFlags": [
+   "Do not castrate a piglet with scrotal swelling."
+  ],
+  "seeVetIf": [
+   "Swelling at the navel or scrotum that gets bigger or hard",
+   "Pain, vomiting or not eating with a hernia"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "abdominal-wall"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "ham-muscles",
+  "name": "Ham (hind-leg) muscles",
+  "latin": "Musculi glutei, biceps femoris et semimembranosus",
+  "system": "muscular",
+  "function": "The large rump and thigh muscles that drive the hind legs — the most valuable cut of the carcass (the ham).",
+  "commonConditions": [
+   "Splay leg in newborn piglets — hind legs slide outwards",
+   "Abscesses and scars from injections given in the ham",
+   "Bruising"
+  ],
+  "careTips": [
+   "Avoid injecting into the ham; use the neck behind the ear.",
+   "Give splay-legged piglets good footing and help them reach the teat."
+  ],
+  "vetNotes": [
+   "Splay-legged piglets can recover in a few days if they get colostrum and are protected from crushing; taping the legs is sometimes advised by vets."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the ham muscles."
+  ],
+  "safetyFlags": [
+   "Any medicine given to a pig has a meat withdrawal period on the label — do not slaughter or sell the pig for meat until it has passed."
+  ],
+  "seeVetIf": [
+   "Piglets that cannot stand or reach the teat",
+   "Swelling or abscess in the ham"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "ham-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "diaphragm",
+  "name": "Diaphragm",
+  "latin": "Diaphragma",
+  "system": "muscular",
+  "function": "The dome of muscle between chest and abdomen — the main breathing muscle.",
+  "commonConditions": [
+   "Trichinella larvae (trichinellosis) in the muscle",
+   "Diaphragmatic hernia after injury"
+  ],
+  "careTips": [
+   "Keep rats away from pigs and never feed raw meat scraps or dead animals.",
+   "Cook pork thoroughly."
+  ],
+  "vetNotes": [
+   "Samples from the diaphragm pillars are tested for Trichinella at slaughter in many countries.",
+   "Trichinella is a zoonosis: people are infected by eating undercooked pork or wild pig meat."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the diaphragm."
+  ],
+  "safetyFlags": [
+   "Smoking, drying or salting pork does not reliably kill Trichinella — thorough cooking does."
+  ],
+  "seeVetIf": [
+   "Breathing difficulty after an injury"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "diaphragm"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "brain",
+  "name": "Brain",
+  "latin": "Encephalon",
+  "system": "organs",
+  "function": "Controls movement, behaviour and body functions. Pigs are intelligent animals that learn routines quickly.",
+  "commonConditions": [
+   "Streptococcus suis meningitis — paddling, shaking, lying on the side (also infects people)",
+   "Salt poisoning / water deprivation — wandering, blindness, fits",
+   "Oedema disease (E. coli) — wobbly gait and swollen eyelids in weaners",
+   "Aujeszky's disease (pseudorabies)",
+   "Low blood sugar in chilled or starving piglets"
+  ],
+  "careTips": [
+   "Make sure water is always available; check drinkers daily.",
+   "Keep newborn piglets warm and suckling.",
+   "Note any pig that is wobbly, circling, blind or paddling and call a vet the same day."
+  ],
+  "vetNotes": [
+   "Streptococcus suis is a zoonosis: people handling pigs or raw pork through cuts can develop meningitis and deafness.",
+   "After water deprivation, water must be restored gradually under vet guidance; sudden free access can worsen brain swelling."
+  ],
+  "traditionalNotes": [
+   "No traditional remedy is effective for nervous signs; they need veterinary attention."
+  ],
+  "safetyFlags": [
+   "Wear gloves and cover cuts when handling sick pigs or raw pork.",
+   "Never let pigs go without water, especially in the dry season."
+  ],
+  "seeVetIf": [
+   "Fits, paddling, circling, blindness or head tilt",
+   "Several pigs wobbly or down"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "brain"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "eyes",
+  "name": "Eyes",
+  "latin": "Oculi",
+  "system": "organs",
+  "function": "Small eyes with fairly weak sight; pigs rely more on smell and hearing.",
+  "commonConditions": [
+   "Conjunctivitis from dust and ammonia",
+   "Tear staining under the eye (often with atrophic rhinitis or poor air)",
+   "Swollen eyelids in oedema disease",
+   "Blindness in salt poisoning"
+  ],
+  "careTips": [
+   "Keep housing ventilated; strong ammonia smell irritates eyes and lungs.",
+   "Look for discharge, swelling or dark tear stains."
+  ],
+  "vetNotes": [
+   "Dark tear stains are often a sign of poor air quality or respiratory disease in the herd."
+  ],
+  "traditionalNotes": [
+   "Rinsing the eyes with clean water is a sensible first step for dust."
+  ],
+  "safetyFlags": [
+   "Do not put human eye drops or herbal juices into a pig's eyes."
+  ],
+  "seeVetIf": [
+   "Swollen eyelids in weaners",
+   "Sudden blindness",
+   "Thick eye discharge"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "eyes"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "nasal-turbinates",
+  "name": "Nasal turbinates",
+  "latin": "Conchae nasales",
+  "system": "organs",
+  "function": "Thin, scroll-shaped bones inside the nose covered in membrane that warms, moistens and filters air.",
+  "commonConditions": [
+   "Atrophic rhinitis (Bordetella bronchiseptica and toxin-producing Pasteurella multocida) — sneezing, nosebleeds, twisted snout, slow growth",
+   "Irritation from dust and ammonia"
+  ],
+  "careTips": [
+   "Good ventilation and dry, clean pens reduce rhinitis.",
+   "Avoid mixing pigs of many ages and sources."
+  ],
+  "vetNotes": [
+   "Atrophic rhinitis can be controlled by vaccination of sows; diagnosis is confirmed by cutting the snout at slaughter."
+  ],
+  "traditionalNotes": [
+   "No traditional remedy is known to prevent atrophic rhinitis."
+  ],
+  "safetyFlags": [
+   "Persistent nosebleeds can cause anaemia."
+  ],
+  "seeVetIf": [
+   "Sneezing and nosebleeds in several young pigs",
+   "Snout becoming short or crooked"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "nasal-turbinates"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "teeth",
+  "name": "Teeth & tusks",
+  "latin": "Dentes",
+  "system": "organs",
+  "function": "Adult pigs have 44 teeth. Piglets are born with 8 sharp \"needle teeth\" (temporary corner incisors and canines). In boars the canines grow throughout life into tusks.",
+  "commonConditions": [
+   "Facial wounds on litter-mates and teat injuries on the sow from needle teeth",
+   "Infection after poor teeth clipping",
+   "Overgrown tusks injuring handlers and other pigs"
+  ],
+  "careTips": [
+   "Only reduce needle teeth if face or teat wounds are a problem; grinding the tips is gentler than clipping.",
+   "Tusks of breeding boars should be trimmed by a vet or trained person."
+  ],
+  "vetNotes": [
+   "Clipping too close cracks teeth and lets infection in; many welfare codes discourage routine teeth reduction."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the teeth."
+  ],
+  "safetyFlags": [
+   "Boar tusks can cause serious injuries — never enter a boar pen without a board and an exit.",
+   "Disinfect clippers or grinders between litters."
+  ],
+  "seeVetIf": [
+   "Swollen face or jaw in piglets",
+   "Boar with overgrown or broken tusks"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "teeth"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "tonsils",
+  "name": "Tonsils",
+  "latin": "Tonsillae",
+  "system": "organs",
+  "function": "Lymphoid tissue at the back of the throat (soft palate) that samples swallowed and inhaled germs. It is a main entry point for many pig viruses and bacteria.",
+  "commonConditions": [
+   "Entry point for African swine fever virus",
+   "Carrier site for Streptococcus suis",
+   "Tonsillitis"
+  ],
+  "careTips": [
+   "Prevent infection reaching the mouth: no swill, no pork scraps, clean feed and water."
+  ],
+  "vetNotes": [
+   "Tonsil samples are taken by vets in disease investigations, including ASF.",
+   "Healthy pigs can carry Streptococcus suis in their tonsils and pass it on."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the tonsils."
+  ],
+  "safetyFlags": [
+   "Swill and pork scraps can carry ASF virus for months — never feed them to pigs."
+  ],
+  "seeVetIf": [
+   "Pig off feed with fever or difficulty swallowing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tonsils"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "trachea",
+  "name": "Windpipe",
+  "latin": "Trachea",
+  "system": "organs",
+  "function": "The tube carrying air from the throat to the lungs. Unusually, pigs have an extra branch (tracheal bronchus) to the right front lung lobe.",
+  "commonConditions": [
+   "Coughing from pneumonia, lungworm or migrating roundworm larvae",
+   "Irritation from dust"
+  ],
+  "careTips": [
+   "Listen for coughing when pigs first get up — the best time to hear it.",
+   "Reduce dust from dry feed and bedding."
+  ],
+  "vetNotes": [
+   "Count how many pigs cough per minute when the group is roused — useful for monitoring pneumonia."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the windpipe."
+  ],
+  "safetyFlags": [
+   "Never force liquids into a pig's mouth — they can go into the windpipe."
+  ],
+  "seeVetIf": [
+   "Coughing in many pigs",
+   "Noisy or open-mouth breathing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "trachea"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "esophagus",
+  "name": "Oesophagus (gullet)",
+  "latin": "Oesophagus",
+  "system": "organs",
+  "function": "The muscular tube carrying food from throat to stomach. Pigs have a small pouch (pharyngeal diverticulum) above its entrance that can be pierced by dosing guns or tubes.",
+  "commonConditions": [
+   "Injury from careless drenching or stomach tubing",
+   "Choke on large pieces of feed (rare)"
+  ],
+  "careTips": [
+   "Give oral medicines slowly into the side of the mouth while the pig can swallow.",
+   "Prefer medicines in water or feed, or by injection, as advised by your vet."
+  ],
+  "vetNotes": [
+   "The pharyngeal diverticulum makes forced drenching risky in pigs; stomach tubing should be done only by a vet."
+  ],
+  "traditionalNotes": [
+   "Herbal drenches are commonly given; forced drenching risks choking and pneumonia."
+  ],
+  "safetyFlags": [
+   "Never force-drench a struggling pig or pour liquids into its nose."
+  ],
+  "seeVetIf": [
+   "Drooling, gagging or swelling of the throat",
+   "Coughing after being dosed"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "esophagus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "lungs",
+  "name": "Lungs",
+  "latin": "Pulmones",
+  "system": "organs",
+  "function": "Exchange oxygen and carbon dioxide. A resting adult pig breathes roughly 10–20 times a minute (piglets faster); pigs pant to lose heat because they cannot sweat.",
+  "commonConditions": [
+   "Enzootic pneumonia (Mycoplasma hyopneumoniae) — dry cough, slow growth",
+   "Pleuropneumonia (Actinobacillus pleuropneumoniae) — sudden death, bloody froth",
+   "Swine influenza — fever and cough in many pigs at once (can pass to and from people)",
+   "PRRS",
+   "Lungworm (from eating earthworms) and roundworm larvae"
+  ],
+  "careTips": [
+   "Ventilate well without draughts; avoid overcrowding.",
+   "Count breaths at rest: watch the flank for one minute.",
+   "Use all-in/all-out housing and avoid mixing ages where possible."
+  ],
+  "vetNotes": [
+   "Antibiotic choice should follow a vet diagnosis; observe meat withdrawal periods.",
+   "Vaccines exist for several pneumonias; your vet will advise which are available and worthwhile locally."
+  ],
+  "traditionalNotes": [
+   "Herbal steam or garlic/ginger in feed are used locally; there is no good evidence they cure pneumonia."
+  ],
+  "safetyFlags": [
+   "People with flu should avoid working with pigs; swine influenza viruses pass both ways.",
+   "Rapid breathing in hot weather may be heat stress — cool the pig."
+  ],
+  "seeVetIf": [
+   "Laboured or open-mouth breathing at rest",
+   "Many pigs coughing or off feed",
+   "Sudden deaths with froth from the nose"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lungs"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "stomach",
+  "name": "Stomach",
+  "latin": "Ventriculus",
+  "system": "organs",
+  "function": "A simple single stomach (unlike cattle) that stores and starts digesting feed. A white, non-glandular area near the entrance (pars oesophagea) is prone to ulcers.",
+  "commonConditions": [
+   "Stomach ulcers at the pars oesophagea — pale pig, black tarry faeces, sudden death",
+   "Red stomach worm (Hyostrongylus rubidus)",
+   "Stomach twist/bloat in sows fed one large meal"
+  ],
+  "careTips": [
+   "Avoid feed ground too finely; keep a medium grind and feed at regular times.",
+   "Reduce stress, overcrowding and long periods without feed.",
+   "Give sows two smaller meals rather than one large one."
+  ],
+  "vetNotes": [
+   "Ulcers are linked to fine grinding, pelleted feed, irregular feeding, stress and illness.",
+   "A pale pig with black faeces may be bleeding into the stomach — see a vet."
+  ],
+  "traditionalNotes": [
+   "Adding fibre (chopped grass, bran) to rations is traditional and may reduce ulcer risk."
+  ],
+  "safetyFlags": [
+   "Do not feed mouldy grain — mycotoxins (e.g. aflatoxin) damage the gut and liver."
+  ],
+  "seeVetIf": [
+   "Black, tarry faeces or a very pale pig",
+   "Sudden death in a well-grown pig",
+   "Grinding teeth and not eating"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "stomach"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "liver",
+  "name": "Liver",
+  "latin": "Hepar",
+  "system": "organs",
+  "function": "The chemical factory of the body: processes nutrients, stores energy and vitamins, makes bile and removes toxins. Pig liver has a clearly visible lobular pattern.",
+  "commonConditions": [
+   "\"Milk spots\" — white scars from migrating Ascaris suum roundworm larvae",
+   "Aflatoxin poisoning from mouldy maize or groundnut cake",
+   "Hepatosis dietetica (vitamin E/selenium deficiency)"
+  ],
+  "careTips": [
+   "Deworm regularly and clean pens to break the roundworm cycle.",
+   "Store feed dry; reject mouldy grain and groundnut cake."
+  ],
+  "vetNotes": [
+   "Livers with milk spots are condemned at slaughter — a direct cost of worms.",
+   "Aflatoxin also passes into pork and milk; it is a human health concern."
+  ],
+  "traditionalNotes": [
+   "No traditional remedy is known to protect the liver from toxins; prevention is clean feed."
+  ],
+  "safetyFlags": [
+   "Mouldy feed is not made safe by drying it in the sun."
+  ],
+  "seeVetIf": [
+   "Yellow gums or eyes (jaundice)",
+   "Many pigs off feed after a feed change"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "liver"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "gallbladder",
+  "name": "Gallbladder",
+  "latin": "Vesica fellea",
+  "system": "organs",
+  "function": "Small sac on the liver that stores bile and releases it into the gut to help digest fat.",
+  "commonConditions": [
+   "Swollen gallbladder wall seen at post-mortem in some septicaemic diseases, including ASF"
+  ],
+  "careTips": [
+   "No home care is specific to the gallbladder."
+  ],
+  "vetNotes": [
+   "Post-mortem findings in several organs together help a vet suspect ASF; confirmation needs laboratory tests."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the gallbladder."
+  ],
+  "safetyFlags": [
+   "Do not open carcasses of pigs that died suddenly — call a vet."
+  ],
+  "seeVetIf": [
+   "Unexplained deaths in the herd"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "gallbladder"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "spleen",
+  "name": "Spleen",
+  "latin": "Lien",
+  "system": "organs",
+  "function": "A long, strap-shaped organ on the left side of the stomach that filters blood and fights infection.",
+  "commonConditions": [
+   "Greatly enlarged, dark, soft spleen in acute African swine fever",
+   "Splenic twist (sudden death)",
+   "Enlargement in anthrax and other septicaemias"
+  ],
+  "careTips": [
+   "No home care is specific to the spleen; protect it by keeping disease out of the herd."
+  ],
+  "vetNotes": [
+   "A big dark spleen at post-mortem is a key warning sign of ASF; samples go to a laboratory.",
+   "Anthrax also causes an enlarged spleen; carcasses of sudden-death pigs should not be opened outside a lab."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the spleen."
+  ],
+  "safetyFlags": [
+   "Never butcher, eat or sell pigs that died suddenly.",
+   "Fever with red or purple skin and sudden deaths can be African swine fever (ASF): isolate the pen, stop all pig movement and report to a veterinarian or the state veterinary service at once."
+  ],
+  "seeVetIf": [
+   "Sudden deaths in the herd"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "spleen"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "pancreas",
+  "name": "Pancreas",
+  "latin": "Pancreas",
+  "system": "organs",
+  "function": "Gland next to the small intestine that releases digestive enzymes and the hormones insulin and glucagon. Rarely a primary problem in pigs.",
+  "commonConditions": [
+   "Rarely diseased in pigs; may be affected by severe infections"
+  ],
+  "careTips": [
+   "Feed a balanced ration at regular times."
+  ],
+  "vetNotes": [
+   "Pig pancreas is used as a source of enzymes and was historically a source of insulin for people."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the pancreas."
+  ],
+  "safetyFlags": [
+   "No specific home treatments."
+  ],
+  "seeVetIf": [
+   "Persistent pale, greasy diarrhoea with weight loss"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pancreas"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "small-intestine",
+  "name": "Small intestine",
+  "latin": "Intestinum tenue",
+  "system": "organs",
+  "function": "A long tube (around 15–20 m in an adult) where most digestion and absorption happen.",
+  "commonConditions": [
+   "Piglet scours from E. coli, Clostridium perfringens, rotavirus and coccidiosis (Cystoisospora suis)",
+   "Porcine epidemic diarrhoea and TGE — rapid spread, high piglet deaths",
+   "Large roundworms (Ascaris suum)",
+   "Ileitis (Lawsonia intracellularis) in growers",
+   "Gut twist (sudden death)"
+  ],
+  "careTips": [
+   "Keep farrowing pens clean, dry and warm.",
+   "Make sure every piglet gets colostrum in the first hours.",
+   "Deworm on a schedule your vet advises."
+  ],
+  "vetNotes": [
+   "Scouring piglets dehydrate in hours — oral electrolytes and vet diagnosis are urgent.",
+   "Antibiotics and dewormers have meat withdrawal periods."
+  ],
+  "traditionalNotes": [
+   "Rice water and household charcoal are used locally for diarrhoea; they do not treat the cause."
+  ],
+  "safetyFlags": [
+   "Wash hands after handling scouring piglets — Salmonella and other germs can infect people."
+  ],
+  "seeVetIf": [
+   "Scouring piglets, especially if more than one litter",
+   "Blood in faeces",
+   "Pig straining with a swollen belly"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "small-intestine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "caecum",
+  "name": "Caecum",
+  "latin": "Caecum",
+  "system": "organs",
+  "function": "A blind-ended pouch where the small intestine joins the large intestine; gut bacteria ferment fibre here.",
+  "commonConditions": [
+   "Whipworm (Trichuris suis) — diarrhoea with blood and mucus",
+   "Swine dysentery and colitis also affect this area"
+  ],
+  "careTips": [
+   "Clean and dry pens and regular deworming reduce whipworm; eggs survive years in soil."
+  ],
+  "vetNotes": [
+   "Whipworm eggs need a long time in the environment, so outdoor and soil-floored pens are higher risk."
+  ],
+  "traditionalNotes": [
+   "Fibrous feeds support the fermenting bacteria here."
+  ],
+  "safetyFlags": [
+   "Not all dewormers work equally on whipworm — ask your vet."
+  ],
+  "seeVetIf": [
+   "Blood or mucus in faeces",
+   "Poor growth with diarrhoea"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "caecum"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "spiral-colon",
+  "name": "Spiral colon",
+  "latin": "Colon ascendens (ansa spiralis)",
+  "system": "organs",
+  "function": "The large intestine, coiled into a cone on the left side of the abdomen. It absorbs water and forms faeces.",
+  "commonConditions": [
+   "Swine dysentery (Brachyspira hyodysenteriae) — grey to bloody, mucous diarrhoea",
+   "Salmonellosis (can infect people)",
+   "Constipation in sows around farrowing",
+   "Rectal prolapse"
+  ],
+  "careTips": [
+   "Check faeces daily: firm, formed droppings are normal.",
+   "Give sows plenty of water and some fibre around farrowing to prevent constipation."
+  ],
+  "vetNotes": [
+   "Swine dysentery needs lab confirmation and herd-level treatment; observe withdrawal periods."
+  ],
+  "traditionalNotes": [
+   "Adding bran, chopped grass or other fibre is a traditional way to soften faeces in sows; low risk."
+  ],
+  "safetyFlags": [
+   "A prolapsed rectum must be kept clean and moist and seen by a vet quickly — other pigs may bite it."
+  ],
+  "seeVetIf": [
+   "Bloody or mucous diarrhoea",
+   "Rectal prolapse",
+   "Sow not passing faeces for over a day around farrowing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "spiral-colon"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "kidneys",
+  "name": "Kidneys",
+  "latin": "Renes",
+  "system": "organs",
+  "function": "Filter the blood to remove waste and balance water and salts. Pig kidneys are smooth and bean-shaped.",
+  "commonConditions": [
+   "Tiny haemorrhages (\"turkey-egg kidney\") in ASF and classical swine fever",
+   "Kidney infection (pyelonephritis) in sows after bladder infection",
+   "Leptospirosis (zoonotic)",
+   "Damage from mycotoxins (ochratoxin) in mouldy feed"
+  ],
+  "careTips": [
+   "Provide clean water at all times — low water intake leads to urinary infections in sows.",
+   "Keep rats away from feed and water (leptospirosis)."
+  ],
+  "vetNotes": [
+   "Leptospirosis causes abortions in sows and illness in people — wear gloves at farrowing and abortions."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the kidneys."
+  ],
+  "safetyFlags": [
+   "Do not handle aborted piglets or afterbirth with bare hands."
+  ],
+  "seeVetIf": [
+   "Blood or pus in urine",
+   "Sow losing weight with reduced appetite"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "kidneys"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "bladder",
+  "name": "Urinary bladder",
+  "latin": "Vesica urinaria",
+  "system": "organs",
+  "function": "Stores urine until it is passed.",
+  "commonConditions": [
+   "Cystitis in sows (e.g. Actinobaculum suis) — blood or pus in urine",
+   "Bladder stones (rare)"
+  ],
+  "careTips": [
+   "Make sure sows drink enough; check drinker flow rate.",
+   "Keep sow pens clean, especially behind the sow."
+  ],
+  "vetNotes": [
+   "Untreated cystitis can climb to the kidneys and cause sudden death in sows."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the bladder."
+  ],
+  "safetyFlags": [
+   "Any medicine given to a pig has a meat withdrawal period on the label — do not slaughter or sell the pig for meat until it has passed."
+  ],
+  "seeVetIf": [
+   "Blood or pus in urine",
+   "Straining to urinate"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "bladder"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "uterus-ovaries",
+  "name": "Uterus & ovaries",
+  "latin": "Uterus et ovaria",
+  "system": "organs",
+  "function": "The ovaries release eggs and the uterus — with two very long horns — carries the litter. Sows come into heat about every 21 days; pregnancy lasts about 114 days (3 months, 3 weeks, 3 days).",
+  "commonConditions": [
+   "Returning to heat after mating, small litters or abortions (PRRS, parvovirus, leptospirosis, ASF, heat stress)",
+   "Swollen red vulva in gilts from zearalenone (mouldy maize)",
+   "Difficult farrowing (dystocia)",
+   "Metritis — discharge and fever after farrowing"
+  ],
+  "careTips": [
+   "Record mating and expected farrowing dates.",
+   "Check for \"standing heat\" (sow stands still when you press on her back) for mating.",
+   "Move sows to a clean farrowing pen about a week before the due date."
+  ],
+  "vetNotes": [
+   "Normally piglets come every 15–20 minutes; long gaps with straining need help.",
+   "Vaccines against parvovirus and erysipelas are commonly used in breeding sows where available."
+  ],
+  "traditionalNotes": [
+   "Many farmers use the \"3-3-3\" rule to predict farrowing — it matches the true average of about 114 days."
+  ],
+  "safetyFlags": [
+   "Wear gloves when handling aborted piglets or afterbirth (leptospirosis, brucellosis).",
+   "Assisted farrowing needs clean, lubricated, gloved hands — infection follows dirty hands."
+  ],
+  "seeVetIf": [
+   "Straining for more than about an hour without a piglet",
+   "Smelly discharge or fever after farrowing",
+   "Several abortions in the herd"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "uterus-ovaries"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "testes",
+  "name": "Testes",
+  "latin": "Testes",
+  "system": "organs",
+  "function": "Produce sperm and male hormones in boars. Male piglets not kept for breeding are often castrated to prevent boar taint and aggression.",
+  "commonConditions": [
+   "Scrotal and inguinal hernias",
+   "Infection after castration",
+   "Reduced fertility in hot weather",
+   "Orchitis (e.g. Brucella suis — zoonotic)"
+  ],
+  "careTips": [
+   "Castration should be done early (ideally in the first week) by a trained person, with clean instruments and pain relief.",
+   "Give working boars shade and cooling — heat lowers sperm quality for weeks."
+  ],
+  "vetNotes": [
+   "Pain relief at castration is required by welfare codes in many countries.",
+   "Brucella suis causes infertility in pigs and serious illness in people."
+  ],
+  "traditionalNotes": [
+   "Traditional castration with unclean blades and ash on the wound is common; it carries a high infection risk."
+  ],
+  "safetyFlags": [
+   "Do not castrate piglets with scrotal swelling (possible hernia).",
+   "Do not put ash, mud or dung on castration wounds."
+  ],
+  "seeVetIf": [
+   "Swollen, hot or pus-filled castration wound",
+   "Swollen testicle in a boar"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "testes"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "heart",
+  "name": "Heart",
+  "latin": "Cor",
+  "system": "circulatory",
+  "function": "Pumps blood around the body. A resting adult pig's heart beats roughly 60–100 times a minute; piglets much faster. Best heard behind the left elbow.",
+  "commonConditions": [
+   "Mulberry heart disease (vitamin E/selenium deficiency) — sudden death in fast-growing pigs",
+   "Endocarditis (erysipelas, streptococci) — \"cauliflower\" growths on valves",
+   "Porcine stress syndrome",
+   "Pork tapeworm cysts in the heart muscle"
+  ],
+  "careTips": [
+   "Feed a complete ration with correct vitamin E and selenium; old or rancid feed loses vitamin E.",
+   "Handle pigs calmly, especially heavy pigs in hot weather."
+  ],
+  "vetNotes": [
+   "Selenium is toxic in excess — supplement only as advised by a vet or feed specialist."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the heart."
+  ],
+  "safetyFlags": [
+   "Never give selenium injections or supplements without veterinary advice."
+  ],
+  "seeVetIf": [
+   "Sudden deaths in growing pigs",
+   "Pig collapsing or very breathless after exercise"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "heart"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "aorta",
+  "name": "Aorta",
+  "latin": "Aorta",
+  "system": "circulatory",
+  "function": "The main artery leaving the heart, running along the underside of the spine and branching to all organs.",
+  "commonConditions": [
+   "Rarely diseased in pigs; may show haemorrhages in septicaemic diseases"
+  ],
+  "careTips": [
+   "No home care is specific to the aorta."
+  ],
+  "vetNotes": [
+   "Bleeding at slaughter relies on cutting the major vessels near the heart — done by trained slaughter staff."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the aorta."
+  ],
+  "safetyFlags": [
+   "No specific home treatments."
+  ],
+  "seeVetIf": [
+   "Unexplained sudden deaths"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "aorta"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "cranial-vena-cava",
+  "name": "Cranial vena cava",
+  "latin": "Vena cava cranialis",
+  "system": "circulatory",
+  "function": "The large vein returning blood from the head, neck and front legs to the heart. In pigs it is the standard site for taking blood samples, reached from the hollow beside the point of the breastbone.",
+  "commonConditions": [
+   "Injury from poor sampling technique"
+  ],
+  "careTips": [
+   "Blood sampling should be done by a vet or trained technician with the pig properly restrained."
+  ],
+  "vetNotes": [
+   "Sampling is usually done from the right side to reduce the risk of nerve injury; blood samples are vital for confirming ASF."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to this vein."
+  ],
+  "safetyFlags": [
+   "Untrained sampling can kill a pig or injure the handler."
+  ],
+  "seeVetIf": [
+   "Pig weak or breathless after blood sampling"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cranial-vena-cava"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "jugular-vein",
+  "name": "Jugular vein",
+  "latin": "Vena jugularis externa",
+  "system": "circulatory",
+  "function": "Veins on each side of the neck returning blood from the head. In pigs they lie deep under fat and cannot be seen or raised as in dogs or cattle.",
+  "commonConditions": [
+   "Haematoma after sampling"
+  ],
+  "careTips": [
+   "Leave neck blood sampling to trained people."
+  ],
+  "vetNotes": [
+   "Larger pigs are sampled via the jugular groove or cranial vena cava with longer needles."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to this vein."
+  ],
+  "safetyFlags": [
+   "Do not attempt neck injections into veins — this is not the intramuscular site."
+  ],
+  "seeVetIf": [
+   "Swelling in the neck after a procedure"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "jugular-vein"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "ear-veins",
+  "name": "Ear veins",
+  "latin": "Venae auriculares",
+  "system": "circulatory",
+  "function": "Veins clearly visible on the back of the ear in adult pigs, used by vets for small blood samples and intravenous injections.",
+  "commonConditions": [
+   "Bruising or haematoma after injections",
+   "Ear-tip death from blood clots (septicaemia, ergot)",
+   "Dark blue ears with poor circulation in ASF, PRRS and other diseases"
+  ],
+  "careTips": [
+   "Note ear colour in daily checks."
+  ],
+  "vetNotes": [
+   "The ear vein is easy to use in adult sows and boars for intravenous treatments."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the ear veins."
+  ],
+  "safetyFlags": [
+   "Fever with red or purple skin and sudden deaths can be African swine fever (ASF): isolate the pen, stop all pig movement and report to a veterinarian or the state veterinary service at once."
+  ],
+  "seeVetIf": [
+   "Blue or purple ears",
+   "Dry, blackened ear tips"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "ear-veins"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ },
+ {
+  "id": "lymph-nodes",
+  "name": "Lymph nodes",
+  "latin": "Lymphonodi",
+  "system": "circulatory",
+  "function": "Bean-shaped filters of the immune system spread through the body; easy to feel in the groin (inguinal nodes). Pig lymph nodes have an unusual \"inside-out\" structure.",
+  "commonConditions": [
+   "Dark red, blood-clot-like nodes in acute ASF",
+   "Jowl abscesses (streptococci) under the jaw",
+   "Tuberculosis lesions in jaw and gut nodes (can involve Mycobacterium bovis — zoonotic)",
+   "Enlarged nodes with circovirus disease (PCV2) in weaners"
+  ],
+  "careTips": [
+   "Feel the groin and under the jaw for enlarged nodes when handling pigs."
+  ],
+  "vetNotes": [
+   "Lymph nodes are key samples for ASF diagnosis and are examined in meat inspection."
+  ],
+  "traditionalNotes": [
+   "No common traditional practices specific to the lymph nodes."
+  ],
+  "safetyFlags": [
+   "Do not cut open swollen nodes — some infections spread to people."
+  ],
+  "seeVetIf": [
+   "Swellings under the jaw or in the groin",
+   "Wasting weaners with enlarged nodes"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lymph-nodes"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": []
+ }
+]

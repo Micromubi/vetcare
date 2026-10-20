@@ -1,0 +1,80 @@
+{
+ "id": "stifle",
+ "name": "Stifle (knee) joint",
+ "latin": "Articulatio genus",
+ "side": "Right pelvic limb",
+ "model": "regions/stifle.glb",
+ "intro": "The stifle is a compound joint: the femorotibial joint (femur on tibia, cushioned by two menisci) and the femoropatellar joint (patella gliding in the trochlear groove). It is the most commonly injured joint in dogs. Cranial cruciate ligament rupture and patellar luxation are the two leading orthopaedic problems in general practice.",
+ "groups": [
+  { "id": "bone", "name": "Bones", "color": "#dcccaa" },
+  { "id": "ligament", "name": "Ligaments", "color": "#e3e5e8" },
+  { "id": "meniscus", "name": "Menisci", "color": "#9e94db" },
+  { "id": "cartilage", "name": "Cartilage", "color": "#8ccbdb" },
+  { "id": "tendon", "name": "Tendons", "color": "#ecebe4" },
+  { "id": "muscle", "name": "Muscles", "color": "#a3363a" },
+  { "id": "fat", "name": "Fat pad", "color": "#f4dc8c" }
+ ],
+ "views": {
+  "lateral": { "dir": [0, 0, 1], "label": "Lateral" },
+  "medial": { "dir": [0, 0, -1], "label": "Medial" },
+  "cranial": { "dir": [1, 0, 0], "label": "Cranial" },
+  "caudal": { "dir": [-1, 0, 0], "label": "Caudal" },
+  "craniolateral": { "dir": [0.7, 0.2, 0.7], "label": "3/4" }
+ },
+ "structures": [
+  { "id": "femur", "group": "bone", "name": "Femur (distal end)", "latin": "Os femoris", "function": "Thigh bone. Its distal end carries the medial and lateral condyles, which roll and glide on the tibia, and the trochlea, the groove in which the patella runs.", "clinical": ["Distal femoral fractures in young dogs often involve the growth plate.", "A shallow trochlear groove predisposes to patellar luxation."] },
+  { "id": "tibia", "group": "bone", "name": "Tibia (proximal end)", "latin": "Tibia", "function": "Main bone of the lower leg. The tibial plateau (two condyles) bears the femoral condyles; the tibial tuberosity cranially anchors the patellar ligament.", "clinical": ["A steep tibial plateau increases strain on the cranial cruciate ligament; TPLO surgery levels it.", "Tibial tuberosity transposition is used to correct patellar luxation."] },
+  { "id": "fibula", "group": "bone", "name": "Fibula", "latin": "Fibula", "function": "Thin lateral bone of the lower leg. Its head is the distal attachment of the lateral collateral ligament.", "clinical": ["Rarely injured on its own; fractures usually accompany tibial fractures."] },
+  { "id": "patella", "group": "bone", "name": "Patella (kneecap)", "latin": "Patella", "function": "A large sesamoid bone in the quadriceps tendon. It increases the leverage of the quadriceps and glides in the femoral trochlea when the stifle bends and straightens.", "clinical": ["Medial patellar luxation is very common in small and toy breeds; lateral luxation occurs more in large breeds.", "Graded I–IV by how easily the patella leaves the groove."] },
+  { "id": "fabella_lateral", "group": "bone", "name": "Lateral fabella", "latin": "Os sesamoideum m. gastrocnemii laterale", "function": "Sesamoid bone in the lateral head of the gastrocnemius muscle, behind the lateral femoral condyle. Anchor point for the lateral femoropatellar ligament.", "clinical": ["Used as an anchor for the lateral fabello-tibial suture, a classic extracapsular repair of cruciate rupture.", "Can look displaced on X-rays after injury."] },
+  { "id": "fabella_medial", "group": "bone", "name": "Medial fabella", "latin": "Os sesamoideum m. gastrocnemii mediale", "function": "Sesamoid bone in the medial head of the gastrocnemius, behind the medial femoral condyle.", "clinical": ["Smaller and sometimes absent or fragmented on radiographs in normal dogs."] },
+  { "id": "lig_cruciate_cranial", "group": "ligament", "name": "Cranial cruciate ligament", "latin": "Lig. cruciatum craniale", "function": "Runs from the caudal, inner side of the lateral femoral condyle to the cranial intercondylar area of the tibia. Stops the tibia sliding forward under the femur (cranial drawer), limits inward rotation and prevents over-extension.", "clinical": ["Rupture is the commonest cause of hind-limb lameness in dogs; usually gradual degeneration rather than one trauma.", "Signs: lameness, joint swelling, sitting with the leg out to the side, positive drawer and tibial thrust tests.", "Often damages the medial meniscus as well.", "Surgery (TPLO, TTA, lateral suture) is usually recommended for dogs over about 15 kg."] },
+  { "id": "lig_cruciate_caudal", "group": "ligament", "name": "Caudal cruciate ligament", "latin": "Lig. cruciatum caudale", "function": "Runs from the inner side of the medial femoral condyle to the popliteal notch at the back of the tibia. Stops the tibia sliding backward (caudal drawer). Crosses the cranial cruciate ligament.", "clinical": ["Isolated rupture is rare in dogs; it is usually part of multi-ligament injury after major trauma."] },
+  { "id": "lig_collateral_lateral", "group": "ligament", "name": "Lateral collateral ligament", "latin": "Lig. collaterale laterale", "function": "From the lateral femoral epicondyle to the head of the fibula. Stops the stifle opening on the outside (varus) and limits inward rotation.", "clinical": ["Torn in stifle derangement injuries together with the cruciates."] },
+  { "id": "lig_collateral_medial", "group": "ligament", "name": "Medial collateral ligament", "latin": "Lig. collaterale mediale", "function": "From the medial femoral epicondyle to the medial surface of the proximal tibia. Fused to the joint capsule and the medial meniscus, so the medial meniscus moves less than the lateral.", "clinical": ["Because it holds the medial meniscus firmly, that meniscus is the one crushed when the cranial cruciate fails."] },
+  { "id": "lig_patellar", "group": "ligament", "name": "Patellar ligament", "latin": "Lig. patellae", "function": "The continuation of the quadriceps tendon from the patella to the tibial tuberosity. Transmits the pull of the quadriceps to straighten the stifle.", "clinical": ["The landmark used to judge patellar position and, in TTA surgery, the angle of the patellar ligament to the tibial plateau.", "Thickening (desmitis) can follow surgery."] },
+  { "id": "lig_femoropatellar_lateral", "group": "ligament", "name": "Lateral femoropatellar ligament", "latin": "Lig. femoropatellare laterale", "function": "Thin band from the lateral side of the patella to the lateral fabella; helps keep the patella centred in the trochlea.", "clinical": ["Stretched or torn in lateral patellar luxation; may be imbricated (tightened) surgically."] },
+  { "id": "lig_femoropatellar_medial", "group": "ligament", "name": "Medial femoropatellar ligament", "latin": "Lig. femoropatellare mediale", "function": "Thin band from the medial side of the patella to the medial fabella.", "clinical": ["Released or reconstructed during surgery for patellar luxation."] },
+  { "id": "lig_meniscotibial_cranial_lateral", "group": "ligament", "name": "Cranial ligament of the lateral meniscus", "latin": "Lig. meniscotibiale craniale menisci lateralis", "function": "Anchors the cranial horn of the lateral meniscus to the tibia, just in front of the cranial cruciate ligament.", "clinical": ["Visible during arthroscopy; a landmark for assessing the meniscus."] },
+  { "id": "lig_meniscofemoral", "group": "ligament", "name": "Meniscofemoral ligament", "latin": "Lig. meniscofemorale", "function": "Runs from the caudal horn of the lateral meniscus up to the medial femoral condyle, beside the caudal cruciate. It lets the lateral meniscus follow the femur.", "clinical": ["Explains why the lateral meniscus is injured far less often than the medial."] },
+  { "id": "meniscus_lateral", "group": "meniscus", "name": "Lateral meniscus", "latin": "Meniscus lateralis", "function": "C-shaped wedge of fibrocartilage between the lateral femoral and tibial condyles. Spreads load, deepens the joint and adds stability. More mobile than the medial meniscus.", "clinical": ["Rarely torn in dogs."] },
+  { "id": "meniscus_medial", "group": "meniscus", "name": "Medial meniscus", "latin": "Meniscus medialis", "function": "C-shaped fibrocartilage between the medial condyles; firmly attached to the medial collateral ligament and capsule.", "clinical": ["Its caudal horn is torn in many dogs with cranial cruciate rupture — a 'click' on walking or flexing.", "Torn parts are removed (meniscectomy) during cruciate surgery."] },
+  { "id": "cartilage_femoral_condyles", "group": "cartilage", "name": "Articular cartilage of the femoral condyles", "latin": "Cartilago articularis condylorum femoris", "function": "Smooth, slippery hyaline cartilage covering the weight-bearing surface of the femoral condyles.", "clinical": ["Wears and erodes in osteoarthritis, which follows almost every untreated cruciate rupture.", "Osteochondritis dissecans (OCD) of the lateral condyle occurs in young large breeds."] },
+  { "id": "cartilage_trochlea", "group": "cartilage", "name": "Articular cartilage of the trochlea", "latin": "Cartilago articularis trochleae femoris", "function": "Lines the trochlear groove in which the patella glides.", "clinical": ["Worn away by a luxating patella; trochleoplasty deepens the groove while preserving cartilage."] },
+  { "id": "cartilage_patella", "group": "cartilage", "name": "Articular cartilage of the patella", "latin": "Cartilago articularis patellae", "function": "Covers the joint (caudal) surface of the patella.", "clinical": ["Eroded in chronic patellar luxation."] },
+  { "id": "cartilage_tibial_plateau", "group": "cartilage", "name": "Articular cartilage of the tibial plateau", "latin": "Cartilago articularis condylorum tibiae", "function": "Covers the two tibial condyles where they meet the menisci and femur.", "clinical": ["Damaged when the meniscus is torn or removed."] },
+  { "id": "cartilage_parapatellar_lateral", "group": "cartilage", "name": "Lateral parapatellar fibrocartilage", "latin": "Fibrocartilago parapatellaris lateralis", "function": "A crescent of fibrocartilage along the lateral border of the patella that rides on the lateral trochlear ridge and widens the gliding surface.", "clinical": ["Part of the soft-tissue tension adjusted in patellar luxation surgery."] },
+  { "id": "tendon_quadriceps", "group": "tendon", "name": "Quadriceps tendon", "latin": "Tendo m. quadricipitis femoris", "function": "The common tendon of the four quadriceps heads; the patella is embedded in it.", "clinical": ["A malaligned quadriceps 'pull' (from bowed or twisted bones) is the root cause of most patellar luxations."] },
+  { "id": "muscle_quadriceps", "group": "muscle", "name": "Quadriceps femoris (distal part)", "latin": "M. quadriceps femoris", "function": "The main extensor of the stifle: straightens the knee for standing, walking and jumping.", "clinical": ["Wastes quickly when a dog stops using the leg — thigh muscle loss is an early sign of chronic lameness.", "Rehabilitation after cruciate surgery aims to rebuild it."] },
+  { "id": "tendon_long_digital_extensor", "group": "tendon", "name": "Tendon of origin of the long digital extensor", "latin": "Tendo originis m. extensoris digitorum longi", "function": "Starts in the extensor fossa of the lateral femoral condyle, crosses the joint inside the capsule and runs in the extensor groove of the tibia to its muscle.", "clinical": ["Can be avulsed (pulled off) with a bone fragment in young dogs; it is a landmark during lateral arthrotomy."] },
+  { "id": "muscle_long_digital_extensor", "group": "muscle", "name": "Long digital extensor muscle", "latin": "M. extensor digitorum longus", "function": "Lies on the craniolateral tibia; flexes the hock and extends the toes.", "clinical": ["Its tendon of origin is visible in surgical approaches to the lateral stifle."] },
+  { "id": "tendon_popliteus", "group": "tendon", "name": "Tendon of origin of the popliteus", "latin": "Tendo originis m. poplitei", "function": "Starts on the lateral femoral condyle beneath the lateral collateral ligament and winds to the back of the tibia; rotates the leg inward and supports the lateral joint.", "clinical": ["A small sesamoid bone may lie in this tendon — normal, not a fracture."] },
+  { "id": "fat_infrapatellar", "group": "fat", "name": "Infrapatellar fat pad", "latin": "Corpus adiposum infrapatellare", "function": "Pad of fat behind the patellar ligament that fills the space in front of the joint and cushions it.", "clinical": ["On X-rays, its dark triangle shrinks or disappears when the joint is swollen — the 'fat pad sign' of effusion, typical of cruciate disease."] }
+ ],
+ "conditions": [
+  {
+   "id": "ccl-rupture",
+   "name": "Cranial cruciate ligament rupture",
+   "summary": "The cranial cruciate ligament degenerates and tears, so the tibia slides forward under the femur when the dog bears weight. It is the most common cause of hind-limb lameness in dogs.",
+   "signs": ["Sudden or gradual hind-limb lameness", "Sitting with the affected leg pushed out to the side", "Swelling on the inside of the stifle (medial buttress) in chronic cases", "Thigh muscle loss", "A click when walking — often a torn medial meniscus"],
+   "test": "Cranial drawer test: with the femur held still, the tibia can be pushed forward. Press Play to see the drawer movement.",
+   "care": ["Strict rest and lead walks only until examined", "Weight control — overweight dogs rupture more often and recover worse", "Discuss surgery (TPLO, TTA, lateral suture) and physiotherapy with your vet"],
+   "seeVet": "Any hind-limb lameness lasting more than a few days, or sudden inability to bear weight.",
+   "effect": { "type": "rupture", "target": "lig_cruciate_cranial", "drawer": { "move": ["tibia", "fibula", "meniscus_lateral", "meniscus_medial", "cartilage_tibial_plateau", "lig_meniscotibial_cranial_lateral", "muscle_long_digital_extensor"], "axis": [1, 0, 0], "amount": 0.007 } },
+   "focus": ["lig_cruciate_cranial", "meniscus_medial", "tibia"]
+  },
+  {
+   "id": "patellar-luxation",
+   "name": "Medial patellar luxation",
+   "summary": "The patella slips out of the trochlear groove towards the inside of the leg, usually because the quadriceps pull is out of line. Very common in small and toy breeds.",
+   "signs": ["Skipping lameness: the dog holds the leg up for a few steps, then carries on", "Kicking the leg out to pop the patella back", "Bow-legged stance in severe cases"],
+   "test": "Grades I (luxates only when pushed) to IV (permanently out). Press Play to see the patella slip medially.",
+   "care": ["Keep the dog slim", "Avoid repeated jumping off furniture", "Surgery is advised for grades II–IV with lameness, to protect the cartilage"],
+   "seeVet": "Repeated skipping or a leg held up, especially in a young dog.",
+   "effect": { "type": "luxate", "move": ["patella", "cartilage_patella", "cartilage_parapatellar_lateral"], "axis": [0, 0, -1], "amount": 0.016, "rotate": 0.5 },
+   "focus": ["patella", "cartilage_trochlea", "lig_femoropatellar_medial"]
+  }
+ ],
+ "credits": "Bones: 'Wolf Skeleton' by Ahnaf Tauseef (CC BY), extracted and re-oriented. Soft tissues: modelled for VetCare 3D in Blender. Draft — awaiting review by a veterinary anatomist.",
+ "review": { "status": "draft", "reviewer": null, "reviewedAt": null, "note": "Draft for veterinary review." }
+}

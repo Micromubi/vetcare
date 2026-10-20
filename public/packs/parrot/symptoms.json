@@ -1,0 +1,214 @@
+[
+ {
+  "id": "fluffed-on-floor",
+  "label": "Fluffed up, sleepy or sitting on the cage floor",
+  "urgency": "emergency",
+  "systems": [
+   "integumentary",
+   "organs"
+  ],
+  "focus": [
+   "plumage",
+   "leg-muscles",
+   "liver"
+  ],
+  "advice": "Birds hide illness until they are very sick. Keep the bird warm, dark and quiet, lower perches and food/water to floor level, and see a vet today.",
+  "possibleCauses": [
+   "Severe infection (bacterial, chlamydia, fungal)",
+   "Egg binding",
+   "Poisoning (lead, zinc, fumes)",
+   "Liver or kidney failure"
+  ]
+ },
+ {
+  "id": "breathing-difficulty",
+  "label": "Tail bobbing, open-mouth breathing or breathing noises",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "air-sacs",
+   "lungs",
+   "trachea",
+   "syrinx"
+  ],
+  "advice": "Move the bird to fresh, clean air away from fumes, keep it calm and warm, and go to a vet now. Do not hold the chest.",
+  "possibleCauses": [
+   "Fume poisoning (PTFE, smoke, generator exhaust)",
+   "Aspergillosis",
+   "Pneumonia or air-sac infection",
+   "Inhaled seed",
+   "Egg or abdominal swelling pressing on air sacs"
+  ]
+ },
+ {
+  "id": "bleeding",
+  "label": "Bleeding (broken blood feather, nail, beak or wound)",
+  "urgency": "emergency",
+  "systems": [
+   "integumentary",
+   "circulatory"
+  ],
+  "focus": [
+   "remiges",
+   "feet-nails",
+   "beak",
+   "jugular-vein"
+  ],
+  "advice": "Apply gentle direct pressure with clean gauze (styptic powder or flour for a nail). If bleeding does not stop within a few minutes, or the wound is from a cat or dog, go to a vet immediately.",
+  "possibleCauses": [
+   "Broken blood feather",
+   "Nail cut too short",
+   "Beak injury",
+   "Bite from another animal"
+  ]
+ },
+ {
+  "id": "straining-egg",
+  "label": "Female straining, swollen belly or egg not passing",
+  "urgency": "emergency",
+  "systems": [
+   "organs",
+   "muscular"
+  ],
+  "focus": [
+   "gonads",
+   "cloaca",
+   "abdominal-muscles"
+  ],
+  "advice": "Keep her warm (around 30 °C) in a humid, quiet box and see a vet urgently. Do not try to remove the egg.",
+  "possibleCauses": [
+   "Egg binding",
+   "Egg yolk peritonitis",
+   "Low blood calcium"
+  ]
+ },
+ {
+  "id": "seizure-falling",
+  "label": "Seizure, trembling or falling off the perch",
+  "urgency": "emergency",
+  "systems": [
+   "organs",
+   "skeletal"
+  ],
+  "focus": [
+   "brain",
+   "femur",
+   "ventriculus"
+  ],
+  "advice": "Place the bird in a padded box on a towel in a dark, quiet place to prevent injury and go to a vet straight away.",
+  "possibleCauses": [
+   "Low blood calcium (common in African greys)",
+   "Lead or zinc poisoning",
+   "Head trauma",
+   "Liver disease",
+   "Atherosclerosis"
+  ]
+ },
+ {
+  "id": "vomiting-whole-seeds",
+  "label": "Vomiting, or whole undigested seeds in droppings",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "crop",
+   "proventriculus",
+   "ventriculus"
+  ],
+  "advice": "See a vet within 24 hours (sooner if the bird is weak). Note: regurgitating to a mirror or person with head bobbing is normal courtship.",
+  "possibleCauses": [
+   "Proventricular dilatation disease (avian bornavirus)",
+   "Crop infection",
+   "Heavy-metal poisoning",
+   "Foreign body"
+  ]
+ },
+ {
+  "id": "droppings-change",
+  "label": "Change in droppings (colour, wateriness, blood)",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "intestine",
+   "cloaca",
+   "liver",
+   "kidneys"
+  ],
+  "advice": "Keep a fresh sample on clean paper and contact a vet within a day. Blood or black droppings, or a bird that is also fluffed up, is an emergency.",
+  "possibleCauses": [
+   "Bacterial enteritis",
+   "Liver disease (lime-green urates)",
+   "Psittacosis",
+   "Kidney disease (excess urine)",
+   "Stress or juicy food (temporary extra urine)"
+  ]
+ },
+ {
+  "id": "feather-damage",
+  "label": "Feather plucking, bald patches or abnormal feathers",
+  "urgency": "soon",
+  "systems": [
+   "integumentary"
+  ],
+  "focus": [
+   "plumage",
+   "powder-down",
+   "remiges"
+  ],
+  "advice": "Book an avian vet check within the next week (sooner if skin is broken) to rule out medical causes before working on behaviour and environment.",
+  "possibleCauses": [
+   "Behavioural stress or boredom",
+   "PBFD",
+   "Poor diet",
+   "Skin infection",
+   "Hormonal behaviour"
+  ]
+ },
+ {
+  "id": "nasal-eye-discharge",
+  "label": "Sneezing, nasal discharge or swelling around the eye",
+  "urgency": "soon",
+  "systems": [
+   "organs",
+   "integumentary"
+  ],
+  "focus": [
+   "cere",
+   "infraorbital-sinus",
+   "eyes"
+  ],
+  "advice": "See a vet within 1–2 days; keep the bird warm and away from smoke and dust. Breathing difficulty makes it an emergency.",
+  "possibleCauses": [
+   "Sinusitis",
+   "Vitamin A deficiency",
+   "Chlamydiosis",
+   "Irritants such as smoke and dust"
+  ]
+ },
+ {
+  "id": "overgrown-beak-nails",
+  "label": "Overgrown beak or nails",
+  "urgency": "monitor",
+  "systems": [
+   "integumentary"
+  ],
+  "focus": [
+   "beak",
+   "feet-nails",
+   "liver"
+  ],
+  "advice": "Provide chewing materials and varied perches and book a routine vet check; overgrowth can point to liver disease or poor diet. Do not cut the beak at home.",
+  "possibleCauses": [
+   "Lack of wear",
+   "Liver disease",
+   "Malnutrition",
+   "PBFD",
+   "Old injury"
+  ]
+ }
+]

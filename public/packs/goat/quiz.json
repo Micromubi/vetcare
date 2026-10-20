@@ -1,0 +1,160 @@
+[
+ {
+  "id": "q1",
+  "prompt": "What does the FAMACHA eyelid score detect?",
+  "options": [
+   "Pink eye infection",
+   "Anaemia from barber's pole worm",
+   "Liver fluke",
+   "Vitamin A deficiency"
+  ],
+  "correct": 1,
+  "explanation": "FAMACHA compares inner-eyelid colour with a card to detect anaemia caused by Haemonchus contortus. It does not detect other worms.",
+  "focus": [
+   "eyes-conjunctiva",
+   "abomasum"
+  ]
+ },
+ {
+  "id": "q2",
+  "prompt": "Which side of the goat's belly swells first with bloat?",
+  "options": [
+   "Right",
+   "Left",
+   "Both equally",
+   "Under the chest"
+  ],
+  "correct": 1,
+  "explanation": "The rumen fills most of the left abdomen, so bloat shows as a tight, drum-like left flank.",
+  "focus": [
+   "rumen",
+   "abdominal-wall"
+  ]
+ },
+ {
+  "id": "q3",
+  "prompt": "Goats have no upper front teeth. What do the lower incisors bite against?",
+  "options": [
+   "The tongue",
+   "The upper canines",
+   "The dental pad",
+   "The hard palate only at the back"
+  ],
+  "correct": 2,
+  "explanation": "A tough dental pad replaces upper incisors; lower incisors press against it to tear leaves.",
+  "focus": [
+   "dental-pad-incisors"
+  ]
+ },
+ {
+  "id": "q4",
+  "prompt": "A castrated male goat is straining and dribbling urine. What is most likely?",
+  "options": [
+   "Constipation",
+   "Urinary stones blocking the urethra",
+   "Normal behaviour",
+   "Heat stress"
+  ],
+  "correct": 1,
+  "explanation": "Urinary calculi often lodge in the urethral process or sigmoid flexure — an emergency.",
+  "focus": [
+   "urethra",
+   "bladder"
+  ]
+ },
+ {
+  "id": "q5",
+  "prompt": "When should a newborn kid first drink colostrum?",
+  "options": [
+   "Within 1–2 hours of birth",
+   "After 24 hours",
+   "Only after the placenta is passed",
+   "When it is 3 days old"
+  ],
+  "correct": 0,
+  "explanation": "Kids are born without antibodies; absorption of colostrum antibodies falls rapidly after the first hours.",
+  "focus": [
+   "abomasum",
+   "udder-teats"
+  ]
+ },
+ {
+  "id": "q6",
+  "prompt": "Which of these is notifiable and prevented by vaccination?",
+  "options": [
+   "Orf",
+   "Foot scald",
+   "PPR (peste des petits ruminants)",
+   "Wattle cysts"
+  ],
+  "correct": 2,
+  "explanation": "PPR is a notifiable viral disease; vaccination gives long-lasting protection.",
+  "focus": [
+   "lungs",
+   "small-intestine"
+  ]
+ },
+ {
+  "id": "q7",
+  "prompt": "Which practice best slows dewormer resistance?",
+  "options": [
+   "Deworming every goat every month",
+   "Using half doses",
+   "Treating only goats that need it (FAMACHA, egg counts)",
+   "Switching dewormer each week"
+  ],
+  "correct": 2,
+  "explanation": "Leaving some goats untreated keeps susceptible worms in the population (refugia).",
+  "focus": [
+   "abomasum",
+   "eyes-conjunctiva"
+  ]
+ },
+ {
+  "id": "q8",
+  "prompt": "A thick, cheesy abscess just behind the jaw is typical of…",
+  "options": [
+   "Caseous lymphadenitis (CLA)",
+   "Bottle jaw",
+   "Mange",
+   "Pregnancy toxaemia"
+  ],
+  "correct": 0,
+  "explanation": "CLA abscesses form in superficial lymph nodes such as the mandibular and parotid nodes.",
+  "focus": [
+   "superficial-lymph-nodes"
+  ]
+ },
+ {
+  "id": "q9",
+  "prompt": "Which traditional bloat treatment is dangerous?",
+  "options": [
+   "Walking the goat",
+   "A stick in the mouth to encourage belching",
+   "Kerosene drench",
+   "Standing it with front feet uphill"
+  ],
+  "correct": 2,
+  "explanation": "Kerosene is toxic and easily inhaled; vegetable oil and keeping the goat moving are safer first aid.",
+  "focus": [
+   "rumen",
+   "lungs"
+  ]
+ },
+ {
+  "id": "q10",
+  "prompt": "Which disease can people catch from goats' birth fluids or raw milk?",
+  "options": [
+   "Brucellosis",
+   "Foot rot",
+   "Urinary calculi",
+   "White muscle disease"
+  ],
+  "correct": 0,
+  "explanation": "Brucellosis (and Q fever) spread by birth fluids and raw milk — wear gloves and boil milk.",
+  "focus": [
+   "uterus-ovaries",
+   "udder-teats"
+  ]
+ }
+]

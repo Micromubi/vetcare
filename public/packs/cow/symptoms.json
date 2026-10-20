@@ -1,0 +1,202 @@
+[
+ {
+  "id": "bloat",
+  "label": "Swollen, tight left flank; distress",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "rumen",
+   "abdominal-wall",
+   "oesophagus"
+  ],
+  "advice": "Stop feeding, keep the animal standing and walking gently with the front end uphill, and call a vet or animal health worker now.",
+  "possibleCauses": [
+   "Frothy bloat (legumes, lush pasture)",
+   "Free-gas bloat",
+   "Choke",
+   "Grain overload"
+  ]
+ },
+ {
+  "id": "sudden-death",
+  "label": "Sudden death, possibly with dark blood from nose, mouth or anus",
+  "urgency": "emergency",
+  "systems": [
+   "circulatory",
+   "organs"
+  ],
+  "focus": [
+   "spleen",
+   "hindquarter-muscles"
+  ],
+  "advice": "Do NOT open or move the carcass. Keep people, dogs and livestock away and report to a vet or the state veterinary service immediately.",
+  "possibleCauses": [
+   "Anthrax (notifiable, zoonotic)",
+   "Blackleg",
+   "Poisoning",
+   "Lightning strike"
+  ]
+ },
+ {
+  "id": "down-cow",
+  "label": "Cow down and unable to rise, especially around calving",
+  "urgency": "emergency",
+  "systems": [
+   "muscular",
+   "skeletal"
+  ],
+  "focus": [
+   "hindquarter-muscles",
+   "pelvis",
+   "uterus-ovaries"
+  ],
+  "advice": "Prop her upright on her chest on soft bedding, offer water, and call a vet now; milk fever responds quickly to treatment.",
+  "possibleCauses": [
+   "Milk fever (low calcium)",
+   "Calving injury or nerve damage",
+   "Toxic mastitis",
+   "Hip dislocation"
+  ]
+ },
+ {
+  "id": "difficult-calving",
+  "label": "Straining in labour with no progress for 30 minutes",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "uterus-ovaries",
+   "pelvis"
+  ],
+  "advice": "Call a vet now. Do not pull hard or use vehicles; keep the cow calm.",
+  "possibleCauses": [
+   "Oversized calf",
+   "Malpresentation (leg or head back, breech)",
+   "Twisted uterus",
+   "Narrow pelvis in a young heifer"
+  ]
+ },
+ {
+  "id": "mouth-foot-blisters",
+  "label": "Drooling with blisters in the mouth or on the feet, lameness",
+  "urgency": "emergency",
+  "systems": [
+   "organs",
+   "integumentary"
+  ],
+  "focus": [
+   "teeth-dental-pad",
+   "hooves",
+   "interdigital-space"
+  ],
+  "advice": "Isolate the animal, stop all movement and sales, and report to a vet — FMD is notifiable.",
+  "possibleCauses": [
+   "Foot-and-mouth disease",
+   "Bluetongue or other vesicular diseases",
+   "Mouth injury"
+  ]
+ },
+ {
+  "id": "cough-breathing",
+  "label": "Cough, fast or laboured breathing, fever",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "lungs",
+   "trachea"
+  ],
+  "advice": "Isolate the animal and call a vet today. Report suspected CBPP; do not move coughing cattle.",
+  "possibleCauses": [
+   "Contagious bovine pleuropneumonia (notifiable)",
+   "Pneumonia",
+   "Tuberculosis",
+   "Aspiration after drenching",
+   "Heat stress"
+  ]
+ },
+ {
+  "id": "red-urine-pale-gums",
+  "label": "Red or brown urine, pale or yellow gums, fever",
+  "urgency": "emergency",
+  "systems": [
+   "circulatory",
+   "organs"
+  ],
+  "focus": [
+   "kidneys",
+   "spleen",
+   "liver"
+  ],
+  "advice": "Call a vet now; blood-parasite diseases can kill within days.",
+  "possibleCauses": [
+   "Babesiosis (redwater)",
+   "Anaplasmosis",
+   "Leptospirosis",
+   "Trypanosomiasis",
+   "Plant poisoning"
+  ]
+ },
+ {
+  "id": "mastitis-milk",
+  "label": "Hot, swollen quarter or clots/blood in the milk",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "udder",
+   "teats"
+  ],
+  "advice": "Strip the quarter often and call a vet within 24 hours — immediately if the cow is off feed or down. Discard the milk.",
+  "possibleCauses": [
+   "Clinical mastitis",
+   "Teat injury",
+   "Udder bruising"
+  ]
+ },
+ {
+  "id": "calf-scour",
+  "label": "Calf with diarrhoea",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "small-intestine",
+   "caecum-colon"
+  ],
+  "advice": "Give calf oral rehydration solution between milk feeds and keep it warm. Call a vet within 24 h, or now if it stops sucking or cannot stand.",
+  "possibleCauses": [
+   "Infectious scours (E. coli, rotavirus, Cryptosporidium)",
+   "Coccidiosis",
+   "Salmonellosis",
+   "Lack of colostrum"
+  ]
+ },
+ {
+  "id": "off-feed-no-cud",
+  "label": "Eating less and not chewing cud for a day, otherwise bright",
+  "urgency": "monitor",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "rumen",
+   "reticulum",
+   "abomasum"
+  ],
+  "advice": "Check temperature, dung and the left flank; offer fresh roughage and water. Call a vet if it lasts over 24 hours, milk drops sharply or other signs appear.",
+  "possibleCauses": [
+   "Mild indigestion",
+   "Diet change",
+   "Early hardware disease",
+   "Displaced abomasum (fresh cows)",
+   "Early fever"
+  ]
+ }
+]

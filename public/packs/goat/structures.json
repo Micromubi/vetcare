@@ -1,0 +1,3807 @@
+[
+ {
+  "id": "skin-coat",
+  "name": "Skin & coat",
+  "latin": "Integumentum commune",
+  "system": "integumentary",
+  "function": "Protective barrier against germs, parasites and sun; controls body temperature; senses touch and pain. The coat is short and coarse in West African Dwarf goats and longer in some Sahel types.",
+  "commonConditions": [
+   "Mange (Sarcoptes, Demodex, Chorioptes mites)",
+   "Ticks and lice",
+   "Dermatophilosis (\"streptothricosis\") after rain and tick bites",
+   "Ringworm (can spread to people)",
+   "Wounds and fly strike (myiasis)"
+  ],
+  "careTips": [
+   "Run your hands over every goat weekly: feel for lumps, scabs, ticks and wounds.",
+   "A dull, rough, staring coat is an early sign of worms, poor feeding or illness.",
+   "Provide shade and a dry, clean house; wet bedding and mud favour skin infections."
+  ],
+  "vetNotes": [
+   "Skin scrapes find mange mites; crusts can be checked for Dermatophilus and ringworm.",
+   "Sarcoptic mange and ringworm are zoonotic — wear gloves when handling affected goats."
+  ],
+  "traditionalNotes": [
+   "Neem leaf preparations and sulphur mixed with palm oil are widely used on skin problems; evidence is limited and they do not replace diagnosis."
+  ],
+  "safetyFlags": [
+   "Never apply used engine oil, kerosene or petrol to the skin — they burn the skin and are absorbed and toxic.",
+   "Wear gloves when handling crusty or hairless patches (ringworm and mange can infect people)."
+  ],
+  "seeVetIf": [
+   "Spreading hair loss, thickened or crusted skin",
+   "Maggots in a wound",
+   "Heavy tick burden or many goats itching"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "skin-coat"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.18,
+     0.86,
+     0.01
+    ],
+    "scale": [
+     0.5,
+     0.26,
+     0.22
+    ],
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.32,
+     1.02,
+     0
+    ],
+    "to": [
+     0.56,
+     1.28,
+     -0.05
+    ],
+    "radius": 0.09,
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.62,
+     1.36,
+     -0.06
+    ],
+    "to": [
+     0.83,
+     1.16,
+     -0.15
+    ],
+    "radius": 0.06,
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.24,
+     0.5,
+     0.135
+    ],
+    "to": [
+     0.27,
+     0.06,
+     0.13
+    ],
+    "radius": 0.035,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.62,
+     0.45,
+     0.185
+    ],
+    "to": [
+     -0.56,
+     0.07,
+     0.2
+    ],
+    "radius": 0.035,
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.7,
+     0.5,
+     -0.12
+    ],
+    "to": [
+     -0.69,
+     0.06,
+     -0.13
+    ],
+    "radius": 0.035,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "horns",
+  "name": "Horns & horn buds",
+  "latin": "Cornua",
+  "system": "integumentary",
+  "function": "Keratin sheaths over a bony core that grows from the frontal bone. In adults the core is hollow and connects to the frontal sinus. Used for defence, display and heat loss.",
+  "commonConditions": [
+   "Broken horn (bleeds heavily; sinus exposed)",
+   "Horn growing into the head or eye",
+   "Scurs (partial regrowth after disbudding)",
+   "Fly strike at horn base wounds"
+  ],
+  "careTips": [
+   "Check that horn tips are not curving towards the face or neck.",
+   "Horned and polled/disbudded goats fed together can cause injuries — give enough feeder space.",
+   "Never tie or lead a goat by its horns alone; horns can break."
+  ],
+  "vetNotes": [
+   "Disbudding should be done by a vet or trained person in the first 1–2 weeks of life with pain relief; the kid skull is thin and overheating can cause brain injury.",
+   "Dehorning adults opens the frontal sinus and needs anaesthesia, haemorrhage control and fly protection."
+  ],
+  "traditionalNotes": [
+   "Caustic pastes are sometimes used on horn buds; they can burn the eyes and face of the kid and of other kids it rubs against."
+  ],
+  "safetyFlags": [
+   "A broken horn can expose the sinus — control bleeding with clean pressure and get help; flies will target the wound.",
+   "Do not cut ingrowing horns with a saw without a vet; the inner core bleeds and is sensitive."
+  ],
+  "seeVetIf": [
+   "Horn broken at the base or bleeding that will not stop",
+   "Horn tip pressing into skin or eye",
+   "Swelling, pus or discharge from the nose after horn injury (sinusitis)"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "horns"
+  ],
+  "color": "#8a7a66",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.66,
+      1.5,
+      0
+     ],
+     [
+      0.6,
+      1.55,
+      0.05
+     ],
+     [
+      0.52,
+      1.6,
+      0.15
+     ],
+     [
+      0.46,
+      1.59,
+      0.24
+     ],
+     [
+      0.44,
+      1.56,
+      0.28
+     ]
+    ],
+    "radius": 0.025,
+    "mirror": false
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.64,
+      1.49,
+      -0.1
+     ],
+     [
+      0.55,
+      1.53,
+      -0.12
+     ],
+     [
+      0.4,
+      1.6,
+      -0.125
+     ],
+     [
+      0.25,
+      1.59,
+      -0.13
+     ],
+     [
+      0.19,
+      1.55,
+      -0.125
+     ]
+    ],
+    "radius": 0.025,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "beard-wattles",
+  "name": "Beard & wattles",
+  "latin": "Barba et appendices colli",
+  "system": "integumentary",
+  "function": "The beard (most obvious in bucks) and wattles — small skin tassels on the throat of some goats — have no known vital function. Wattles contain cartilage and are inherited.",
+  "commonConditions": [
+   "Wattle cysts (fluid-filled, usually harmless)",
+   "Beard staining from urine in rutting bucks",
+   "Lice and mites hiding in the beard"
+  ],
+  "careTips": [
+   "A fluid swelling at the base of a wattle in a kid is often a congenital wattle cyst — have a vet confirm it.",
+   "Check under the beard for skin infection in bucks during the breeding season."
+  ],
+  "vetNotes": [
+   "Wattle cysts must be distinguished from abscesses (caseous lymphadenitis) before any lancing; the parotid and mandibular lymph nodes sit nearby."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not cut open lumps on the throat yourself — a CLA abscess spreads infection to the whole herd."
+  ],
+  "seeVetIf": [
+   "A firm lump that grows or contains thick pus",
+   "Wounds or maggots in the beard area"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "beard-wattles"
+  ],
+  "color": "#5a4a3c",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.77,
+     1.08,
+     -0.12
+    ],
+    "to": [
+     0.77,
+     0.98,
+     -0.12
+    ],
+    "radius": 0.025,
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.62,
+     1.08,
+     0.02
+    ],
+    "scale": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.61,
+     1.1,
+     -0.15
+    ],
+    "scale": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "ear-pinna",
+  "name": "Ears",
+  "latin": "Auricula",
+  "system": "integumentary",
+  "function": "Collect sound and help release heat; the inner ear canal is a common place for ticks and mites. Breeds vary from erect (WAD) to long and drooping (Sahel, Red Sokoto).",
+  "commonConditions": [
+   "Ear ticks",
+   "Psoroptic ear mites (head shaking, crust)",
+   "Torn ear tags and infection",
+   "Sunburn or frostbite of ear tips"
+  ],
+  "careTips": [
+   "Check inside both ears for ticks weekly, especially in the rainy season.",
+   "Place ear tags in the middle third of the ear, between the cartilage ribs, with clean equipment."
+  ],
+  "vetNotes": [
+   "Head tilt with ear discharge may be middle/inner ear infection; listeriosis can look similar — vet examination needed."
+  ],
+  "traditionalNotes": [
+   "Hand-removing ticks is a sensible traditional practice; grasp the tick close to the skin and pull steadily."
+  ],
+  "safetyFlags": [
+   "Never pour kerosene or hot oil into the ear."
+  ],
+  "seeVetIf": [
+   "Head tilt, circling or a drooping ear with facial paralysis",
+   "Discharge or bad smell from the ear"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "ear-pinna"
+  ],
+  "color": "#c9a07a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.67,
+      1.42,
+      0.03
+     ],
+     [
+      0.74,
+      1.36,
+      0.1
+     ],
+     [
+      0.8,
+      1.3,
+      0.13
+     ]
+    ],
+    "radius": 0.02,
+    "mirror": false
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.6,
+      1.38,
+      -0.18
+     ],
+     [
+      0.59,
+      1.34,
+      -0.28
+     ],
+     [
+      0.6,
+      1.31,
+      -0.31
+     ]
+    ],
+    "radius": 0.02,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "hooves",
+  "name": "Hooves (claws)",
+  "latin": "Ungulae",
+  "system": "integumentary",
+  "function": "Each foot has two weight-bearing claws of hard keratin plus two small dewclaws. The hoof wall grows continuously and the sole and heel take the load.",
+  "commonConditions": [
+   "Overgrown hooves",
+   "Foot rot (Dichelobacter nodosus) — foul smell, separation of horn",
+   "Foot scald (interdigital dermatitis)",
+   "Hoof abscess",
+   "White line disease"
+  ],
+  "careTips": [
+   "Trim hooves every 4–8 weeks, or when the wall folds over the sole; goats kept on soft ground need more frequent trimming.",
+   "Keep pens and paths dry; provide rocks or rough concrete to help natural wear.",
+   "Quarantine bought-in goats and check feet before mixing with the herd."
+  ],
+  "vetNotes": [
+   "Persistent lameness in several goats suggests contagious foot rot — a herd-level plan (trimming, footbaths, culling chronic cases) is needed.",
+   "Follow the label milk and meat withdrawal periods for every drug; many products are not licensed for goats, and off-label use needs a vet-set (usually longer) withdrawal."
+  ],
+  "traditionalNotes": [
+   "Wood ash and salt are sometimes packed onto foot sores; they can irritate raw tissue and do not treat foot rot."
+  ],
+  "safetyFlags": [
+   "Stop trimming when the sole turns pink — bleeding means you have cut too deep.",
+   "Formalin footbaths are hazardous to people and animals; copper sulphate is toxic to sheep and pollutes soil — use only with advice."
+  ],
+  "seeVetIf": [
+   "Lameness lasting more than 2 days",
+   "Several goats lame at once or a foul smell from feet",
+   "Swelling above the hoof or a goat walking on its knees"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "hooves"
+  ],
+  "color": "#3e342c",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.29,
+     0.025,
+     0.13
+    ],
+    "scale": [
+     0.035,
+     0.022,
+     0.025
+    ],
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.51,
+     0.025,
+     0.19
+    ],
+    "scale": [
+     0.035,
+     0.022,
+     0.025
+    ],
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.67,
+     0.025,
+     -0.13
+    ],
+    "scale": [
+     0.035,
+     0.022,
+     0.025
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "udder-teats",
+  "name": "Udder & teats",
+  "latin": "Mamma et papillae",
+  "system": "integumentary",
+  "function": "Two mammary glands (halves), each with one teat, produce colostrum and milk. Supported by ligaments; bucks have small rudimentary teats.",
+  "commonConditions": [
+   "Mastitis (clinical and subclinical; gangrenous \"blue bag\")",
+   "Orf scabs on teats from suckling kids",
+   "Teat injuries and extra (supernumerary) teats",
+   "Uneven udder halves"
+  ],
+  "careTips": [
+   "Check both halves daily in lactating does: heat, hardness, swelling or a doe refusing kids are early signs.",
+   "Milk with clean dry hands; strip the first squirts into a dark cup to look for clots.",
+   "Make sure kids suckle both sides; a full, hard half can mean the doe or kid has a problem."
+  ],
+  "vetNotes": [
+   "The California Mastitis Test is less reliable in goats than cows because goat milk normally has higher cell counts.",
+   "Gangrenous mastitis (cold, blue-black udder) is an emergency and can kill the doe.",
+   "Follow the label milk and meat withdrawal periods for every drug; many products are not licensed for goats, and off-label use needs a vet-set (usually longer) withdrawal."
+  ],
+  "traditionalNotes": [
+   "Warm compresses and frequent stripping are traditional and sensible supportive care for a hard udder.",
+   "Shea butter or palm oil is used to soften cracked teats; keep it clean."
+  ],
+  "safetyFlags": [
+   "Milk from does under treatment must be discarded for the full withdrawal period.",
+   "Raw goat milk can carry brucellosis and Q fever — boil or pasteurise milk for people."
+  ],
+  "seeVetIf": [
+   "Hot, hard, painful or cold blue udder",
+   "Clots, blood or watery milk",
+   "Doe off feed with a swollen udder"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "udder-teats"
+  ],
+  "color": "#e9b8a8",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.5,
+     0.74,
+     0
+    ],
+    "scale": [
+     0.06,
+     0.04,
+     0.08
+    ],
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.48,
+     0.71,
+     0.04
+    ],
+    "scale": [
+     0.015,
+     0.015,
+     0.015
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "scent-glands",
+  "name": "Scent glands",
+  "latin": "Glandulae cornuales",
+  "system": "integumentary",
+  "function": "Sebaceous glands just behind and inside the horn base; most active in bucks during the breeding season and responsible for the strong \"buck\" smell that stimulates does.",
+  "commonConditions": [
+   "Strong odour that taints milk if bucks are housed beside milking does",
+   "Skin infection around the glands"
+  ],
+  "careTips": [
+   "House bucks away from milking does and the milking area to avoid tainted milk.",
+   "Disbudding by a vet can include the scent glands if requested."
+  ],
+  "vetNotes": [
+   "Removal of scent glands in adult bucks is a surgical procedure needing anaesthesia."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never try to burn or cut out scent glands yourself."
+  ],
+  "seeVetIf": [
+   "Swelling or discharge behind the horns"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "scent-glands"
+  ],
+  "color": "#7a5a3c",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.6,
+     1.43,
+     0
+    ],
+    "scale": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.58,
+     1.43,
+     -0.11
+    ],
+    "scale": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "skull",
+  "name": "Skull & jaw",
+  "latin": "Cranium et mandibula",
+  "system": "skeletal",
+  "function": "Protects the brain, eyes and sinuses; carries the horn cores and the lower jaw with its teeth. The frontal sinus is large and extends into the horn core in adults.",
+  "commonConditions": [
+   "Sinusitis after dehorning or horn injury",
+   "Lumpy jaw and jaw abscesses",
+   "Fractured jaw from fighting",
+   "\"Bottle jaw\" — soft fluid swelling under the jaw (a sign of anaemia, not a bone problem)"
+  ],
+  "careTips": [
+   "Feel along both sides of the jaw: hard lumps can be tooth root abscesses, soft fluid under the chin suggests worms (bottle jaw).",
+   "Kids' skulls are thin; handle the head gently and avoid head butting by people."
+  ],
+  "vetNotes": [
+   "Bottle jaw is caused by low blood protein, most often from barber's pole worm (Haemonchus) — check FAMACHA scores."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not lance lumps on the jaw — they may be CLA abscesses."
+  ],
+  "seeVetIf": [
+   "Soft swelling under the jaw",
+   "Hard lump on the jaw with drooling or difficulty chewing",
+   "Nasal discharge from one side with bad smell"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "skull"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.63,
+     1.36,
+     -0.07
+    ],
+    "scale": [
+     0.09,
+     0.08,
+     0.08
+    ],
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.68,
+     1.27,
+     -0.09
+    ],
+    "to": [
+     0.84,
+     1.16,
+     -0.15
+    ],
+    "radius": 0.045,
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.62,
+     1.2,
+     -0.07
+    ],
+    "to": [
+     0.84,
+     1.12,
+     -0.15
+    ],
+    "radius": 0.02,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "cervical-spine",
+  "name": "Neck vertebrae",
+  "latin": "Vertebrae cervicales",
+  "system": "skeletal",
+  "function": "Seven vertebrae give the long, flexible neck used to browse high leaves and reach around the body.",
+  "commonConditions": [
+   "Neck injuries from fighting or getting the head stuck in fences",
+   "Spinal abscess (often CLA) causing weakness"
+  ],
+  "careTips": [
+   "Use fencing and feeders that goats cannot put their heads through and get trapped."
+  ],
+  "vetNotes": [
+   "Progressive weakness of the legs in a young goat can be CAE (caprine arthritis encephalitis) or spinal abscess — vet diagnosis needed."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never pull a trapped goat by the head; free the fence instead."
+  ],
+  "seeVetIf": [
+   "Neck held stiffly, unable to raise or lower the head",
+   "Weakness or wobbling in the legs"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cervical-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.58,
+      1.33,
+      -0.05
+     ],
+     [
+      0.5,
+      1.24,
+      -0.02
+     ],
+     [
+      0.4,
+      1.13,
+      0
+     ],
+     [
+      0.3,
+      1.05,
+      0
+     ]
+    ],
+    "radius": 0.025,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "thoracic-spine",
+  "name": "Back vertebrae (withers)",
+  "latin": "Vertebrae thoracicae",
+  "system": "skeletal",
+  "function": "Thirteen vertebrae with tall spines form the withers; each carries a pair of ribs.",
+  "commonConditions": [
+   "Thin or wasting goats show prominent spines (worms, Johne's disease, CLA)",
+   "Back injuries"
+  ],
+  "careTips": [
+   "Use the spine and loin to judge body condition score (1 thin to 5 fat); aim for 2.5–3.5."
+  ],
+  "vetNotes": [
+   "Weight loss despite good feeding in an adult goat needs investigation for parasites, teeth problems, Johne's disease and CLA."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not sit or lean on goats' backs."
+  ],
+  "seeVetIf": [
+   "Rapid weight loss",
+   "Arched back with pain"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "thoracic-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.3,
+      1.05,
+      0
+     ],
+     [
+      0.15,
+      1.1,
+      0
+     ],
+     [
+      0,
+      1.08,
+      0.01
+     ],
+     [
+      -0.15,
+      1.07,
+      0.01
+     ]
+    ],
+    "radius": 0.025,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "lumbar-spine",
+  "name": "Loin vertebrae",
+  "latin": "Vertebrae lumbales",
+  "system": "skeletal",
+  "function": "Six (sometimes seven) vertebrae with long sideways processes; the loin is the best place to score body condition.",
+  "commonConditions": [
+   "Thin loin in poorly fed or wormy goats",
+   "Back pain or injury"
+  ],
+  "careTips": [
+   "Body-condition score by pressing on the loin behind the last rib: you should feel the spine and side processes under a smooth layer of muscle and fat."
+  ],
+  "vetNotes": [
+   "Goats lay fat internally around organs before under the skin; a goat can look thin but carry internal fat."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Score by feel, not by looking at the belly — a full rumen hides poor condition."
+  ],
+  "seeVetIf": [
+   "Body condition below 2 in any adult",
+   "Weakness in the hind legs"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lumbar-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.15,
+      1.07,
+      0.01
+     ],
+     [
+      -0.3,
+      1.08,
+      0.01
+     ],
+     [
+      -0.42,
+      1.09,
+      0.01
+     ]
+    ],
+    "radius": 0.028,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "sacrum-tail",
+  "name": "Sacrum & tail",
+  "latin": "Os sacrum et vertebrae caudales",
+  "system": "skeletal",
+  "function": "The fused sacrum joins the spine to the pelvis; the short tail vertebrae follow. Ligaments either side of the tail head relax before kidding.",
+  "commonConditions": [
+   "Tail fly strike when the rear is soiled with diarrhoea",
+   "Tail injuries"
+  ],
+  "careTips": [
+   "Watch the ligaments either side of the tail head soften in late pregnancy — a sign kidding is close (often within 12–24 hours).",
+   "Soiled rear ends mean diarrhoea — check the herd for worms or coccidiosis."
+  ],
+  "vetNotes": [
+   "Tail docking is not routinely needed in goats."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Keep the rear clean in hot weather — flies lay eggs on soiled hair."
+  ],
+  "seeVetIf": [
+   "Maggots around the tail or vulva",
+   "Persistent soiling with diarrhoea"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "sacrum-tail"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.42,
+      1.09,
+      0.01
+     ],
+     [
+      -0.55,
+      1.09,
+      0.01
+     ],
+     [
+      -0.68,
+      1.07,
+      0
+     ],
+     [
+      -0.78,
+      1.07,
+      0
+     ],
+     [
+      -0.85,
+      1.13,
+      0
+     ]
+    ],
+    "radius": 0.025,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "rib-cage",
+  "name": "Ribs & sternum",
+  "latin": "Costae et sternum",
+  "system": "skeletal",
+  "function": "Thirteen pairs of ribs and the breastbone protect the heart and lungs and give a barrel shape to hold the large rumen.",
+  "commonConditions": [
+   "Rib fractures from butting or crushing",
+   "Breastbone (sternal) abscesses and pressure sores"
+  ],
+  "careTips": [
+   "Feel the ribs and the brisket (sternum) when body-condition scoring.",
+   "Provide enough space at feeders and in houses to reduce butting injuries."
+  ],
+  "vetNotes": [
+   "Painful breathing after an injury can mean broken ribs or pleuritis."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Lift goats under the chest and rear, not by one leg or the horns."
+  ],
+  "seeVetIf": [
+   "Painful, laboured breathing after an injury",
+   "Swelling over the breastbone"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "rib-cage"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.1,
+      1.05,
+      0.06
+     ],
+     [
+      0.12,
+      0.88,
+      0.21
+     ],
+     [
+      0.16,
+      0.65,
+      0.06
+     ]
+    ],
+    "radius": 0.015,
+    "mirror": true
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.08,
+      1.05,
+      0.06
+     ],
+     [
+      -0.06,
+      0.9,
+      0.22
+     ],
+     [
+      0.02,
+      0.66,
+      0.08
+     ]
+    ],
+    "radius": 0.015,
+    "mirror": true
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.25,
+      1.05,
+      0.06
+     ],
+     [
+      0.28,
+      0.85,
+      0.18
+     ],
+     [
+      0.3,
+      0.7,
+      0.05
+     ]
+    ],
+    "radius": 0.015,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.36,
+     0.72,
+     0
+    ],
+    "to": [
+     0.06,
+     0.6,
+     0
+    ],
+    "radius": 0.025,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "scapula",
+  "name": "Shoulder blade",
+  "latin": "Scapula",
+  "system": "skeletal",
+  "function": "Flat bone attached to the body by muscles only (no collar bone); links the foreleg to the trunk.",
+  "commonConditions": [
+   "Shoulder lameness and injuries",
+   "Prescapular lymph node swelling (CLA) just in front of it"
+  ],
+  "careTips": [
+   "The space in front of the shoulder is where you feel the prescapular lymph node.",
+   "Loose skin behind the shoulder is a common site for under-the-skin vaccine injections."
+  ],
+  "vetNotes": [
+   "Inject vaccines in the neck or behind the shoulder, not in the leg, to protect meat value and nerves."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Use clean needles for every animal or group to avoid spreading blood-borne disease and abscesses."
+  ],
+  "seeVetIf": [
+   "Lump in front of the shoulder",
+   "Foreleg lameness with shoulder pain"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "scapula"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.17,
+     1.07,
+     0.15
+    ],
+    "to": [
+     0.32,
+     0.77,
+     0.16
+    ],
+    "radius": 0.035,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "humerus",
+  "name": "Upper foreleg bone",
+  "latin": "Humerus",
+  "system": "skeletal",
+  "function": "Upper arm bone between shoulder and elbow; lies close against the chest wall.",
+  "commonConditions": [
+   "Fractures (rare; usually from trauma)",
+   "Elbow arthritis (CAE)"
+  ],
+  "careTips": [
+   "Handle and restrain goats calmly to avoid falls and leg fractures."
+  ],
+  "vetNotes": [
+   "Swollen joints in adult goats can be caprine arthritis encephalitis (CAE) — blood tests are available."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never splint a leg so tight that the foot swells or goes cold."
+  ],
+  "seeVetIf": [
+   "Goat not bearing weight on a foreleg",
+   "Swollen, hot elbow or shoulder"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "humerus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.32,
+     0.75,
+     0.15
+    ],
+    "to": [
+     0.22,
+     0.57,
+     0.14
+    ],
+    "radius": 0.03,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "radius-ulna",
+  "name": "Forearm bones",
+  "latin": "Radius et ulna",
+  "system": "skeletal",
+  "function": "Forearm bones between elbow and knee (carpus); the ulna is partly fused to the radius in goats.",
+  "commonConditions": [
+   "Fractures in kids (often heal well with vet splinting)",
+   "Bent legs from mineral deficiency in fast-growing kids"
+  ],
+  "careTips": [
+   "Feed balanced minerals (calcium, phosphorus, vitamin D through sunlight) to growing kids."
+  ],
+  "vetNotes": [
+   "Lower-leg fractures in kids can often be splinted by a vet; delay worsens outcome."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Keep a fractured leg still and get help; do not try to straighten it."
+  ],
+  "seeVetIf": [
+   "Leg dangling or at an abnormal angle",
+   "Bowed legs in kids"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "radius-ulna"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.22,
+     0.54,
+     0.135
+    ],
+    "to": [
+     0.255,
+     0.35,
+     0.135
+    ],
+    "radius": 0.022,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "carpus",
+  "name": "Knee (carpus)",
+  "latin": "Carpus",
+  "system": "skeletal",
+  "function": "The goat's \"knee\" on the foreleg is the wrist joint: two rows of small bones that bend forward when the goat kneels.",
+  "commonConditions": [
+   "Big knees: CAE arthritis in adults",
+   "Calluses from kneeling to graze (often from sore feet)",
+   "Joint ill in young kids (navel infection spreading to joints)"
+  ],
+  "careTips": [
+   "A goat grazing on its knees usually has sore feet or worn joints — check the hooves.",
+   "Dip newborn kids' navels to prevent joint ill."
+  ],
+  "vetNotes": [
+   "Joint ill in kids needs prompt antibiotics from a vet; delay causes permanent joint damage."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not ignore swollen joints in kids under 1 month."
+  ],
+  "seeVetIf": [
+   "Swollen, hot knee in a kid",
+   "Goat repeatedly walking on its knees"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "carpus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.255,
+     0.32,
+     0.135
+    ],
+    "scale": [
+     0.026,
+     0.026,
+     0.026
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "cannon-bones",
+  "name": "Cannon bones",
+  "latin": "Ossa metacarpalia et metatarsalia",
+  "system": "skeletal",
+  "function": "Long fused bones below the knee (front) and hock (rear); they carry body weight to the digits.",
+  "commonConditions": [
+   "Fractures from legs trapped in fences or slatted floors"
+  ],
+  "careTips": [
+   "Check slatted floors and fences for gaps that can trap legs."
+  ],
+  "vetNotes": [
+   "Cannon fractures in kids often heal with prompt vet casting."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never leave a goat with a trapped leg to struggle — free it quickly and calmly."
+  ],
+  "seeVetIf": [
+   "Leg swollen, bent or not bearing weight"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cannon-bones"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.255,
+     0.29,
+     0.135
+    ],
+    "to": [
+     0.26,
+     0.13,
+     0.13
+    ],
+    "radius": 0.016,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.63,
+     0.36,
+     0.185
+    ],
+    "to": [
+     -0.55,
+     0.13,
+     0.19
+    ],
+    "radius": 0.016,
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.73,
+     0.36,
+     -0.12
+    ],
+    "to": [
+     -0.71,
+     0.13,
+     -0.13
+    ],
+    "radius": 0.016,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "digits",
+  "name": "Pasterns & toe bones",
+  "latin": "Phalanges",
+  "system": "skeletal",
+  "function": "Each foot has two main toes (each with three phalanges inside the claw) and two small dewclaws behind.",
+  "commonConditions": [
+   "Deep toe infection when foot rot or abscess is neglected",
+   "Joint infection of the toe"
+  ],
+  "careTips": [
+   "Good hoof trimming keeps the toe bones aligned and reduces strain on tendons."
+  ],
+  "vetNotes": [
+   "A single swollen toe with severe lameness may need drainage, antibiotics or toe amputation by a vet.",
+   "Follow the label milk and meat withdrawal periods for every drug; many products are not licensed for goats, and off-label use needs a vet-set (usually longer) withdrawal."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not cut into a swollen toe yourself."
+  ],
+  "seeVetIf": [
+   "Swelling above the hoof",
+   "Severe lameness on one foot"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "digits"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.26,
+     0.11,
+     0.13
+    ],
+    "to": [
+     0.285,
+     0.04,
+     0.13
+    ],
+    "radius": 0.016,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.55,
+     0.11,
+     0.19
+    ],
+    "to": [
+     -0.52,
+     0.04,
+     0.2
+    ],
+    "radius": 0.016,
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.71,
+     0.11,
+     -0.13
+    ],
+    "to": [
+     -0.68,
+     0.04,
+     -0.13
+    ],
+    "radius": 0.016,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "pelvis",
+  "name": "Pelvis",
+  "latin": "Pelvis",
+  "system": "skeletal",
+  "function": "Bony ring joining the hind legs to the spine; forms the birth canal and supports the bladder and uterus.",
+  "commonConditions": [
+   "Difficult kidding if the doe was bred too young or too small",
+   "Pelvic injury from falls"
+  ],
+  "careTips": [
+   "Breed does once they reach about 60–70% of adult weight, not by age alone.",
+   "Hip bones (pin and hook bones) help judge body condition."
+  ],
+  "vetNotes": [
+   "Kids too big for the pelvis need assisted delivery or caesarean by a vet."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not pull hard on a stuck kid; get skilled help after 30 minutes of strong straining without progress."
+  ],
+  "seeVetIf": [
+   "Doe straining over 30 minutes with no kid",
+   "Hind-leg weakness after a fall"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pelvis"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.45,
+     1.05,
+     0.09
+    ],
+    "to": [
+     -0.7,
+     0.95,
+     0.06
+    ],
+    "radius": 0.03,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.55,
+     0.86,
+     0
+    ],
+    "to": [
+     -0.7,
+     0.88,
+     0
+    ],
+    "radius": 0.03,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "femur",
+  "name": "Thigh bone",
+  "latin": "Femur",
+  "system": "skeletal",
+  "function": "Longest bone of the body, from hip to stifle; surrounded by heavy hindquarter muscle.",
+  "commonConditions": [
+   "Fractures (trauma, dog attacks)",
+   "Hip dislocation"
+  ],
+  "careTips": [
+   "Protect goats from dogs with secure night housing."
+  ],
+  "vetNotes": [
+   "Femur fractures need vet assessment; kids may be repaired, adults sometimes not."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Keep injured goats quiet and confined while you get help."
+  ],
+  "seeVetIf": [
+   "Hind leg not bearing weight",
+   "Dog bite wounds on the thighs"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "femur"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.6,
+     0.9,
+     0.14
+    ],
+    "to": [
+     -0.48,
+     0.64,
+     0.17
+    ],
+    "radius": 0.03,
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.63,
+     0.9,
+     -0.09
+    ],
+    "to": [
+     -0.53,
+     0.64,
+     -0.12
+    ],
+    "radius": 0.03,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "stifle",
+  "name": "Stifle (knee) & kneecap",
+  "latin": "Articulatio genus et patella",
+  "system": "skeletal",
+  "function": "The true knee of the hind leg, with the kneecap (patella) in front; it bends forward like the human knee.",
+  "commonConditions": [
+   "Cruciate ligament injury",
+   "Patellar luxation (kneecap slipping)",
+   "Arthritis (CAE)"
+  ],
+  "careTips": [
+   "Watch for a goat holding a hind leg slightly up or swinging it outward."
+  ],
+  "vetNotes": [
+   "Stifle swellings in adult goats should be tested for CAE."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not exercise a goat with a sudden hind-leg lameness until checked."
+  ],
+  "seeVetIf": [
+   "Swollen hind knee",
+   "Sudden hind-leg lameness"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "stifle"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.47,
+     0.62,
+     0.175
+    ],
+    "scale": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.52,
+     0.62,
+     -0.12
+    ],
+    "scale": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "tibia",
+  "name": "Shin bone",
+  "latin": "Tibia",
+  "system": "skeletal",
+  "function": "Main bone of the lower hind leg between stifle and hock; the fibula is reduced to a small remnant.",
+  "commonConditions": [
+   "Fractures"
+  ],
+  "careTips": [
+   "Handle kids by the body, not by the hind legs."
+  ],
+  "vetNotes": [
+   "Lower-leg fractures in kids often heal with a vet-fitted splint."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never pick up a goat by one hind leg."
+  ],
+  "seeVetIf": [
+   "Hind leg swollen or at an abnormal angle"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tibia"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.49,
+     0.6,
+     0.18
+    ],
+    "to": [
+     -0.645,
+     0.42,
+     0.185
+    ],
+    "radius": 0.022,
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.54,
+     0.6,
+     -0.12
+    ],
+    "to": [
+     -0.73,
+     0.42,
+     -0.12
+    ],
+    "radius": 0.022,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "hock",
+  "name": "Hock (tarsus)",
+  "latin": "Tarsus",
+  "system": "skeletal",
+  "function": "The ankle joint of the hind leg, pointing backwards; the Achilles tendon attaches to the point of the hock.",
+  "commonConditions": [
+   "Hock sores in goats lying on hard floors",
+   "Tendon injuries",
+   "Arthritis"
+  ],
+  "careTips": [
+   "Provide dry bedding on concrete floors to prevent hock sores."
+  ],
+  "vetNotes": [
+   "Sickle hocks and weak pasterns reduce working life — consider when choosing breeding stock."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not bandage over open hock wounds without cleaning first."
+  ],
+  "seeVetIf": [
+   "Swollen or open sore on the hock",
+   "Dropped hock after an injury"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "hock"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.65,
+     0.39,
+     0.185
+    ],
+    "scale": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.74,
+     0.39,
+     -0.12
+    ],
+    "scale": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "masticatory-muscles",
+  "name": "Jaw & cheek muscles",
+  "latin": "Musculi masticatorii",
+  "system": "muscular",
+  "function": "Masseter and cheek muscles grind fibrous feed with side-to-side jaw movement, both when eating and when chewing the cud.",
+  "commonConditions": [
+   "Tetanus (\"lockjaw\") after wounds, castration or disbudding",
+   "Muscle wasting with long-term tooth problems"
+  ],
+  "careTips": [
+   "A healthy goat spends many hours a day chewing its cud — watch for it at rest.",
+   "Vaccinate against tetanus (often combined with enterotoxaemia: CDT vaccine)."
+  ],
+  "vetNotes": [
+   "Stiff jaw, raised tail and a sawhorse stance after a wound suggest tetanus — an emergency."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not try to force-feed a goat that cannot open its mouth."
+  ],
+  "seeVetIf": [
+   "Stiffness, unable to open the mouth, or third eyelid showing",
+   "Not chewing cud for a day"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "masticatory-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.68,
+     1.23,
+     0.01
+    ],
+    "scale": [
+     0.05,
+     0.06,
+     0.03
+    ],
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.66,
+     1.22,
+     -0.16
+    ],
+    "scale": [
+     0.05,
+     0.06,
+     0.03
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "neck-muscles",
+  "name": "Neck muscles",
+  "latin": "Musculi colli",
+  "system": "muscular",
+  "function": "Raise, lower and turn the head and neck; the side of the neck is a common, vet-recommended injection site.",
+  "commonConditions": [
+   "Injection-site abscesses and lumps",
+   "Neck injury from fighting"
+  ],
+  "careTips": [
+   "Give injections in the neck or behind the shoulder with clean needles; avoid the hind leg (meat cut) and the hip (sciatic nerve)."
+  ],
+  "vetNotes": [
+   "Neck injections reduce carcass damage; follow label route (under the skin or into muscle).",
+   "Follow the label milk and meat withdrawal periods for every drug; many products are not licensed for goats, and off-label use needs a vet-set (usually longer) withdrawal."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never reuse a needle that has been on the ground or in another sick animal."
+  ],
+  "seeVetIf": [
+   "Hard, hot swelling at an injection site",
+   "Neck held stiffly"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "neck-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.54,
+     1.28,
+     -0.03
+    ],
+    "to": [
+     0.3,
+     1.04,
+     0
+    ],
+    "radius": 0.08,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "epaxial-muscles",
+  "name": "Back & loin muscles",
+  "latin": "Musculi epaxiales",
+  "system": "muscular",
+  "function": "Long muscles either side of the spine that extend the back and power climbing and jumping; the loin is a prime meat cut.",
+  "commonConditions": [
+   "Wasting with worms, poor feed or chronic disease",
+   "White muscle disease (selenium/vitamin E deficiency) in kids"
+  ],
+  "careTips": [
+   "Feel the loin muscle each month: it should be rounded, not hollow.",
+   "Use a goat mineral supplement suited to your area."
+  ],
+  "vetNotes": [
+   "Stiff, weak kids that cannot stand or suckle may have white muscle disease; selenium/vitamin E injection is vet-advised."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Selenium overdose is toxic — never inject or feed extra selenium without vet advice."
+  ],
+  "seeVetIf": [
+   "Kids stiff, trembling or unable to stand",
+   "Visible muscle loss over the back"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "epaxial-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.22,
+     1.1,
+     0.06
+    ],
+    "to": [
+     -0.52,
+     1.1,
+     0.06
+    ],
+    "radius": 0.05,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "abdominal-wall",
+  "name": "Belly wall muscles",
+  "latin": "Musculi abdominis",
+  "system": "muscular",
+  "function": "Layers of muscle that support the heavy rumen and pregnant uterus. On the left side behind the last rib is the paralumbar fossa (\"hunger hollow\"), where the rumen can be felt.",
+  "commonConditions": [
+   "Hernias (umbilical in kids, ventral in old does)",
+   "Ventral swelling from fluid (anaemia, heart failure)"
+  ],
+  "careTips": [
+   "Look at the left hunger hollow: sunken = empty, flat = normal, bulging = bloat.",
+   "Place your fist in the left hollow to feel rumen movements (1–3 per minute)."
+  ],
+  "vetNotes": [
+   "Puncturing the left flank to release bloat gas must be done by a vet or trained person except in a life-threatening emergency."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never stab the flank with a knife — it can cause fatal peritonitis."
+  ],
+  "seeVetIf": [
+   "Left side bulging and tight like a drum",
+   "New swelling on the belly"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "abdominal-wall"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0,
+     0.63,
+     0.17
+    ],
+    "to": [
+     -0.3,
+     0.68,
+     0.17
+    ],
+    "radius": 0.04,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.05,
+     0.59,
+     0
+    ],
+    "to": [
+     -0.35,
+     0.62,
+     0
+    ],
+    "radius": 0.03,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "gluteals",
+  "name": "Rump muscles",
+  "latin": "Musculi glutei",
+  "system": "muscular",
+  "function": "Large muscles over the hip that drive the hind legs forward and power jumping.",
+  "commonConditions": [
+   "Nerve damage from injections given in the rump",
+   "Muscle wasting with lameness"
+  ],
+  "careTips": [
+   "Avoid injecting into the rump or hind leg; the sciatic nerve runs here."
+  ],
+  "vetNotes": [
+   "Injection-induced sciatic nerve damage causes knuckling of the hind foot."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not inject into the rump or back of the thigh."
+  ],
+  "seeVetIf": [
+   "Hind foot knuckling after an injection"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "gluteals"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.58,
+     1.06,
+     0.1
+    ],
+    "scale": [
+     0.1,
+     0.06,
+     0.06
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "hamstrings",
+  "name": "Hindquarter muscles",
+  "latin": "Musculi femoris caudales",
+  "system": "muscular",
+  "function": "Muscles at the back and front of the thigh that straighten the hip, bend the stifle and give the leg its meat.",
+  "commonConditions": [
+   "Bite wounds from dogs",
+   "Abscesses from injections"
+  ],
+  "careTips": [
+   "The hindquarter is the most valuable meat cut — keep injections out of it."
+  ],
+  "vetNotes": [
+   "Deep thigh wounds from dog bites need vet cleaning, antibiotics and tetanus cover.",
+   "Follow the label milk and meat withdrawal periods for every drug; many products are not licensed for goats, and off-label use needs a vet-set (usually longer) withdrawal."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Puncture wounds from bites look small but are deep — get them checked."
+  ],
+  "seeVetIf": [
+   "Bite or puncture wounds",
+   "Swelling or pus in the thigh"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "hamstrings"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.68,
+     0.98,
+     0.12
+    ],
+    "to": [
+     -0.62,
+     0.62,
+     0.17
+    ],
+    "radius": 0.05,
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.7,
+     0.98,
+     -0.07
+    ],
+    "to": [
+     -0.69,
+     0.62,
+     -0.11
+    ],
+    "radius": 0.05,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "diaphragm",
+  "name": "Diaphragm",
+  "latin": "Diaphragma",
+  "system": "muscular",
+  "function": "Dome-shaped muscle between chest and abdomen; the main breathing muscle. The rumen and reticulum sit right behind it.",
+  "commonConditions": [
+   "Breathing difficulty when the rumen is bloated and presses forward",
+   "Traumatic reticulitis (wire penetrating forward) — less common in goats than cattle"
+  ],
+  "careTips": [
+   "Keep wire, nails and plastic away from feed and browse areas."
+  ],
+  "vetNotes": [
+   "Severe bloat squeezes the lungs through the diaphragm — this is why bloat kills quickly."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "A bloated goat that is struggling to breathe is an emergency."
+  ],
+  "seeVetIf": [
+   "Open-mouth breathing with a swollen left side"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "diaphragm"
+  ],
+  "color": "#b0453f",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0,
+     0.84,
+     0.01
+    ],
+    "scale": [
+     0.03,
+     0.22,
+     0.2
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "brain",
+  "name": "Brain",
+  "latin": "Encephalon",
+  "system": "organs",
+  "function": "Controls movement, behaviour, senses and body functions.",
+  "commonConditions": [
+   "Polioencephalomalacia (thiamine deficiency): star-gazing, blindness",
+   "Listeriosis (circling, facial paralysis; from spoiled silage)",
+   "Rabies (rare, fatal, zoonotic)",
+   "Heartwater (tick-borne; nervous signs)",
+   "Enterotoxaemia (convulsions, sudden death)"
+  ],
+  "careTips": [
+   "Never feed mouldy or spoiled feed or silage.",
+   "Avoid sudden diet changes and grain overload.",
+   "Control Amblyomma ticks to reduce heartwater."
+  ],
+  "vetNotes": [
+   "Polio responds to early thiamine (vitamin B1) injections given by a vet; delay causes permanent brain damage.",
+   "Treat any goat with unexplained nervous signs as a possible rabies case — avoid contact with saliva and call a vet."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not put your hand in the mouth of a goat with nervous signs (rabies risk)."
+  ],
+  "seeVetIf": [
+   "Star-gazing, blindness, circling, head pressing or seizures",
+   "Facial droop or drooling"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "brain"
+  ],
+  "color": "#e8b8b0",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.6,
+     1.38,
+     -0.06
+    ],
+    "scale": [
+     0.06,
+     0.045,
+     0.045
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "eyes-conjunctiva",
+  "name": "Eyes & eyelids (FAMACHA)",
+  "latin": "Oculus et conjunctiva",
+  "system": "organs",
+  "function": "Eyes give wide vision for spotting danger. The pink lining of the lower eyelid (conjunctiva) shows blood colour and is used for FAMACHA anaemia scoring.",
+  "commonConditions": [
+   "Anaemia from barber's pole worm (pale eyelids)",
+   "Pink eye (infectious keratoconjunctivitis)",
+   "Eye and nose discharge with PPR",
+   "Grass seeds and thorns in the eye",
+   "Inturned eyelids (entropion) in newborn kids"
+  ],
+  "careTips": [
+   "FAMACHA check: press the upper lid down, pull the lower lid down, and compare the colour with the card — 1–2 red/pink is good, 4–5 pale/white needs deworming and a vet.",
+   "Check every 2–4 weeks in the rainy season, every goat.",
+   "Wipe eye discharge with clean water and a separate cloth for each goat."
+  ],
+  "vetNotes": [
+   "FAMACHA only detects anaemia from Haemonchus (barber's pole worm); it does not detect other worms or other causes of anaemia.",
+   "Get FAMACHA training and use only genuine colour cards."
+  ],
+  "traditionalNotes": [
+   "Breast milk, salt water or crushed leaves are sometimes put in sore eyes; these can spread infection and damage the eye."
+  ],
+  "safetyFlags": [
+   "Never put powders, pepper or herbal juices into the eye.",
+   "Pink eye spreads quickly — isolate affected goats and wash hands."
+  ],
+  "seeVetIf": [
+   "Pale or white eyelids (FAMACHA 4–5)",
+   "Cloudy, painful or closed eye",
+   "Eye and nose discharge with fever or mouth sores (possible PPR)"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "eyes-conjunctiva"
+  ],
+  "color": "#3b4a5c",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.7,
+     1.37,
+     0.02
+    ],
+    "scale": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.67,
+     1.37,
+     -0.16
+    ],
+    "scale": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "dental-pad-incisors",
+  "name": "Dental pad & teeth",
+  "latin": "Pulvinus dentalis et dentes",
+  "system": "organs",
+  "function": "Goats have no upper front teeth: lower incisors bite against a hard upper dental pad. Adults have 32 teeth (8 lower incisors, 24 cheek teeth); kids have 20 milk teeth. Front teeth are used to estimate age.",
+  "commonConditions": [
+   "Broken or lost incisors in old goats (\"broken mouth\")",
+   "Tooth root abscesses",
+   "Overshot/undershot jaw (inherited)",
+   "Orf scabs on lips and gums"
+  ],
+  "careTips": [
+   "Age by permanent incisor pairs: 1st pair ~1–1.5 years, 2nd ~1.5–2 years, 3rd ~2.5–3 years, 4th (full mouth) ~3.5–4 years — a rough guide only.",
+   "Old goats losing teeth need softer, chopped feed."
+  ],
+  "vetNotes": [
+   "The incisors should meet the front edge of the dental pad; a misaligned jaw is inherited — do not breed from affected animals.",
+   "Back teeth are hard to see; drooling or quidding (dropping feed) needs a vet check."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Goats bite down hard with their back teeth — never put fingers far into the mouth."
+  ],
+  "seeVetIf": [
+   "Dropping feed, drooling or weight loss with good appetite",
+   "Swelling on the jaw"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "dental-pad-incisors"
+  ],
+  "color": "#fbf7ee",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.84,
+     1.14,
+     -0.1
+    ],
+    "to": [
+     0.86,
+     1.13,
+     -0.17
+    ],
+    "radius": 0.02,
+    "mirror": false
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.66,
+      1.2,
+      -0.02
+     ],
+     [
+      0.78,
+      1.15,
+      -0.1
+     ]
+    ],
+    "radius": 0.015,
+    "mirror": false
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.64,
+      1.19,
+      -0.13
+     ],
+     [
+      0.76,
+      1.15,
+      -0.18
+     ]
+    ],
+    "radius": 0.015,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "trachea",
+  "name": "Windpipe",
+  "latin": "Trachea",
+  "system": "organs",
+  "function": "Carries air from the throat to the lungs; it runs along the underside of the neck next to the oesophagus.",
+  "commonConditions": [
+   "Inhalation pneumonia from drenching too fast or forcing liquid into the mouth",
+   "Coughing with lungworms or pneumonia"
+  ],
+  "careTips": [
+   "Drench slowly from the side of the mouth with the head level — never raise the nose high or pour into the nostrils."
+  ],
+  "vetNotes": [
+   "Medicine or oil that enters the windpipe causes severe, often fatal pneumonia."
+  ],
+  "traditionalNotes": [
+   "Nose-drenching (pouring liquids into the nostrils) is a dangerous traditional practice."
+  ],
+  "safetyFlags": [
+   "Never pour any liquid into a goat's nose.",
+   "Stop drenching if the goat coughs or struggles."
+  ],
+  "seeVetIf": [
+   "Coughing or breathing difficulty after drenching",
+   "Noisy breathing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "trachea"
+  ],
+  "color": "#e7c9b5",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.6,
+      1.12,
+      -0.05
+     ],
+     [
+      0.5,
+      0.98,
+      -0.02
+     ],
+     [
+      0.38,
+      0.92,
+      0
+     ],
+     [
+      0.22,
+      0.92,
+      0
+     ]
+    ],
+    "radius": 0.02,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "oesophagus",
+  "name": "Oesophagus (gullet)",
+  "latin": "Oesophagus",
+  "system": "organs",
+  "function": "Muscular tube on the left side of the neck that carries food to the rumen and brings cud back up for re-chewing; also lets rumen gas escape by belching.",
+  "commonConditions": [
+   "Choke (blocked by cassava peel, mango seed, corn cob or plastic)",
+   "Free-gas bloat when the gullet is blocked"
+  ],
+  "careTips": [
+   "Chop roots and fruits (cassava, mango, yam peel) before feeding.",
+   "Keep plastic bags out of reach."
+  ],
+  "vetNotes": [
+   "Choke with drooling and bloat is an emergency; a vet can pass a stomach tube."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never push objects down the throat with a stick — it can tear the gullet."
+  ],
+  "seeVetIf": [
+   "Drooling, retching or repeated swallowing",
+   "Bloat with a visible lump in the left side of the neck"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "oesophagus"
+  ],
+  "color": "#d58b7e",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.6,
+      1.16,
+      -0.06
+     ],
+     [
+      0.5,
+      1.03,
+      -0.06
+     ],
+     [
+      0.38,
+      0.98,
+      -0.04
+     ],
+     [
+      0.2,
+      0.98,
+      -0.02
+     ],
+     [
+      0.02,
+      0.9,
+      -0.05
+     ]
+    ],
+    "radius": 0.014,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "lungs",
+  "name": "Lungs",
+  "latin": "Pulmones",
+  "system": "organs",
+  "function": "Exchange oxygen and carbon dioxide; also help cool the body by panting in heat. Normal resting breathing is about 15–30 breaths per minute.",
+  "commonConditions": [
+   "Pneumonia (Mannheimia, Pasteurella, Mycoplasma)",
+   "PPR pneumonia",
+   "Contagious caprine pleuropneumonia (CCPP; notifiable)",
+   "Lungworms",
+   "Inhalation pneumonia after drenching"
+  ],
+  "careTips": [
+   "Provide houses with good airflow but no draughts at goat height; avoid crowding.",
+   "Count breaths at rest by watching the flank for one minute."
+  ],
+  "vetNotes": [
+   "Pneumonia with high fever in several goats needs urgent vet diagnosis — PPR and CCPP are notifiable.",
+   "Follow the label milk and meat withdrawal periods for every drug; many products are not licensed for goats, and off-label use needs a vet-set (usually longer) withdrawal."
+  ],
+  "traditionalNotes": [
+   "Steam inhalation with eucalyptus or scent leaf is sometimes used; it may ease breathing but does not treat infection."
+  ],
+  "safetyFlags": [
+   "Do not lift or drench a goat that is struggling to breathe."
+  ],
+  "seeVetIf": [
+   "Fast or open-mouth breathing, cough with fever",
+   "Several goats coughing at once"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lungs"
+  ],
+  "color": "#ef9fa6",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.16,
+     0.92,
+     0.12
+    ],
+    "scale": [
+     0.17,
+     0.15,
+     0.09
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "rumen",
+  "name": "Rumen",
+  "latin": "Rumen",
+  "system": "organs",
+  "function": "The largest stomach compartment, filling most of the left side of the abdomen. Microbes ferment leaves and grass into energy, protein and B vitamins, producing gas that is belched out.",
+  "commonConditions": [
+   "Frothy bloat (lush legumes, wet leaves)",
+   "Free-gas bloat (choke)",
+   "Grain overload / acidosis",
+   "Plastic bags (impaction)",
+   "Rumen stasis with illness"
+  ],
+  "careTips": [
+   "Feed plenty of browse, hay and roughage; introduce grain, cassava and kitchen waste gradually over 2–3 weeks.",
+   "Do not turn hungry goats onto lush legumes or wet pasture.",
+   "Feel or listen to the left side: 1–3 rumen movements per minute is normal."
+  ],
+  "vetNotes": [
+   "Grain overload causes acidosis, dehydration and can kill within a day.",
+   "Frothy bloat is treated with anti-foaming agents; vets may pass a stomach tube."
+  ],
+  "traditionalNotes": [
+   "Small amounts of vegetable oil (groundnut or palm oil) are traditionally drenched for bloat; oils do break up froth and vets use them too, but drenching risks inhalation."
+  ],
+  "safetyFlags": [
+   "Never drench kerosene, petrol or detergent for bloat — they are toxic and burn the gut and lungs.",
+   "Keep plastic and rope away; goats eat them."
+  ],
+  "seeVetIf": [
+   "Left side swollen and tight",
+   "No cud chewing or rumen movement for 12+ hours",
+   "Grain or feed store break-in"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "rumen"
+  ],
+  "color": "#c9a07a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.17,
+     0.92,
+     -0.1
+    ],
+    "scale": [
+     0.22,
+     0.12,
+     0.13
+    ],
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.22,
+     0.72,
+     -0.06
+    ],
+    "scale": [
+     0.22,
+     0.11,
+     0.14
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "reticulum",
+  "name": "Reticulum (honeycomb)",
+  "latin": "Reticulum",
+  "system": "organs",
+  "function": "Small front compartment with a honeycomb lining, lying against the diaphragm; it mixes feed, traps heavy objects and pushes cud back up.",
+  "commonConditions": [
+   "Foreign bodies (wire, nails)",
+   "Part of bloat and rumen stasis"
+  ],
+  "careTips": [
+   "Clear wire, nails and sharp metal from housing and feed."
+  ],
+  "vetNotes": [
+   "Hardware disease is less common in goats than cattle because they are selective eaters, but still occurs."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not feed from floors littered with metal or plastic."
+  ],
+  "seeVetIf": [
+   "Arched back, grunting and reluctance to move after eating"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "reticulum"
+  ],
+  "color": "#d1a080",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.07,
+     0.7,
+     -0.03
+    ],
+    "scale": [
+     0.05,
+     0.07,
+     0.08
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "omasum",
+  "name": "Omasum (manyplies)",
+  "latin": "Omasum",
+  "system": "organs",
+  "function": "Small, round compartment with many leaf-like folds that absorb water and minerals before food enters the true stomach. Sits on the right, low, behind the reticulum.",
+  "commonConditions": [
+   "Impaction with very dry, poor-quality feed and little water"
+  ],
+  "careTips": [
+   "Provide clean water at all times, especially when feeding dry-season crop residues."
+  ],
+  "vetNotes": [
+   "Omasal impaction is uncommon; usually part of general digestive failure."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never restrict water in the dry season."
+  ],
+  "seeVetIf": [
+   "Dry, small, hard droppings with no appetite"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "omasum"
+  ],
+  "color": "#b88a6a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0,
+     0.8,
+     0.12
+    ],
+    "scale": [
+     0.06,
+     0.06,
+     0.06
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "abomasum",
+  "name": "Abomasum (true stomach)",
+  "latin": "Abomasum",
+  "system": "organs",
+  "function": "The acid \"true stomach\" that digests food like a human stomach; lies low on the right floor of the abdomen. In milk-fed kids it is the main working stomach.",
+  "commonConditions": [
+   "Barber's pole worm (Haemonchus contortus) sucks blood here",
+   "Abomasal bloat in bottle-fed kids",
+   "Ulcers"
+  ],
+  "careTips": [
+   "Feed bottle kids small, regular meals at body temperature with clean equipment.",
+   "Use FAMACHA and faecal egg counts to target deworming."
+  ],
+  "vetNotes": [
+   "Haemonchus is the most important parasite of goats in humid West Africa; resistance to common dewormers is widespread."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not overfeed milk to hungry kids in one large meal."
+  ],
+  "seeVetIf": [
+   "Kid with swollen belly after milk feeding",
+   "Pale eyelids with bottle jaw"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "abomasum"
+  ],
+  "color": "#d98880",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.04,
+     0.65,
+     0.02
+    ],
+    "to": [
+     -0.2,
+     0.66,
+     0.15
+    ],
+    "radius": 0.05,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "small-intestine",
+  "name": "Small intestine",
+  "latin": "Intestinum tenue",
+  "system": "organs",
+  "function": "Long tube on the right side that digests and absorbs nutrients from the stomachs.",
+  "commonConditions": [
+   "Enterotoxaemia (Clostridium perfringens type D; \"overeating disease\")",
+   "Coccidiosis (kids 3 weeks–5 months)",
+   "Worms (Trichostrongylus, tapeworm)",
+   "Kid diarrhoea (E. coli, Cryptosporidium, rotavirus)"
+  ],
+  "careTips": [
+   "Vaccinate against enterotoxaemia and tetanus (CDT) and boost before kidding.",
+   "Keep kid pens clean and dry; raise feed and water off the floor to stop droppings contaminating them."
+  ],
+  "vetNotes": [
+   "Enterotoxaemia often causes sudden death; vaccination is the main protection.",
+   "Cryptosporidium causes kid diarrhoea and can infect people."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Wash hands after handling kids with diarrhoea (Cryptosporidium, Salmonella)."
+  ],
+  "seeVetIf": [
+   "Watery or bloody diarrhoea",
+   "Kid weak, cold or not suckling"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "small-intestine"
+  ],
+  "color": "#e5a594",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.25,
+     0.76,
+     0.15
+    ],
+    "scale": [
+     0.13,
+     0.09,
+     0.09
+    ],
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.42,
+     0.84,
+     0.12
+    ],
+    "scale": [
+     0.07,
+     0.07,
+     0.07
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "caecum-colon",
+  "name": "Caecum & colon",
+  "latin": "Caecum et colon",
+  "system": "organs",
+  "function": "The large intestine absorbs water and forms the normal dry pellet droppings; the spiral colon lies on the right side.",
+  "commonConditions": [
+   "Diarrhoea (soft or pasty droppings)",
+   "Whipworms and nodular worms",
+   "Johne's disease (chronic wasting)",
+   "Coccidiosis"
+  ],
+  "careTips": [
+   "Normal goat droppings are firm, separate pellets — clumped or loose droppings are an early warning.",
+   "Collect fresh droppings for faecal egg counts before deworming."
+  ],
+  "vetNotes": [
+   "Faecal egg counts before and 10–14 days after deworming show whether the dewormer works on your farm (faecal egg count reduction test)."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Dirty, wet rear ends attract flies — clean and check."
+  ],
+  "seeVetIf": [
+   "Diarrhoea lasting more than 2 days",
+   "Blood or mucus in droppings"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "caecum-colon"
+  ],
+  "color": "#c98a6b",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.25,
+     0.93,
+     0.13
+    ],
+    "scale": [
+     0.1,
+     0.07,
+     0.08
+    ],
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.45,
+     0.86,
+     0.12
+    ],
+    "to": [
+     -0.32,
+     0.76,
+     0.17
+    ],
+    "radius": 0.035,
+    "mirror": false
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.5,
+      0.96,
+      0.02
+     ],
+     [
+      -0.65,
+      0.98,
+      0
+     ],
+     [
+      -0.77,
+      1,
+      0
+     ]
+    ],
+    "radius": 0.02,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "liver",
+  "name": "Liver",
+  "latin": "Hepar",
+  "system": "organs",
+  "function": "Large organ on the right front of the abdomen that processes nutrients, stores energy, makes proteins and removes toxins.",
+  "commonConditions": [
+   "Liver fluke (Fasciola) where snails live in wet grazing",
+   "Pregnancy toxaemia (fatty liver) in late-pregnant does",
+   "Plant poisoning",
+   "Hydatid cysts (from dogs)"
+  ],
+  "careTips": [
+   "Avoid grazing around stagnant water and swamp edges in fluke areas.",
+   "Keep late-pregnant does in good (not fat, not thin) condition and feed extra energy in the last 6 weeks.",
+   "Deworm farm dogs and do not feed them raw goat offal (hydatid control)."
+  ],
+  "vetNotes": [
+   "Pregnancy toxaemia (dull, weak, star-gazing doe in late pregnancy) is an emergency."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Many plants and moulds damage the liver — do not feed unknown plants or mouldy feed."
+  ],
+  "seeVetIf": [
+   "Late-pregnant doe off feed, dull or wobbling",
+   "Yellow gums or eyes"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "liver"
+  ],
+  "color": "#7a2a24",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.04,
+     0.88,
+     0.14
+    ],
+    "scale": [
+     0.05,
+     0.14,
+     0.09
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "spleen",
+  "name": "Spleen",
+  "latin": "Lien",
+  "system": "organs",
+  "function": "Blood-filtering and immune organ lying against the left side of the rumen, under the last ribs.",
+  "commonConditions": [
+   "Enlarged in blood parasite infections (anaplasmosis, babesiosis)",
+   "Anthrax (dark, swollen spleen — never open the carcass)"
+  ],
+  "careTips": [
+   "Control ticks to reduce blood parasite diseases."
+  ],
+  "vetNotes": [
+   "Sudden death with dark blood from nose, mouth or anus may be anthrax — do not open the carcass; report to a vet."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never butcher or open a goat that died suddenly without a vet — anthrax kills people."
+  ],
+  "seeVetIf": [
+   "Sudden death in the herd",
+   "Fever with pale or yellow gums"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "spleen"
+  ],
+  "color": "#6e2c4a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0,
+     0.95,
+     -0.18
+    ],
+    "scale": [
+     0.06,
+     0.09,
+     0.02
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "kidneys",
+  "name": "Kidneys",
+  "latin": "Renes",
+  "system": "organs",
+  "function": "Two bean-shaped organs high under the loin that filter blood and make urine; the right kidney sits further forward than the left.",
+  "commonConditions": [
+   "Pulpy kidney (enterotoxaemia)",
+   "Kidney damage from urinary blockage",
+   "Toxic plants and drug overdose"
+  ],
+  "careTips": [
+   "Provide clean water at all times.",
+   "Vaccinate against enterotoxaemia (CDT)."
+  ],
+  "vetNotes": [
+   "Some drugs (e.g. certain antibiotics, NSAIDs) harm the kidneys in dehydrated goats — use only as prescribed."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not give human painkillers to goats."
+  ],
+  "seeVetIf": [
+   "Little or no urine",
+   "Excessive thirst with weight loss"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "kidneys"
+  ],
+  "color": "#8c3a2f",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.2,
+     1.03,
+     0.07
+    ],
+    "scale": [
+     0.045,
+     0.03,
+     0.035
+    ],
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.3,
+     1,
+     0.02
+    ],
+    "scale": [
+     0.045,
+     0.03,
+     0.035
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "bladder",
+  "name": "Bladder",
+  "latin": "Vesica urinaria",
+  "system": "organs",
+  "function": "Stores urine; it can rupture if the urethra is blocked by stones.",
+  "commonConditions": [
+   "Ruptured bladder (\"water belly\") after urinary blockage",
+   "Cystitis"
+  ],
+  "careTips": [
+   "Watch bucks and wethers urinate: a strong, steady stream is normal."
+  ],
+  "vetNotes": [
+   "A blocked male goat can rupture its bladder within 1–3 days; early surgery saves lives."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Straining in a male goat is not constipation until a vet rules out urinary stones."
+  ],
+  "seeVetIf": [
+   "Male goat straining with little or no urine",
+   "Swollen lower belly in a male"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "bladder"
+  ],
+  "color": "#e8d27a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.55,
+     0.77,
+     0.02
+    ],
+    "scale": [
+     0.06,
+     0.05,
+     0.05
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "urethra",
+  "name": "Urethra & urethral process",
+  "latin": "Urethra et processus urethralis",
+  "system": "organs",
+  "function": "Tube carrying urine out. In males it is long and narrow with an S-bend (sigmoid flexure) and ends in a thin worm-like urethral process at the tip of the penis — the commonest place for stones to lodge.",
+  "commonConditions": [
+   "Urinary calculi (stones) blocking the urethra, mostly in castrated males and bucks fed grain",
+   "Crystals on the hairs at the prepuce"
+  ],
+  "careTips": [
+   "Feed mostly roughage; keep grain/concentrate low and balanced with calcium (about 2 parts calcium to 1 part phosphorus).",
+   "Provide plenty of fresh water and a little salt to encourage drinking.",
+   "Delay castration where possible — very early castration leaves a narrower urethra."
+  ],
+  "vetNotes": [
+   "Snipping off a blocked urethral process (by a vet) often frees stones lodged at the tip; stones higher up need surgery.",
+   "Ammonium chloride in the ration can help prevent some stone types — vet advice needed."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Urinary blockage is very painful and fatal without treatment — treat as an emergency."
+  ],
+  "seeVetIf": [
+   "Male straining, tail twitching, dribbling or crying when urinating",
+   "Bloody urine or crystals on prepuce hairs"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "urethra"
+  ],
+  "color": "#e0c36a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.58,
+      0.77,
+      0
+     ],
+     [
+      -0.7,
+      0.84,
+      0
+     ],
+     [
+      -0.66,
+      0.68,
+      0
+     ],
+     [
+      -0.5,
+      0.72,
+      0
+     ],
+     [
+      -0.3,
+      0.6,
+      0
+     ],
+     [
+      -0.15,
+      0.58,
+      0
+     ]
+    ],
+    "radius": 0.01,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "uterus-ovaries",
+  "name": "Uterus & ovaries",
+  "latin": "Uterus et ovaria",
+  "system": "organs",
+  "function": "The ovaries release eggs; the uterus carries kids for about 150 days (145–155). Does often have twins or triplets.",
+  "commonConditions": [
+   "Abortion (brucellosis, Q fever, toxoplasmosis, chlamydia)",
+   "Difficult kidding (dystocia)",
+   "Retained placenta and uterine infection",
+   "Prolapse of vagina or uterus",
+   "False pregnancy (hydrometra)"
+  ],
+  "careTips": [
+   "Wear gloves when assisting kidding; pregnant women should avoid kidding goats.",
+   "Burn or bury placentas and aborted kids; keep dogs away.",
+   "Record breeding dates so you know when kidding is due."
+  ],
+  "vetNotes": [
+   "Brucellosis (Brucella melitensis) and Q fever are serious zoonoses spread by birth fluids and raw milk; abortions should be investigated.",
+   "Placenta not passed within 12 hours needs vet attention."
+  ],
+  "traditionalNotes": [
+   "Traditional birth attendants may pull kids with ropes; excessive force tears the doe — use clean hands, lubricant and skilled help."
+  ],
+  "safetyFlags": [
+   "Never handle birth fluids or aborted kids without gloves.",
+   "Do not pull on a retained placenta."
+  ],
+  "seeVetIf": [
+   "Abortion or stillbirths",
+   "Strong straining over 30 minutes with no progress",
+   "Smelly discharge or doe off feed after kidding",
+   "Tissue protruding from the vulva"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "uterus-ovaries"
+  ],
+  "color": "#d9849a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.52,
+     0.86,
+     0
+    ],
+    "scale": [
+     0.05,
+     0.035,
+     0.035
+    ],
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.48,
+     0.86,
+     0.03
+    ],
+    "to": [
+     -0.4,
+     0.86,
+     0.09
+    ],
+    "radius": 0.02,
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.38,
+     0.88,
+     0.1
+    ],
+    "scale": [
+     0.015,
+     0.015,
+     0.015
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "testes-scrotum",
+  "name": "Testes & scrotum",
+  "latin": "Testes et scrotum",
+  "system": "organs",
+  "function": "Produce sperm and male hormones; the scrotum keeps them cooler than the body. Bucks become fertile from about 4–5 months.",
+  "commonConditions": [
+   "Orchitis and epididymitis (brucellosis)",
+   "Heat stress reducing fertility",
+   "Castration complications (bleeding, infection, tetanus)",
+   "Undescended testes (cryptorchidism)"
+  ],
+  "careTips": [
+   "Separate buck kids from does by 3–4 months to prevent early, unwanted breeding.",
+   "Check both testes are present, equal in size and firm before using a buck.",
+   "Castrate with clean tools, pain relief and tetanus cover."
+  ],
+  "vetNotes": [
+   "Breeding soundness exams check testes, sperm and Brucella status."
+  ],
+  "traditionalNotes": [
+   "Traditional crushing castration with stones or wood is very painful and can leave tissue alive; burdizzo/rings with pain relief are preferred."
+  ],
+  "safetyFlags": [
+   "Castration must use pain relief and tetanus protection."
+  ],
+  "seeVetIf": [
+   "Swollen, hot or uneven testes",
+   "Bleeding or swelling after castration"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "testes-scrotum"
+  ],
+  "color": "#d4a5a0",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.55,
+     0.74,
+     0.035
+    ],
+    "scale": [
+     0.04,
+     0.05,
+     0.03
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "heart",
+  "name": "Heart",
+  "latin": "Cor",
+  "system": "circulatory",
+  "function": "Four-chambered pump in the lower chest, mostly on the left between the 3rd and 6th ribs. Normal adult heart rate is about 70–90 beats per minute (faster in kids).",
+  "commonConditions": [
+   "Heartwater (Ehrlichia ruminantium, spread by bont ticks) — fluid around the heart",
+   "White muscle disease of the heart in kids",
+   "Heart failure (rare)"
+  ],
+  "careTips": [
+   "Feel the heartbeat on the left chest just behind the elbow.",
+   "Control bont (Amblyomma) ticks to prevent heartwater."
+  ],
+  "vetNotes": [
+   "Heartwater can cause sudden death or nervous signs; early tetracycline treatment by a vet can save goats.",
+   "Follow the label milk and meat withdrawal periods for every drug; many products are not licensed for goats, and off-label use needs a vet-set (usually longer) withdrawal."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not chase or stress sick goats — it strains the heart."
+  ],
+  "seeVetIf": [
+   "Very fast or irregular heartbeat at rest",
+   "Swelling under the jaw or brisket with weakness"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "heart"
+  ],
+  "color": "#a3222e",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.24,
+     0.76,
+     -0.02
+    ],
+    "scale": [
+     0.08,
+     0.1,
+     0.07
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "aorta",
+  "name": "Aorta",
+  "latin": "Aorta",
+  "system": "circulatory",
+  "function": "Main artery carrying oxygen-rich blood from the heart along the underside of the spine to the whole body.",
+  "commonConditions": [
+   "Rarely diseased; affected in heavy blood loss and shock"
+  ],
+  "careTips": [
+   "Pale gums and eyelids with cold legs suggest shock or severe blood loss."
+  ],
+  "vetNotes": [
+   "Severe bleeding needs firm pressure and urgent vet care."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Apply firm pressure to heavy bleeding with a clean cloth."
+  ],
+  "seeVetIf": [
+   "Heavy bleeding",
+   "Pale, cold, weak goat"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "aorta"
+  ],
+  "color": "#d1293a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.25,
+      0.84,
+      0
+     ],
+     [
+      0.22,
+      0.97,
+      -0.02
+     ],
+     [
+      0.12,
+      1,
+      -0.02
+     ],
+     [
+      -0.1,
+      0.99,
+      -0.02
+     ],
+     [
+      -0.35,
+      0.99,
+      -0.01
+     ],
+     [
+      -0.55,
+      0.95,
+      0
+     ]
+    ],
+    "radius": 0.018,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "jugular-veins",
+  "name": "Jugular veins",
+  "latin": "Venae jugulares",
+  "system": "circulatory",
+  "function": "Large veins in a groove either side of the neck that return blood from the head; used by vets for blood samples and some injections.",
+  "commonConditions": [
+   "Swelling after poor injection technique",
+   "Distended veins with heart failure"
+  ],
+  "careTips": [
+   "Clip hair over the jugular groove to help a vet take blood tests (e.g. CAE, brucellosis)."
+  ],
+  "vetNotes": [
+   "Many drugs are irritant if injected outside the vein — intravenous injections should be given by a vet."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not give intravenous injections unless trained."
+  ],
+  "seeVetIf": [
+   "Swelling along the neck after an injection"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "jugular-veins"
+  ],
+  "color": "#3557a8",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.58,
+      1.12,
+      0.03
+     ],
+     [
+      0.5,
+      1,
+      0.09
+     ],
+     [
+      0.4,
+      0.9,
+      0.12
+     ]
+    ],
+    "radius": 0.015,
+    "mirror": false
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.58,
+      1.12,
+      -0.15
+     ],
+     [
+      0.5,
+      1,
+      -0.12
+     ],
+     [
+      0.4,
+      0.9,
+      -0.13
+     ]
+    ],
+    "radius": 0.015,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "superficial-lymph-nodes",
+  "name": "Superficial lymph nodes",
+  "latin": "Lymphonodi superficiales",
+  "system": "circulatory",
+  "function": "Bean-sized immune filters you can feel under the skin: behind the jaw (mandibular), below the ear (parotid), in front of the shoulder (prescapular), in the flank (prefemoral), above the udder (supramammary) and behind the stifle (popliteal).",
+  "commonConditions": [
+   "Caseous lymphadenitis (CLA; Corynebacterium pseudotuberculosis) — thick, cheesy abscesses",
+   "Swelling with local infection or tumours"
+  ],
+  "careTips": [
+   "Feel all node sites on bought-in goats and quarantine any with lumps.",
+   "Isolate goats with abscesses; disinfect equipment and housing."
+  ],
+  "vetNotes": [
+   "CLA spreads through pus from burst abscesses; a vet should drain and flush abscesses with the goat isolated, or cull.",
+   "CLA can rarely infect people — wear gloves."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never squeeze or lance abscesses in the herd — the pus contaminates the ground and feeders for months."
+  ],
+  "seeVetIf": [
+   "Any lump at a lymph node site",
+   "Burst abscess with thick green-yellow pus",
+   "Weight loss with lumps (internal CLA)"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "superficial-lymph-nodes"
+  ],
+  "color": "#9fae6a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.36,
+     0.95,
+     0.17
+    ],
+    "scale": [
+     0.025,
+     0.025,
+     0.025
+    ],
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.66,
+     1.1,
+     -0.08
+    ],
+    "scale": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.4,
+     0.75,
+     0.2
+    ],
+    "scale": [
+     0.025,
+     0.025,
+     0.025
+    ],
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.48,
+     0.75,
+     -0.12
+    ],
+    "scale": [
+     0.025,
+     0.025,
+     0.025
+    ],
+    "mirror": false
+   }
+  ]
+ }
+]

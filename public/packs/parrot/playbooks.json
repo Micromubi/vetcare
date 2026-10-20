@@ -1,0 +1,361 @@
+[
+ {
+  "id": "daily-health-check",
+  "title": "Daily health & droppings check",
+  "category": "health-check",
+  "minutes": 5,
+  "frequency": "Daily, plus weekly weighing",
+  "summary": "Parrots hide illness until they are very sick. A two-minute look every morning and a weekly weigh-in catch problems early.",
+  "steps": [
+   {
+    "title": "Watch from a distance first",
+    "body": "Before the bird notices you, look at posture. A healthy parrot perches upright on one or both feet, feathers smooth, eyes bright and alert.",
+    "focus": [
+     "plumage",
+     "eyes"
+    ],
+    "warning": "A bird sitting fluffed up with eyes half-closed, or sitting on the cage floor, is seriously ill — call a vet today."
+   },
+   {
+    "title": "Count the breathing",
+    "body": "At rest the body should move gently and the tail should stay still. The beak should be closed.",
+    "focus": [
+     "air-sacs",
+     "lungs"
+    ],
+    "why": "Birds have no diaphragm; tail bobbing means the body is working hard to move air."
+   },
+   {
+    "title": "Read the droppings",
+    "body": "Use plain paper on the cage floor and change it daily. A normal dropping has three parts: a formed green-brown faecal part, white or cream urates, and a little clear urine. Note colour, amount and number.",
+    "focus": [
+     "cloaca",
+     "intestine",
+     "kidneys"
+    ],
+    "why": "Lime-green urates can suggest liver disease; whole seeds suggest stomach disease; blood or black droppings are urgent."
+   },
+   {
+    "title": "Check face, nostrils and beak",
+    "body": "Nostrils clean and equal, no stained feathers above them; eyes clear; beak smooth and closing neatly.",
+    "focus": [
+     "cere",
+     "infraorbital-sinus",
+     "beak"
+    ]
+   },
+   {
+    "title": "Check vent and feet",
+    "body": "Vent feathers clean and dry; feet gripping firmly with no red or scabbed soles.",
+    "focus": [
+     "cloaca",
+     "feet-nails"
+    ]
+   },
+   {
+    "title": "Weigh weekly",
+    "body": "Use a digital kitchen scale in grams with a perch or small box on it. Write the weight down — African greys are usually 400–600 g.",
+    "focus": [
+     "keel",
+     "pectoralis"
+    ],
+    "why": "A loss of about 10% is significant and often the only early sign of illness."
+   },
+   {
+    "title": "Feel the keel",
+    "body": "With the bird relaxed, run a finger along the breastbone. You should feel the keel with rounded muscle either side.",
+    "focus": [
+     "keel",
+     "pectoralis"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "diet-conversion",
+  "title": "Moving from seeds to a balanced diet",
+  "category": "nutrition",
+  "minutes": 10,
+  "frequency": "Daily, over 4–12 weeks",
+  "summary": "All-seed and groundnut diets are high in fat and low in vitamin A and calcium. Slowly moving to pellets plus fresh foods is one of the best things you can do for a parrot.",
+  "steps": [
+   {
+    "title": "Set the target",
+    "body": "For most companion parrots vets suggest roughly: formulated pellets as the main part of the diet, plus vegetables and some fruit, with seeds and nuts used mainly as treats and training rewards. Ask your vet for the right balance for your species.",
+    "focus": [
+     "liver",
+     "heart"
+    ],
+    "why": "Fatty seed diets are linked with fatty liver disease and atherosclerosis, to which greys and Amazons are prone."
+   },
+   {
+    "title": "Go slowly and weigh daily",
+    "body": "Offer pellets in a separate bowl in the morning when the bird is hungriest, and reduce seed gradually over weeks. Weigh every day during the change.",
+    "focus": [
+     "keel",
+     "crop"
+    ],
+    "warning": "Parrots can starve rather than eat unfamiliar food. If weight drops more than about 5–10% or droppings become small and dark, go back a step and talk to a vet."
+   },
+   {
+    "title": "Add vitamin-A-rich vegetables",
+    "body": "Offer orange and dark-green foods: carrot, sweet potato (cooked), pumpkin, red peppers, ugu (fluted pumpkin leaves), spinach in moderation. A small amount of palm fruit or red palm oil is a natural part of the wild African grey diet.",
+    "focus": [
+     "infraorbital-sinus",
+     "tongue-oropharynx"
+    ],
+    "why": "Vitamin A deficiency causes sinus infections, mouth abscesses and poor feathers."
+   },
+   {
+    "title": "Support calcium in greys",
+    "body": "African greys are prone to low blood calcium. A balanced pellet, calcium-rich vegetables, and natural unfiltered sunlight or an avian UVB lamp all help. Do not add supplements on top of pellets without vet advice.",
+    "focus": [
+     "brain",
+     "femur"
+    ],
+    "warning": "Too much calcium or vitamin D3 can damage the kidneys."
+   },
+   {
+    "title": "Keep it clean",
+    "body": "Wash bowls and change water daily. Remove fresh food after a few hours (sooner in hot weather). Store seeds, groundnuts and grains dry and discard anything mouldy.",
+    "focus": [
+     "intestine",
+     "air-sacs"
+    ],
+    "why": "Mouldy groundnuts and grains carry Aspergillus fungus and aflatoxins."
+   },
+   {
+    "title": "Know the dangerous foods",
+    "body": "Never feed avocado, chocolate, coffee/tea, alcohol, salty or heavily seasoned food, onion or garlic, raw cassava, or fruit pits and apple seeds.",
+    "focus": [
+     "heart",
+     "liver",
+     "kidneys"
+    ],
+    "warning": "Avocado can cause heart damage and death in parrots."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "beak-nail-feather-care",
+  "title": "Beak, nail & feather care (and wing-clip decisions)",
+  "category": "grooming",
+  "minutes": 15,
+  "frequency": "Weekly checks; trims only as needed",
+  "summary": "Healthy parrots keep their own beak and feathers in shape when they have baths, chewing materials and the right perches. Trims are a vet's job unless you have been taught.",
+  "steps": [
+   {
+    "title": "Offer bathing",
+    "body": "Provide a shallow dish of clean lukewarm water or a gentle mist several times a week, in the warm part of the day so the bird dries before night.",
+    "focus": [
+     "plumage",
+     "powder-down"
+    ],
+    "warning": "Never add oils, soap or disinfectant to bath water."
+   },
+   {
+    "title": "Look for blood feathers",
+    "body": "New growing feathers have a dark, waxy shaft. Handle the bird gently around them.",
+    "focus": [
+     "remiges",
+     "rectrices"
+    ],
+    "why": "Blood feathers bleed heavily if broken."
+   },
+   {
+    "title": "Provide chewing and perches",
+    "body": "Give safe softwood, cardboard, palm fronds and natural branches of different thicknesses every week.",
+    "focus": [
+     "beak",
+     "feet-nails"
+    ],
+    "why": "Chewing wears the beak; varied perches wear the nails and protect the soles."
+   },
+   {
+    "title": "Nail tips only",
+    "body": "If nails are needle-sharp or catch on fabric, trim only the very tip with small clippers, or ask your vet to do it. Keep styptic powder or plain flour ready.",
+    "focus": [
+     "feet-nails",
+     "tarsometatarsus-digits"
+    ],
+    "warning": "Cutting the quick causes heavy bleeding; apply firm pressure and contact a vet if it does not stop within a few minutes."
+   },
+   {
+    "title": "Do not trim the beak at home",
+    "body": "An overgrown or misshapen beak usually signals an underlying problem such as liver disease or PBFD. A vet reshapes it with a rotary tool and looks for the cause.",
+    "focus": [
+     "beak",
+     "craniofacial-hinge",
+     "liver"
+    ]
+   },
+   {
+    "title": "Decide about wing clipping with your vet",
+    "body": "Flight is excellent exercise and builds confidence; many vets prefer flighted birds in a bird-proofed home (windows marked, fans off, doors controlled). If clipping is chosen, only the fully grown primaries are trimmed, evenly on both wings, by someone trained.",
+    "focus": [
+     "remiges",
+     "carpometacarpus",
+     "keel"
+    ],
+    "warning": "Heavy or one-sided clips cause falls, split keels and wing-tip injuries. A clipped bird can still glide out of an open door."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "enrichment-feather-plucking",
+  "title": "Enrichment & preventing feather plucking",
+  "category": "behaviour",
+  "minutes": 20,
+  "frequency": "Daily",
+  "summary": "African greys are intelligent, social, long-lived birds. Boredom, poor sleep and stress are major triggers for feather damage, alongside medical causes.",
+  "steps": [
+   {
+    "title": "A long-term, legal commitment",
+    "body": "African greys can live 40–60 years. They are listed on CITES Appendix I, so international trade in wild-caught birds is prohibited; acquire only captive-bred birds with proper documentation, and keep the papers safe.",
+    "focus": [
+     "brain"
+    ],
+    "why": "Wild-caught birds are often stressed, carry diseases, and their capture has caused severe declines in wild populations."
+   },
+   {
+    "title": "Make them forage",
+    "body": "Hide food in paper cups, cardboard boxes, palm fronds or foraging toys so the bird works for part of its daily food.",
+    "focus": [
+     "beak",
+     "brain"
+    ],
+    "why": "Wild parrots spend much of the day finding and processing food."
+   },
+   {
+    "title": "Teach and talk daily",
+    "body": "Short positive training sessions (target, step-up, recall) and conversation give mental exercise and build trust.",
+    "focus": [
+     "brain",
+     "syrinx"
+    ]
+   },
+   {
+    "title": "Protect sleep",
+    "body": "Give 10–12 hours of dark, quiet sleep — cover the cage or use a separate sleep cage away from TV and generator noise.",
+    "focus": [
+     "brain",
+     "gonads"
+    ],
+    "why": "Long days and poor sleep drive hormonal behaviour and feather damage."
+   },
+   {
+    "title": "Avoid hormonal triggers",
+    "body": "Stroke only the head and neck; avoid stroking the back and under the wings, and do not provide nest boxes or dark hiding spaces for single pets.",
+    "focus": [
+     "gonads"
+    ]
+   },
+   {
+    "title": "Rule out medical causes",
+    "body": "If feathers are damaged, see an avian vet before assuming it is behaviour. Tests may include bloods, PBFD PCR, skin and feather checks.",
+    "focus": [
+     "plumage",
+     "powder-down",
+     "liver"
+    ],
+    "warning": "Collars and bitter sprays treat the symptom, not the cause, and can add stress."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "safe-home-toxins",
+  "title": "Safe home: fumes, foods & metals",
+  "category": "safety",
+  "minutes": 15,
+  "frequency": "Set up once, review monthly",
+  "summary": "Bird lungs and air sacs are extremely sensitive and parrots chew everything. Most poisonings happen at home and are preventable.",
+  "steps": [
+   {
+    "title": "No non-stick fumes",
+    "body": "Overheated PTFE (\"Teflon\") or other non-stick pans, some oven liners, irons and heaters release fumes that can kill birds within minutes. Keep birds out of the kitchen; consider stainless steel or cast-iron cookware.",
+    "focus": [
+     "lungs",
+     "air-sacs"
+    ],
+    "warning": "Signs of fume poisoning: sudden breathing difficulty, wobbling, collapse. Move the bird to fresh air and call a vet at once."
+   },
+   {
+    "title": "Keep the air clean",
+    "body": "No smoking, mosquito coils, incense, scented candles, air fresheners or aerosol insect sprays near birds. Keep cages well away from generators and kerosene stoves — exhaust fumes contain carbon monoxide.",
+    "focus": [
+     "lungs",
+     "trachea",
+     "air-sacs"
+    ]
+   },
+   {
+    "title": "Remove lead and zinc",
+    "body": "Check for old paint, curtain and fishing weights, solder, costume jewellery, keys and coins, and galvanised wire or clips. Scrub new galvanised wire and buy toys made for birds.",
+    "focus": [
+     "ventriculus",
+     "kidneys",
+     "brain"
+    ],
+    "why": "Swallowed metal sits in the gizzard and slowly releases poison."
+   },
+   {
+    "title": "Toxic foods and plants",
+    "body": "Keep avocado, chocolate, caffeine, alcohol, salty snacks, onion, garlic and raw cassava out of reach. Remove toxic houseplants (e.g. dieffenbachia/dumb cane, oleander).",
+    "focus": [
+     "heart",
+     "liver",
+     "tongue-oropharynx"
+    ],
+    "warning": "Avocado can cause fatal heart damage."
+   },
+   {
+    "title": "Bird-proof the room for out-of-cage time",
+    "body": "Close windows and doors, switch off ceiling fans, cover or mark glass and mirrors, cover water containers and hide electrical cords. Supervise around other pets.",
+    "focus": [
+     "skull",
+     "shoulder-girdle",
+     "humerus"
+    ],
+    "warning": "Any bite or scratch from a cat or dog needs a vet the same day — their mouth bacteria can kill birds quickly."
+   },
+   {
+    "title": "Prepare a hospital box",
+    "body": "Keep a small ventilated box, towel and the number of your nearest avian-aware vet ready. A sick bird needs warmth, darkness and quiet on the way.",
+    "focus": [
+     "plumage",
+     "heart"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

@@ -1,0 +1,159 @@
+[
+ {
+  "id": "q1",
+  "prompt": "Where does a chicken store food before it is digested?",
+  "options": [
+   "Gizzard",
+   "Crop",
+   "Ceca",
+   "Proventriculus"
+  ],
+  "correct": 1,
+  "explanation": "The crop, at the base of the neck, stores and softens food. It should be empty by morning.",
+  "focus": [
+   "crop"
+  ]
+ },
+ {
+  "id": "q2",
+  "prompt": "Which organ grinds food in place of teeth?",
+  "options": [
+   "Gizzard",
+   "Liver",
+   "Crop",
+   "Spleen"
+  ],
+  "correct": 0,
+  "explanation": "The muscular gizzard grinds food with grit.",
+  "focus": [
+   "gizzard"
+  ]
+ },
+ {
+  "id": "q3",
+  "prompt": "Which organ is damaged by Gumboro disease?",
+  "options": [
+   "Kidneys",
+   "Lungs",
+   "Bursa of Fabricius",
+   "Oviduct"
+  ],
+  "correct": 2,
+  "explanation": "Gumboro (infectious bursal disease) destroys the bursa of Fabricius, weakening immunity.",
+  "focus": [
+   "bursa-fabricius"
+  ]
+ },
+ {
+  "id": "q4",
+  "prompt": "How many working ovaries does a hen normally have?",
+  "options": [
+   "Two",
+   "One (the left)",
+   "One (the right)",
+   "None"
+  ],
+  "correct": 1,
+  "explanation": "Only the left ovary and oviduct develop in hens.",
+  "focus": [
+   "ovary",
+   "oviduct"
+  ]
+ },
+ {
+  "id": "q5",
+  "prompt": "Why should you never squeeze a chicken's body tightly?",
+  "options": [
+   "It breaks the eggs",
+   "Birds have no diaphragm and need to move their keel and ribs to breathe",
+   "It stops the heart instantly",
+   "It harms the feathers"
+  ],
+  "correct": 1,
+  "explanation": "Birds breathe by moving the keel and ribs; tight pressure can suffocate them.",
+  "focus": [
+   "keel",
+   "ribs",
+   "air-sacs"
+  ]
+ },
+ {
+  "id": "q6",
+  "prompt": "Which site is used for fowl pox vaccination?",
+  "options": [
+   "Breast muscle",
+   "Wing web",
+   "Eye drop",
+   "Drinking water"
+  ],
+  "correct": 1,
+  "explanation": "Fowl pox vaccine is applied by stabbing the wing web.",
+  "focus": [
+   "wing-bones"
+  ]
+ },
+ {
+  "id": "q7",
+  "prompt": "A twisted neck in several unvaccinated birds with sudden deaths should make you suspect…",
+  "options": [
+   "Heat stress",
+   "Newcastle disease — report it",
+   "Worms",
+   "Moulting"
+  ],
+  "correct": 1,
+  "explanation": "Newcastle disease is notifiable; report suspected cases to veterinary services.",
+  "focus": [
+   "brain",
+   "cervical-vertebrae"
+  ]
+ },
+ {
+  "id": "q8",
+  "prompt": "What is the white part of a normal chicken dropping?",
+  "options": [
+   "Undigested grain",
+   "Pus",
+   "Uric acid (urates) from the kidneys",
+   "Calcium from eggs"
+  ],
+  "correct": 2,
+  "explanation": "Birds have no bladder; the kidneys produce uric acid, seen as the white cap.",
+  "focus": [
+   "kidneys",
+   "cloaca"
+  ]
+ },
+ {
+  "id": "q9",
+  "prompt": "Why should chicks not be fed layer feed?",
+  "options": [
+   "It has too little protein",
+   "Its high calcium can damage young kidneys",
+   "It contains vaccines",
+   "Chicks cannot see the pellets"
+  ],
+  "correct": 1,
+  "explanation": "Layer feed is high in calcium for eggshells; excess calcium causes kidney damage (gout) in growing birds.",
+  "focus": [
+   "kidneys",
+   "medullary-bone"
+  ]
+ },
+ {
+  "id": "q10",
+  "prompt": "After treating hens with an antibiotic, what must you do before selling eggs?",
+  "options": [
+   "Wash the eggs",
+   "Wait for the withdrawal period on the label",
+   "Nothing",
+   "Boil the eggs"
+  ],
+  "correct": 1,
+  "explanation": "Drug residues pass into eggs and meat; the withdrawal period must pass first.",
+  "focus": [
+   "oviduct",
+   "liver"
+  ]
+ }
+]

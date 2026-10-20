@@ -1,0 +1,383 @@
+[
+ {
+  "id": "daily-herd-check-bcs",
+  "title": "Daily herd check & body condition scoring",
+  "category": "monitoring",
+  "minutes": 15,
+  "frequency": "Daily check, monthly condition score",
+  "summary": "Spot sick animals early by watching how they eat, walk and chew the cud, and score body condition by touch.",
+  "steps": [
+   {
+    "title": "Watch from a distance first",
+    "body": "Before entering, watch the herd for 2–3 minutes. Healthy cattle are alert, graze or chew cud, and get up easily. Note any animal standing apart, head low or ears drooping.",
+    "focus": [
+     "brain",
+     "eyes"
+    ],
+    "why": "Sick cattle hide signs once people are close."
+   },
+   {
+    "title": "Check the left flank and cud",
+    "body": "Look at the left flank: hollow after a long time without food, full after grazing, never tight like a drum. Most resting cattle should be chewing cud.",
+    "focus": [
+     "rumen",
+     "abdominal-wall"
+    ],
+    "warning": "A tight, swollen left flank is bloat — an emergency."
+   },
+   {
+    "title": "Watch them walk",
+    "body": "Walk animals on flat ground. Look for a nodding head, short stride, arched back or one foot favoured.",
+    "focus": [
+     "hooves",
+     "interdigital-space",
+     "digits"
+    ]
+   },
+   {
+    "title": "Check breathing, eyes, nose and dung",
+    "body": "Count breaths at rest (about 10–30/min for adults). Look for discharge from eyes or nose, coughing, and check dung is soft and formed — not watery, bloody or very dry.",
+    "focus": [
+     "lungs",
+     "eyes",
+     "small-intestine",
+     "caecum-colon"
+    ]
+   },
+   {
+    "title": "Feel for ticks and lumps",
+    "body": "Run your hands over the ears, dewlap, udder, groin and tail base. Feel the lymph node in front of each shoulder.",
+    "focus": [
+     "hide-skin",
+     "dewlap",
+     "lymph-nodes"
+    ],
+    "warning": "Wear gloves; do not crush engorged ticks with bare hands."
+   },
+   {
+    "title": "Score body condition (1–5)",
+    "body": "Feel the loin bones, ribs, hook and pin bones and tail head. Score 1 = very thin (all bones sharp), 3 = ideal (bones felt with firm pressure), 5 = obese (bones not felt). Zebu: include hump fullness.",
+    "focus": [
+     "lumbar-vertebrae",
+     "ribs",
+     "pelvis",
+     "hump",
+     "epaxial-muscles"
+    ],
+    "why": "Condition changes weeks before weight loss is obvious; aim for about 3 at calving."
+   },
+   {
+    "title": "Take a temperature if unsure",
+    "body": "A rectal thermometer is the best early-warning tool. Normal adult temperature is about 38.0–39.3 °C. Call a vet for fever (over 39.5 °C) with other signs.",
+    "focus": [
+     "coccygeal-vertebrae"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "vaccination-deworming-calendar",
+  "title": "Vaccination & deworming calendar",
+  "category": "prevention",
+  "minutes": 10,
+  "frequency": "Plan yearly with your vet",
+  "summary": "Protect the herd against the major killer and notifiable diseases and plan parasite control around the seasons.",
+  "steps": [
+   {
+    "title": "Make a plan with your vet or state veterinary service",
+    "body": "Vaccine schedules depend on area, season and disease outbreaks. In Nigeria vaccines are produced by NVRI Vom and given through state veterinary services, vets and trained animal health workers.",
+    "focus": [
+     "lymph-nodes"
+    ]
+   },
+   {
+    "title": "CBPP (lung sickness)",
+    "body": "Vaccinate against contagious bovine pleuropneumonia as advised — usually yearly in endemic areas. CBPP is notifiable.",
+    "focus": [
+     "lungs"
+    ],
+    "warning": "Report coughing, fast-breathing cattle; do not sell or move them."
+   },
+   {
+    "title": "Anthrax, blackleg & haemorrhagic septicaemia",
+    "body": "Give yearly vaccines before the rainy season where these occur. Anthrax and blackleg kill quickly; vaccination is far more effective than treatment.",
+    "focus": [
+     "spleen",
+     "hindquarter-muscles"
+    ],
+    "warning": "Never open the carcass of a suddenly dead animal — anthrax infects people."
+   },
+   {
+    "title": "FMD and lumpy skin disease",
+    "body": "Vaccinate where vaccines and a programme are available. Isolate new animals for 2–3 weeks before mixing. Both diseases are notifiable.",
+    "focus": [
+     "teeth-dental-pad",
+     "hooves",
+     "hide-skin"
+    ]
+   },
+   {
+    "title": "Deworm and flukicide strategically",
+    "body": "Treat young stock and thin animals at the start and end of the rainy season, and treat for liver fluke after grazing wet areas — based on vet advice and faecal tests. Rotate drug groups only as advised.",
+    "focus": [
+     "abomasum",
+     "small-intestine",
+     "liver"
+    ],
+    "why": "Treating everything all the time causes drug resistance."
+   },
+   {
+    "title": "Ticks and tsetse",
+    "body": "Use labelled acaricides (spray, dip or pour-on) at intervals that suit the season. In tsetse areas, discuss trypanocide protection and insecticide-treated cattle with your vet.",
+    "focus": [
+     "hide-skin",
+     "spleen"
+    ],
+    "warning": "Observe the milk and meat withdrawal period on every drug label — do not sell or drink milk, or slaughter, until it has passed."
+   },
+   {
+    "title": "Keep records",
+    "body": "Write down each animal, product, batch number, date and withdrawal date. Use a clean needle per animal and give injections in the neck triangle.",
+    "focus": [
+     "neck-muscles"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "feeding-water-bloat",
+  "title": "Feeding, water, minerals & avoiding bloat",
+  "category": "nutrition",
+  "minutes": 10,
+  "frequency": "Daily",
+  "summary": "Feed the rumen microbes steadily, give plenty of clean water and minerals, and avoid bloat, acidosis, choke and plastic.",
+  "steps": [
+   {
+    "title": "Roughage first",
+    "body": "Grass, hay, silage or crop residues (stover, groundnut haulms, cowpea hay) should make up most of the ration. Concentrates (e.g. cottonseed cake, maize bran, brewers' grain) are supplements.",
+    "focus": [
+     "rumen",
+     "reticulum"
+    ],
+    "why": "Long fibre makes cows chew cud and produce saliva, which buffers rumen acid."
+   },
+   {
+    "title": "Change slowly",
+    "body": "Introduce any new feed, especially grain or lush legumes, over 1–2 weeks. Do not turn hungry cattle onto wet, young legume pasture.",
+    "focus": [
+     "rumen",
+     "abomasum"
+    ],
+    "warning": "Sudden grain feeding can cause fatal acidosis; lush legumes cause frothy bloat."
+   },
+   {
+    "title": "Clean water always",
+    "body": "Adult cattle drink 30–60 litres a day, much more for milking cows in heat. Clean troughs weekly; fence off muddy ponds.",
+    "focus": [
+     "omasum",
+     "kidneys",
+     "udder"
+    ]
+   },
+   {
+    "title": "Salt and minerals",
+    "body": "Provide a mineral lick or mineral mix made for cattle. Locally used kanwa (potash) is not a balanced mineral source.",
+    "focus": [
+     "metacarpus",
+     "teeth-dental-pad"
+    ]
+   },
+   {
+    "title": "Chop round fruits and tubers",
+    "body": "Slice mangoes, oranges, cassava and yams before feeding to prevent choke.",
+    "focus": [
+     "oesophagus"
+    ],
+    "warning": "Do not push sticks down the throat of a choked animal."
+   },
+   {
+    "title": "Keep plastic and metal away",
+    "body": "Do not graze on refuse dumps. Remove wire, nails and polythene from feeding areas.",
+    "focus": [
+     "rumen",
+     "reticulum",
+     "diaphragm"
+    ]
+   },
+   {
+    "title": "Recognise bloat early",
+    "body": "A swollen left flank, discomfort, kicking at the belly and laboured breathing. Stop feeding, walk the animal gently, keep the front end uphill, and call for help.",
+    "focus": [
+     "rumen",
+     "abdominal-wall",
+     "oesophagus"
+    ],
+    "warning": "Severe bloat kills in hours. Trocar puncture is a last-resort emergency procedure on the LEFT side only."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "milking-hygiene-mastitis",
+  "title": "Milking hygiene & mastitis prevention",
+  "category": "hygiene",
+  "minutes": 15,
+  "frequency": "Every milking",
+  "summary": "A clean, gentle, consistent routine keeps milk safe and udders healthy.",
+  "steps": [
+   {
+    "title": "Clean hands and equipment",
+    "body": "Wash hands with soap and use clean, preferably stainless or food-grade containers. Keep fingernails short.",
+    "focus": [
+     "udder"
+    ]
+   },
+   {
+    "title": "Fore-strip into a dark cup",
+    "body": "Squirt the first 2–3 streams from each teat into a dark cup. Clots, flakes, blood or watery milk mean mastitis.",
+    "focus": [
+     "teats",
+     "udder"
+    ]
+   },
+   {
+    "title": "Wash and dry teats",
+    "body": "Clean dirty teats with clean water, then dry with one cloth or paper towel per cow. Wet teats spread bacteria.",
+    "focus": [
+     "teats"
+    ]
+   },
+   {
+    "title": "Milk gently and completely",
+    "body": "Use the full-hand method. Milk at regular times; milk cows with mastitis last.",
+    "focus": [
+     "teats",
+     "udder"
+    ]
+   },
+   {
+    "title": "Dip teats after milking",
+    "body": "Dip each teat in a teat disinfectant, then offer feed so the cow stands for 30 minutes while the teat canal closes.",
+    "focus": [
+     "teats"
+    ]
+   },
+   {
+    "title": "California Mastitis Test (CMT)",
+    "body": "Every 2–4 weeks, mix milk from each quarter with CMT reagent in the paddle. Thickening or gel means high cell count (hidden mastitis). Discuss positive cows with your vet.",
+    "focus": [
+     "udder"
+    ]
+   },
+   {
+    "title": "Treated cows and milk safety",
+    "body": "Mark treated cows. Discard their milk for the full withdrawal period. Boil or pasteurise all milk for the household — raw milk can carry brucellosis and TB.",
+    "focus": [
+     "udder",
+     "lymph-nodes"
+    ],
+    "warning": "Observe the milk and meat withdrawal period on every drug label — do not sell or drink milk, or slaughter, until it has passed."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "calving-newborn-calf",
+  "title": "Calving & newborn calf care",
+  "category": "reproduction",
+  "minutes": 30,
+  "frequency": "Each calving",
+  "summary": "Know when to help, when to call the vet, and make sure every calf gets colostrum fast.",
+  "steps": [
+   {
+    "title": "Prepare a clean calving area",
+    "body": "Move cows near calving (loosened ligaments beside the tail, udder filling, swollen vulva) into a clean, dry, quiet area.",
+    "focus": [
+     "pelvis",
+     "uterus-ovaries"
+    ]
+   },
+   {
+    "title": "Know normal progress",
+    "body": "Once the water bag appears or the cow strains hard, a calf should be born within about 30 minutes to 2 hours (heifers longer). Normal presentation: two front feet (soles down) with the nose on top.",
+    "focus": [
+     "uterus-ovaries",
+     "pelvis"
+    ],
+    "warning": "No progress for 30 minutes of strong straining, or only one leg / tail / head showing = call a vet."
+   },
+   {
+    "title": "Assist only gently",
+    "body": "With clean, gloved and lubricated hands, pull with the cow's contractions, outwards then downwards. Use clean ropes above the fetlocks.",
+    "focus": [
+     "metacarpus",
+     "femur"
+    ],
+    "warning": "Never use a vehicle or more than two people to pull."
+   },
+   {
+    "title": "Clear the airway and dip the navel",
+    "body": "Clear mucus from the calf's nose and mouth, rub it with straw, and dip the navel in disinfectant (e.g. iodine).",
+    "focus": [
+     "lungs",
+     "trachea",
+     "abdominal-wall"
+    ]
+   },
+   {
+    "title": "Colostrum within 2 hours",
+    "body": "The calf must drink colostrum (first milk) as soon as possible — ideally within 2 hours, and around 10% of its body weight within the first 12 hours. Help weak calves to suck or ask a vet about tube feeding.",
+    "focus": [
+     "abomasum",
+     "small-intestine"
+    ],
+    "why": "Calves are born without antibodies; colostrum is their only protection. Discarding \"first milk\" is a common but harmful practice."
+   },
+   {
+    "title": "Watch the cow",
+    "body": "The afterbirth should pass within 24 hours. Watch for milk fever (weak, wobbly or down cow in the first days), fever or smelly discharge.",
+    "focus": [
+     "uterus-ovaries",
+     "udder"
+    ],
+    "warning": "Do not pull the afterbirth or tie weights to it."
+   },
+   {
+    "title": "Hygiene and zoonoses",
+    "body": "Wear gloves when handling births, especially abortions. Bury or burn afterbirths and dead calves.",
+    "focus": [
+     "uterus-ovaries"
+    ],
+    "warning": "Brucellosis spreads to people through birth fluids and raw milk."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

@@ -1,0 +1,112 @@
+{
+ "schemaVersion": 1,
+ "id": "goat",
+ "version": "0.2.0",
+ "name": "Goat",
+ "species": "Capra hircus",
+ "emoji": "🐐",
+ "tagline": "Four stomach compartments, no upper front teeth.",
+ "defaultLocale": "en",
+ "locales": {},
+ "systems": [
+  {
+   "id": "integumentary",
+   "name": "Skin & coat",
+   "color": "#d9b38c",
+   "order": 0,
+   "defaultVisible": true,
+   "defaultOpacity": 1
+  },
+  {
+   "id": "muscular",
+   "name": "Muscles",
+   "color": "#c2504a",
+   "order": 1,
+   "defaultVisible": false,
+   "defaultOpacity": 0.85
+  },
+  {
+   "id": "skeletal",
+   "name": "Skeleton",
+   "color": "#eee6d3",
+   "order": 2,
+   "defaultVisible": false,
+   "defaultOpacity": 1
+  },
+  {
+   "id": "organs",
+   "name": "Organs",
+   "color": "#b5787a",
+   "order": 3,
+   "defaultVisible": false,
+   "defaultOpacity": 1
+  },
+  {
+   "id": "circulatory",
+   "name": "Heart & vessels",
+   "color": "#b8323a",
+   "order": 4,
+   "defaultVisible": false,
+   "defaultOpacity": 1
+  }
+ ],
+ "model": {
+  "type": "layers",
+  "note": "Free CC-licensed models for demo use. Each layer is one unsegmented mesh; taps map to the nearest structure. Replace with segmented, vet-verified models before release (docs/ASSET_SOURCING.md).",
+  "layers": [
+   {
+    "system": "integumentary",
+    "lods": [
+     {
+      "quality": "high",
+      "url": "models/skin_high.glb"
+     },
+     {
+      "quality": "low",
+      "url": "models/skin_low.glb"
+     }
+    ]
+   }
+  ]
+ },
+ "camera": {
+  "position": [
+   1.992,
+   1.364,
+   2.541
+  ],
+  "target": [
+   0,
+   0.787,
+   0
+  ],
+  "height": 1.64
+ },
+ "files": {
+  "structures": "structures.json",
+  "playbooks": "playbooks.json",
+  "remedies": "remedies.json",
+  "quiz": "quiz.json",
+  "symptoms": "symptoms.json",
+  "breeds": "breeds.json",
+  "clinical": "clinical.json"
+ },
+ "review": {
+  "status": "draft",
+  "reviewer": null,
+  "reviewedAt": null,
+  "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+ },
+ "credits": [
+  {
+   "usedFor": "Skin & body",
+   "title": "Realistic Domestic Goat - Curved Horns",
+   "author": "Pigcraft",
+   "authorUrl": "https://sketchfab.com/s8819296",
+   "license": "CC Attribution",
+   "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+   "url": "https://sketchfab.com/3d-models/realistic-domestic-goat-curved-horns-f67b3514cb834587ace458ec37c59c1e",
+   "changes": "Re-oriented, scaled, stand removed where present, simplified and compressed."
+  }
+ ]
+}

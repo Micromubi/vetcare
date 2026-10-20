@@ -1,0 +1,159 @@
+[
+ {
+  "id": "q1",
+  "prompt": "Which side of the cow's belly does the rumen fill?",
+  "options": [
+   "Right side",
+   "Left side",
+   "Only the middle underneath",
+   "It is in the chest"
+  ],
+  "correct": 1,
+  "explanation": "The rumen fills almost the whole left half of the abdomen — that is why bloat swells the left flank.",
+  "focus": [
+   "rumen",
+   "abdominal-wall"
+  ]
+ },
+ {
+  "id": "q2",
+  "prompt": "What is \"hardware disease\"?",
+  "options": [
+   "A broken leg from a fence",
+   "Swallowed wire or nails piercing the reticulum",
+   "Hooves worn down on concrete",
+   "Teeth damaged by stones"
+  ],
+  "correct": 1,
+  "explanation": "Cattle swallow metal with feed; it settles in the reticulum and can pierce through the diaphragm towards the heart.",
+  "focus": [
+   "reticulum",
+   "diaphragm",
+   "heart"
+  ]
+ },
+ {
+  "id": "q3",
+  "prompt": "What is a normal rectal temperature for an adult cow?",
+  "options": [
+   "35.0–36.5 °C",
+   "36.5–37.5 °C",
+   "38.0–39.3 °C",
+   "40.5–41.5 °C"
+  ],
+  "correct": 2,
+  "explanation": "About 38.0–39.3 °C is normal; above about 39.5 °C with other signs suggests fever.",
+  "focus": [
+   "coccygeal-vertebrae"
+  ]
+ },
+ {
+  "id": "q4",
+  "prompt": "Where should injections be given to cattle?",
+  "options": [
+   "Rump",
+   "Thigh",
+   "Neck triangle in front of the shoulder",
+   "Milk vein"
+  ],
+  "correct": 2,
+  "explanation": "The neck triangle protects valuable meat cuts and the sciatic nerve. Never inject into the milk vein.",
+  "focus": [
+   "neck-muscles",
+   "milk-vein"
+  ]
+ },
+ {
+  "id": "q5",
+  "prompt": "A calf should first drink colostrum within…",
+  "options": [
+   "2 hours of birth",
+   "24 hours",
+   "3 days",
+   "After the first week"
+  ],
+  "correct": 0,
+  "explanation": "Calves are born without antibodies; they absorb them from colostrum best in the first few hours.",
+  "focus": [
+   "abomasum",
+   "small-intestine"
+  ]
+ },
+ {
+  "id": "q6",
+  "prompt": "A cow dies suddenly with dark blood from the nose and anus. What should you do?",
+  "options": [
+   "Open it to find the cause",
+   "Butcher it quickly to save the meat",
+   "Do not open it; keep people and animals away and report to a vet",
+   "Feed it to the dogs"
+  ],
+  "correct": 2,
+  "explanation": "This may be anthrax. Opening the carcass releases spores that contaminate soil for decades and infect people.",
+  "focus": [
+   "spleen"
+  ]
+ },
+ {
+  "id": "q7",
+  "prompt": "Why must milk from a cow treated with antibiotics be discarded for a time?",
+  "options": [
+   "It tastes bitter",
+   "Drug residues stay in milk until the withdrawal period ends",
+   "It is always infected",
+   "It contains less fat"
+  ],
+  "correct": 1,
+  "explanation": "Every drug label gives a milk and meat withdrawal period; residues harm consumers and promote antibiotic resistance.",
+  "focus": [
+   "udder"
+  ]
+ },
+ {
+  "id": "q8",
+  "prompt": "Where do liver fluke snails mainly live?",
+  "options": [
+   "Dry sandy ground",
+   "Wet, swampy grazing and stream banks",
+   "Inside barns",
+   "On trees"
+  ],
+  "correct": 1,
+  "explanation": "Fluke larvae develop in water snails; avoiding wet grazing in the rains reduces infection.",
+  "focus": [
+   "liver",
+   "gallbladder"
+  ]
+ },
+ {
+  "id": "q9",
+  "prompt": "Cattle have no upper front teeth. What do they bite against?",
+  "options": [
+   "The tongue",
+   "A hard dental pad",
+   "Their lips",
+   "Upper canines"
+  ],
+  "correct": 1,
+  "explanation": "The lower incisors press grass against the dental pad, while the tongue wraps and pulls.",
+  "focus": [
+   "teeth-dental-pad"
+  ]
+ },
+ {
+  "id": "q10",
+  "prompt": "Which of these diseases is spread to people by drinking raw milk?",
+  "options": [
+   "Pinkeye",
+   "Foot rot",
+   "Brucellosis and tuberculosis",
+   "Bloat"
+  ],
+  "correct": 2,
+  "explanation": "Boiling or pasteurising milk protects the family from brucellosis and bovine TB.",
+  "focus": [
+   "udder",
+   "lungs"
+  ]
+ }
+]

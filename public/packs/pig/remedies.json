@@ -1,0 +1,375 @@
+[
+ {
+  "id": "african-swine-fever",
+  "condition": "African swine fever (suspected)",
+  "modern": {
+   "approach": "There is no treatment and no approved vaccine in Nigeria. Isolate, stop all movement and report immediately to a veterinarian or the state veterinary service; control relies on biosecurity, culling and safe carcass disposal under official direction.",
+   "notes": "ASF is a notifiable disease. It does not infect people, but it spreads through pigs, pork products, swill, people, vehicles and equipment, and soft ticks."
+  },
+  "traditional": {
+   "approach": "Herbal mixtures, bitter leaf, garlic, local gin and various \"cures\" are sometimes sold or given for ASF.",
+   "notes": "No traditional remedy cures or prevents ASF. Delaying reporting while trying remedies lets the virus spread."
+  },
+  "safetyFlags": [
+   "Never sell, slaughter or eat pigs that are sick or died suddenly — this is how ASF spreads between farms.",
+   "Do not move pigs, feed, equipment or manure off the farm during a suspected outbreak.",
+   "Do not feed swill or pork scraps."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "seeVetIf": [
+   "Fever with red or purple ears, belly or legs",
+   "Several pigs off feed or dying suddenly",
+   "Any suspicion of ASF — report the same day"
+  ],
+  "focus": [
+   "spleen",
+   "lymph-nodes",
+   "skin",
+   "ear-pinna",
+   "tonsils"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "mange",
+  "condition": "Sarcoptic mange",
+  "modern": {
+   "approach": "Vet-prescribed treatment such as injectable or in-feed ivermectin/doramectin, or approved sprays, treating the whole herd; treat sows before farrowing and boars regularly.",
+   "notes": "Treatments must usually be repeated to kill hatching mites. Every product has a meat withdrawal period — follow the label."
+  },
+  "traditional": {
+   "approach": "Palm oil rubbed on the skin; neem (dogonyaro) leaf washes; sometimes kerosene, diesel or used engine oil.",
+   "notes": "Palm oil may soften crusts; neem shows some activity against mites in laboratory studies but is not proven to clear infestations. Kerosene, diesel and engine oil are harmful."
+  },
+  "safetyFlags": [
+   "Kerosene, diesel and used engine oil burn the skin, are absorbed and poisonous, and leave residues in meat — never use them.",
+   "Mange mites can cause temporary itching in people; wash after handling.",
+   "Observe meat withdrawal periods for all mange treatments."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Thick crusts, raw skin or hair loss",
+   "Many pigs scratching or rubbing",
+   "Pigs losing weight with skin disease"
+  ],
+  "focus": [
+   "skin",
+   "ear-pinna",
+   "bristles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "worms",
+  "condition": "Intestinal worms (roundworm, whipworm) & pork tapeworm",
+  "modern": {
+   "approach": "Regular deworming with products advised by your vet (e.g. benzimidazoles, ivermectin), plus pen cleaning and dung removal. For pork tapeworm: confine pigs, use latrines, meat inspection; vets can advise on pig treatment (e.g. oxfendazole) and vaccination where available.",
+   "notes": "Ascaris larvae cause liver \"milk spots\" and coughing. Taenia solium is a zoonosis: people get the tapeworm from undercooked pork and cysticercosis (including brain cysts and epilepsy) from swallowing eggs in human faeces. Dewormers have meat withdrawal periods."
+  },
+  "traditional": {
+   "approach": "Pawpaw (papaya) seeds, bitter leaf (Vernonia amygdalina), neem leaves or garlic added to feed.",
+   "notes": "Some studies show partial effects of papaya seeds against pig roundworm; results are inconsistent and not a substitute for a deworming plan."
+  },
+  "safetyFlags": [
+   "No traditional remedy kills tapeworm cysts in pork — cook pork thoroughly and use inspected meat.",
+   "Never let pigs eat human faeces; latrines protect both people and pigs.",
+   "Observe meat withdrawal periods after deworming."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Poor growth, pot belly or rough coat in a group",
+   "Worms seen in faeces or coughing in young pigs",
+   "Cysts found in meat — report to the meat inspector"
+  ],
+  "focus": [
+   "small-intestine",
+   "liver",
+   "caecum",
+   "masticatory-muscles",
+   "lungs"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "piglet-anaemia",
+  "condition": "Iron-deficiency anaemia in piglets",
+  "modern": {
+   "approach": "Iron injection into the neck muscle in the first 3 days of life (commonly iron dextran as advised by your vet), or approved oral iron products.",
+   "notes": "Sow milk is low in iron and piglets on concrete get none from soil; anaemic piglets are pale, slow-growing and prone to scours."
+  },
+  "traditional": {
+   "approach": "Giving piglets clean soil or a sod of earth to root in.",
+   "notes": "Soil contains iron and outdoor piglets are rarely anaemic, so this genuinely helps — but soil can carry worm eggs and other germs."
+  },
+  "safetyFlags": [
+   "Use soil only from a place where pigs have not been kept and that is free of manure and chemicals.",
+   "Do not inject iron into the ham, and don't give extra iron injections without vet advice — overdose and selenium/vitamin E deficiency can cause reactions.",
+   "Iron products also carry label withdrawal guidance — follow it."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "seeVetIf": [
+   "Pale, weak or breathless piglets",
+   "Piglets dying at 2–4 weeks old",
+   "Swelling or lameness after iron injection"
+  ],
+  "focus": [
+   "neck-muscles",
+   "heart",
+   "snout"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "piglet-diarrhoea",
+  "condition": "Diarrhoea in piglets (scours)",
+  "modern": {
+   "approach": "Oral electrolytes and warmth immediately; vet diagnosis (E. coli, Clostridium, coccidiosis, rotavirus, PED/TGE) and targeted treatment; sow vaccination and farrowing hygiene to prevent repeats.",
+   "notes": "Piglets dehydrate within hours. Antibiotics are useless for viral scours and coccidiosis needs specific treatment. Observe meat withdrawal periods."
+  },
+  "traditional": {
+   "approach": "Household charcoal, rice water, guava leaf infusions or oral rehydration made at home.",
+   "notes": "Correctly made oral rehydration helps; charcoal and leaf infusions have little evidence in piglets and do not treat the cause."
+  },
+  "safetyFlags": [
+   "Never force-drench piglets — they can choke or inhale liquid.",
+   "Wash hands after handling scouring piglets; Salmonella and other germs can infect people.",
+   "Scours in many litters can be an epidemic disease — call a vet."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "More than one piglet or litter affected",
+   "Blood in faeces",
+   "Piglets weak, cold or not suckling"
+  ],
+  "focus": [
+   "small-intestine",
+   "spiral-colon"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "heat-stress",
+  "condition": "Heat stress",
+  "modern": {
+   "approach": "Shade, wallows, sprinklers or drip cooling, good air flow, plenty of cool water, feeding in cool hours and moving pigs only in the morning or evening.",
+   "notes": "Pigs have few working sweat glands; heavy pigs, pregnant sows and boars are most at risk. Heat also lowers fertility."
+  },
+  "traditional": {
+   "approach": "Mud wallows, wet sacks, shade from palm fronds or trees, splashing water on pigs.",
+   "notes": "These are effective and match how pigs naturally cool down."
+  },
+  "safetyFlags": [
+   "Do not plunge an overheated pig into very cold water — cool the neck, back and legs gradually.",
+   "Wallows must be kept clean; dirty water spreads skin and foot infections.",
+   "Heat stress can kill within hours — act fast."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "seeVetIf": [
+   "Open-mouth breathing or panting that does not settle with cooling",
+   "Pig collapsed, trembling or unconscious",
+   "Sow in late pregnancy distressed in heat"
+  ],
+  "focus": [
+   "skin",
+   "lungs",
+   "heart"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "pneumonia",
+  "condition": "Pneumonia & coughing",
+  "modern": {
+   "approach": "Vet diagnosis and appropriate antibiotics or anti-inflammatories; vaccination for enzootic pneumonia and other agents where available; better ventilation, less crowding and all-in/all-out management.",
+   "notes": "Swine influenza can pass between people and pigs. Antibiotics have meat withdrawal periods and should not be used without a diagnosis."
+  },
+  "traditional": {
+   "approach": "Herbal steam, garlic, ginger or moringa in feed; keeping pigs warm and out of draughts.",
+   "notes": "Shelter from draughts and dust genuinely helps; there is no good evidence that herbs cure pneumonia."
+  },
+  "safetyFlags": [
+   "Do not force herbal drenches — inhaled liquid worsens pneumonia.",
+   "Workers with flu should avoid pigs where possible.",
+   "Observe meat withdrawal periods after antibiotics."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Laboured or open-mouth breathing at rest",
+   "Fever and many pigs coughing",
+   "Sudden deaths with froth from the nose"
+  ],
+  "focus": [
+   "lungs",
+   "trachea",
+   "nasal-turbinates"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "lice",
+  "condition": "Lice",
+  "modern": {
+   "approach": "Vet-advised injectable or pour-on treatments (e.g. ivermectin) for the whole group, repeated as the label directs; check new pigs before mixing.",
+   "notes": "Pig lice are large and easy to see; heavy burdens cause anaemia in young pigs. Observe meat withdrawal periods."
+  },
+  "traditional": {
+   "approach": "Dusting with wood ash; rubbing with palm oil or kerosene.",
+   "notes": "Ash and oil may smother some lice but do not kill eggs; evidence is limited. Kerosene is harmful."
+  },
+  "safetyFlags": [
+   "Never use kerosene, diesel or engine oil on pigs.",
+   "Keep ash out of eyes and off wet or broken skin — wet ash is caustic.",
+   "Observe meat withdrawal periods for lice treatments."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Lice on many pigs or on piglets",
+   "Pale, weak young pigs",
+   "Skin sores from rubbing"
+  ],
+  "focus": [
+   "bristles",
+   "skin",
+   "ear-pinna"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "wounds-tail-biting",
+  "condition": "Wounds & tail biting",
+  "modern": {
+   "approach": "Remove the injured pig to a hospital pen, clean the wound, and get vet advice on antibiotics and pain relief; fix the causes — crowding, boredom, poor air, lack of feed, water or salt.",
+   "notes": "Infection from tail wounds can spread to the spine and lungs. Observe meat withdrawal periods for any drug used."
+  },
+  "traditional": {
+   "approach": "Stockholm tar on bitten tails; honey on clean wounds; palm oil; wood ash or engine oil on wounds.",
+   "notes": "Stockholm tar deters biting and honey has reasonable evidence for wound healing; ash and engine oil are harmful."
+  },
+  "safetyFlags": [
+   "Never put ash, mud, dung, engine oil or kerosene on wounds.",
+   "Wear gloves — wounds can carry Streptococcus suis and erysipelas, which infect people.",
+   "Act on the first bitten tail; outbreaks spread fast."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Deep, swollen or smelly wound",
+   "Hind-leg weakness after a tail bite",
+   "Several pigs bitten in a pen"
+  ],
+  "focus": [
+   "tail",
+   "skin",
+   "thoracic-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "mma-mastitis",
+  "condition": "Post-farrowing sow illness (PPDS/MMA) & mastitis",
+  "modern": {
+   "approach": "Prompt vet treatment, which may include antibiotics, anti-inflammatories and oxytocin; supporting piglets with fostering or milk replacer; prevention through hygiene, sow condition, water intake and avoiding constipation.",
+   "notes": "Piglets can starve quickly if milk fails. All drugs used have meat withdrawal periods."
+  },
+  "traditional": {
+   "approach": "Warm compresses and gentle stripping of affected glands; bitter leaf or other herbs in feed; feeding the sow extra water and fibre.",
+   "notes": "Compresses and stripping may give comfort and extra water/fibre help prevent constipation, but none treat infection."
+  },
+  "safetyFlags": [
+   "Do not inject oxytocin or antibiotics without veterinary advice.",
+   "Watch piglets closely — lack of milk kills them within a day or two.",
+   "Observe meat withdrawal periods for treated sows."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Sow off feed or feverish (about 40 °C or more) after farrowing",
+   "Hot, hard or discoloured udder",
+   "Piglets hungry, squealing or losing weight"
+  ],
+  "focus": [
+   "teats-mammary",
+   "uterus-ovaries",
+   "spiral-colon"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

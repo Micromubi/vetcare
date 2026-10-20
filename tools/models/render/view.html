@@ -1,0 +1,33 @@
+<!doctype html><html><head><style>body{margin:0;background:#222}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script></head><body>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+const q = new URLSearchParams(location.search);
+const files = q.get('files').split(',');            // several GLBs overlaid in one scene
+const opac = (q.get('opacity')||'').split(',').map(Number);
+const W=512,H=384;
+const renderer = new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+renderer.setSize(W*2,H*2); document.body.appendChild(renderer.domElement); renderer.setScissorTest(true);
+const scene = new THREE.Scene(); scene.background=new THREE.Color('#2a2a2a');
+scene.add(new THREE.HemisphereLight('#fff','#445',1.6)); const dl=new THREE.DirectionalLight('#fff',1.6); dl.position.set(2,3,2); scene.add(dl);
+const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+const box = new THREE.Box3();
+for (let i=0;i<files.length;i++){
+  const g = await loader.loadAsync(files[i]);
+  if (opac[i] && opac[i]<1) g.scene.traverse(o=>{ if(o.isMesh){ o.material=o.material.clone(); o.material.transparent=true; o.material.opacity=opac[i]; o.material.depthWrite=false; }});
+  scene.add(g.scene); box.expandByObject(g.scene);
+}
+const size=box.getSize(new THREE.Vector3()), c=box.getCenter(new THREE.Vector3());
+const R=Math.max(size.x,size.y,size.z);
+const ax=new THREE.AxesHelper(R*0.6); ax.position.copy(box.min); scene.add(ax); // red=+x green=+y blue=+z
+scene.add(new THREE.Box3Helper(box,'#666'));
+const views=[['side +z',[0,0,1]],['front +x',[1,0,0]],['top +y',[0,1,0.0001]],['persp',[1,0.6,1]]];
+views.forEach(([n,d],i)=>{
+  const cam=new THREE.OrthographicCamera(-R*0.7*W/H,R*0.7*W/H,R*0.7,-R*0.7,-100*R,100*R);
+  cam.position.copy(c).add(new THREE.Vector3(...d).normalize().multiplyScalar(R*3)); cam.up.set(0,i==2?0:1,i==2?-1:0); cam.lookAt(c);
+  const x=(i%2)*W, y=(1-Math.floor(i/2))*H; renderer.setViewport(x,y,W,H); renderer.setScissor(x,y,W,H); renderer.render(scene,cam);
+});
+document.title='DONE '+JSON.stringify({min:box.min.toArray().map(v=>+v.toFixed(3)),max:box.max.toArray().map(v=>+v.toFixed(3))});
+</script></body></html>

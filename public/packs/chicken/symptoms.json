@@ -1,0 +1,201 @@
+[
+ {
+  "id": "sudden-deaths",
+  "label": "Sudden deaths of several birds",
+  "urgency": "emergency",
+  "systems": [
+   "organs",
+   "circulatory"
+  ],
+  "focus": [
+   "comb-wattles",
+   "lungs",
+   "proventriculus"
+  ],
+  "advice": "Stop all movement of birds, eggs and people; isolate the house and call your vet or state veterinary services immediately. Do not sell or eat dead or sick birds.",
+  "possibleCauses": [
+   "Highly pathogenic avian influenza (notifiable)",
+   "Newcastle disease (notifiable)",
+   "Fowl cholera",
+   "Heat stroke",
+   "Poisoning"
+  ]
+ },
+ {
+  "id": "gasping",
+  "label": "Gasping or open-mouth breathing at rest",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "trachea",
+   "lungs",
+   "air-sacs"
+  ],
+  "advice": "Move the bird to shade if hot, isolate it and contact a vet the same day; report if several birds are affected.",
+  "possibleCauses": [
+   "Heat stress",
+   "Infectious laryngotracheitis",
+   "Newcastle disease or avian influenza",
+   "Gapeworm",
+   "Wet fowl pox"
+  ]
+ },
+ {
+  "id": "twisted-neck",
+  "label": "Twisted neck, tremors or paralysis",
+  "urgency": "emergency",
+  "systems": [
+   "organs",
+   "skeletal"
+  ],
+  "focus": [
+   "brain",
+   "cervical-vertebrae"
+  ],
+  "advice": "Isolate the bird; if more than one bird or recent deaths, report to veterinary services as Newcastle disease must be ruled out.",
+  "possibleCauses": [
+   "Newcastle disease",
+   "Marek's disease",
+   "Vitamin E or B-vitamin deficiency",
+   "Avian encephalomyelitis"
+  ]
+ },
+ {
+  "id": "bloody-droppings",
+  "label": "Blood in droppings",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "ceca",
+   "small-intestine"
+  ],
+  "advice": "Contact a vet within 24 hours for treatment of the whole group; dry the litter.",
+  "possibleCauses": [
+   "Coccidiosis",
+   "Necrotic enteritis"
+  ]
+ },
+ {
+  "id": "prolapse",
+  "label": "Red tissue protruding from the vent",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "cloaca",
+   "oviduct"
+  ],
+  "advice": "Isolate immediately to prevent pecking, keep the tissue clean and moist, and get veterinary help.",
+  "possibleCauses": [
+   "Vent prolapse",
+   "Egg binding",
+   "Oviduct infection"
+  ]
+ },
+ {
+  "id": "straining-no-egg",
+  "label": "Hen straining without laying",
+  "urgency": "soon",
+  "systems": [
+   "organs",
+   "skeletal"
+  ],
+  "focus": [
+   "oviduct",
+   "pelvis",
+   "cloaca"
+  ],
+  "advice": "Warm, quiet place with water; call a vet if no egg passes within a few hours.",
+  "possibleCauses": [
+   "Egg binding",
+   "Calcium deficiency",
+   "Egg peritonitis"
+  ]
+ },
+ {
+  "id": "swollen-face-eyes",
+  "label": "Swollen face, foamy or watery eyes",
+  "urgency": "soon",
+  "systems": [
+   "organs",
+   "integumentary"
+  ],
+  "focus": [
+   "eyes",
+   "air-sacs",
+   "skull"
+  ],
+  "advice": "Isolate affected birds and contact a vet for diagnosis; improve ventilation.",
+  "possibleCauses": [
+   "Mycoplasma (CRD)",
+   "Infectious coryza",
+   "Ammonia irritation",
+   "Avian influenza (if with deaths)"
+  ]
+ },
+ {
+  "id": "full-crop-morning",
+  "label": "Crop still full in the morning",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "crop"
+  ],
+  "advice": "Remove feed, keep water available and check again in a few hours; contact a vet if it stays full or smells sour.",
+  "possibleCauses": [
+   "Impacted crop",
+   "Sour crop (yeast)",
+   "Blockage further down the gut"
+  ]
+ },
+ {
+  "id": "pale-comb",
+  "label": "Pale comb and lower laying",
+  "urgency": "monitor",
+  "systems": [
+   "integumentary",
+   "circulatory"
+  ],
+  "focus": [
+   "comb-wattles",
+   "feathers"
+  ],
+  "advice": "Check for mites at night and under feathers, check feed and light hours; see a vet if birds become weak.",
+  "possibleCauses": [
+   "Red mite or lice",
+   "Moult or stopped laying (normal)",
+   "Worms",
+   "Chronic disease"
+  ]
+ },
+ {
+  "id": "lameness",
+  "label": "Lameness or swollen foot",
+  "urgency": "monitor",
+  "systems": [
+   "integumentary",
+   "skeletal",
+   "muscular"
+  ],
+  "focus": [
+   "feet-footpads",
+   "tarsometatarsus",
+   "drumstick-muscles"
+  ],
+  "advice": "Examine the footpad and joints; keep litter dry; see a vet if swelling spreads or several birds are affected.",
+  "possibleCauses": [
+   "Bumblefoot",
+   "Scaly-leg mite",
+   "Marek's disease",
+   "Leg disorders in broilers",
+   "Injury"
+  ]
+ }
+]

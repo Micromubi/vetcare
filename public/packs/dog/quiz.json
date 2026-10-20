@@ -1,0 +1,153 @@
+[
+ {
+  "id": "q1",
+  "prompt": "Where is the easiest place to feel a dog's pulse?",
+  "options": [
+   "Side of the neck",
+   "Inner thigh (femoral artery)",
+   "Top of the paw",
+   "Under the tail"
+  ],
+  "correct": 1,
+  "explanation": "The femoral artery runs high on the inner thigh — two fingers there give a clear pulse.",
+  "focus": [
+   "femoral-artery"
+  ]
+ },
+ {
+  "id": "q2",
+  "prompt": "What is a normal sleeping breathing rate for a healthy dog?",
+  "options": [
+   "Under 30 breaths/min",
+   "40–60 breaths/min",
+   "60–80 breaths/min",
+   "Over 100 breaths/min"
+  ],
+  "correct": 0,
+  "explanation": "Resting rates consistently over 30/min can be an early sign of heart or lung disease.",
+  "focus": [
+   "lungs"
+  ]
+ },
+ {
+  "id": "q3",
+  "prompt": "Which of these is toxic to dogs' kidneys?",
+  "options": [
+   "Pumpkin",
+   "Grapes and raisins",
+   "Carrots",
+   "Plain rice"
+  ],
+  "correct": 1,
+  "explanation": "Grapes, raisins, sultanas and currants can cause sudden kidney failure.",
+  "focus": [
+   "kidneys"
+  ]
+ },
+ {
+  "id": "q4",
+  "prompt": "Why are floppy-eared dogs prone to ear infections?",
+  "options": [
+   "Their eardrums are thinner",
+   "The L-shaped canal traps warmth and moisture",
+   "They produce no earwax",
+   "They hear better"
+  ],
+  "correct": 1,
+  "explanation": "The vertical-then-horizontal canal plus a floppy flap creates a warm, damp environment for yeast and bacteria.",
+  "focus": [
+   "ear-canal"
+  ]
+ },
+ {
+  "id": "q5",
+  "prompt": "Your large, deep-chested dog is retching without producing anything and the belly is swelling. What do you do?",
+  "options": [
+   "Wait overnight",
+   "Give water and food",
+   "Go to a vet immediately — possible bloat",
+   "Induce vomiting"
+  ],
+  "correct": 2,
+  "explanation": "Gastric dilatation–volvulus (bloat) is fatal within hours without emergency treatment.",
+  "focus": [
+   "stomach"
+  ]
+ },
+ {
+  "id": "q6",
+  "prompt": "Which toothpaste should you use on a dog?",
+  "options": [
+   "Any fluoride toothpaste",
+   "Children's toothpaste",
+   "Pet-specific toothpaste",
+   "Baking soda paste"
+  ],
+  "correct": 2,
+  "explanation": "Human toothpastes may contain fluoride and xylitol, which are toxic to dogs.",
+  "focus": [
+   "teeth"
+  ]
+ },
+ {
+  "id": "q7",
+  "prompt": "Which painkiller is safe to give a dog at home without a vet?",
+  "options": [
+   "Ibuprofen",
+   "Paracetamol",
+   "Aspirin",
+   "None of these — ask a vet"
+  ],
+  "correct": 3,
+  "explanation": "Human painkillers can cause stomach ulcers, kidney and liver damage. Only use vet-prescribed medicines.",
+  "focus": [
+   "kidneys",
+   "liver"
+  ]
+ },
+ {
+  "id": "q8",
+  "prompt": "What's the best home check for whether a dog is overweight?",
+  "options": [
+   "Weigh them only",
+   "Feel the ribs with light pressure",
+   "Look at their paws",
+   "Measure their tail"
+  ],
+  "correct": 1,
+  "explanation": "You should feel ribs easily with light pressure; body-condition scoring beats the scale alone.",
+  "focus": [
+   "rib-cage"
+  ]
+ },
+ {
+  "id": "q9",
+  "prompt": "When trimming nails, what must you avoid cutting?",
+  "options": [
+   "The tip",
+   "The quick",
+   "The pad",
+   "The dewclaw"
+  ],
+  "correct": 1,
+  "explanation": "The quick contains blood vessels and nerves — cutting it is painful and bleeds.",
+  "focus": [
+   "paw-pads-claws"
+  ]
+ },
+ {
+  "id": "q10",
+  "prompt": "Neem (dogonyaro) oil for fleas is best described as:",
+  "options": [
+   "A proven replacement for vet flea treatment",
+   "A traditional repellent with limited evidence that can irritate skin",
+   "Safe for cats",
+   "A dewormer"
+  ],
+  "correct": 1,
+  "explanation": "Neem has some repellent activity but is not proven to control infestations. Not for cats.",
+  "focus": [
+   "skin-coat"
+  ]
+ }
+]

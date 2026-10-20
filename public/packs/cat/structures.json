@@ -1,0 +1,4241 @@
+[
+ {
+  "id": "skin-coat",
+  "name": "Skin & coat",
+  "latin": "Integumentum commune",
+  "system": "integumentary",
+  "function": "The body's largest organ: a waterproof barrier against germs and parasites, temperature control, touch and pain sensation, and storage of fat and water.",
+  "commonConditions": [
+   "Flea allergy dermatitis (the most common feline skin disease)",
+   "Miliary dermatitis (small crusty bumps)",
+   "Ringworm (can spread to people)",
+   "Over-grooming from stress (bald belly or legs)"
+  ],
+  "careTips": [
+   "Brush regularly — it spreads natural oils and lets you spot lumps, ticks and wounds early.",
+   "Check for fleas and ticks weekly, especially around the neck, ears, armpits and tail base.",
+   "Bathe only when needed and only with a pet shampoo; human shampoo has the wrong pH for pet skin."
+  ],
+  "vetNotes": [
+   "Persistent itch is usually a symptom, not a disease: vets rule out parasites first, then infection, then allergy.",
+   "Skin scrapes, tape cytology and fungal cultures are quick, inexpensive diagnostics."
+  ],
+  "traditionalNotes": [
+   "Colloidal oatmeal baths are widely used to soothe itchy skin and are generally considered low risk.",
+   "Aloe vera gel is sometimes applied topically; the leaf latex (yellow sap) is toxic if swallowed."
+  ],
+  "safetyFlags": [
+   "Cats lack key liver enzymes for processing many oils — never apply essential oils (tea tree, eucalyptus, citrus) to a cat.",
+   "Do not use dog flea products on cats — permethrin can be fatal to cats."
+  ],
+  "seeVetIf": [
+   "Open sores, oozing or a bad smell",
+   "Patchy or rapid hair loss",
+   "Scratching that disturbs sleep or breaks the skin"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "skin-coat"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.05,
+     0.348,
+     0
+    ],
+    "scale": [
+     0.52,
+     0.152,
+     0.155
+    ],
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.36,
+     0.38,
+     0
+    ],
+    "to": [
+     0.58,
+     0.58,
+     0
+    ],
+    "radius": 0.065,
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.62,
+     0.62,
+     0
+    ],
+    "scale": [
+     0.112,
+     0.0952,
+     0.1008
+    ],
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.66,
+     0.58,
+     0
+    ],
+    "to": [
+     0.73,
+     0.58,
+     0
+    ],
+    "radius": 0.046,
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.3,
+     0.38,
+     0.085
+    ],
+    "to": [
+     0.26,
+     0.2392,
+     0.085
+    ],
+    "radius": 0.0506,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.26,
+     0.2392,
+     0.085
+    ],
+    "to": [
+     0.305,
+     0.0736,
+     0.085
+    ],
+    "radius": 0.0352,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.305,
+     0.0736,
+     0.085
+    ],
+    "to": [
+     0.35,
+     0.015,
+     0.085
+    ],
+    "radius": 0.0308,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.4,
+     0.412,
+     0.085
+    ],
+    "to": [
+     -0.31,
+     0.23,
+     0.085
+    ],
+    "radius": 0.0616,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.31,
+     0.23,
+     0.085
+    ],
+    "to": [
+     -0.46,
+     0.1104,
+     0.085
+    ],
+    "radius": 0.0396,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.46,
+     0.1104,
+     0.085
+    ],
+    "to": [
+     -0.41,
+     0.015,
+     0.085
+    ],
+    "radius": 0.0308,
+    "mirror": true
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.5,
+      0.412,
+      0
+     ],
+     [
+      -0.52,
+      0.44,
+      0
+     ],
+     [
+      -0.7,
+      0.4,
+      0
+     ],
+     [
+      -0.88,
+      0.48,
+      0
+     ],
+     [
+      -1.02,
+      0.66,
+      0
+     ],
+     [
+      -1.06,
+      0.82,
+      0
+     ]
+    ],
+    "radius": 0.022,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "paw-pads-claws",
+  "name": "Paw pads & claws",
+  "latin": "Tori et ungues",
+  "system": "integumentary",
+  "function": "Cat claws are retractable and grow in layers; scratching sheds the old outer husks, marks territory and stretches the body.",
+  "commonConditions": [
+   "Overgrown or torn nails",
+   "Burns from hot ground or tarmac",
+   "Cuts and foreign bodies (thorns, glass)",
+   "Nail-bed infection"
+  ],
+  "careTips": [
+   "Provide sturdy scratching posts (vertical and horizontal) near resting spots.",
+   "Trim just the clear tip of the claw every few weeks, especially in indoor and older cats.",
+   "Check older cats for claws curling back into the pads."
+  ],
+  "vetNotes": [
+   "A bleeding quick can be controlled with styptic powder and firm pressure; persistent bleeding needs a vet.",
+   "Limping with a swollen toe can indicate infection or a nail-bed tumour."
+  ],
+  "traditionalNotes": [
+   "Natural paw balms (beeswax, plant butters) are used to protect dry pads; choose unscented pet-safe products."
+  ],
+  "safetyFlags": [
+   "Declawing is amputation of the last toe bone, not a nail trim — widely banned and discouraged by veterinary bodies.",
+   "Never trim into the quick."
+  ],
+  "seeVetIf": [
+   "Bleeding that doesn't stop within 5–10 minutes of pressure",
+   "Limping lasting more than a day",
+   "Swelling, pus or a nail growing into the pad"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "paw-pads-claws"
+  ],
+  "color": "#4a3b36",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.36,
+     0.015,
+     0.085
+    ],
+    "scale": [
+     0.035,
+     0.016,
+     0.03
+    ],
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.4,
+     0.015,
+     0.085
+    ],
+    "scale": [
+     0.035,
+     0.016,
+     0.03
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "ear-pinna",
+  "name": "Ear flap (pinna)",
+  "latin": "Auricula",
+  "system": "integumentary",
+  "function": "Collects and funnels sound into the ear canal and helps communicate emotion (ear position).",
+  "commonConditions": [
+   "Sunburn and squamous cell carcinoma on white ear tips",
+   "Ear mite crusting",
+   "Bite-wound abscesses"
+  ],
+  "careTips": [
+   "White or pale-eared cats should stay out of strong midday sun; ear-tip crusting that won't heal needs a vet.",
+   "Look inside the ears weekly for dark coffee-ground debris (ear mites)."
+  ],
+  "vetNotes": [
+   "Haematomas usually need drainage or surgery and treatment of the underlying ear problem."
+  ],
+  "traditionalNotes": [
+   "Fly-repellent barriers are used on outdoor animals; only use products labelled for the species."
+  ],
+  "safetyFlags": [
+   "Don't pierce or 'drain' a swollen ear flap at home."
+  ],
+  "seeVetIf": [
+   "A soft swelling on the ear flap",
+   "Wounds that keep reopening"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "ear-pinna"
+  ],
+  "color": "#c9a07a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.61,
+     0.68,
+     0.05
+    ],
+    "to": [
+     0.605,
+     0.74,
+     0.065
+    ],
+    "radius": 0.018,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "skull",
+  "name": "Skull",
+  "latin": "Cranium",
+  "system": "skeletal",
+  "function": "Protects the brain, eyes and inner ears, and anchors the jaw muscles and teeth.",
+  "commonConditions": [
+   "Head trauma and jaw fractures from falls ('high-rise syndrome')",
+   "Airway and tear-duct issues in flat-faced breeds (Persian)"
+  ],
+  "careTips": [
+   "Use a harness and secure carriers in cars to prevent head injuries."
+  ],
+  "vetNotes": [
+   "After any head trauma, watch for unequal pupils, wobbliness or dullness — these are emergencies."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not give pain medication after a head injury without a vet."
+  ],
+  "seeVetIf": [
+   "Any head injury with changes in behaviour, balance or pupils"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "skull"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.61,
+     0.625,
+     0
+    ],
+    "scale": [
+     0.1,
+     0.085,
+     0.09
+    ],
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.67,
+     0.595,
+     0
+    ],
+    "to": [
+     0.72,
+     0.585,
+     0
+    ],
+    "radius": 0.032,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "mandible",
+  "name": "Lower jaw",
+  "latin": "Mandibula",
+  "system": "skeletal",
+  "function": "The movable lower jaw that holds the lower teeth for biting, chewing and carrying.",
+  "commonConditions": [
+   "Jaw fracture",
+   "Dental abscess eroding bone",
+   "Oral tumours"
+  ],
+  "careTips": [
+   "Offer chews that bend or dent under a thumbnail; very hard items can fracture teeth."
+  ],
+  "vetNotes": [
+   "Swelling under the eye or along the jaw often comes from an infected tooth root."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Cooked bones splinter and can fracture teeth or block the gut."
+  ],
+  "seeVetIf": [
+   "Unable to close mouth, drooling blood",
+   "Facial swelling"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "mandible"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.59,
+     0.55,
+     0.035
+    ],
+    "to": [
+     0.715,
+     0.55,
+     0.015
+    ],
+    "radius": 0.013,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "cervical-spine",
+  "name": "Neck vertebrae",
+  "latin": "Vertebrae cervicales",
+  "system": "skeletal",
+  "function": "Seven vertebrae that support and move the head and protect the spinal cord in the neck.",
+  "commonConditions": [
+   "Neck disc disease",
+   "Wobbler syndrome (large-breed dogs)",
+   "Injury from collar jerks"
+  ],
+  "careTips": [
+   "Use a harness for dogs that pull hard on the lead, to reduce pressure on the neck."
+  ],
+  "vetNotes": [
+   "Neck pain often shows as a low head carriage, reluctance to lower the head to eat, and yelping when touched."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never give human painkillers — many are toxic to pets."
+  ],
+  "seeVetIf": [
+   "Yelping when the head is moved",
+   "Weakness or wobbliness in the legs"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cervical-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.38,
+      0.45,
+      0
+     ],
+     [
+      0.47,
+      0.476,
+      0
+     ],
+     [
+      0.52,
+      0.59,
+      0
+     ]
+    ],
+    "radius": 0.017,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "thoracic-spine",
+  "name": "Thoracic spine",
+  "latin": "Vertebrae thoracicae",
+  "system": "skeletal",
+  "function": "Thirteen vertebrae that carry the ribs and protect the spinal cord through the chest.",
+  "commonConditions": [
+   "Spondylosis (bony bridging) in older animals",
+   "Disc disease near the thoracolumbar junction"
+  ],
+  "careTips": [
+   "Keep a lean body weight to reduce load on the spine."
+  ],
+  "vetNotes": [
+   "Sudden hind-leg weakness with a hunched back is a spinal emergency."
+  ],
+  "traditionalNotes": [
+   "Massage and gentle physiotherapy are used as complementary support after vet diagnosis."
+  ],
+  "safetyFlags": [
+   "Don't let a dog with suspected back pain jump or climb stairs."
+  ],
+  "seeVetIf": [
+   "Hunched posture, crying when picked up",
+   "Dragging or knuckling the back feet"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "thoracic-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.03,
+      0.46,
+      0
+     ],
+     [
+      0.2,
+      0.465,
+      0
+     ],
+     [
+      0.38,
+      0.45,
+      0
+     ]
+    ],
+    "radius": 0.017,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "lumbar-spine",
+  "name": "Lumbar spine",
+  "latin": "Vertebrae lumbales",
+  "system": "skeletal",
+  "function": "Seven lumbar vertebrae; the cat spine is exceptionally flexible, enabling twisting, leaping and the 'righting reflex' when falling.",
+  "commonConditions": [
+   "Arthritis (very common in senior cats, often missed)",
+   "Trauma from falls or road accidents"
+  ],
+  "careTips": [
+   "Use ramps for long-backed breeds; discourage jumping off high furniture."
+  ],
+  "vetNotes": [
+   "Loss of deep pain sensation in the hind feet after a disc rupture requires surgery within hours for the best outcome."
+  ],
+  "traditionalNotes": [
+   "Acupuncture has some supporting evidence for back pain in dogs when combined with veterinary treatment."
+  ],
+  "safetyFlags": [
+   "Strict crate rest is often part of treatment — do not let the pet 'test' the back."
+  ],
+  "seeVetIf": [
+   "Sudden inability to walk",
+   "Loss of bladder control with back pain"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lumbar-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.3,
+      0.45,
+      0
+     ],
+     [
+      -0.15,
+      0.47,
+      0
+     ],
+     [
+      0.03,
+      0.46,
+      0
+     ]
+    ],
+    "radius": 0.019,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "sacrum-tail",
+  "name": "Sacrum & tail",
+  "latin": "Os sacrum et vertebrae caudales",
+  "system": "skeletal",
+  "function": "The sacrum fuses the spine to the pelvis; the long tail (around 20 vertebrae) is key for balance and body language.",
+  "commonConditions": [
+   "Tail-pull injury — can damage nerves controlling the bladder and bowel",
+   "Tail fractures from doors"
+  ],
+  "careTips": [
+   "Never lift or pull a pet by the tail."
+  ],
+  "vetNotes": [
+   "A limp tail with incontinence after an accident points to nerve damage at the tail base."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "A limp tail after trauma is a vet visit, not a wait-and-see."
+  ],
+  "seeVetIf": [
+   "Limp tail plus difficulty urinating or passing stool"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "sacrum-tail"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.3,
+      0.45,
+      0
+     ],
+     [
+      -0.42,
+      0.452,
+      0
+     ],
+     [
+      -0.5,
+      0.428,
+      0
+     ],
+     [
+      -0.7,
+      0.4,
+      0
+     ],
+     [
+      -0.88,
+      0.48,
+      0
+     ],
+     [
+      -1.02,
+      0.66,
+      0
+     ],
+     [
+      -1.06,
+      0.82,
+      0
+     ]
+    ],
+    "radius": 0.01,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "rib-cage",
+  "name": "Ribs & sternum",
+  "latin": "Costae et sternum",
+  "system": "skeletal",
+  "function": "Thirteen pairs of ribs and the breastbone form a protective, expandable cage around the heart and lungs.",
+  "commonConditions": [
+   "Rib fractures from trauma",
+   "Obesity masking the ribs"
+  ],
+  "careTips": [
+   "Body-condition check: you should feel the ribs easily with light pressure, like the back of your hand, without seeing them prominently.",
+   "If you have to press hard to find the ribs, your pet is likely overweight."
+  ],
+  "vetNotes": [
+   "Body condition scoring (1–9 scale) is a more useful guide than the number on the scale."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Fast, shallow breathing after chest trauma is an emergency."
+  ],
+  "seeVetIf": [
+   "Laboured breathing after a fall or accident"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "rib-cage"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.36,
+      0.45,
+      0.0
+     ],
+     [
+      0.3563,
+      0.4443,
+      0.0349
+     ],
+     [
+      0.3525,
+      0.4279,
+      0.0647
+     ],
+     [
+      0.3488,
+      0.4032,
+      0.0853
+     ],
+     [
+      0.345,
+      0.3738,
+      0.0937
+     ],
+     [
+      0.3412,
+      0.3438,
+      0.0886
+     ],
+     [
+      0.3375,
+      0.3176,
+      0.0708
+     ],
+     [
+      0.3337,
+      0.2989,
+      0.0429
+     ],
+     [
+      0.33,
+      0.2904,
+      0.0088
+     ]
+    ],
+    "radius": 0.006,
+    "mirror": true
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.3283,
+      0.45,
+      0.0
+     ],
+     [
+      0.3246,
+      0.4439,
+      0.0377
+     ],
+     [
+      0.3208,
+      0.4263,
+      0.07
+     ],
+     [
+      0.3171,
+      0.3998,
+      0.0923
+     ],
+     [
+      0.3133,
+      0.3683,
+      0.1014
+     ],
+     [
+      0.3096,
+      0.3362,
+      0.0959
+     ],
+     [
+      0.3058,
+      0.3081,
+      0.0766
+     ],
+     [
+      0.3021,
+      0.288,
+      0.0464
+     ],
+     [
+      0.2983,
+      0.2789,
+      0.0096
+     ]
+    ],
+    "radius": 0.006,
+    "mirror": true
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.2967,
+      0.45,
+      0.0
+     ],
+     [
+      0.2929,
+      0.4435,
+      0.0402
+     ],
+     [
+      0.2892,
+      0.4248,
+      0.0746
+     ],
+     [
+      0.2854,
+      0.3967,
+      0.0983
+     ],
+     [
+      0.2817,
+      0.3631,
+      0.108
+     ],
+     [
+      0.2779,
+      0.329,
+      0.1021
+     ],
+     [
+      0.2742,
+      0.2991,
+      0.0816
+     ],
+     [
+      0.2704,
+      0.2778,
+      0.0494
+     ],
+     [
+      0.2667,
+      0.2681,
+      0.0102
+     ]
+    ],
+    "radius": 0.006,
+    "mirror": true
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.265,
+      0.45,
+      0.0
+     ],
+     [
+      0.2612,
+      0.4431,
+      0.0421
+     ],
+     [
+      0.2575,
+      0.4235,
+      0.0782
+     ],
+     [
+      0.2537,
+      0.3939,
+      0.1031
+     ],
+     [
+      0.25,
+      0.3586,
+      0.1132
+     ],
+     [
+      0.2462,
+      0.3227,
+      0.1071
+     ],
+     [
+      0.2425,
+      0.2912,
+      0.0856
+     ],
+     [
+      0.2387,
+      0.2688,
+      0.0518
+     ],
+     [
+      0.235,
+      0.2586,
+      0.0107
+     ]
+    ],
+    "radius": 0.006,
+    "mirror": true
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.2333,
+      0.45,
+      0.0
+     ],
+     [
+      0.2296,
+      0.4429,
+      0.0435
+     ],
+     [
+      0.2258,
+      0.4224,
+      0.0807
+     ],
+     [
+      0.2221,
+      0.3917,
+      0.1064
+     ],
+     [
+      0.2183,
+      0.3549,
+      0.1168
+     ],
+     [
+      0.2146,
+      0.3176,
+      0.1105
+     ],
+     [
+      0.2108,
+      0.2849,
+      0.0883
+     ],
+     [
+      0.2071,
+      0.2615,
+      0.0535
+     ],
+     [
+      0.2033,
+      0.2509,
+      0.011
+     ]
+    ],
+    "radius": 0.006,
+    "mirror": true
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.2017,
+      0.45,
+      0.0
+     ],
+     [
+      0.1979,
+      0.4427,
+      0.0442
+     ],
+     [
+      0.1942,
+      0.4217,
+      0.082
+     ],
+     [
+      0.1904,
+      0.3901,
+      0.1081
+     ],
+     [
+      0.1867,
+      0.3524,
+      0.1186
+     ],
+     [
+      0.1829,
+      0.314,
+      0.1122
+     ],
+     [
+      0.1792,
+      0.2804,
+      0.0897
+     ],
+     [
+      0.1754,
+      0.2565,
+      0.0543
+     ],
+     [
+      0.1717,
+      0.2456,
+      0.0112
+     ]
+    ],
+    "radius": 0.006,
+    "mirror": true
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.17,
+      0.45,
+      0.0
+     ],
+     [
+      0.1662,
+      0.4426,
+      0.0442
+     ],
+     [
+      0.1625,
+      0.4213,
+      0.082
+     ],
+     [
+      0.1587,
+      0.3893,
+      0.1081
+     ],
+     [
+      0.155,
+      0.3511,
+      0.1186
+     ],
+     [
+      0.1512,
+      0.3122,
+      0.1122
+     ],
+     [
+      0.1475,
+      0.2781,
+      0.0897
+     ],
+     [
+      0.1437,
+      0.2539,
+      0.0543
+     ],
+     [
+      0.14,
+      0.2428,
+      0.0112
+     ]
+    ],
+    "radius": 0.006,
+    "mirror": true
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.1383,
+      0.45,
+      0.0
+     ],
+     [
+      0.1346,
+      0.4426,
+      0.0435
+     ],
+     [
+      0.1308,
+      0.4213,
+      0.0807
+     ],
+     [
+      0.1271,
+      0.3893,
+      0.1064
+     ],
+     [
+      0.1233,
+      0.3511,
+      0.1168
+     ],
+     [
+      0.1196,
+      0.3122,
+      0.1105
+     ],
+     [
+      0.1158,
+      0.2781,
+      0.0883
+     ],
+     [
+      0.1121,
+      0.2539,
+      0.0535
+     ],
+     [
+      0.1083,
+      0.2428,
+      0.011
+     ]
+    ],
+    "radius": 0.006,
+    "mirror": true
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.1067,
+      0.45,
+      0.0
+     ],
+     [
+      0.1029,
+      0.4427,
+      0.0421
+     ],
+     [
+      0.0992,
+      0.4217,
+      0.0782
+     ],
+     [
+      0.0954,
+      0.3901,
+      0.1031
+     ],
+     [
+      0.0917,
+      0.3524,
+      0.1132
+     ],
+     [
+      0.0879,
+      0.314,
+      0.1071
+     ],
+     [
+      0.0842,
+      0.2804,
+      0.0856
+     ],
+     [
+      0.0804,
+      0.2565,
+      0.0518
+     ],
+     [
+      0.0767,
+      0.2456,
+      0.0107
+     ]
+    ],
+    "radius": 0.006,
+    "mirror": true
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.075,
+      0.45,
+      0.0
+     ],
+     [
+      0.0769,
+      0.4429,
+      0.0402
+     ],
+     [
+      0.0788,
+      0.4224,
+      0.0746
+     ],
+     [
+      0.0806,
+      0.3917,
+      0.0983
+     ],
+     [
+      0.0825,
+      0.3549,
+      0.108
+     ],
+     [
+      0.0844,
+      0.3176,
+      0.1021
+     ],
+     [
+      0.0863,
+      0.2849,
+      0.0816
+     ],
+     [
+      0.0881,
+      0.2615,
+      0.0494
+     ],
+     [
+      0.09,
+      0.2509,
+      0.0102
+     ]
+    ],
+    "radius": 0.006,
+    "mirror": true
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.0433,
+      0.45,
+      0.0
+     ],
+     [
+      0.0452,
+      0.4431,
+      0.0377
+     ],
+     [
+      0.0471,
+      0.4235,
+      0.07
+     ],
+     [
+      0.049,
+      0.3939,
+      0.0923
+     ],
+     [
+      0.0508,
+      0.3586,
+      0.1014
+     ],
+     [
+      0.0527,
+      0.3227,
+      0.0959
+     ],
+     [
+      0.0546,
+      0.2912,
+      0.0766
+     ],
+     [
+      0.0565,
+      0.2688,
+      0.0464
+     ],
+     [
+      0.0583,
+      0.2586,
+      0.0096
+     ]
+    ],
+    "radius": 0.006,
+    "mirror": true
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.0117,
+      0.45,
+      0.0
+     ],
+     [
+      0.0135,
+      0.4435,
+      0.0349
+     ],
+     [
+      0.0154,
+      0.4248,
+      0.0647
+     ],
+     [
+      0.0173,
+      0.3967,
+      0.0853
+     ],
+     [
+      0.0192,
+      0.3631,
+      0.0937
+     ],
+     [
+      0.021,
+      0.329,
+      0.0886
+     ],
+     [
+      0.0229,
+      0.2991,
+      0.0708
+     ],
+     [
+      0.0248,
+      0.2778,
+      0.0429
+     ],
+     [
+      0.0267,
+      0.2681,
+      0.0088
+     ]
+    ],
+    "radius": 0.006,
+    "mirror": true
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.02,
+      0.45,
+      0.0
+     ],
+     [
+      -0.0181,
+      0.4468,
+      0.0232
+     ],
+     [
+      -0.0163,
+      0.4374,
+      0.0446
+     ],
+     [
+      -0.0144,
+      0.4225,
+      0.0627
+     ],
+     [
+      -0.0125,
+      0.4032,
+      0.076
+     ],
+     [
+      -0.0106,
+      0.381,
+      0.0837
+     ],
+     [
+      -0.0088,
+      0.3575,
+      0.0851
+     ],
+     [
+      -0.0069,
+      0.3346,
+      0.0801
+     ],
+     [
+      -0.005,
+      0.3139,
+      0.069
+     ]
+    ],
+    "radius": 0.006,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.4,
+     0.292,
+     0
+    ],
+    "to": [
+     0.08,
+     0.252,
+     0
+    ],
+    "radius": 0.01,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "scapula",
+  "name": "Shoulder blade",
+  "latin": "Scapula",
+  "system": "skeletal",
+  "function": "A flat bone attached only by muscle, letting the shoulders move freely for stalking, climbing and landing.",
+  "commonConditions": [
+   "Trauma from falls",
+   "Arthritis in senior cats"
+  ],
+  "careTips": [
+   "Avoid forced, repetitive jumping in growing puppies."
+  ],
+  "vetNotes": [
+   "Shoulder lameness in young large dogs warrants X-rays to check cartilage development."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Front-leg lameness lasting more than 2–3 days"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "scapula"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.23,
+     0.47,
+     0.068
+    ],
+    "to": [
+     0.31,
+     0.4,
+     0.085
+    ],
+    "radius": 0.018,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "humerus",
+  "name": "Upper foreleg bone",
+  "latin": "Humerus",
+  "system": "skeletal",
+  "function": "Connects shoulder to elbow; anchors the main muscles for reaching and bearing weight.",
+  "commonConditions": [
+   "Fractures from falls or road accidents",
+   "Arthritis at the elbow (common in older cats)"
+  ],
+  "careTips": [
+   "Keep growing large-breed puppies on a large-breed puppy diet to support steady bone growth."
+  ],
+  "vetNotes": [
+   "The elbow is one of the most commonly arthritic joints in senior cats."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Non-weight-bearing lameness",
+   "A firm swelling on the leg"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "humerus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.3,
+     0.38,
+     0.085
+    ],
+    "to": [
+     0.26,
+     0.2392,
+     0.085
+    ],
+    "radius": 0.0165,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "radius-ulna",
+  "name": "Forearm bones",
+  "latin": "Radius et ulna",
+  "system": "skeletal",
+  "function": "Two bones from elbow to wrist; the ulna forms the point of the elbow.",
+  "commonConditions": [
+   "Fractures (toy breeds are prone)",
+   "Growth-plate abnormalities"
+  ],
+  "careTips": [
+   "Lift small dogs down from furniture rather than letting them jump."
+  ],
+  "vetNotes": [
+   "Toy-breed forearm fractures heal poorly without proper fixation — see a vet the same day."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Don't splint a suspected fracture yourself with rigid materials; support and transport."
+  ],
+  "seeVetIf": [
+   "Sudden lameness after a jump",
+   "Visible deformity"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "radius-ulna"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.26,
+     0.2392,
+     0.085
+    ],
+    "to": [
+     0.305,
+     0.0736,
+     0.085
+    ],
+    "radius": 0.0132,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "carpus-forepaw",
+  "name": "Wrist & front paw",
+  "latin": "Carpus, metacarpus, phalanges",
+  "system": "skeletal",
+  "function": "Wrist, palm and toe bones that flex for grip and absorb impact when landing.",
+  "commonConditions": [
+   "Carpal hyperextension injury",
+   "Toe fractures",
+   "Arthritis"
+  ],
+  "careTips": [
+   "Keep nails short so the toes sit correctly on the ground."
+  ],
+  "vetNotes": [
+   "A dropped wrist after a fall from height needs X-rays and often surgery."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "A sagging wrist",
+   "Swollen toe"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "carpus-forepaw"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.305,
+     0.0736,
+     0.085
+    ],
+    "to": [
+     0.35,
+     0.025,
+     0.085
+    ],
+    "radius": 0.0132,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "pelvis",
+  "name": "Pelvis & hip joints",
+  "latin": "Os coxae",
+  "system": "skeletal",
+  "function": "Connects the hind legs to the spine; the hip sockets carry the head of each femur.",
+  "commonConditions": [
+   "Pelvic fractures (often with constipation afterwards)",
+   "Hip arthritis (common, rarely noticed)",
+   "Hip dysplasia (Maine Coon, Persian)"
+  ],
+  "careTips": [
+   "Arthritic cats need low-entry litter trays and steps up to favourite spots.",
+   "Keep cats lean — obesity is a major arthritis driver."
+  ],
+  "vetNotes": [
+   "Hip scoring (e.g. PennHIP or radiographic schemes) helps breeders reduce dysplasia."
+  ],
+  "traditionalNotes": [
+   "Omega-3 fatty acids (fish oil) have reasonable evidence for reducing arthritis discomfort; dose must come from a vet."
+  ],
+  "safetyFlags": [
+   "Paracetamol (acetaminophen) is lethal to cats even in tiny amounts; aspirin and ibuprofen are also dangerous."
+  ],
+  "seeVetIf": [
+   "Bunny-hopping gait, difficulty rising",
+   "Inability to bear weight after an accident"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pelvis"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.32,
+     0.468,
+     0.0595
+    ],
+    "to": [
+     -0.46,
+     0.404,
+     0.0638
+    ],
+    "radius": 0.02,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "femur",
+  "name": "Thigh bone",
+  "latin": "Femur",
+  "system": "skeletal",
+  "function": "The largest bone of the hind leg; its ball-shaped head fits into the hip socket and its lower end forms the knee (stifle) with the kneecap.",
+  "commonConditions": [
+   "Fractures from falls",
+   "Slipped capital femoral physis (young overweight neutered males)",
+   "Patellar luxation (less common than in dogs)"
+  ],
+  "careTips": [
+   "Notice 'skipping' steps — a hop on three legs for a few strides can mean a slipping kneecap."
+  ],
+  "vetNotes": [
+   "Patellar luxation is graded 1–4; higher grades often need surgery."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Intermittent skipping or holding up a hind leg"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "femur"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.4,
+     0.412,
+     0.085
+    ],
+    "to": [
+     -0.31,
+     0.23,
+     0.085
+    ],
+    "radius": 0.0176,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "tibia-fibula",
+  "name": "Shin bones & knee",
+  "latin": "Tibia et fibula",
+  "system": "skeletal",
+  "function": "The shin bones carry weight from the knee to the hock; the cruciate ligaments inside the knee stabilise them.",
+  "commonConditions": [
+   "Fractures",
+   "Cruciate rupture (less common; often in overweight cats)"
+  ],
+  "careTips": [
+   "Warm up active dogs before ball-chasing; sudden twisting stresses the knee."
+  ],
+  "vetNotes": [
+   "Hind-leg fractures are common after falls from balconies."
+  ],
+  "traditionalNotes": [
+   "Hydrotherapy and physiotherapy are used to rehabilitate after surgery."
+  ],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Sudden hind-leg lameness, toe-touching",
+   "Knee swelling"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tibia-fibula"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.31,
+     0.23,
+     0.085
+    ],
+    "to": [
+     -0.46,
+     0.1104,
+     0.085
+    ],
+    "radius": 0.0143,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "tarsus-hindpaw",
+  "name": "Hock & hind paw",
+  "latin": "Tarsus, metatarsus, phalanges",
+  "system": "skeletal",
+  "function": "The hock (ankle) is the backward-pointing joint that acts as a lever for propulsion; the Achilles tendon attaches here.",
+  "commonConditions": [
+   "Achilles tendon injury",
+   "Hock arthritis",
+   "Toe injuries"
+  ],
+  "careTips": [
+   "Check between the toes after walks in long grass for grass seeds."
+  ],
+  "vetNotes": [
+   "A cat walking on the whole hind lower leg (plantigrade stance) may have diabetic neuropathy — check blood sugar with your vet."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Walking flat-footed on the hind legs"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tarsus-hindpaw"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.46,
+     0.1104,
+     0.085
+    ],
+    "to": [
+     -0.41,
+     0.025,
+     0.085
+    ],
+    "radius": 0.0132,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "masticatory-muscles",
+  "name": "Jaw muscles",
+  "latin": "Mm. temporalis et masseter",
+  "system": "muscular",
+  "function": "Powerful chewing muscles that close the jaw; the temporalis sits on top of the skull, the masseter on the cheek.",
+  "commonConditions": [
+   "Muscle wasting over the head and spine (common sign of hyperthyroidism, kidney disease or ageing)"
+  ],
+  "careTips": [
+   "Notice if the top of the head looks 'sunken' — muscle loss there is an early sign of illness."
+  ],
+  "vetNotes": [
+   "Inability to open the jaw and painful jaw muscles can be an immune disease (masticatory myositis); early treatment matters."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Pain or difficulty opening the mouth",
+   "Rapid head-muscle wasting"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "masticatory-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.615,
+     0.59,
+     0.06
+    ],
+    "scale": [
+     0.05,
+     0.04,
+     0.02
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "epaxial-muscles",
+  "name": "Back muscles",
+  "latin": "Mm. epaxiales (longissimus, iliocostalis)",
+  "system": "muscular",
+  "function": "Long muscles running along both sides of the spine that extend and stabilise the back.",
+  "commonConditions": [
+   "Muscle strain",
+   "Muscle wasting in older or sick animals"
+  ],
+  "careTips": [
+   "Run your hands along the spine monthly — you should feel muscle on both sides, not sharp vertebrae."
+  ],
+  "vetNotes": [
+   "Muscle condition scoring is separate from body-fat scoring; an animal can be overweight yet losing muscle."
+  ],
+  "traditionalNotes": [
+   "Massage can relax tight back muscles; avoid pressing directly on the spine."
+  ],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Back pain, sensitivity to touch along the spine"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "epaxial-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.36,
+     0.465,
+     0.03
+    ],
+    "to": [
+     0.34,
+     0.47,
+     0.03
+    ],
+    "radius": 0.0224,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "shoulder-muscles",
+  "name": "Shoulder muscles",
+  "latin": "Mm. trapezius, deltoideus, supraspinatus",
+  "system": "muscular",
+  "function": "Hold the shoulder blade to the body and swing the front leg forward.",
+  "commonConditions": [
+   "Strains in athletic dogs",
+   "Tendinopathy (supraspinatus, biceps)"
+  ],
+  "careTips": [
+   "Build exercise gradually after periods of rest."
+  ],
+  "vetNotes": [
+   "Shoulder tendon problems are a common cause of front-leg lameness in active dogs."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Front-leg lameness that worsens after exercise"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "shoulder-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.27,
+     0.436,
+     0.0808
+    ],
+    "scale": [
+     0.07,
+     0.072,
+     0.025
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "triceps",
+  "name": "Triceps",
+  "latin": "M. triceps brachii",
+  "system": "muscular",
+  "function": "The big muscle behind the upper foreleg that straightens the elbow to support body weight.",
+  "commonConditions": [
+   "Muscle wasting after long-term lameness",
+   "Injection site (not used for vaccines in cats)"
+  ],
+  "careTips": [
+   "Compare both front legs by feel — one thinner side suggests the pet is favouring a leg."
+  ],
+  "vetNotes": [
+   "Asymmetric muscle wasting is an objective clue to chronic lameness."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "One leg noticeably thinner than the other"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "triceps"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.24,
+     0.3096,
+     0.085
+    ],
+    "scale": [
+     0.04,
+     0.064,
+     0.03
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "pectorals",
+  "name": "Chest muscles",
+  "latin": "Mm. pectorales",
+  "system": "muscular",
+  "function": "Pull the front legs toward the body and support the chest during movement.",
+  "commonConditions": [
+   "Bite wounds",
+   "Lumps (lipomas are common under the skin here)"
+  ],
+  "careTips": [
+   "Feel the chest and armpits monthly for new lumps; note their size."
+  ],
+  "vetNotes": [
+   "Any new lump should be sampled (fine-needle aspirate) — you can't tell a benign lump from a cancerous one by touch."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "A new lump, or one that grows or changes"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pectorals"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.3,
+     0.268,
+     0.04
+    ],
+    "scale": [
+     0.08,
+     0.035,
+     0.035
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "abdominal-wall",
+  "name": "Abdominal wall",
+  "latin": "Mm. abdominis",
+  "system": "muscular",
+  "function": "Layers of muscle that support and protect the abdominal organs and help with breathing, urinating and passing stool.",
+  "commonConditions": [
+   "Umbilical or inguinal hernia",
+   "Spay incision complications"
+  ],
+  "careTips": [
+   "Check spay/neuter incisions daily for swelling or discharge; prevent licking."
+  ],
+  "vetNotes": [
+   "A painful, tight or swollen belly can indicate internal bleeding, bloat or peritonitis — an emergency."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "A swollen, hard belly with retching is an emergency (possible bloat)."
+  ],
+  "seeVetIf": [
+   "A soft bulge near the belly button or groin",
+   "Tense, painful abdomen"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "abdominal-wall"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.18,
+     0.26,
+     0
+    ],
+    "scale": [
+     0.22,
+     0.032,
+     0.12
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "gluteals",
+  "name": "Gluteal muscles",
+  "latin": "Mm. glutei",
+  "system": "muscular",
+  "function": "Hip extensors that power pushing off, jumping and climbing.",
+  "commonConditions": [
+   "Muscle wasting with hip arthritis"
+  ],
+  "careTips": [
+   "Controlled hill walking builds hind-end strength in arthritic pets (vet-approved programme)."
+  ],
+  "vetNotes": [
+   "Hind-end muscle loss is a common sign of hip or spinal pain."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Bony hips, difficulty rising"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "gluteals"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.37,
+     0.468,
+     0.068
+    ],
+    "scale": [
+     0.07,
+     0.05,
+     0.03
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "quadriceps",
+  "name": "Quadriceps",
+  "latin": "M. quadriceps femoris",
+  "system": "muscular",
+  "function": "The front-of-thigh muscle group that straightens the knee via the kneecap.",
+  "commonConditions": [
+   "Wasting after cruciate injury",
+   "Contracture in young animals after fracture"
+  ],
+  "careTips": [
+   "After knee surgery, follow the physiotherapy plan — it rebuilds this muscle."
+  ],
+  "vetNotes": [
+   "Rapid thigh-muscle loss after an injury is normal but reversible with guided rehab."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Stiff, non-bending knee"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "quadriceps"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.325,
+     0.321,
+     0.085
+    ],
+    "scale": [
+     0.04,
+     0.091,
+     0.032
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "hamstrings",
+  "name": "Hamstrings",
+  "latin": "Mm. biceps femoris, semitendinosus, semimembranosus",
+  "system": "muscular",
+  "function": "Back-of-thigh muscles that drive the hind leg backward — the main engine for running.",
+  "commonConditions": [
+   "Strains after falls",
+   "Injection-site sarcoma (rare tumour; vaccines are now given low on limbs or tail to allow treatment)"
+  ],
+  "careTips": [
+   "Warm up with a walk before sprinting or fetch."
+  ],
+  "vetNotes": [
+   "Report any lump at an injection site that persists beyond 3 months, is over 2 cm, or grows after 1 month (the '3-2-1' rule)."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Abnormal hind-leg stride",
+   "Sudden pain after sprinting"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "hamstrings"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.395,
+     0.331,
+     0.085
+    ],
+    "scale": [
+     0.045,
+     0.0958,
+     0.035
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "diaphragm",
+  "name": "Diaphragm",
+  "latin": "Diaphragma",
+  "system": "muscular",
+  "function": "The dome-shaped muscle separating chest from abdomen; contracting it draws air into the lungs.",
+  "commonConditions": [
+   "Diaphragmatic hernia after trauma (abdominal organs slip into chest)"
+  ],
+  "careTips": [
+   "Count resting breaths: most healthy pets breathe under 30 times per minute when asleep."
+  ],
+  "vetNotes": [
+   "Laboured breathing after a car accident or fall can mean a torn diaphragm, even days later."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never ignore breathing difficulty — keep the pet calm and go to a vet."
+  ],
+  "seeVetIf": [
+   "Sleeping breathing rate consistently above 30/min",
+   "Breathing with the belly heaving"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "diaphragm"
+  ],
+  "color": "#b0453f",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "box",
+    "pos": [
+     0.04,
+     0.356,
+     0
+    ],
+    "size": [
+     0.012,
+     0.208,
+     0.187
+    ],
+    "rot": [
+     0,
+     0,
+     0.35
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "brain",
+  "name": "Brain",
+  "latin": "Encephalon",
+  "system": "organs",
+  "function": "Controls movement, senses, behaviour, hormones, breathing and heart rate.",
+  "commonConditions": [
+   "Cognitive dysfunction in senior cats (night yowling, confusion)",
+   "Seizures (less common than in dogs)",
+   "Toxin effects (e.g. permethrin, lilies via kidney failure)"
+  ],
+  "careTips": [
+   "Mental enrichment — puzzle feeders, training, scent games — keeps ageing brains sharp.",
+   "Keep a log of any seizures: date, time, length and what happened before."
+  ],
+  "vetNotes": [
+   "A seizure longer than 5 minutes, or clusters of seizures, is an emergency."
+  ],
+  "traditionalNotes": [
+   "Diets enriched with antioxidants and medium-chain triglycerides (MCT) have some evidence for supporting senior brain health — use vet-formulated diets."
+  ],
+  "safetyFlags": [
+   "During a seizure, keep hands away from the mouth; clear the area and time it."
+  ],
+  "seeVetIf": [
+   "Any first seizure",
+   "Head tilt, circling, sudden blindness or confusion"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "brain"
+  ],
+  "color": "#e8b8b0",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.59,
+     0.64,
+     0
+    ],
+    "scale": [
+     0.065,
+     0.05,
+     0.055
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "eyes",
+  "name": "Eyes",
+  "latin": "Oculi",
+  "system": "organs",
+  "function": "Vision, with excellent low-light and motion detection; a third eyelid adds protection.",
+  "commonConditions": [
+   "Conjunctivitis from cat flu (herpesvirus)",
+   "Corneal ulcers",
+   "Sudden blindness from high blood pressure (often with kidney disease or hyperthyroidism)"
+  ],
+  "careTips": [
+   "Gently wipe discharge from the eye corners with a clean, damp cotton pad (fresh pad per eye).",
+   "Watch for squinting — eye pain is often shown by squinting, not rubbing."
+  ],
+  "vetNotes": [
+   "Senior cats should have blood pressure checked — hypertension can detach the retina.",
+   "Cat flu eye infections are very contagious between cats."
+  ],
+  "traditionalNotes": [
+   "Saline (sterile salt water) wipes are commonly used for gentle cleaning."
+  ],
+  "safetyFlags": [
+   "Never put human eye drops (especially steroid or 'red-eye' drops) into pet eyes without vet advice.",
+   "Do not use tea or herbal infusions in eyes — risk of infection and irritation."
+  ],
+  "seeVetIf": [
+   "Squinting or holding an eye closed",
+   "Cloudy, red or bulging eye",
+   "Sudden vision loss"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "eyes"
+  ],
+  "color": "#3b4a5c",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.695,
+     0.645,
+     0.045
+    ],
+    "scale": [
+     0.02,
+     0.02,
+     0.02
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "ear-canal",
+  "name": "Ear canal",
+  "latin": "Meatus acusticus externus",
+  "system": "organs",
+  "function": "Carries sound to the eardrum. In dogs and cats it runs down vertically and then turns horizontally (L-shape), which traps moisture and debris.",
+  "commonConditions": [
+   "Ear mites (dark, crumbly 'coffee grounds' debris), especially in kittens",
+   "Polyps (in young cats, may cause head tilt)",
+   "Infections (less common than in dogs)"
+  ],
+  "careTips": [
+   "Clean only the visible part with a vet-approved cleaner and cotton wool — never push anything down the canal.",
+   "Dry the ears after swimming or bathing."
+  ],
+  "vetNotes": [
+   "Ear infections are often secondary to allergies; recurring infections need the allergy managed.",
+   "The vet checks the eardrum before prescribing drops — some drops are harmful if the eardrum is ruptured."
+  ],
+  "traditionalNotes": [
+   "Dilute vinegar or alcohol solutions are sometimes used as home ear rinses; they sting inflamed ears and must never be used if the eardrum may be damaged."
+  ],
+  "safetyFlags": [
+   "No cotton buds deep in the ear.",
+   "Do not pour oils or hydrogen peroxide into the ears."
+  ],
+  "seeVetIf": [
+   "Head shaking, scratching ears, bad smell or discharge",
+   "Head tilt or loss of balance"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "ear-canal"
+  ],
+  "color": "#d99a8a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.615,
+      0.68,
+      0.065
+     ],
+     [
+      0.62,
+      0.62,
+      0.07
+     ],
+     [
+      0.65,
+      0.605,
+      0.045
+     ]
+    ],
+    "radius": 0.009,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "teeth",
+  "name": "Teeth & gums",
+  "latin": "Dentes et gingiva",
+  "system": "organs",
+  "function": "Cats have 30 adult teeth built for slicing meat; they barely chew.",
+  "commonConditions": [
+   "Tooth resorption (painful holes in teeth — affects many adult cats)",
+   "Gingivostomatitis (severe gum inflammation)",
+   "Periodontal disease"
+  ],
+  "careTips": [
+   "Brush daily with a pet toothpaste — the outer surfaces of the cheek teeth and canines matter most.",
+   "Lift the lip weekly: healthy gums are pink with no red line at the tooth edge.",
+   "Check gum colour in emergencies: pale, blue or bright red gums are a warning sign."
+  ],
+  "vetNotes": [
+   "Tooth resorption is often only visible on dental X-rays; affected teeth usually need extraction.",
+   "Cats hide mouth pain extremely well — keep eating does not mean no pain."
+  ],
+  "traditionalNotes": [
+   "Chew toys and dental chews provide some mechanical cleaning; look for products with veterinary oral health approval."
+  ],
+  "safetyFlags": [
+   "Never use human toothpaste — fluoride and xylitol can poison pets.",
+   "Avoid cooked bones, antlers and very hard chews — common causes of fractured teeth."
+  ],
+  "seeVetIf": [
+   "Bad breath, drooling, pawing at the mouth",
+   "Bleeding gums or a broken tooth",
+   "Eating on one side or dropping food"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "teeth"
+  ],
+  "color": "#fbf7ee",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.64,
+      0.555,
+      0.035
+     ],
+     [
+      0.67,
+      0.555,
+      0.028
+     ],
+     [
+      0.72,
+      0.56,
+      0.012
+     ],
+     [
+      0.73,
+      0.56,
+      0.0
+     ],
+     [
+      0.72,
+      0.56,
+      -0.012
+     ],
+     [
+      0.67,
+      0.555,
+      -0.028
+     ],
+     [
+      0.64,
+      0.555,
+      -0.035
+     ]
+    ],
+    "radius": 0.008,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "thyroid",
+  "name": "Thyroid gland",
+  "latin": "Glandula thyroidea",
+  "system": "organs",
+  "function": "Two small glands in the neck that set metabolic rate via thyroid hormones.",
+  "commonConditions": [
+   "Hyperthyroidism (overactive): weight loss despite huge appetite, restlessness, vomiting — very common in cats over 10"
+  ],
+  "careTips": [
+   "Weigh your pet monthly — unexplained weight change is an early clue to hormone disease."
+  ],
+  "vetNotes": [
+   "Hyperthyroidism can be managed with tablets, a prescription iodine-restricted diet, or cured with radioactive iodine therapy.",
+   "Treating hyperthyroidism can unmask kidney disease, so kidney values are monitored."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never adjust thyroid medication doses on your own."
+  ],
+  "seeVetIf": [
+   "Unexplained weight change, coat changes, or change in appetite"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "thyroid"
+  ],
+  "color": "#b85c5c",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.52,
+     0.444,
+     0.015
+    ],
+    "scale": [
+     0.012,
+     0.007,
+     0.006
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "trachea",
+  "name": "Windpipe",
+  "latin": "Trachea",
+  "system": "organs",
+  "function": "A tube of cartilage rings carrying air from the throat to the lungs.",
+  "commonConditions": [
+   "Upper respiratory infections (cat flu)",
+   "Foreign bodies",
+   "Asthma-related coughing (lower airways)"
+  ],
+  "careTips": [
+   "Use a harness instead of a collar for small dogs and dogs that cough when pulling."
+  ],
+  "vetNotes": [
+   "Cats rarely cough; a cat that coughs (often mistaken for hairball retching) may have asthma."
+  ],
+  "traditionalNotes": [
+   "Steam from a hot shower (pet in the bathroom, not in the water) is used to ease nasal congestion in cat flu."
+  ],
+  "safetyFlags": [
+   "Open-mouth breathing in a cat is always an emergency."
+  ],
+  "seeVetIf": [
+   "Cough lasting more than a few days",
+   "Breathing difficulty"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "trachea"
+  ],
+  "color": "#e7c9b5",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.6,
+      0.55,
+      0
+     ],
+     [
+      0.52,
+      0.444,
+      0
+     ],
+     [
+      0.38,
+      0.396,
+      0
+     ],
+     [
+      0.24,
+      0.38,
+      0
+     ]
+    ],
+    "radius": 0.012,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "esophagus",
+  "name": "Oesophagus (gullet)",
+  "latin": "Oesophagus",
+  "system": "organs",
+  "function": "Muscular tube that moves swallowed food from the throat to the stomach.",
+  "commonConditions": [
+   "Megaoesophagus (food regurgitated without effort)",
+   "Obstruction by bones or toys",
+   "Inflammation from pills stuck in the gullet"
+  ],
+  "careTips": [
+   "Follow tablets with water or a small amount of food so they don't lodge in the gullet."
+  ],
+  "vetNotes": [
+   "Dry tablets (especially doxycycline) can cause strictures in cats — always follow with water or food."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Repeated gagging, drooling and inability to swallow can mean an obstruction."
+  ],
+  "seeVetIf": [
+   "Regurgitating food",
+   "Repeated swallowing, drooling, gagging"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "esophagus"
+  ],
+  "color": "#d58b7e",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.59,
+      0.56,
+      0.0
+     ],
+     [
+      0.52,
+      0.464,
+      0.012
+     ],
+     [
+      0.36,
+      0.42,
+      0.01
+     ],
+     [
+      0.1,
+      0.404,
+      0.0
+     ],
+     [
+      -0.02,
+      0.38,
+      -0.03
+     ]
+    ],
+    "radius": 0.008,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "lungs",
+  "name": "Lungs",
+  "latin": "Pulmones",
+  "system": "organs",
+  "function": "Exchange oxygen and carbon dioxide between air and blood.",
+  "commonConditions": [
+   "Feline asthma",
+   "Pleural effusion (fluid around the lungs)",
+   "Lungworm"
+  ],
+  "careTips": [
+   "Know your pet's normal sleeping breathing rate — count breaths for 30 seconds and double it.",
+   "Keep pets away from smoke and strong aerosol sprays."
+  ],
+  "vetNotes": [
+   "A rising resting breathing rate is the earliest home sign of heart failure in pets with heart disease."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Essential oil diffusers and smoke can trigger asthma attacks in cats.",
+   "Open-mouth breathing at rest is an emergency."
+  ],
+  "seeVetIf": [
+   "Resting breathing rate above 30/min",
+   "Laboured or noisy breathing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lungs"
+  ],
+  "color": "#ef9fa6",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.2,
+     0.38,
+     0.0467
+    ],
+    "scale": [
+     0.15,
+     0.068,
+     0.0425
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "liver",
+  "name": "Liver",
+  "latin": "Hepar",
+  "system": "organs",
+  "function": "Processes nutrients, filters toxins and drugs, makes bile, proteins and clotting factors.",
+  "commonConditions": [
+   "Hepatic lipidosis (fatty liver) — triggered when a cat stops eating, especially if overweight",
+   "Cholangitis (bile duct inflammation)"
+  ],
+  "careTips": [
+   "Keep all human medicines, sugar-free gum and sweets (xylitol) locked away."
+  ],
+  "vetNotes": [
+   "A cat that hasn't eaten for 24–48 hours needs a vet — not eating can itself cause liver failure."
+  ],
+  "traditionalNotes": [
+   "Milk thistle (silymarin) and SAMe are given as complementary liver support; only under veterinary guidance and with vet-quality products."
+  ],
+  "safetyFlags": [
+   "Never 'starve' a cat to make it lose weight.",
+   "Paracetamol is lethal to cats."
+  ],
+  "seeVetIf": [
+   "Yellow tinge to gums, skin or eyes",
+   "Vomiting, not eating, unusual drowsiness"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "liver"
+  ],
+  "color": "#7a2a24",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.0,
+     0.332,
+     0.02
+    ],
+    "scale": [
+     0.05,
+     0.08,
+     0.0935
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "stomach",
+  "name": "Stomach",
+  "latin": "Ventriculus (gaster)",
+  "system": "organs",
+  "function": "Stores and begins digesting food with strong acid and enzymes.",
+  "commonConditions": [
+   "Hairballs (trichobezoars)",
+   "Gastritis",
+   "Linear foreign bodies (string, thread, tinsel)",
+   "Inflammatory bowel disease"
+  ],
+  "careTips": [
+   "Brush long-haired cats daily to reduce hairballs.",
+   "Puzzle feeders slow fast eaters who vomit after meals."
+  ],
+  "vetNotes": [
+   "Frequent vomiting is not 'normal for cats' — weekly vomiting deserves investigation."
+  ],
+  "traditionalNotes": [
+   "Ginger is used traditionally for nausea; evidence in pets is limited and it should not delay a vet visit."
+  ],
+  "safetyFlags": [
+   "If you see string or thread coming from the mouth or bottom, do NOT pull it — go to a vet."
+  ],
+  "seeVetIf": [
+   "Vomiting more than twice in a day, or with blood",
+   "Vomiting plus lethargy or not eating"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "stomach"
+  ],
+  "color": "#d98880",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.05,
+     0.356,
+     -0.045
+    ],
+    "scale": [
+     0.065,
+     0.044,
+     0.05
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "spleen",
+  "name": "Spleen",
+  "latin": "Lien",
+  "system": "organs",
+  "function": "Filters old red blood cells, stores blood and supports the immune system.",
+  "commonConditions": [
+   "Mast cell tumours of the spleen",
+   "Lymphoma"
+  ],
+  "careTips": [
+   "Sudden weakness with pale gums in an older dog can be internal bleeding — an emergency."
+  ],
+  "vetNotes": [
+   "Pets can live normally without a spleen if it must be removed."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Collapse with pale gums — go to a vet immediately."
+  ],
+  "seeVetIf": [
+   "Sudden weakness, pale gums, swollen belly"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "spleen"
+  ],
+  "color": "#6e2c4a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.09,
+     0.324,
+     -0.0765
+    ],
+    "scale": [
+     0.065,
+     0.014,
+     0.018
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "pancreas",
+  "name": "Pancreas",
+  "latin": "Pancreas",
+  "system": "organs",
+  "function": "Makes digestive enzymes and the hormones insulin and glucagon that control blood sugar.",
+  "commonConditions": [
+   "Pancreatitis (often subtle: quiet, not eating)",
+   "Diabetes mellitus — linked to obesity; can go into remission with early treatment and diet"
+  ],
+  "careTips": [
+   "Avoid feeding fatty table scraps, especially at festive meals — a classic pancreatitis trigger."
+  ],
+  "vetNotes": [
+   "Increased thirst and urination plus weight loss can signal diabetes — a simple blood and urine test."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never give extra insulin 'to be safe' — low blood sugar can be fatal."
+  ],
+  "seeVetIf": [
+   "Vomiting with belly pain (praying position)",
+   "Drinking and urinating much more than usual"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pancreas"
+  ],
+  "color": "#e8c07d",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.03,
+     0.3,
+     0.02
+    ],
+    "to": [
+     -0.13,
+     0.316,
+     -0.02
+    ],
+    "radius": 0.009,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "kidneys",
+  "name": "Kidneys",
+  "latin": "Renes",
+  "system": "organs",
+  "function": "Filter blood, remove waste into urine, balance water and salts, regulate blood pressure and stimulate red blood cell production.",
+  "commonConditions": [
+   "Chronic kidney disease — one of the most common diseases of older cats",
+   "Lily toxicity (acute kidney failure)",
+   "Kidney stones"
+  ],
+  "careTips": [
+   "Encourage drinking: wet food, water fountains, several bowls away from the food.",
+   "Senior cats (over 10) benefit from 6-monthly check-ups."
+  ],
+  "vetNotes": [
+   "Kidney-support prescription diets are proven to extend life in cats with chronic kidney disease."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "All parts of lilies (Lilium and Hemerocallis), including pollen and vase water, can cause fatal kidney failure in cats.",
+   "Antifreeze is deadly — wipe spills immediately."
+  ],
+  "seeVetIf": [
+   "Increased thirst or urination",
+   "Weight loss, vomiting, bad breath with poor appetite"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "kidneys"
+  ],
+  "color": "#8c3a2f",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.12,
+     0.428,
+     0.045
+    ],
+    "scale": [
+     0.03,
+     0.02,
+     0.018
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "small-intestine",
+  "name": "Small intestine",
+  "latin": "Intestinum tenue",
+  "system": "organs",
+  "function": "Where most digestion and nutrient absorption happen; the longest part of the gut.",
+  "commonConditions": [
+   "Diarrhoea",
+   "Roundworm and tapeworm (from fleas or hunting)",
+   "Inflammatory bowel disease and intestinal lymphoma (older cats)"
+  ],
+  "careTips": [
+   "Deworm on the schedule your vet recommends — puppies and kittens need it most often.",
+   "Pick up faeces promptly to break the worm life cycle."
+  ],
+  "vetNotes": [
+   "Some worms (e.g. roundworm, hookworm) can infect people, especially children."
+  ],
+  "traditionalNotes": [
+   "Plain cooked pumpkin is used for mild diarrhoea; it adds soluble fibre but doesn't treat infections."
+  ],
+  "safetyFlags": [
+   "Kittens with diarrhoea dehydrate quickly.",
+   "Linear foreign bodies (string) can cut the intestine — never pull string from a cat's mouth or bottom."
+  ],
+  "seeVetIf": [
+   "Diarrhoea lasting over 24–48 h, or with blood, vomiting or lethargy",
+   "Worms seen in stool or vomit"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "small-intestine"
+  ],
+  "color": "#e5a594",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.128,
+      0.284,
+      0.0
+     ],
+     [
+      -0.1324,
+      0.2899,
+      0.0279
+     ],
+     [
+      -0.1458,
+      0.2955,
+      0.0493
+     ],
+     [
+      -0.1654,
+      0.3006,
+      0.0592
+     ],
+     [
+      -0.1867,
+      0.3048,
+      0.0552
+     ],
+     [
+      -0.2046,
+      0.3081,
+      0.0382
+     ],
+     [
+      -0.2147,
+      0.3103,
+      0.0124
+     ],
+     [
+      -0.2146,
+      0.3113,
+      -0.0164
+     ],
+     [
+      -0.2038,
+      0.3111,
+      -0.0413
+     ],
+     [
+      -0.1847,
+      0.3098,
+      -0.0566
+     ],
+     [
+      -0.1616,
+      0.3075,
+      -0.0586
+     ],
+     [
+      -0.1399,
+      0.3045,
+      -0.0469
+     ],
+     [
+      -0.1248,
+      0.301,
+      -0.0242
+     ],
+     [
+      -0.12,
+      0.2972,
+      0.0042
+     ],
+     [
+      -0.127,
+      0.2934,
+      0.0315
+     ],
+     [
+      -0.1443,
+      0.29,
+      0.0515
+     ],
+     [
+      -0.1682,
+      0.2872,
+      0.0595
+     ],
+     [
+      -0.193,
+      0.2852,
+      0.0535
+     ],
+     [
+      -0.213,
+      0.2842,
+      0.035
+     ],
+     [
+      -0.2233,
+      0.2843,
+      0.0083
+     ],
+     [
+      -0.2212,
+      0.2856,
+      -0.0204
+     ],
+     [
+      -0.2068,
+      0.2881,
+      -0.0442
+     ],
+     [
+      -0.1835,
+      0.2917,
+      -0.0577
+     ],
+     [
+      -0.1564,
+      0.2962,
+      -0.0577
+     ],
+     [
+      -0.1319,
+      0.3015,
+      -0.0442
+     ],
+     [
+      -0.1159,
+      0.3072,
+      -0.0204
+     ],
+     [
+      -0.1124,
+      0.3131,
+      0.0083
+     ],
+     [
+      -0.1224,
+      0.319,
+      0.035
+     ],
+     [
+      -0.144,
+      0.3245,
+      0.0535
+     ],
+     [
+      -0.1721,
+      0.3293,
+      0.0595
+     ],
+     [
+      -0.2003,
+      0.3333,
+      0.0515
+     ],
+     [
+      -0.222,
+      0.3363,
+      0.0315
+     ],
+     [
+      -0.2318,
+      0.3381,
+      0.0042
+     ],
+     [
+      -0.2271,
+      0.3388,
+      -0.0242
+     ],
+     [
+      -0.2089,
+      0.3382,
+      -0.0469
+     ],
+     [
+      -0.1811,
+      0.3367,
+      -0.0586
+     ],
+     [
+      -0.1501,
+      0.3342,
+      -0.0566
+     ],
+     [
+      -0.1232,
+      0.331,
+      -0.0413
+     ],
+     [
+      -0.1069,
+      0.3273,
+      -0.0164
+     ],
+     [
+      -0.1052,
+      0.3235,
+      0.0124
+     ],
+     [
+      -0.1188,
+      0.3198,
+      0.0382
+     ],
+     [
+      -0.1447,
+      0.3165,
+      0.0552
+     ],
+     [
+      -0.1771,
+      0.3139,
+      0.0592
+     ],
+     [
+      -0.2084,
+      0.3122,
+      0.0493
+     ],
+     [
+      -0.2313,
+      0.3115,
+      0.0279
+     ],
+     [
+      -0.24,
+      0.312,
+      0.0
+     ]
+    ],
+    "radius": 0.011,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "colon",
+  "name": "Large intestine (colon)",
+  "latin": "Colon",
+  "system": "organs",
+  "function": "Absorbs water and forms and stores faeces.",
+  "commonConditions": [
+   "Constipation and megacolon (older cats, dehydration, kidney disease)",
+   "Colitis"
+  ],
+  "careTips": [
+   "Healthy stool is firm, log-shaped and easy to pick up.",
+   "Adequate water and fibre support regularity."
+  ],
+  "vetNotes": [
+   "Straining can mean constipation OR a blocked bladder — they look similar. Male cats straining in the litter tray need urgent care."
+  ],
+  "traditionalNotes": [
+   "Pumpkin and extra water are used for mild constipation."
+  ],
+  "safetyFlags": [
+   "Never give human laxatives or enemas — some (phosphate enemas) are toxic to pets."
+  ],
+  "seeVetIf": [
+   "No stool for more than 48 hours",
+   "Straining with little or nothing produced"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "colon"
+  ],
+  "color": "#c98a6b",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.08,
+      0.364,
+      0.05
+     ],
+     [
+      -0.06,
+      0.42,
+      0.0
+     ],
+     [
+      -0.2,
+      0.412,
+      -0.04
+     ],
+     [
+      -0.38,
+      0.388,
+      0.0
+     ],
+     [
+      -0.52,
+      0.38,
+      0
+     ]
+    ],
+    "radius": 0.014,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "bladder",
+  "name": "Urinary bladder",
+  "latin": "Vesica urinaria",
+  "system": "organs",
+  "function": "Stores urine until the pet chooses to empty it.",
+  "commonConditions": [
+   "Feline idiopathic cystitis (stress-related, very common)",
+   "Bladder stones and crystals",
+   "Infection (more common in older cats)"
+  ],
+  "careTips": [
+   "Provide one litter tray per cat plus one, in quiet places.",
+   "Encourage water intake with wet food and fountains.",
+   "Reduce stress — changes at home often trigger cystitis flares."
+  ],
+  "vetNotes": [
+   "Bring a fresh urine sample (collected in a clean container) if your pet has urinary signs."
+  ],
+  "traditionalNotes": [
+   "Cranberry supplements are used to prevent bacterial adherence; evidence in pets is weak and they do not dissolve stones."
+  ],
+  "safetyFlags": [
+   "Straining with no urine produced is an emergency."
+  ],
+  "seeVetIf": [
+   "Blood in urine",
+   "Frequent small urinations or accidents in the house"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "bladder"
+  ],
+  "color": "#e8d27a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.38,
+     0.292,
+     0
+    ],
+    "scale": [
+     0.04,
+     0.032,
+     0.032
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "urethra",
+  "name": "Urethra",
+  "latin": "Urethra",
+  "system": "organs",
+  "function": "The tube from bladder to outside. In male cats it is very narrow — easily blocked by crystals, mucus plugs or stones.",
+  "commonConditions": [
+   "Urethral obstruction ('blocked cat') — mostly neutered males",
+   "Urethral spasm with cystitis"
+  ],
+  "careTips": [
+   "Know the difference between straining to urinate and straining to defecate — look in the litter tray or on the grass."
+  ],
+  "vetNotes": [
+   "A blocked urethra causes rising potassium levels that can stop the heart."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "A male cat straining in the litter tray, crying, or licking his genitals is an EMERGENCY — go to a vet now, any hour.",
+   "Blocked cats can die within 24–48 hours."
+  ],
+  "seeVetIf": [
+   "Straining with little or no urine",
+   "Crying while trying to urinate"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "urethra"
+  ],
+  "color": "#e0c36a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.4,
+      0.276,
+      0
+     ],
+     [
+      -0.47,
+      0.268,
+      0
+     ],
+     [
+      -0.53,
+      0.308,
+      0
+     ]
+    ],
+    "radius": 0.0045,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "anal-glands",
+  "name": "Anal sacs",
+  "latin": "Sacculi anales",
+  "system": "organs",
+  "function": "Two small scent glands beside the anus that empty during defecation and mark territory.",
+  "commonConditions": [
+   "Impaction (less common than in dogs)",
+   "Abscess"
+  ],
+  "careTips": [
+   "Cats rarely scoot; licking the bottom or a foul smell can indicate anal sac problems."
+  ],
+  "vetNotes": [
+   "Recurrent problems are often linked to soft stools, obesity or allergies."
+  ],
+  "traditionalNotes": [
+   "Added dietary fibre (e.g. pumpkin, psyllium) is used to bulk stools for natural emptying."
+  ],
+  "safetyFlags": [
+   "Don't squeeze anal sacs at home without training — it can rupture an infected sac."
+  ],
+  "seeVetIf": [
+   "Swelling beside the anus",
+   "Scooting that continues for days",
+   "Bleeding or discharge near the bottom"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "anal-glands"
+  ],
+  "color": "#a0705a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.535,
+     0.364,
+     0.018
+    ],
+    "scale": [
+     0.009,
+     0.009,
+     0.009
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "heart",
+  "name": "Heart",
+  "latin": "Cor",
+  "system": "circulatory",
+  "function": "A four-chambered muscular pump that moves blood through the lungs and body.",
+  "commonConditions": [
+   "Hypertrophic cardiomyopathy (HCM) — the most common feline heart disease (Maine Coon, Ragdoll)",
+   "Blood clots to the hind legs (sudden paralysis, crying)",
+   "Heartworm (less common, harder to treat)"
+  ],
+  "careTips": [
+   "Feel the heartbeat on the left side of the chest behind the elbow.",
+   "In mosquito areas, use year-round heartworm prevention as your vet advises.",
+   "Track resting breathing rate weekly if your pet has a heart murmur."
+  ],
+  "vetNotes": [
+   "Normal resting heart rate is roughly 140–220 beats/min.",
+   "Many cats with HCM show no signs until heart failure or a clot occurs."
+  ],
+  "traditionalNotes": [
+   "Taurine and omega-3 supplements are used in some heart conditions — only under vet direction."
+  ],
+  "safetyFlags": [
+   "Sudden hind-leg paralysis with cold legs and crying — emergency (possible blood clot)."
+  ],
+  "seeVetIf": [
+   "Fainting or collapse",
+   "Fast breathing at rest",
+   "Swollen belly, coughing at night"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "heart"
+  ],
+  "color": "#a3222e",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.23,
+     0.308,
+     -0.01
+    ],
+    "scale": [
+     0.055,
+     0.052,
+     0.05
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "aorta",
+  "name": "Aorta",
+  "latin": "Aorta",
+  "system": "circulatory",
+  "function": "The main artery carrying oxygen-rich blood from the heart to the whole body.",
+  "commonConditions": [
+   "Aortic thromboembolism ('saddle thrombus') — clot at the end of the aorta, usually from heart disease"
+  ],
+  "careTips": [
+   "Pre-breeding heart screening helps reduce inherited heart defects."
+  ],
+  "vetNotes": [
+   "Narrowing near the aortic valve causes a loud murmur detectable in puppies."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Sudden back-leg paralysis with pain — emergency."
+  ],
+  "seeVetIf": [
+   "Exercise intolerance, fainting"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "aorta"
+  ],
+  "color": "#d1293a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.23,
+      0.356,
+      0
+     ],
+     [
+      0.22,
+      0.412,
+      0
+     ],
+     [
+      0.15,
+      0.432,
+      0
+     ],
+     [
+      -0.05,
+      0.428,
+      0
+     ],
+     [
+      -0.3,
+      0.42,
+      0
+     ],
+     [
+      -0.4,
+      0.404,
+      0
+     ]
+    ],
+    "radius": 0.008,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "caudal-vena-cava",
+  "name": "Caudal vena cava",
+  "latin": "Vena cava caudalis",
+  "system": "circulatory",
+  "function": "The large vein returning blood from the abdomen and hind legs to the heart.",
+  "commonConditions": [
+   "Caval syndrome (severe heartworm)",
+   "Compression from tumours"
+  ],
+  "careTips": [
+   "Prevent heartworm — in severe cases worms obstruct the great veins."
+  ],
+  "vetNotes": [
+   "Ultrasound of this vessel helps vets assess fluid status in emergencies."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Sudden collapse with dark urine in a heartworm-positive dog"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "caudal-vena-cava"
+  ],
+  "color": "#3557a8",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.2,
+      0.3,
+      0.02
+     ],
+     [
+      0.02,
+      0.356,
+      0.025
+     ],
+     [
+      -0.2,
+      0.404,
+      0.02
+     ],
+     [
+      -0.4,
+      0.388,
+      0.015
+     ]
+    ],
+    "radius": 0.008,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "pulmonary-vessels",
+  "name": "Pulmonary vessels",
+  "latin": "Aa. et vv. pulmonales",
+  "system": "circulatory",
+  "function": "Carry blood from the heart to the lungs to pick up oxygen and back again.",
+  "commonConditions": [
+   "Pulmonary hypertension",
+   "Heartworm and lungworm damage"
+  ],
+  "careTips": [
+   "Lungworm (from slugs and snails) prevention is advised in some regions — ask your vet."
+  ],
+  "vetNotes": [
+   "Lungworm (Angiostrongylus) can cause bleeding disorders as well as cough."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Cough with tiring easily",
+   "Unexplained bruising or bleeding"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pulmonary-vessels"
+  ],
+  "color": "#7a4fa0",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.24,
+      0.34,
+      0
+     ],
+     [
+      0.22,
+      0.372,
+      0.03
+     ],
+     [
+      0.16,
+      0.38,
+      0.06
+     ]
+    ],
+    "radius": 0.005,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "carotid-arteries",
+  "name": "Carotid arteries",
+  "latin": "Aa. carotides communes",
+  "system": "circulatory",
+  "function": "Paired arteries in the neck supplying blood to the head and brain.",
+  "commonConditions": [
+   "Injury from neck wounds"
+  ],
+  "careTips": [
+   "Neck bite wounds can be deeper than they look — always get them checked."
+  ],
+  "vetNotes": [
+   "Pulse is usually checked at the femoral artery rather than the neck in pets."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Apply firm pressure with a clean cloth to any heavily bleeding wound and go to a vet."
+  ],
+  "seeVetIf": [
+   "Any deep neck wound"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "carotid-arteries"
+  ],
+  "color": "#d1293a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.24,
+      0.364,
+      0.01
+     ],
+     [
+      0.4,
+      0.412,
+      0.02
+     ],
+     [
+      0.55,
+      0.452,
+      0.025
+     ],
+     [
+      0.56,
+      0.57,
+      0.03
+     ]
+    ],
+    "radius": 0.005,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "jugular-veins",
+  "name": "Jugular veins",
+  "latin": "Vv. jugulares externae",
+  "system": "circulatory",
+  "function": "Large veins on each side of the neck returning blood from the head; a common site for blood samples.",
+  "commonConditions": [
+   "Distension in right-sided heart failure"
+  ],
+  "careTips": [
+   "Vets often take blood from here — it's quick and well tolerated."
+  ],
+  "vetNotes": [
+   "Jugular samples give good-quality blood for testing; a visible pulsing jugular can signal heart disease."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Avoid tight collars or choke chains that compress the neck."
+  ],
+  "seeVetIf": [
+   "Swelling along the neck"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "jugular-veins"
+  ],
+  "color": "#3557a8",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.26,
+      0.348,
+      0.035
+     ],
+     [
+      0.4,
+      0.396,
+      0.055
+     ],
+     [
+      0.56,
+      0.444,
+      0.055
+     ],
+     [
+      0.56,
+      0.55,
+      0.05
+     ]
+    ],
+    "radius": 0.0065,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "cephalic-vein",
+  "name": "Cephalic vein",
+  "latin": "V. cephalica",
+  "system": "circulatory",
+  "function": "A vein running along the front of the foreleg — the most common site for IV catheters and injections.",
+  "commonConditions": [
+   "Bruising after blood draw",
+   "Phlebitis from catheters"
+  ],
+  "careTips": [
+   "After a blood test, keep the bandage on for the time advised (usually 5–15 minutes) to prevent bruising."
+  ],
+  "vetNotes": [
+   "Hair is clipped over this vein for catheter placement — normal after hospital visits."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Remove catheter bandages exactly when advised; forgotten bandages cause swelling."
+  ],
+  "seeVetIf": [
+   "Swollen paw below a bandage"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cephalic-vein"
+  ],
+  "color": "#3557a8",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.325,
+      0.0936,
+      0.085
+     ],
+     [
+      0.3125,
+      0.1564,
+      0.09
+     ],
+     [
+      0.29,
+      0.2592,
+      0.095
+     ]
+    ],
+    "radius": 0.005,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "femoral-artery",
+  "name": "Femoral artery (pulse point)",
+  "latin": "A. femoralis",
+  "system": "circulatory",
+  "function": "Main artery of the hind leg; runs along the inner thigh where you can feel the pulse.",
+  "commonConditions": [
+   "Weak pulse in shock",
+   "Absent pulse with an aortic clot (cats)"
+  ],
+  "careTips": [
+   "Practise finding the pulse: place two fingers high on the inner thigh where the leg meets the body, while your pet is calm.",
+   "Count beats for 15 seconds and multiply by 4."
+  ],
+  "vetNotes": [
+   "Comparing pulse with heartbeat helps detect arrhythmias (pulse deficits)."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Weak, rapid pulse with pale gums means shock — get to a vet immediately."
+  ],
+  "seeVetIf": [
+   "Weak or very fast pulse",
+   "Cold limbs with no pulse"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "femoral-artery"
+  ],
+  "color": "#d1293a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.37,
+      0.392,
+      0.051
+     ],
+     [
+      -0.345,
+      0.321,
+      0.0578
+     ],
+     [
+      -0.32,
+      0.25,
+      0.0612
+     ]
+    ],
+    "radius": 0.005,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "saphenous-vein",
+  "name": "Saphenous vein",
+  "latin": "V. saphena lateralis (dog) / medialis (cat)",
+  "system": "circulatory",
+  "function": "Superficial vein on the hind leg, commonly used for blood samples.",
+  "commonConditions": [
+   "Bruising after sampling"
+  ],
+  "careTips": [
+   "Gentle restraint and treats make blood sampling easier for nervous pets."
+  ],
+  "vetNotes": [
+   "In dogs the lateral saphenous (outside of hock) is used; in cats the medial saphenous (inside thigh)."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Persistent bleeding after a blood test"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "saphenous-vein"
+  ],
+  "color": "#3557a8",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.45,
+      0.1204,
+      0.105
+     ],
+     [
+      -0.395,
+      0.1702,
+      0.11
+     ],
+     [
+      -0.32,
+      0.21,
+      0.105
+     ]
+    ],
+    "radius": 0.005,
+    "mirror": true
+   }
+  ]
+ }
+]

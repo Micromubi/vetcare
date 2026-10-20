@@ -1,0 +1,3940 @@
+[
+ {
+  "id": "skin-coat",
+  "name": "Skin & coat",
+  "latin": "Integumentum commune",
+  "system": "integumentary",
+  "function": "Waterproof barrier against germs, flies and sun; sweat glands cool the horse (horses sweat more than almost any other animal); nerves sense touch and pain; the coat insulates and sheds water.",
+  "commonConditions": [
+   "Rain scald / dermatophilosis (crusty scabs with \"paintbrush\" tufts, worse in the rainy season)",
+   "Ringworm (round bald patches; spreads to people and other horses)",
+   "Sweet itch (allergy to Culicoides midge bites along mane, tail and belly)",
+   "Saddle and girth sores",
+   "Sarcoids (common equine skin tumours)",
+   "Ticks and summer sores (fly-borne Habronema larvae in wounds)",
+   "Anhidrosis (loss of the ability to sweat in hot, humid climates)"
+  ],
+  "careTips": [
+   "Groom daily — it lets you find ticks, wounds, lumps and heat early.",
+   "Let a sweaty horse dry and brush the saddle and girth areas before tacking up.",
+   "Provide shade and fly protection (fly sheets, fly masks, stable hygiene, dung removal).",
+   "Give each horse its own brushes, tack and blankets to stop ringworm and rain scald spreading."
+  ],
+  "vetNotes": [
+   "Crusty skin disease needs a diagnosis: rain scald (bacterial) and ringworm (fungal) look alike but are treated differently.",
+   "Sarcoids should not be picked, cut or tied off at home — interference often makes them grow aggressively.",
+   "A horse that stops sweating in heat (\"dry coat\") is at real risk of heatstroke."
+  ],
+  "traditionalNotes": [
+   "Neem (Azadirachta indica) leaf washes are widely used on livestock skin in West Africa; evidence for horses is limited.",
+   "Shea butter is commonly rubbed on dry or cracked skin and is generally low risk on intact skin."
+  ],
+  "safetyFlags": [
+   "Never apply used engine oil, kerosene, petrol or insecticides meant for crops — they burn skin and are absorbed into the body.",
+   "Ringworm can infect people: wash hands after handling scabby horses."
+  ],
+  "seeVetIf": [
+   "Open, oozing or smelly sores",
+   "Rapidly spreading scabs or hair loss",
+   "A lump that grows, bleeds or ulcerates",
+   "Horse stops sweating in hot weather"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "skin-coat"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.2,
+     0.9,
+     0
+    ],
+    "scale": [
+     0.5,
+     0.2,
+     0.19
+    ]
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.3,
+     1.05,
+     0
+    ],
+    "to": [
+     0.55,
+     1.3,
+     0
+    ],
+    "radius": 0.07
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.63,
+     1.32,
+     0
+    ],
+    "to": [
+     0.83,
+     1.2,
+     0
+    ],
+    "radius": 0.05
+   }
+  ]
+ },
+ {
+  "id": "mane-tail",
+  "name": "Mane & tail",
+  "latin": "Juba et cauda (pili)",
+  "system": "integumentary",
+  "function": "Long, coarse hairs that shed rain and swat flies. The tail is the horse's main fly defence, and its carriage reveals mood, back pain and fatigue.",
+  "commonConditions": [
+   "Tail and mane rubbing (sweet itch, pinworms, lice)",
+   "Lice infestation in crowded or poorly fed horses",
+   "Tail-hair loss from rubbing or chewing by other horses"
+  ],
+  "careTips": [
+   "Comb out with fingers or a wide brush and detangler; avoid tearing hairs.",
+   "Watch for tail rubbing — check under the tail for pinworm eggs (yellowish crust around the anus).",
+   "Keep the tail long enough for fly control; do not dock or cut it short."
+  ],
+  "vetNotes": [
+   "Persistent tail rubbing is usually sweet itch, pinworms (Oxyuris equi) or lice — each has a specific treatment.",
+   "Tail docking is a painful mutilation and is banned or restricted in many countries."
+  ],
+  "traditionalNotes": [
+   "Decorated and braided manes and tails are part of durbar tradition; braids should be loose enough not to pull on the skin and removed afterwards."
+  ],
+  "safetyFlags": [
+   "Do not tie tight bands or threads around the tail — they can cut off blood supply.",
+   "Never stand directly behind a horse when examining the tail; stand to the side, close to the hindquarters."
+  ],
+  "seeVetIf": [
+   "Raw, bleeding skin from rubbing",
+   "Tail suddenly limp or carried to one side",
+   "Lice or eggs visible in the hair"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "mane-tail"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.12,
+      1.15,
+      0
+     ],
+     [
+      0.25,
+      1.22,
+      0
+     ],
+     [
+      0.4,
+      1.31,
+      0
+     ],
+     [
+      0.55,
+      1.4,
+      0
+     ],
+     [
+      0.62,
+      1.43,
+      0
+     ]
+    ],
+    "radius": 0.022
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.79,
+      1.07,
+      0
+     ],
+     [
+      -0.86,
+      0.99,
+      0
+     ],
+     [
+      -0.885,
+      0.9,
+      0
+     ],
+     [
+      -0.89,
+      0.83,
+      0
+     ]
+    ],
+    "radius": 0.025
+   }
+  ]
+ },
+ {
+  "id": "chestnuts-ergots",
+  "name": "Chestnuts & ergots",
+  "latin": "Torus carpeus / tarseus et torus metacarpeus / metatarseus",
+  "system": "integumentary",
+  "function": "Small horny growths: chestnuts sit on the inside of each leg (above the knee in front, below the hock behind); ergots are at the back of each fetlock. They are vestigial pads left over from multi-toed ancestors and are unique to each horse, like a fingerprint.",
+  "commonConditions": [
+   "Overgrowth that catches or cracks",
+   "Bleeding from tearing on rough ground"
+  ],
+  "careTips": [
+   "Soften with a little moisturiser and peel or trim excess level with the skin — never cut into living tissue.",
+   "Chestnut patterns can be used to help identify a horse in records."
+  ],
+  "vetNotes": [
+   "They are normal structures; a vet or farrier can trim them safely if they are very overgrown."
+  ],
+  "traditionalNotes": [
+   "Peeling softened chestnuts by hand during grooming is a long-standing stable practice and is safe if done gently."
+  ],
+  "safetyFlags": [
+   "Stay to the side of the leg when handling the hind ergots and chestnuts — a startled horse may kick."
+  ],
+  "seeVetIf": [
+   "Bleeding or infection after trimming",
+   "Swelling around the growth"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "chestnuts-ergots"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.205,
+     0.43,
+     0.095
+    ],
+    "scale": [
+     0.012,
+     0.02,
+     0.01
+    ],
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.82,
+     0.32,
+     0.125
+    ],
+    "scale": [
+     0.012,
+     0.02,
+     0.01
+    ],
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.17,
+     0.14,
+     0.118
+    ],
+    "scale": [
+     0.01,
+     0.01,
+     0.01
+    ],
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.88,
+     0.15,
+     0.132
+    ],
+    "scale": [
+     0.01,
+     0.01,
+     0.01
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "coronary-band",
+  "name": "Coronary band (coronet)",
+  "latin": "Corium coronae",
+  "system": "integumentary",
+  "function": "The band of skin and specialised tissue at the top of the hoof that produces the hoof wall. The wall grows down from here about 6–10 mm a month, so a new toe takes roughly 9–12 months to grow.",
+  "commonConditions": [
+   "Overreach and tread wounds",
+   "Hoof abscesses bursting out at the coronet",
+   "Sinking or a groove above the coronet in severe laminitis",
+   "Hoof cracks starting from an old coronet injury"
+  ],
+  "careTips": [
+   "Check the coronet for cuts after work, especially in polo and racing horses.",
+   "Overreach boots help protect front heels and coronets in fast work.",
+   "A balanced diet (adequate protein, zinc, biotin) supports good hoof growth."
+  ],
+  "vetNotes": [
+   "Deep coronet wounds can leave a permanent defect in the hoof wall — repair early.",
+   "A depression or \"ledge\" at the coronary band in a laminitic horse can mean the coffin bone is sinking — an emergency."
+  ],
+  "traditionalNotes": [
+   "Animal fats and shea butter are traditionally rubbed on the coronet to \"feed\" the hoof; this does not change hoof growth, which is driven by diet and blood supply."
+  ],
+  "safetyFlags": [
+   "Do not apply caustics (bluestone, strong acids) near the coronet — they damage the hoof-producing tissue."
+  ],
+  "seeVetIf": [
+   "Any cut across the coronary band",
+   "Pus or a draining tract at the coronet",
+   "Heat, swelling or a dip at the coronet with lameness"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "coronary-band"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.24,
+     0.062,
+     0.118
+    ],
+    "scale": [
+     0.045,
+     0.012,
+     0.04
+    ],
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.79,
+     0.062,
+     0.138
+    ],
+    "scale": [
+     0.045,
+     0.012,
+     0.042
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "hoof-wall",
+  "name": "Hoof wall",
+  "latin": "Paries ungulae",
+  "system": "integumentary",
+  "function": "The hard horn shell that bears weight and protects the foot. Inside, hundreds of leaf-like laminae interlock with the coffin bone and suspend the horse's weight within the hoof.",
+  "commonConditions": [
+   "Laminitis (inflammation and failure of the laminae)",
+   "Hoof cracks (sand cracks, grass cracks)",
+   "White line disease",
+   "Overgrown or unbalanced feet",
+   "Lost shoes and broken wall"
+  ],
+  "careTips": [
+   "Have a farrier trim or reshoe every 6–8 weeks; neglected long toes strain tendons and joints.",
+   "Look at the hoof from the front and side each week: the toe angle should match the pastern angle.",
+   "Keep stabling clean and dry; repeated wet-dry cycles weaken horn."
+  ],
+  "vetNotes": [
+   "Heat in the wall plus a bounding digital pulse suggests laminitis or abscess — call a vet.",
+   "Radiographs show the position of the coffin bone inside the hoof."
+  ],
+  "traditionalNotes": [
+   "Wood tar (Stockholm tar) and animal fat hoof dressings have been used for centuries; they may slow drying but do not cure hoof disease."
+  ],
+  "safetyFlags": [
+   "Never use a hot iron or caustic on the hoof outside of a qualified farrier's hot-shoeing.",
+   "Do not let unqualified people pare deeply into the wall or sole."
+  ],
+  "seeVetIf": [
+   "Warm feet with a strong pulse at the fetlock",
+   "A crack that bleeds or reaches the coronet",
+   "Sudden lameness after a lost shoe"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "hoof-wall"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.248,
+     0.03,
+     0.117
+    ],
+    "scale": [
+     0.05,
+     0.032,
+     0.045
+    ],
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.786,
+     0.03,
+     0.135
+    ],
+    "scale": [
+     0.05,
+     0.032,
+     0.047
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "sole",
+  "name": "Sole",
+  "latin": "Solea ungulae",
+  "system": "integumentary",
+  "function": "The slightly concave underside of the hoof that protects the sensitive structures and coffin bone above. It should be firm and should not bear full weight on hard ground.",
+  "commonConditions": [
+   "Sole bruises (stone bruise)",
+   "Hoof abscess (sole abscess)",
+   "Penetrating nail or thorn wounds",
+   "Thin or flat soles"
+  ],
+  "careTips": [
+   "Pick out the feet daily, from heel to toe, and look for stones, nails and thorns.",
+   "Avoid working unshod horses with thin soles on rocky or laterite roads."
+  ],
+  "vetNotes": [
+   "Most sudden severe single-leg lameness in a horse is a hoof abscess — the vet or farrier needs to find and drain it.",
+   "If a nail is found in the foot, leave it in (if the horse allows) and call the vet so the depth and track can be X-rayed."
+  ],
+  "traditionalNotes": [
+   "Hot bran or salt poultices are traditionally used to \"draw\" abscesses; warm poulticing is also used in modern practice after drainage."
+  ],
+  "safetyFlags": [
+   "Do not pull out a deeply embedded nail near the frog without vet advice — its path matters for treatment.",
+   "Horses are very prone to tetanus: any foot puncture needs tetanus cover."
+  ],
+  "seeVetIf": [
+   "Any nail or sharp object in the foot",
+   "Sudden severe lameness on one leg",
+   "Black or grey pus draining from the sole"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "sole"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.252,
+     0.016,
+     0.117
+    ],
+    "scale": [
+     0.038,
+     0.008,
+     0.034
+    ],
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.782,
+     0.016,
+     0.135
+    ],
+    "scale": [
+     0.038,
+     0.008,
+     0.036
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "frog",
+  "name": "Frog",
+  "latin": "Cuneus ungulae",
+  "system": "integumentary",
+  "function": "The rubbery, V-shaped pad on the underside of the hoof. It grips, absorbs concussion and helps pump blood through the foot with every step.",
+  "commonConditions": [
+   "Thrush (black, foul-smelling decay in the frog grooves)",
+   "Puncture wounds",
+   "Canker (rare overgrowth of abnormal horn)"
+  ],
+  "careTips": [
+   "Clean the grooves on both sides of the frog and the central groove every day.",
+   "Keep bedding dry and remove wet, dirty bedding daily — thrush thrives in damp manure.",
+   "Regular trimming keeps the frog healthy and the heels open."
+  ],
+  "vetNotes": [
+   "Punctures in the middle third of the frog can reach the navicular bursa or tendon sheath — always an emergency.",
+   "Deep thrush that makes a horse lame needs farrier and vet care, not just a topical product."
+  ],
+  "traditionalNotes": [
+   "Wood tar, salt and copper sulphate (\"bluestone\") have long been packed into thrushy frogs; harsh caustics can damage live tissue."
+  ],
+  "safetyFlags": [
+   "Never pack caustic powders deep into a sensitive, bleeding frog.",
+   "A frog puncture needs vet attention and tetanus cover the same day."
+  ],
+  "seeVetIf": [
+   "A nail or thorn in the frog",
+   "Thrush with lameness or bleeding",
+   "Black smelly discharge that keeps returning"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "frog"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.228,
+     0.016,
+     0.117
+    ],
+    "scale": [
+     0.022,
+     0.008,
+     0.014
+    ],
+    "mirror": true
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.805,
+     0.016,
+     0.135
+    ],
+    "scale": [
+     0.022,
+     0.008,
+     0.014
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "skull",
+  "name": "Skull & jaw",
+  "latin": "Cranium et mandibula",
+  "system": "skeletal",
+  "function": "Protects the brain, eyes and inner ears and holds the teeth. The horse's long face contains large air-filled sinuses; the deep lower jaw anchors the big chewing muscles. The poll is the joint behind the ears.",
+  "commonConditions": [
+   "Sinusitis (often from an infected upper cheek-tooth root)",
+   "Facial fractures from kicks or falls",
+   "Poll injuries from rearing and hitting the head",
+   "Poll evil (infected bursa at the poll, historically linked to Brucella)"
+  ],
+  "careTips": [
+   "Check headcollars and bridles for rubbing behind the ears and over the face.",
+   "Avoid tying horses short or hard so they cannot fight and flip over.",
+   "Never use rough nosebands or chains over the nose bones."
+  ],
+  "vetNotes": [
+   "One-sided smelly nasal discharge often comes from the sinuses or a tooth root — needs dental and X-ray examination.",
+   "Draining wounds at the poll or withers can be caused by Brucella, which can infect people."
+  ],
+  "traditionalNotes": [
+   "Steam or smoke inhalation is sometimes used for \"head colds\"; smoke irritates airways and is not recommended."
+  ],
+  "safetyFlags": [
+   "Discharging poll or withers wounds may carry Brucella — wear gloves and involve a vet."
+  ],
+  "seeVetIf": [
+   "Swelling or a dent on the face",
+   "One-sided foul-smelling nasal discharge",
+   "Head-shy behaviour or a draining wound at the poll"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "skull"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.565,
+     1.27,
+     0
+    ],
+    "scale": [
+     0.08,
+     0.075,
+     0.075
+    ]
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.6,
+     1.2,
+     0
+    ],
+    "to": [
+     0.8,
+     1.09,
+     0
+    ],
+    "radius": 0.045
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.55,
+     1.16,
+     0
+    ],
+    "to": [
+     0.78,
+     1.06,
+     0
+    ],
+    "radius": 0.03
+   }
+  ]
+ },
+ {
+  "id": "cervical-spine",
+  "name": "Neck vertebrae",
+  "latin": "Vertebrae cervicales",
+  "system": "skeletal",
+  "function": "Seven long vertebrae give the horse its long, flexible neck for grazing and balance; the head and neck act like a counterweight in movement.",
+  "commonConditions": [
+   "Wobbler syndrome (narrowing of the spinal canal causing incoordination)",
+   "Neck arthritis in older horses",
+   "Neck injuries from falls or pulling back when tied"
+  ],
+  "careTips": [
+   "Feed at ground level when possible — it is the natural grazing posture and helps drain dust from the airways.",
+   "Use quick-release knots and breakaway ties.",
+   "Young, fast-growing horses need balanced minerals to reduce developmental bone disease."
+  ],
+  "vetNotes": [
+   "A horse that stumbles, sways behind or crosses its legs needs a neurological exam before it is ridden."
+  ],
+  "traditionalNotes": [
+   "Manual neck stretches with treats (\"carrot stretches\") are used by owners and physiotherapists; they are low risk when done gently."
+  ],
+  "safetyFlags": [
+   "Do not ride a horse that is uncoordinated or wobbly — it may fall."
+  ],
+  "seeVetIf": [
+   "Stiff neck, cannot lower head to eat or drink",
+   "Stumbling, swaying or weakness",
+   "Neck injury after pulling back"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cervical-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.48,
+      1.25,
+      0
+     ],
+     [
+      0.43,
+      1.16,
+      0
+     ],
+     [
+      0.39,
+      1.06,
+      0
+     ],
+     [
+      0.35,
+      0.97,
+      0
+     ],
+     [
+      0.3,
+      0.92,
+      0
+     ]
+    ],
+    "radius": 0.03
+   }
+  ]
+ },
+ {
+  "id": "thoracic-spine",
+  "name": "Back vertebrae & withers",
+  "latin": "Vertebrae thoracicae",
+  "system": "skeletal",
+  "function": "Eighteen thoracic vertebrae, each carrying a pair of ribs. Their tall spines at the front form the withers, where the saddle sits just behind.",
+  "commonConditions": [
+   "Kissing spines (touching spinous processes)",
+   "Fistulous withers (infected bursa at the withers)",
+   "Saddle-pressure soreness over the withers and back"
+  ],
+  "careTips": [
+   "Make sure the saddle clears the withers by about 2–3 fingers with a rider on board.",
+   "Use clean, dry pads and check for dry patches or swelling after work (signs of pressure)."
+  ],
+  "vetNotes": [
+   "Back pain often shows as bucking, hollowing, tail swishing or resistance — rule out pain before blaming behaviour.",
+   "Fistulous withers can be linked to Brucella and needs a vet."
+  ],
+  "traditionalNotes": [
+   "Folded cloths or sacking are used as saddle pads; they must be clean and smooth to avoid rubs."
+  ],
+  "safetyFlags": [
+   "Never ride on a back with open sores — it causes deep infection."
+  ],
+  "seeVetIf": [
+   "Swelling or draining wound at the withers",
+   "Flinching or dipping when the back is brushed",
+   "Behaviour change under saddle"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "thoracic-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.28,
+      0.93,
+      0
+     ],
+     [
+      0.15,
+      0.98,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      -0.28,
+      1,
+      0
+     ]
+    ],
+    "radius": 0.028
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.04,
+     1.01,
+     0
+    ],
+    "to": [
+     0.14,
+     1.06,
+     0
+    ],
+    "radius": 0.02
+   }
+  ]
+ },
+ {
+  "id": "lumbar-spine",
+  "name": "Loin vertebrae",
+  "latin": "Vertebrae lumbales",
+  "system": "skeletal",
+  "function": "Usually six (sometimes five) short, rigid vertebrae between the last rib and the croup. They transmit the push of the hind legs forward into the back.",
+  "commonConditions": [
+   "Lumbar muscle strain",
+   "Arthritis in older working horses",
+   "Pain from an overweight rider or long saddle"
+  ],
+  "careTips": [
+   "The saddle must not extend past the last rib onto the loins.",
+   "Match rider and load to the horse's size and fitness."
+  ],
+  "vetNotes": [
+   "Pain here is often secondary to hind-limb lameness or poorly fitting tack."
+  ],
+  "traditionalNotes": [
+   "Massage is traditionally used for tired backs and may help comfort; it is not a treatment for lameness."
+  ],
+  "safetyFlags": [
+   "Overloading the loin with heavy riders or packs causes lasting back damage."
+  ],
+  "seeVetIf": [
+   "Pain when the loins are pressed",
+   "Reluctance to move forward or stiffness behind"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lumbar-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.29,
+     1,
+     0
+    ],
+    "to": [
+     -0.45,
+     1.03,
+     0
+    ],
+    "radius": 0.03
+   }
+  ]
+ },
+ {
+  "id": "sacrum-tail",
+  "name": "Sacrum & tail vertebrae",
+  "latin": "Os sacrum et vertebrae caudales",
+  "system": "skeletal",
+  "function": "Five fused sacral vertebrae lock the spine to the pelvis at the sacroiliac joints (the croup); 15–21 tail vertebrae carry the tail.",
+  "commonConditions": [
+   "Sacroiliac strain",
+   "Tail fractures and paralysis",
+   "Pelvic asymmetry after falls"
+  ],
+  "careTips": [
+   "Avoid pulling or lifting horses by the tail.",
+   "Note if the croup looks uneven when standing square behind the horse (from a safe distance)."
+  ],
+  "vetNotes": [
+   "A limp tail with dribbling urine or droppings can be a nerve problem (e.g. cauda equina damage or equine herpesvirus) — urgent."
+  ],
+  "traditionalNotes": [
+   "No widely used traditional practices specific to this area; tail pulling for \"strength\" is not recommended."
+  ],
+  "safetyFlags": [
+   "A paralysed tail with urine dribbling is an emergency."
+  ],
+  "seeVetIf": [
+   "Tail limp or not lifted for droppings",
+   "Uneven croup with lameness",
+   "Dribbling urine"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "sacrum-tail"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.46,
+     1.04,
+     0
+    ],
+    "to": [
+     -0.64,
+     1.02,
+     0
+    ],
+    "radius": 0.03
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.66,
+      1.01,
+      0
+     ],
+     [
+      -0.76,
+      0.97,
+      0
+     ],
+     [
+      -0.82,
+      0.88,
+      0
+     ],
+     [
+      -0.84,
+      0.72,
+      0
+     ]
+    ],
+    "radius": 0.018
+   }
+  ]
+ },
+ {
+  "id": "rib-cage",
+  "name": "Ribs",
+  "latin": "Costae",
+  "system": "skeletal",
+  "function": "Eighteen pairs of ribs (8 true, 10 false) protect the heart, lungs, liver and much of the gut. They are the best guide to body condition.",
+  "commonConditions": [
+   "Rib fractures from kicks or falls",
+   "Weight loss (ribs visible) or obesity (ribs cannot be felt)"
+  ],
+  "careTips": [
+   "Body-condition score monthly: ribs should be easy to feel but not seen.",
+   "Track weight with a weight tape every 2–4 weeks."
+  ],
+  "vetNotes": [
+   "Body condition is scored on a 1–9 scale (ideal 4–6). Fat over ribs, crest and tailhead raises laminitis risk."
+  ],
+  "traditionalNotes": [
+   "Judging a horse's condition by eye and hand is a long-standing horsemanship skill and agrees well with modern scoring."
+  ],
+  "safetyFlags": [
+   "Do not keep working a very thin horse — it has no reserves for heat or illness."
+  ],
+  "seeVetIf": [
+   "Ribs clearly visible",
+   "Rapid weight loss",
+   "Pain or crackling when the chest wall is touched"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "rib-cage"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0,
+     0.84,
+     0
+    ],
+    "scale": [
+     0.3,
+     0.17,
+     0.165
+    ]
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0,
+     0.66,
+     0
+    ],
+    "to": [
+     0.3,
+     0.7,
+     0
+    ],
+    "radius": 0.025
+   }
+  ]
+ },
+ {
+  "id": "scapula",
+  "name": "Shoulder blade",
+  "latin": "Scapula",
+  "system": "skeletal",
+  "function": "The flat shoulder blade is attached to the body only by muscles and ligaments (horses have no collarbone), forming a sling that carries the chest between the front legs.",
+  "commonConditions": [
+   "Sweeny (wasting of shoulder muscles from nerve damage, often from collars)",
+   "Shoulder fractures and bruising from collisions"
+  ],
+  "careTips": [
+   "Collars and harness must fit — check for pressure points over the shoulder after work.",
+   "Use well-fitted breastplates for polo and durbar tack."
+  ],
+  "vetNotes": [
+   "A sunken area over the shoulder blade suggests nerve injury; early vet care improves recovery."
+  ],
+  "traditionalNotes": [
+   "Padding collars with soft cloth or sheepskin is a practical traditional fix and helps if kept clean."
+  ],
+  "safetyFlags": [
+   "Do not keep working a horse in a rubbing collar."
+  ],
+  "seeVetIf": [
+   "Visible muscle wasting over the shoulder",
+   "Front-leg lameness after a collision"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "scapula"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.32,
+     0.83,
+     0.12
+    ],
+    "to": [
+     0.15,
+     1.02,
+     0.085
+    ],
+    "radius": 0.04,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "humerus",
+  "name": "Upper arm bone",
+  "latin": "Humerus",
+  "system": "skeletal",
+  "function": "Short, strong bone between shoulder and elbow, deeply covered by muscle. It angles back from the shoulder to the elbow.",
+  "commonConditions": [
+   "Fractures from kicks, falls or collisions",
+   "Shoulder joint osteochondrosis in young horses"
+  ],
+  "careTips": [
+   "Turn new horses out carefully to reduce kicking injuries."
+  ],
+  "vetNotes": [
+   "A horse that suddenly cannot bear weight on a front leg after trauma needs urgent vet assessment — do not move it far."
+  ],
+  "traditionalNotes": [
+   "Bone-setting with splints is sometimes attempted by traditional healers; upper-limb fractures in adult horses cannot be splinted this way."
+  ],
+  "safetyFlags": [
+   "Do not force a horse with suspected fracture to walk."
+  ],
+  "seeVetIf": [
+   "Non-weight-bearing on a front leg",
+   "Swelling and crackling high on the leg"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "humerus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.31,
+     0.8,
+     0.112
+    ],
+    "to": [
+     0.2,
+     0.665,
+     0.092
+    ],
+    "radius": 0.03
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.31,
+     0.79,
+     -0.113
+    ],
+    "to": [
+     0.17,
+     0.648,
+     -0.093
+    ],
+    "radius": 0.03
+   }
+  ]
+ },
+ {
+  "id": "radius-ulna",
+  "name": "Forearm (radius)",
+  "latin": "Radius et ulna",
+  "system": "skeletal",
+  "function": "The radius carries all the weight; the ulna is reduced and fused to it, forming only the point of the elbow (olecranon).",
+  "commonConditions": [
+   "Fractures from kicks",
+   "Capped elbow (shoe boil) from lying on a shoe",
+   "Wounds on the forearm"
+  ],
+  "careTips": [
+   "Use a shoe-boil roll or deep bedding if the horse hits its elbow when lying down."
+  ],
+  "vetNotes": [
+   "Kick wounds on the inside of the forearm can hide small fractures — X-ray if lameness persists."
+  ],
+  "traditionalNotes": [
+   "Cold water is traditionally poured over bumps and bruises; this is consistent with modern first aid."
+  ],
+  "safetyFlags": [
+   "Lameness after a kick can be a fracture even with a small wound."
+  ],
+  "seeVetIf": [
+   "Lameness after a kick",
+   "Soft swelling at the point of the elbow that keeps growing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "radius-ulna"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.215,
+     0.39,
+     0.092
+    ],
+    "to": [
+     0.222,
+     0.61,
+     0.092
+    ],
+    "radius": 0.025
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.15,
+     0.4,
+     -0.093
+    ],
+    "to": [
+     0.18,
+     0.6,
+     -0.093
+    ],
+    "radius": 0.025
+   }
+  ]
+ },
+ {
+  "id": "carpus",
+  "name": "Knee (carpus)",
+  "latin": "Carpus",
+  "system": "skeletal",
+  "function": "The horse's \"knee\" is the equivalent of the human wrist: seven or eight small bones in rows that absorb concussion and fold the lower leg.",
+  "commonConditions": [
+   "Carpal chip fractures in racehorses",
+   "\"Broken knees\" (wounds from falling on hard roads)",
+   "Knee joint swelling and arthritis"
+  ],
+  "careTips": [
+   "Use knee boots for road work or transport where falls are possible.",
+   "Build fitness gradually on good footing."
+  ],
+  "vetNotes": [
+   "Any wound over the front of the knee may enter the joint — a septic joint is an emergency."
+  ],
+  "traditionalNotes": [
+   "Clay poultices are traditionally used on knees after hard work; evidence is limited."
+  ],
+  "safetyFlags": [
+   "Never ignore a small wound over a joint with a lame horse."
+  ],
+  "seeVetIf": [
+   "Wound near the knee with lameness",
+   "Swelling that is hot or fluid-filled"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "carpus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.212,
+     0.35,
+     0.092
+    ],
+    "scale": [
+     0.03,
+     0.03,
+     0.03
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.135,
+     0.355,
+     -0.093
+    ],
+    "scale": [
+     0.03,
+     0.03,
+     0.03
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cannon-splint-bones",
+  "name": "Cannon & splint bones",
+  "latin": "Os metacarpale / metatarsale III, II et IV",
+  "system": "skeletal",
+  "function": "The cannon bone is the long bone below the knee and hock. Two thin splint bones run along its back edges, remnants of the side toes.",
+  "commonConditions": [
+   "Splints (bony lumps between splint and cannon in young horses)",
+   "Bucked shins (painful front of cannon in young racehorses)",
+   "Splint bone fractures from kicks"
+  ],
+  "careTips": [
+   "Feel each cannon daily for heat, swelling or pain.",
+   "Introduce fast work slowly in young horses.",
+   "Use brushing boots if the horse knocks one leg with the other."
+  ],
+  "vetNotes": [
+   "Most splints settle with rest; ongoing lameness needs X-rays."
+  ],
+  "traditionalNotes": [
+   "Firing (hot iron) and blistering have traditionally been used on splints and shins; they cause pain and scarring and are not supported by evidence."
+  ],
+  "safetyFlags": [
+   "Do not fire or blister splints or shins."
+  ],
+  "seeVetIf": [
+   "New hard lump with lameness",
+   "Pain along the front of the cannon"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cannon-splint-bones"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.19,
+     0.16,
+     0.092
+    ],
+    "to": [
+     0.21,
+     0.31,
+     0.092
+    ],
+    "radius": 0.018
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.097,
+     0.16,
+     -0.093
+    ],
+    "to": [
+     0.13,
+     0.31,
+     -0.093
+    ],
+    "radius": 0.018
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.778,
+     0.165,
+     0.091
+    ],
+    "to": [
+     -0.752,
+     0.325,
+     0.091
+    ],
+    "radius": 0.018
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.575,
+     0.165,
+     -0.09
+    ],
+    "to": [
+     -0.59,
+     0.32,
+     -0.09
+    ],
+    "radius": 0.018
+   }
+  ]
+ },
+ {
+  "id": "fetlock-sesamoids",
+  "name": "Fetlock & sesamoid bones",
+  "latin": "Articulatio metacarpophalangea et ossa sesamoidea proximalia",
+  "system": "skeletal",
+  "function": "The fetlock is the high-motion joint above the pastern. Two small sesamoid bones at its back act as a pulley for the flexor tendons and anchor the suspensory ligament.",
+  "commonConditions": [
+   "Windgalls (soft swellings above the fetlock)",
+   "Sesamoid fractures and sesamoiditis in racing and polo horses",
+   "Fetlock arthritis",
+   "Catastrophic breakdown of the suspensory apparatus"
+  ],
+  "careTips": [
+   "Feel both front fetlocks after work for heat or new swelling.",
+   "Avoid fast work on very hard or uneven ground."
+  ],
+  "vetNotes": [
+   "A dropped fetlock (very low, almost touching the ground) means the support system has failed — emergency splinting by a vet.",
+   "The digital pulse is felt over the sesamoids at the back of the fetlock."
+  ],
+  "traditionalNotes": [
+   "Cold-water standing in streams after work is a common practice and is reasonable short-term first aid."
+  ],
+  "safetyFlags": [
+   "If the fetlock suddenly drops, keep the horse still and call a vet — moving it can be fatal."
+  ],
+  "seeVetIf": [
+   "Fetlock suddenly lower than normal",
+   "Hot, painful swelling",
+   "Lameness after fast work"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "fetlock-sesamoids"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.188,
+     0.132,
+     0.092
+    ],
+    "scale": [
+     0.026,
+     0.024,
+     0.026
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.093,
+     0.128,
+     -0.093
+    ],
+    "scale": [
+     0.026,
+     0.024,
+     0.026
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.782,
+     0.13,
+     0.091
+    ],
+    "scale": [
+     0.026,
+     0.024,
+     0.026
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.566,
+     0.125,
+     -0.09
+    ],
+    "scale": [
+     0.026,
+     0.024,
+     0.026
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pastern-bones",
+  "name": "Pastern bones",
+  "latin": "Phalanx proximalis et media",
+  "system": "skeletal",
+  "function": "The long (P1) and short (P2) pastern bones between the fetlock and the hoof; their angle should match the hoof angle.",
+  "commonConditions": [
+   "Ringbone (arthritis of the pastern or coffin joint)",
+   "Pastern fractures in racing and polo",
+   "Mud fever / scratches on the skin behind the pastern"
+  ],
+  "careTips": [
+   "Keep pasterns clean and dry; clip excess feathers in wet seasons.",
+   "Correct trimming keeps hoof and pastern axis aligned."
+  ],
+  "vetNotes": [
+   "Sudden severe lameness after a turn at speed may be a split pastern — needs X-rays."
+  ],
+  "traditionalNotes": [
+   "Firing has been used for ringbone; it does not reverse arthritis and causes suffering."
+  ],
+  "safetyFlags": [
+   "Do not fire or blister pasterns."
+  ],
+  "seeVetIf": [
+   "Hard swelling around the pastern",
+   "Sudden severe lameness"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pastern-bones"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.222,
+     0.045,
+     0.092
+    ],
+    "to": [
+     0.193,
+     0.115,
+     0.092
+    ],
+    "radius": 0.017
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.128,
+     0.045,
+     -0.093
+    ],
+    "to": [
+     0.098,
+     0.108,
+     -0.093
+    ],
+    "radius": 0.017
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.758,
+     0.045,
+     0.091
+    ],
+    "to": [
+     -0.779,
+     0.11,
+     0.091
+    ],
+    "radius": 0.017
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.525,
+     0.045,
+     -0.09
+    ],
+    "to": [
+     -0.562,
+     0.11,
+     -0.09
+    ],
+    "radius": 0.017
+   }
+  ]
+ },
+ {
+  "id": "coffin-bone",
+  "name": "Coffin bone (pedal bone)",
+  "latin": "Phalanx distalis",
+  "system": "skeletal",
+  "function": "The crescent-shaped bone inside the hoof, held to the hoof wall by the laminae. Its position is critical — in laminitis it can rotate or sink.",
+  "commonConditions": [
+   "Laminitis rotation or sinking",
+   "Pedal bone fractures",
+   "Pedal osteitis (inflammation from concussion)",
+   "Infection after deep sole punctures"
+  ],
+  "careTips": [
+   "Prevent laminitis: no sudden access to lush grass or grain, keep horses lean, control insulin dysregulation and Cushing's (PPID)."
+  ],
+  "vetNotes": [
+   "X-rays show coffin bone position; a vet and farrier plan supportive shoeing together."
+  ],
+  "traditionalNotes": [
+   "Standing horses in cool mud or streams is traditionally used for sore feet; cold therapy has modern evidence in early laminitis but does not replace vet care."
+  ],
+  "safetyFlags": [
+   "Laminitis is an emergency; do not force the horse to walk."
+  ],
+  "seeVetIf": [
+   "Rocking back onto the heels",
+   "Reluctance to walk on hard ground",
+   "Bounding digital pulse"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "coffin-bone"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.235,
+     0.022,
+     0.092
+    ],
+    "scale": [
+     0.035,
+     0.02,
+     0.032
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.14,
+     0.022,
+     -0.093
+    ],
+    "scale": [
+     0.035,
+     0.02,
+     0.032
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.749,
+     0.022,
+     0.091
+    ],
+    "scale": [
+     0.035,
+     0.02,
+     0.032
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.505,
+     0.022,
+     -0.09
+    ],
+    "scale": [
+     0.035,
+     0.02,
+     0.032
+    ]
+   }
+  ]
+ },
+ {
+  "id": "navicular-bone",
+  "name": "Navicular bone",
+  "latin": "Os sesamoideum distale",
+  "system": "skeletal",
+  "function": "A small boat-shaped bone behind the coffin joint, inside the hoof. The deep flexor tendon runs over it like a rope over a pulley.",
+  "commonConditions": [
+   "Navicular syndrome (heel pain, short choppy stride)",
+   "Navicular bursa infection from frog punctures"
+  ],
+  "careTips": [
+   "Regular farrier care with good heel support; avoid long toes and low heels.",
+   "Keep a working horse at a healthy weight."
+  ],
+  "vetNotes": [
+   "Diagnosed with nerve blocks, X-rays and sometimes MRI; managed with shoeing, controlled exercise and medicines."
+  ],
+  "traditionalNotes": [
+   "No traditional practice reaches this deep structure; firing the heels is harmful."
+  ],
+  "safetyFlags": [
+   "Any frog puncture can reach the navicular bursa — vet the same day."
+  ],
+  "seeVetIf": [
+   "Short, shuffling front-limb stride",
+   "Pointing one front foot at rest",
+   "Puncture in the frog"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "navicular-bone"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.213,
+     0.035,
+     0.092
+    ],
+    "scale": [
+     0.008,
+     0.006,
+     0.016
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.118,
+     0.035,
+     -0.093
+    ],
+    "scale": [
+     0.008,
+     0.006,
+     0.016
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.771,
+     0.035,
+     0.091
+    ],
+    "scale": [
+     0.008,
+     0.006,
+     0.016
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.527,
+     0.035,
+     -0.09
+    ],
+    "scale": [
+     0.008,
+     0.006,
+     0.016
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pelvis",
+  "name": "Pelvis & hip",
+  "latin": "Pelvis (os coxae)",
+  "system": "skeletal",
+  "function": "The large pelvic girdle joins the hind legs to the spine. The hip points (tuber coxae) and pin bones (tuber ischii) are visible landmarks.",
+  "commonConditions": [
+   "\"Knocked-down hip\" (fractured hip point from hitting a doorway)",
+   "Pelvic fractures in falls",
+   "Hip muscle wasting"
+  ],
+  "careTips": [
+   "Make sure stable doorways are wide enough; lead horses straight through."
+  ],
+  "vetNotes": [
+   "An uneven croup with hind-limb lameness after a fall needs vet assessment and possibly ultrasound."
+  ],
+  "traditionalNotes": [
+   "No specific evidence-based traditional practice."
+  ],
+  "safetyFlags": [
+   "Do not exercise a horse with a suspected pelvic fracture — it can become displaced."
+  ],
+  "seeVetIf": [
+   "Hip point lower on one side",
+   "Hind-limb lameness after a fall or slip"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pelvis"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.4,
+     0.98,
+     0.15
+    ],
+    "to": [
+     -0.58,
+     0.88,
+     0.12
+    ],
+    "radius": 0.035,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.58,
+     0.88,
+     0.1
+    ],
+    "to": [
+     -0.69,
+     0.93,
+     0.07
+    ],
+    "radius": 0.03,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "femur",
+  "name": "Thigh bone",
+  "latin": "Femur",
+  "system": "skeletal",
+  "function": "The largest bone in the body, between the hip joint and the stifle, deeply covered by the hindquarter muscles.",
+  "commonConditions": [
+   "Fractures (mainly in foals)",
+   "Bone cysts in young horses (stifle end)"
+  ],
+  "careTips": [
+   "Handle foals gently and avoid crowding them in pens with adult horses."
+  ],
+  "vetNotes": [
+   "Femur fractures in adults are usually not repairable; foals sometimes can be."
+  ],
+  "traditionalNotes": [
+   "No specific traditional practices."
+  ],
+  "safetyFlags": [
+   "Do not move a horse that cannot bear weight on a hind leg."
+  ],
+  "seeVetIf": [
+   "Non-weight-bearing hind leg",
+   "Swelling of the thigh"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "femur"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.58,
+     0.86,
+     0.131
+    ],
+    "to": [
+     -0.55,
+     0.67,
+     0.091
+    ],
+    "radius": 0.035
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.58,
+     0.86,
+     -0.12
+    ],
+    "to": [
+     -0.475,
+     0.67,
+     -0.09
+    ],
+    "radius": 0.035
+   }
+  ]
+ },
+ {
+  "id": "stifle-patella",
+  "name": "Stifle & kneecap",
+  "latin": "Articulatio genus et patella",
+  "system": "skeletal",
+  "function": "The stifle is the equivalent of the human knee. A special locking mechanism of the kneecap lets the horse sleep standing up.",
+  "commonConditions": [
+   "Upward fixation of the patella (\"locking stifle\" — hind leg stuck straight out behind)",
+   "Osteochondrosis (OCD) in young horses",
+   "Stifle ligament and meniscus injuries"
+  ],
+  "careTips": [
+   "Building hindquarter muscle with hill work and regular exercise helps horses with sticky stifles."
+  ],
+  "vetNotes": [
+   "Intermittent locking often improves with fitness; persistent cases need vet treatment."
+  ],
+  "traditionalNotes": [
+   "Blistering of the stifle is a traditional practice that causes pain and is not recommended."
+  ],
+  "safetyFlags": [
+   "If the hind leg locks out straight, keep calm; do not hit the horse or force the leg."
+  ],
+  "seeVetIf": [
+   "Hind leg locked straight behind",
+   "Swollen stifle with lameness"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "stifle-patella"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.545,
+     0.64,
+     0.091
+    ],
+    "scale": [
+     0.035,
+     0.035,
+     0.035
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.47,
+     0.64,
+     -0.09
+    ],
+    "scale": [
+     0.035,
+     0.035,
+     0.035
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tibia",
+  "name": "Gaskin (tibia)",
+  "latin": "Tibia et fibula",
+  "system": "skeletal",
+  "function": "The main lower thigh bone between stifle and hock; the fibula is small and partly missing. The muscled region over it is the gaskin.",
+  "commonConditions": [
+   "Stress fractures in racehorses",
+   "Kick wounds on the inner gaskin"
+  ],
+  "careTips": [
+   "Group horses carefully to reduce kicking injuries."
+  ],
+  "vetNotes": [
+   "Kicks to the inside of the leg where bone is thinly covered can crack the tibia."
+  ],
+  "traditionalNotes": [
+   "No specific traditional practices."
+  ],
+  "safetyFlags": [
+   "A horse with a suspected fracture should be kept still until the vet arrives."
+  ],
+  "seeVetIf": [
+   "Sudden severe lameness after a kick"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tibia"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.71,
+     0.43,
+     0.091
+    ],
+    "to": [
+     -0.575,
+     0.6,
+     0.091
+    ],
+    "radius": 0.025
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.56,
+     0.43,
+     -0.09
+    ],
+    "to": [
+     -0.49,
+     0.6,
+     -0.09
+    ],
+    "radius": 0.025
+   }
+  ]
+ },
+ {
+  "id": "hock",
+  "name": "Hock (tarsus)",
+  "latin": "Tarsus",
+  "system": "skeletal",
+  "function": "The hock is the equivalent of the human ankle; its point (calcaneus) is the \"heel\". It works with the stifle through the reciprocal apparatus and takes great stress when the horse pushes off and stops.",
+  "commonConditions": [
+   "Bone spavin (arthritis of the lower hock joints)",
+   "Bog spavin (soft joint swelling)",
+   "Curb (ligament strain at the back of the hock)",
+   "Capped hock",
+   "Wounds and joint infection"
+  ],
+  "careTips": [
+   "Inspect both hocks after work; compare left and right.",
+   "Avoid repeated tight turns and sliding stops on hard ground."
+  ],
+  "vetNotes": [
+   "Wounds over the hock joint may be joint infection — urgent.",
+   "Bone spavin is a common cause of stiffness behind in older working horses."
+  ],
+  "traditionalNotes": [
+   "Firing and blistering of spavins and curbs have been widely used; they are painful and not supported by evidence."
+  ],
+  "safetyFlags": [
+   "Do not fire, blister or cut swellings on the hock."
+  ],
+  "seeVetIf": [
+   "Wound near the hock with lameness",
+   "Hot, swollen hock",
+   "Stiffness behind that does not warm up"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "hock"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.738,
+     0.38,
+     0.091
+    ],
+    "scale": [
+     0.03,
+     0.035,
+     0.03
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.59,
+     0.375,
+     -0.09
+    ],
+    "scale": [
+     0.03,
+     0.035,
+     0.03
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nuchal-ligament",
+  "name": "Nuchal ligament",
+  "latin": "Ligamentum nuchae",
+  "system": "muscular",
+  "function": "A thick, elastic ligament from the poll to the withers that holds up the heavy head with little muscle effort and helps the back lift.",
+  "commonConditions": [
+   "Nuchal bursitis (poll evil and fistulous withers)",
+   "Poll strain"
+  ],
+  "careTips": [
+   "Avoid hard, sustained head restraints and tight draw reins."
+  ],
+  "vetNotes": [
+   "Swelling or draining tracts at the poll or withers should be cultured — Brucella and other bacteria are possible."
+  ],
+  "traditionalNotes": [
+   "No specific traditional practices recommended."
+  ],
+  "safetyFlags": [
+   "Draining wounds at poll or withers may be zoonotic (Brucella) — wear gloves."
+  ],
+  "seeVetIf": [
+   "Swelling or discharge at poll or withers"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "nuchal-ligament"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.6,
+      1.4,
+      0
+     ],
+     [
+      0.45,
+      1.33,
+      0
+     ],
+     [
+      0.3,
+      1.22,
+      0
+     ],
+     [
+      0.12,
+      1.12,
+      0
+     ]
+    ],
+    "radius": 0.015
+   }
+  ]
+ },
+ {
+  "id": "epaxial-muscles",
+  "name": "Back muscles",
+  "latin": "Mm. epaxiales (m. longissimus dorsi)",
+  "system": "muscular",
+  "function": "Long muscles beside the spine that carry the saddle and rider, stabilise the back and transmit power from the hindquarters.",
+  "commonConditions": [
+   "Saddle soreness and back pain",
+   "Tying-up (exertional rhabdomyolysis)",
+   "Muscle wasting with poor feeding or ill-fitting tack"
+  ],
+  "careTips": [
+   "Fit the saddle to the horse; recheck when the horse gains or loses weight.",
+   "Warm up and cool down; avoid sudden heavy work after days of rest on full grain rations."
+  ],
+  "vetNotes": [
+   "Tying-up causes stiff, hard back and hindquarter muscles and dark urine — stop work and call a vet."
+  ],
+  "traditionalNotes": [
+   "Massage with shea butter or oils after work is a common practice and may help comfort."
+  ],
+  "safetyFlags": [
+   "Do not keep walking a horse that is tying-up — it worsens muscle damage."
+  ],
+  "seeVetIf": [
+   "Hard, painful back muscles after work",
+   "Dark brown urine",
+   "White hairs or swelling under the saddle area"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "epaxial-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.1,
+     1.04,
+     0.07
+    ],
+    "to": [
+     -0.55,
+     1.06,
+     0.07
+    ],
+    "radius": 0.045,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "shoulder-muscles",
+  "name": "Neck & shoulder muscles",
+  "latin": "M. brachiocephalicus, m. trapezius, m. supraspinatus, m. infraspinatus",
+  "system": "muscular",
+  "function": "Muscles that swing the front leg forward, hold the shoulder blade to the body and move the neck. The side of the neck (triangle in front of the shoulder) is a common injection site.",
+  "commonConditions": [
+   "Sweeny (nerve damage causing wasting over the shoulder)",
+   "Injection-site swelling or abscess",
+   "Strains from collisions in polo"
+  ],
+  "careTips": [
+   "Check collars, breastplates and harness for rubbing.",
+   "Only trained people should give injections."
+  ],
+  "vetNotes": [
+   "Injection abscesses need a vet; some drugs must never be given in the muscle."
+  ],
+  "traditionalNotes": [
+   "Massage is used traditionally for stiffness; low risk."
+  ],
+  "safetyFlags": [
+   "Unsterile injections with shared needles spread blood diseases (e.g. equine infectious anaemia)."
+  ],
+  "seeVetIf": [
+   "Hard hot swelling after an injection",
+   "Wasting over the shoulder blade"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "shoulder-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.25,
+     0.92,
+     0.14
+    ],
+    "scale": [
+     0.1,
+     0.14,
+     0.04
+    ],
+    "mirror": true,
+    "rot": [
+     0,
+     0,
+     0.5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pectorals",
+  "name": "Chest muscles",
+  "latin": "Mm. pectorales",
+  "system": "muscular",
+  "function": "Strong muscles between the front legs that hold the trunk in its sling and pull the legs in and back.",
+  "commonConditions": [
+   "Chest abscesses",
+   "Breastplate rubs",
+   "Swelling from injections or insect bites"
+  ],
+  "careTips": [
+   "Check under the breastplate and girth after work."
+  ],
+  "vetNotes": [
+   "Large chest swellings can be abscesses, haematomas or fluid from heart disease — needs diagnosis."
+  ],
+  "traditionalNotes": [
+   "Warm compresses are traditionally used for lumps; reasonable for abscesses after vet assessment."
+  ],
+  "safetyFlags": [
+   "Do not lance swellings at home — some are blood-filled."
+  ],
+  "seeVetIf": [
+   "Large or rapidly growing swelling on the chest",
+   "Fluid swelling under the belly and chest"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pectorals"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.3,
+     0.76,
+     0.08
+    ],
+    "scale": [
+     0.07,
+     0.08,
+     0.06
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "hindquarter-muscles",
+  "name": "Hindquarter muscles",
+  "latin": "Mm. glutei, m. biceps femoris, m. semitendinosus, m. semimembranosus",
+  "system": "muscular",
+  "function": "The horse's engine: the gluteals and hamstring group extend the hip and drive the horse forward, for galloping, jumping and pulling.",
+  "commonConditions": [
+   "Tying-up (exertional rhabdomyolysis)",
+   "Hamstring tears and fibrotic myopathy",
+   "Muscle wasting with age, worms or illness"
+  ],
+  "careTips": [
+   "Feed forage-based diets; reduce grain on rest days.",
+   "Increase work gradually; warm up before fast work."
+  ],
+  "vetNotes": [
+   "Blood tests (CK, AST) confirm muscle damage; recurrent tying-up may need diet change and investigation.",
+   "The neck, chest and hindquarter muscles are the usual intramuscular injection sites."
+  ],
+  "traditionalNotes": [
+   "Rubbing with warm oil after work is common and harmless."
+  ],
+  "safetyFlags": [
+   "A horse that is tying-up should not be forced to walk."
+  ],
+  "seeVetIf": [
+   "Stiff, hard hindquarters, sweating and reluctance to move",
+   "Dark urine after work"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "hindquarter-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.64,
+     0.88,
+     0.15
+    ],
+    "scale": [
+     0.14,
+     0.18,
+     0.07
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "flexor-tendons",
+  "name": "Flexor tendons (SDFT & DDFT)",
+  "latin": "Tendo m. flexoris digitalis superficialis et profundi",
+  "system": "muscular",
+  "function": "Two long tendons run down the back of the cannon. The superficial (SDFT) and deep (DDFT) digital flexor tendons flex the foot and, with the suspensory ligament, support the fetlock and store spring energy.",
+  "commonConditions": [
+   "Bowed tendon (SDFT tendinitis) in racing, polo and endurance horses",
+   "Tendon sheath infection from wounds",
+   "Deep flexor injuries inside the hoof"
+  ],
+  "careTips": [
+   "Feel the back of each front cannon daily: it should be cool, firm and straight.",
+   "Avoid fast work on deep, sticky or very hard ground and when the horse is tired.",
+   "Keep hooves balanced — long toes overload the tendons."
+  ],
+  "vetNotes": [
+   "Ultrasound shows the size of a tendon injury; healing takes 6–12 months of controlled exercise.",
+   "Early cold therapy and rest limit damage."
+  ],
+  "traditionalNotes": [
+   "Firing (hot iron) and blistering of tendons are still practised; they cause pain and scarring and have no proven benefit.",
+   "Cold-water hosing or standing in a stream is traditional and consistent with modern first aid."
+  ],
+  "safetyFlags": [
+   "Never fire or blister tendons.",
+   "Do not return a horse with a tendon injury to work because the swelling has gone down."
+  ],
+  "seeVetIf": [
+   "Heat or swelling at the back of the cannon",
+   "Bulge seen from the side (\"bowed\")",
+   "A cut over a tendon"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "flexor-tendons"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.178,
+     0.16,
+     0.115
+    ],
+    "to": [
+     0.185,
+     0.34,
+     0.112
+    ],
+    "radius": 0.012,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.865,
+     0.16,
+     0.135
+    ],
+    "to": [
+     -0.85,
+     0.36,
+     0.14
+    ],
+    "radius": 0.012,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "suspensory-ligament",
+  "name": "Suspensory ligament",
+  "latin": "M. interosseus medius (ligamentum suspensorium)",
+  "system": "muscular",
+  "function": "A strong band behind the cannon bone, between the bone and the flexor tendons. It runs from below the knee/hock, splits into two branches and attaches to the sesamoids, holding up the fetlock.",
+  "commonConditions": [
+   "Suspensory desmitis (strain), especially in hind limbs of sport horses",
+   "Branch injuries in polo and racing",
+   "Breakdown (with sesamoid fractures)"
+  ],
+  "careTips": [
+   "Gradual fitness work; avoid repeated tight turning on hard ground.",
+   "Correct hoof balance reduces strain."
+  ],
+  "vetNotes": [
+   "Injuries can be subtle; ultrasound and nerve blocks localise them."
+  ],
+  "traditionalNotes": [
+   "Cold hosing is common and helpful as first aid only."
+  ],
+  "safetyFlags": [
+   "Dropped fetlock is an emergency — keep the horse still."
+  ],
+  "seeVetIf": [
+   "Swelling just below the knee or above the fetlock",
+   "Lameness that worsens in circles on soft ground"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "suspensory-ligament"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.195,
+     0.17,
+     0.115
+    ],
+    "to": [
+     0.2,
+     0.33,
+     0.112
+    ],
+    "radius": 0.01,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.85,
+     0.17,
+     0.135
+    ],
+    "to": [
+     -0.83,
+     0.35,
+     0.14
+    ],
+    "radius": 0.01,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "eyes",
+  "name": "Eyes",
+  "latin": "Oculi",
+  "system": "organs",
+  "function": "Among the largest eyes of any land mammal, set on the sides of the head for an almost all-round view, with blind spots directly in front and behind.",
+  "commonConditions": [
+   "Corneal ulcers",
+   "Conjunctivitis (flies, dust)",
+   "Recurrent uveitis (\"moon blindness\")",
+   "Eyelid tears",
+   "Squamous cell carcinoma on pale eyelids"
+  ],
+  "careTips": [
+   "Use fly masks and keep flies down around the stable.",
+   "Approach a horse from the front-side and speak so it knows you are there."
+  ],
+  "vetNotes": [
+   "A squinting, watering eye needs a vet the same day; small ulcers can become deep within hours.",
+   "Steroid eye ointments must never be used unless a vet has ruled out an ulcer."
+  ],
+  "traditionalNotes": [
+   "Salt water, breast milk, herbal juices and powders are traditionally put in eyes; some are harmful, and none replace vet care."
+  ],
+  "safetyFlags": [
+   "Never put ash, sugar, powders, urine or herbal juice in the eye.",
+   "Do not use old or human eye ointments."
+  ],
+  "seeVetIf": [
+   "Squinting or holding an eye shut",
+   "Cloudy or blue eye",
+   "Eyelid wound"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "eyes"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.704,
+     1.346,
+     0.062
+    ],
+    "scale": [
+     0.022,
+     0.022,
+     0.022
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "teeth",
+  "name": "Teeth",
+  "latin": "Dentes",
+  "system": "organs",
+  "function": "Hypsodont (high-crowned) teeth that keep erupting about 2–3 mm a year to grind fibrous forage. Adults have 36–44 teeth; small \"wolf teeth\" (first premolars) may sit in front of the cheek teeth.",
+  "commonConditions": [
+   "Sharp enamel points cutting the cheeks and tongue",
+   "Hooks, ramps and uneven wear",
+   "Wolf teeth interfering with the bit",
+   "Tooth-root infections and sinusitis",
+   "Dental disease in older horses causing weight loss"
+  ],
+  "careTips": [
+   "Have the teeth checked at least once a year (twice for young and old horses).",
+   "Watch for dropping feed (quidding), slow eating, head tossing with the bit, or long fibres in droppings."
+  ],
+  "vetNotes": [
+   "Floating (rasping) sharp points should be done by a vet or qualified equine dental technician.",
+   "Teeth help estimate age, but this becomes less accurate after about 10 years."
+  ],
+  "traditionalNotes": [
+   "Traditional tooth filing or wolf-tooth removal by untrained people is practised in some areas; it risks broken teeth, bleeding and infection."
+  ],
+  "safetyFlags": [
+   "Do not let untrained people extract teeth or cut the gums."
+  ],
+  "seeVetIf": [
+   "Quidding or dropping feed",
+   "Swelling of the jaw or face",
+   "One-sided smelly nasal discharge",
+   "Weight loss despite eating"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "teeth"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.85,
+     1.2,
+     0
+    ],
+    "scale": [
+     0.02,
+     0.025,
+     0.032
+    ]
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.68,
+     1.215,
+     0.03
+    ],
+    "to": [
+     0.8,
+     1.19,
+     0.022
+    ],
+    "radius": 0.015,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "guttural-pouches",
+  "name": "Guttural pouches",
+  "latin": "Diverticula tubae auditivae",
+  "system": "organs",
+  "function": "Two air-filled sacs (about 300–500 mL each), unique to horses, behind the throat below the ears. Important nerves and arteries run over their walls.",
+  "commonConditions": [
+   "Strangles pus collecting in the pouches (empyema)",
+   "Guttural pouch mycosis (fungal plaque that can erode an artery and cause fatal nosebleeds)",
+   "Tympany in foals (soft air swelling of the throat)"
+  ],
+  "careTips": [
+   "Isolate horses with nasal discharge and swollen throat glands.",
+   "Horses recovered from strangles can carry the bacteria in the pouches — vets can test carriers."
+  ],
+  "vetNotes": [
+   "Examined with an endoscope; carriers of strangles are often found this way."
+  ],
+  "traditionalNotes": [
+   "No safe traditional treatment; smoke and steam do not reach the pouches."
+  ],
+  "safetyFlags": [
+   "Any nosebleed that is heavy or repeated can be guttural pouch mycosis — keep the horse quiet and call a vet."
+  ],
+  "seeVetIf": [
+   "Nosebleed (not after a knock)",
+   "Swelling behind the jaw",
+   "Trouble swallowing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "guttural-pouches"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.62,
+     1.3,
+     0.035
+    ],
+    "scale": [
+     0.04,
+     0.03,
+     0.025
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "larynx",
+  "name": "Larynx (voice box)",
+  "latin": "Larynx",
+  "system": "organs",
+  "function": "Opens to let air into the trachea and closes during swallowing. Horses breathe only through the nose, so the larynx must open fully during fast work.",
+  "commonConditions": [
+   "Laryngeal paralysis (\"roaring\" — usually the left side)",
+   "Dorsal displacement of the soft palate (gurgling at speed)",
+   "Epiglottic entrapment"
+  ],
+  "careTips": [
+   "Listen for abnormal whistling or roaring noises at canter and gallop."
+  ],
+  "vetNotes": [
+   "An endoscope (at rest or during exercise) is used to diagnose upper airway noises."
+  ],
+  "traditionalNotes": [
+   "No specific traditional practice; nostril slitting, practised in some places, is a harmful mutilation."
+  ],
+  "safetyFlags": [
+   "Never slit nostrils — it does not improve breathing and causes suffering."
+  ],
+  "seeVetIf": [
+   "New noise when working",
+   "Poor performance with breathing noise",
+   "Coughing when eating or drinking"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "larynx"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.625,
+     1.22,
+     0
+    ],
+    "scale": [
+     0.03,
+     0.03,
+     0.03
+    ]
+   }
+  ]
+ },
+ {
+  "id": "trachea",
+  "name": "Windpipe",
+  "latin": "Trachea",
+  "system": "organs",
+  "function": "The tube of cartilage rings that carries air from the larynx to the lungs, running along the underside of the neck.",
+  "commonConditions": [
+   "Tracheal injuries from kicks or collisions",
+   "Mucus build-up in equine asthma"
+  ],
+  "careTips": [
+   "Avoid tight throatlatches and collars that press on the windpipe."
+  ],
+  "vetNotes": [
+   "A vet may perform an emergency tracheotomy if the upper airway is blocked (e.g. by severe throat swelling)."
+  ],
+  "traditionalNotes": [
+   "No specific traditional practices."
+  ],
+  "safetyFlags": [
+   "Do not drench liquids into a coughing horse — fluid may enter the windpipe."
+  ],
+  "seeVetIf": [
+   "Noisy, laboured breathing",
+   "Swelling along the underside of the neck"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "trachea"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.61,
+      1.22,
+      0
+     ],
+     [
+      0.52,
+      1.17,
+      0
+     ],
+     [
+      0.44,
+      1.08,
+      0
+     ],
+     [
+      0.37,
+      0.97,
+      0
+     ],
+     [
+      0.3,
+      0.9,
+      0
+     ],
+     [
+      0.2,
+      0.9,
+      0
+     ]
+    ],
+    "radius": 0.018
+   }
+  ]
+ },
+ {
+  "id": "lungs",
+  "name": "Lungs",
+  "latin": "Pulmones",
+  "system": "organs",
+  "function": "Large lungs supply oxygen for running. A resting adult horse breathes about 8–16 times a minute.",
+  "commonConditions": [
+   "Equine asthma (heaves) from dusty hay and bedding",
+   "Pneumonia (e.g. after long transport)",
+   "Exercise-induced pulmonary haemorrhage in racehorses",
+   "African horse sickness (lung form: frothy nasal discharge)"
+  ],
+  "careTips": [
+   "Feed clean hay; dampen dusty hay and avoid dusty bedding.",
+   "Stable in well-ventilated buildings; avoid smoky fires near horses.",
+   "Vaccinate against African horse sickness where advised by your vet."
+  ],
+  "vetNotes": [
+   "Breathing over about 30/min at rest, flaring nostrils or a heave line are signs of disease.",
+   "African horse sickness is a notifiable disease — report suspected cases to the vet authorities."
+  ],
+  "traditionalNotes": [
+   "Smoke from burning herbs is used to treat coughs in some places; smoke damages airways and is not recommended."
+  ],
+  "safetyFlags": [
+   "Do not drench oil or herbal liquids — aspiration into the lungs causes fatal pneumonia."
+  ],
+  "seeVetIf": [
+   "Breathing fast or hard at rest",
+   "Frothy nasal discharge",
+   "Cough with fever"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lungs"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.02,
+     0.94,
+     0.09
+    ],
+    "scale": [
+     0.22,
+     0.12,
+     0.08
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "oesophagus",
+  "name": "Oesophagus (gullet)",
+  "latin": "Oesophagus",
+  "system": "organs",
+  "function": "A muscular tube about 1.2–1.5 m long that carries food from the throat to the stomach along the left side of the neck.",
+  "commonConditions": [
+   "Choke (oesophageal obstruction by dry feed, e.g. pellets, chaff or unsoaked beet pulp)"
+  ],
+  "careTips": [
+   "Soak dry pellets and sugar beet; feed greedy eaters with large stones or spread feed in the trough.",
+   "Check teeth if a horse chokes repeatedly."
+  ],
+  "vetNotes": [
+   "Choke shows as feed and saliva from both nostrils, coughing and a stretched neck; vets pass a stomach tube and give sedatives."
+  ],
+  "traditionalNotes": [
+   "Pouring water or oil down the throat is a traditional response to choke; it risks fluid entering the lungs."
+  ],
+  "safetyFlags": [
+   "Never drench a choking horse with water or oil.",
+   "Remove all food and water and call a vet."
+  ],
+  "seeVetIf": [
+   "Feed or saliva from the nostrils",
+   "Repeated swallowing attempts with distress"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "oesophagus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.6,
+      1.26,
+      0
+     ],
+     [
+      0.52,
+      1.2,
+      -0.03
+     ],
+     [
+      0.44,
+      1.11,
+      -0.04
+     ],
+     [
+      0.37,
+      1,
+      -0.03
+     ],
+     [
+      0.25,
+      0.95,
+      0
+     ],
+     [
+      0.1,
+      0.94,
+      -0.02
+     ],
+     [
+      0.02,
+      0.91,
+      -0.06
+     ]
+    ],
+    "radius": 0.012
+   }
+  ]
+ },
+ {
+  "id": "stomach",
+  "name": "Stomach",
+  "latin": "Ventriculus (gaster)",
+  "system": "organs",
+  "function": "Small for the horse's size (about 8–15 litres), designed for constant trickle feeding. A strong valve means horses can almost never vomit, so an overfilled stomach can rupture.",
+  "commonConditions": [
+   "Gastric ulcers (very common in working, racing and stabled horses)",
+   "Gastric overload from grain",
+   "Gastric impaction"
+  ],
+  "careTips": [
+   "Allow near-constant access to forage; avoid long gaps without food.",
+   "Feed concentrates in several small meals; give hay before grain.",
+   "Lock feed stores — grain overload causes colic and laminitis."
+  ],
+  "vetNotes": [
+   "Ulcers are diagnosed by gastroscopy and treated with prescribed medication.",
+   "Fluid coming from the nose in colic can mean a dangerously full stomach — emergency."
+  ],
+  "traditionalNotes": [
+   "Kanwa (potash) and herbal drenches are given for \"stomach upset\" in some areas; drenching risks aspiration and evidence is lacking."
+  ],
+  "safetyFlags": [
+   "Never drench a horse with colic.",
+   "Phenylbutazone and similar painkillers can worsen ulcers — use only on vet advice."
+  ],
+  "seeVetIf": [
+   "Signs of colic",
+   "Poor appetite, grinding teeth or girthiness",
+   "Has eaten a large amount of grain"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "stomach"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.02,
+     0.9,
+     -0.08
+    ],
+    "scale": [
+     0.07,
+     0.06,
+     0.07
+    ]
+   }
+  ]
+ },
+ {
+  "id": "small-intestine",
+  "name": "Small intestine",
+  "latin": "Intestinum tenue",
+  "system": "organs",
+  "function": "About 20–25 m long, digesting sugars, starch, fat and protein. It ends at the ileum, which joins the caecum.",
+  "commonConditions": [
+   "Strangulating colic (twists, lipomas in older horses)",
+   "Ileal impaction (associated with tapeworm)",
+   "Enteritis"
+  ],
+  "careTips": [
+   "Do not overload with grain — undigested starch spills into the hind gut.",
+   "Control tapeworm with vet-guided deworming."
+  ],
+  "vetNotes": [
+   "Strangulating small-intestine colic needs surgery within hours to survive."
+  ],
+  "traditionalNotes": [
+   "No traditional practice can untwist a gut; delay for home treatment costs lives."
+  ],
+  "safetyFlags": [
+   "Severe, unrelenting colic pain is a surgical emergency — call the vet immediately."
+  ],
+  "seeVetIf": [
+   "Violent rolling or pain that does not ease",
+   "Heart rate above 60"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "small-intestine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.25,
+     0.93,
+     -0.08
+    ],
+    "scale": [
+     0.12,
+     0.06,
+     0.07
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.1,
+     0.87,
+     -0.04
+    ],
+    "scale": [
+     0.08,
+     0.05,
+     0.06
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caecum",
+  "name": "Caecum",
+  "latin": "Caecum",
+  "system": "organs",
+  "function": "A large, comma-shaped fermentation vat (about 1 m long, 25–35 L) on the right side of the belly where microbes digest fibre.",
+  "commonConditions": [
+   "Caecal impaction",
+   "Tapeworm-associated colic at the ileocaecal junction",
+   "Gas colic"
+  ],
+  "careTips": [
+   "Feed plenty of good forage and make diet changes gradually over 1–2 weeks.",
+   "Provide constant clean water."
+  ],
+  "vetNotes": [
+   "Gut sounds on the right flank include the caecum emptying (\"flush\"), heard every minute or two."
+  ],
+  "traditionalNotes": [
+   "No evidence-based traditional practice."
+  ],
+  "safetyFlags": [
+   "Sudden diet changes upset the gut microbes and can cause colic or laminitis."
+  ],
+  "seeVetIf": [
+   "No gut sounds on the right side",
+   "Colic signs"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "caecum"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.32,
+      0.96,
+      0.12
+     ],
+     [
+      -0.25,
+      0.88,
+      0.13
+     ],
+     [
+      -0.12,
+      0.8,
+      0.1
+     ],
+     [
+      0,
+      0.74,
+      0.05
+     ]
+    ],
+    "radius": 0.05
+   }
+  ]
+ },
+ {
+  "id": "large-colon",
+  "name": "Large colon",
+  "latin": "Colon ascendens (colon crassum)",
+  "system": "organs",
+  "function": "A huge, folded fermentation tube (3–4 m long, holding up to 50–60 L or more) that fills much of the belly. It narrows sharply at the pelvic flexure, where impactions often form.",
+  "commonConditions": [
+   "Impaction at the pelvic flexure",
+   "Large colon displacement and torsion (twist)",
+   "Sand colic (from eating on sandy ground)",
+   "Colitis (diarrhoea)"
+  ],
+  "careTips": [
+   "Constant clean water — dehydrated horses impact.",
+   "Feed hay off the ground in sandy areas (use racks, mats or nets).",
+   "Turn out or walk horses daily; movement helps gut motility."
+  ],
+  "vetNotes": [
+   "The pelvic flexure can be felt by a vet on rectal examination; impactions are treated with fluids and laxatives by stomach tube.",
+   "Large colon torsion is one of the most painful and fatal colics — surgery is the only treatment."
+  ],
+  "traditionalNotes": [
+   "Walking a mildly colicky horse is a long-standing practice; it may help comfort but does not treat a twist."
+  ],
+  "safetyFlags": [
+   "Never give oil or herbal drenches by mouth at home.",
+   "Do not exhaust a colicky horse by walking for hours."
+  ],
+  "seeVetIf": [
+   "Fewer droppings or dry droppings",
+   "Colic signs",
+   "Watery diarrhoea"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "large-colon"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.2,
+      0.77,
+      0.12
+     ],
+     [
+      0.05,
+      0.75,
+      0.09
+     ],
+     [
+      0.09,
+      0.75,
+      0
+     ],
+     [
+      0,
+      0.76,
+      -0.1
+     ],
+     [
+      -0.42,
+      0.8,
+      -0.12
+     ],
+     [
+      -0.5,
+      0.83,
+      -0.09
+     ],
+     [
+      -0.4,
+      0.87,
+      -0.1
+     ],
+     [
+      0,
+      0.85,
+      -0.08
+     ],
+     [
+      0.05,
+      0.84,
+      0
+     ],
+     [
+      -0.05,
+      0.86,
+      0.08
+     ],
+     [
+      -0.2,
+      0.9,
+      0.06
+     ]
+    ],
+    "radius": 0.045
+   }
+  ]
+ },
+ {
+  "id": "small-colon",
+  "name": "Small colon",
+  "latin": "Colon descendens",
+  "system": "organs",
+  "function": "About 3 m long, where water is absorbed and droppings are formed into balls before reaching the rectum.",
+  "commonConditions": [
+   "Small colon impaction",
+   "Enteroliths (mineral stones)",
+   "Foreign-body obstruction (e.g. plastic bags, rope)"
+  ],
+  "careTips": [
+   "Keep plastic, rope and netting out of reach — horses may chew them.",
+   "Count droppings: most horses pass 8–12 piles a day."
+  ],
+  "vetNotes": [
+   "Obstruction here shows as reduced or absent droppings with colic."
+  ],
+  "traditionalNotes": [
+   "No safe home remedy for obstruction."
+  ],
+  "safetyFlags": [
+   "No droppings for 12 hours with discomfort is a reason to call the vet."
+  ],
+  "seeVetIf": [
+   "No droppings or very small hard droppings",
+   "Straining without passing manure"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "small-colon"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.2,
+      0.93,
+      0.02
+     ],
+     [
+      -0.3,
+      0.95,
+      -0.08
+     ],
+     [
+      -0.45,
+      0.92,
+      -0.1
+     ],
+     [
+      -0.55,
+      0.9,
+      -0.05
+     ],
+     [
+      -0.65,
+      0.9,
+      0
+     ]
+    ],
+    "radius": 0.022
+   }
+  ]
+ },
+ {
+  "id": "liver",
+  "name": "Liver",
+  "latin": "Hepar",
+  "system": "organs",
+  "function": "Large organ on the right side under the ribs that processes nutrients and toxins and makes proteins. Horses have no gallbladder — bile flows continuously.",
+  "commonConditions": [
+   "Plant poisoning (pyrrolizidine plants such as Crotalaria and Senecio)",
+   "Liver disease causing weight loss, jaundice or abnormal behaviour",
+   "Photosensitisation (sunburn of pale skin due to liver damage)"
+  ],
+  "careTips": [
+   "Learn and remove toxic plants from grazing and hay.",
+   "Do not feed mouldy grain or hay."
+  ],
+  "vetNotes": [
+   "Blood tests detect liver damage; pyrrolizidine damage is often permanent by the time signs show."
+  ],
+  "traditionalNotes": [
+   "Herbal \"liver tonics\" are sold in markets; some herbs (including pyrrolizidine-containing plants) damage the liver."
+  ],
+  "safetyFlags": [
+   "Avoid unknown herbal mixtures — they may contain liver toxins."
+  ],
+  "seeVetIf": [
+   "Yellow gums or eyes",
+   "Head pressing, wandering or circling",
+   "Sunburn-like skin peeling on white areas"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "liver"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.05,
+     0.92,
+     0.1
+    ],
+    "scale": [
+     0.06,
+     0.12,
+     0.08
+    ]
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.08,
+     0.82,
+     -0.05
+    ],
+    "scale": [
+     0.05,
+     0.08,
+     0.07
+    ]
+   }
+  ]
+ },
+ {
+  "id": "spleen",
+  "name": "Spleen",
+  "latin": "Lien (splen)",
+  "system": "organs",
+  "function": "On the left side under the ribs. It stores red blood cells and releases them during exercise or stress, boosting oxygen supply.",
+  "commonConditions": [
+   "Enlargement in blood parasite infections (trypanosomiasis, piroplasmosis)",
+   "Involvement in nephrosplenic entrapment colic"
+  ],
+  "careTips": [
+   "Control ticks and biting flies to reduce blood parasites."
+  ],
+  "vetNotes": [
+   "Splenic contraction makes the blood count rise after exercise or excitement — vets account for this in tests."
+  ],
+  "traditionalNotes": [
+   "No specific traditional practices."
+  ],
+  "safetyFlags": [
+   "Untested market trypanocides can be fake or dangerous — use vet-prescribed drugs only."
+  ],
+  "seeVetIf": [
+   "Pale gums with weakness",
+   "Fever with weight loss"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "spleen"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.05,
+     0.99,
+     -0.16
+    ],
+    "to": [
+     0.02,
+     0.78,
+     -0.16
+    ],
+    "radius": 0.03
+   }
+  ]
+ },
+ {
+  "id": "kidneys",
+  "name": "Kidneys",
+  "latin": "Renes",
+  "system": "organs",
+  "function": "Filter blood and balance water and salts; the right kidney is heart-shaped, the left is bean-shaped. They are high under the loins.",
+  "commonConditions": [
+   "Kidney damage from painkillers (NSAIDs) in a dehydrated horse",
+   "Damage from severe tying-up (muscle pigment)",
+   "Kidney failure from toxins"
+  ],
+  "careTips": [
+   "Make sure the horse drinks well, especially in heat and after work.",
+   "Use painkillers only as prescribed and never in a dehydrated horse without vet advice."
+  ],
+  "vetNotes": [
+   "Blood and urine tests assess kidney function."
+  ],
+  "traditionalNotes": [
+   "Herbal diuretics are sometimes given; they can worsen dehydration."
+  ],
+  "safetyFlags": [
+   "Never give phenylbutazone or other NSAIDs to a dehydrated horse without vet guidance."
+  ],
+  "seeVetIf": [
+   "Drinking or urinating much more or less than usual",
+   "Dark or red urine"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "kidneys"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.28,
+     0.99,
+     0.07
+    ],
+    "scale": [
+     0.05,
+     0.03,
+     0.04
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "bladder",
+  "name": "Bladder",
+  "latin": "Vesica urinaria",
+  "system": "organs",
+  "function": "Stores urine. Normal horse urine is often cloudy and thick because it contains calcium carbonate crystals and mucus.",
+  "commonConditions": [
+   "Bladder stones",
+   "Cystitis",
+   "Urine scalding in mares with weak bladders"
+  ],
+  "careTips": [
+   "Know what normal urine looks like for your horse — cloudy yellow is normal."
+  ],
+  "vetNotes": [
+   "Straining to urinate with no output is an emergency in any horse."
+  ],
+  "traditionalNotes": [
+   "No specific traditional practices."
+  ],
+  "safetyFlags": [
+   "Do not confuse straining to urinate with colic — both need a vet."
+  ],
+  "seeVetIf": [
+   "Straining or frequent small urinations",
+   "Blood in urine",
+   "No urine for several hours"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "bladder"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.59,
+     0.8,
+     0
+    ],
+    "scale": [
+     0.05,
+     0.04,
+     0.04
+    ]
+   }
+  ]
+ },
+ {
+  "id": "heart",
+  "name": "Heart",
+  "latin": "Cor",
+  "system": "circulatory",
+  "function": "A powerful heart of about 4–5 kg in an average horse; the resting rate is 28–44 beats per minute, rising above 200 in a gallop. Listen on the left side just behind the elbow.",
+  "commonConditions": [
+   "Murmurs (often harmless in fit horses)",
+   "Atrial fibrillation (sudden poor performance)",
+   "Heart damage from toxins such as ionophores in cattle/poultry feed"
+  ],
+  "careTips": [
+   "Learn your horse's resting heart rate when calm.",
+   "Never feed cattle or poultry feeds to horses — some contain ionophores (e.g. monensin) that are deadly to horses."
+  ],
+  "vetNotes": [
+   "Occasional \"dropped beats\" at rest (second-degree AV block) are normal in fit horses and disappear with exercise.",
+   "A resting rate over 60 in a colicky horse is a serious sign."
+  ],
+  "traditionalNotes": [
+   "Bloodletting from the jugular vein is a traditional practice; it weakens the horse and risks infection and blood clots."
+  ],
+  "safetyFlags": [
+   "Do not bleed horses as a treatment.",
+   "Keep ionophore-containing feeds away from horses."
+  ],
+  "seeVetIf": [
+   "Resting heart rate above 50 in a calm horse",
+   "Sudden poor performance or collapse",
+   "Swelling under the belly and chest"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "heart"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.18,
+     0.8,
+     -0.015
+    ],
+    "scale": [
+     0.09,
+     0.11,
+     0.08
+    ]
+   }
+  ]
+ },
+ {
+  "id": "aorta",
+  "name": "Aorta & cranial mesenteric artery",
+  "latin": "Aorta et a. mesenterica cranialis",
+  "system": "circulatory",
+  "function": "The main artery from the heart, running under the spine; its branch, the cranial mesenteric artery, supplies most of the intestine.",
+  "commonConditions": [
+   "Verminous arteritis (damage from large-strongyle larvae, Strongylus vulgaris)",
+   "Aortic rupture (rare, older stallions)",
+   "Aortoiliac thrombosis (clots causing hind-limb lameness)"
+  ],
+  "careTips": [
+   "Follow a vet-guided deworming and faecal egg count plan — large strongyles are now rare where deworming is good, but common where it is not."
+  ],
+  "vetNotes": [
+   "Strongylus vulgaris larvae migrate in the gut arteries and can cause severe colic."
+  ],
+  "traditionalNotes": [
+   "No specific traditional practices."
+  ],
+  "safetyFlags": [
+   "Untested or diluted market dewormers can fail and allow dangerous worms to build up."
+  ],
+  "seeVetIf": [
+   "Colic in a poorly dewormed horse",
+   "Cold hind legs and lameness after exercise"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "aorta"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.17,
+      0.88,
+      0
+     ],
+     [
+      0.13,
+      0.95,
+      0
+     ],
+     [
+      0.04,
+      0.96,
+      -0.02
+     ],
+     [
+      -0.3,
+      0.96,
+      -0.01
+     ],
+     [
+      -0.55,
+      0.97,
+      0
+     ]
+    ],
+    "radius": 0.015
+   }
+  ]
+ },
+ {
+  "id": "jugular-vein",
+  "name": "Jugular vein",
+  "latin": "V. jugularis externa",
+  "system": "circulatory",
+  "function": "The large vein in the groove on each side of the neck, returning blood from the head. It is where vets usually inject or take blood.",
+  "commonConditions": [
+   "Thrombophlebitis (inflamed, clotted vein after injections or catheters)",
+   "Swelling from poor injection technique"
+  ],
+  "careTips": [
+   "Only trained people should inject into the vein; use a new sterile needle for every horse."
+  ],
+  "vetNotes": [
+   "The carotid artery lies deep to the jugular vein; accidental injection into it can cause seizures and death."
+  ],
+  "traditionalNotes": [
+   "Bloodletting from the jugular vein is a traditional practice; it is harmful and spreads infections."
+  ],
+  "safetyFlags": [
+   "Never share needles between horses — it spreads equine infectious anaemia and other diseases.",
+   "Never bleed a horse."
+  ],
+  "seeVetIf": [
+   "Hard, hot or rope-like vein after an injection",
+   "Swelling of the head on one side"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "jugular-vein"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.6,
+      1.24,
+      0.04
+     ],
+     [
+      0.5,
+      1.16,
+      0.035
+     ],
+     [
+      0.42,
+      1.06,
+      0.045
+     ],
+     [
+      0.36,
+      0.96,
+      0.04
+     ],
+     [
+      0.3,
+      0.88,
+      0.04
+     ]
+    ],
+    "radius": 0.012,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "facial-artery",
+  "name": "Facial artery (pulse point)",
+  "latin": "A. facialis",
+  "system": "circulatory",
+  "function": "Crosses the lower edge of the jaw on each side. Press gently with two fingers under the jawbone to count the pulse.",
+  "commonConditions": [
+   "No common disease itself; it is a key place for monitoring heart rate"
+  ],
+  "careTips": [
+   "Count the pulse for 15 seconds and multiply by 4; practise when the horse is calm.",
+   "Normal adult rate: 28–44 beats per minute."
+  ],
+  "vetNotes": [
+   "A fast pulse in colic or after work that does not settle within about 10–15 minutes is a warning sign."
+  ],
+  "traditionalNotes": [
+   "Feeling the pulse under the jaw is long-standing horsemanship practice and is consistent with modern advice."
+  ],
+  "safetyFlags": [
+   "Stand to the side, not in front, when checking the pulse."
+  ],
+  "seeVetIf": [
+   "Pulse over 60 at rest",
+   "Very weak or irregular pulse"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "facial-artery"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.67,
+      1.19,
+      0.042
+     ],
+     [
+      0.7,
+      1.22,
+      0.046
+     ],
+     [
+      0.74,
+      1.27,
+      0.05
+     ]
+    ],
+    "radius": 0.006,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "digital-vessels",
+  "name": "Digital arteries & veins",
+  "latin": "Aa. et vv. digitales",
+  "system": "circulatory",
+  "function": "Paired arteries and veins running down each side of the back of the fetlock to the foot. Their pulse is normally faint.",
+  "commonConditions": [
+   "Strong (bounding) digital pulse in laminitis and hoof abscess",
+   "Bleeding from wounds at the heel or pastern"
+  ],
+  "careTips": [
+   "Learn to feel the digital pulse on the outside of the fetlock over the sesamoid bone — normally hard to feel.",
+   "Check the pulse in all four feet daily in horses at risk of laminitis."
+  ],
+  "vetNotes": [
+   "A bounding pulse in one foot suggests abscess; in two or four feet suggests laminitis."
+  ],
+  "traditionalNotes": [
+   "Pressure bandages for leg bleeding are used traditionally and in modern first aid."
+  ],
+  "safetyFlags": [
+   "Tourniquets should not be used by owners on horse legs — apply firm pressure bandaging and call a vet."
+  ],
+  "seeVetIf": [
+   "Bounding digital pulse",
+   "Bright red bleeding from a lower-leg wound that does not stop with pressure"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "digital-vessels"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.215,
+     0.06,
+     0.122
+    ],
+    "to": [
+     0.192,
+     0.14,
+     0.128
+    ],
+    "radius": 0.006,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.8,
+     0.05,
+     0.155
+    ],
+    "to": [
+     -0.84,
+     0.14,
+     0.16
+    ],
+    "radius": 0.006,
+    "mirror": true
+   }
+  ]
+ }
+]

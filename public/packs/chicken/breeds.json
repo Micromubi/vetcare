@@ -1,0 +1,2652 @@
+[
+ {
+  "id": "nigerian-indigenous-normal-feathered",
+  "name": "Nigerian indigenous chicken (normal-feathered)",
+  "altNames": [
+   "Local chicken",
+   "Adiye ibile (Yoruba)",
+   "Kaza (Hausa)",
+   "Okuko (Igbo)"
+  ],
+  "origin": "Nigeria / West Africa",
+  "localRelevance": "The great majority of village chickens in Nigeria; kept by most rural households for meat, eggs, gifts and ceremonies.",
+  "purpose": [
+   "meat",
+   "eggs"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    1.3,
+    2
+   ],
+   "female": [
+    0.9,
+    1.4
+   ]
+  },
+  "lifespanYears": [
+   5,
+   10
+  ],
+  "appearance": "Small, alert birds with very variable plumage colours (black, red, white, mottled, barred); single comb usually; light frame.",
+  "temperament": "Active, wary, good foragers and fliers; hens are excellent broody mothers.",
+  "productionTraits": "About 40–100 small eggs (about 35–45 g) a year in 3–4 clutches; slow growth on scavenging.",
+  "healthPredispositions": [
+   "High exposure to Newcastle disease, fowl pox and Gumboro if unvaccinated",
+   "Heavy worm and external parasite burdens when scavenging",
+   "High chick losses to predators, cold and wet in the first weeks",
+   "Generally hardy and disease-tolerant compared with commercial hybrids"
+  ],
+  "careNotes": [
+   "Vaccinate against Newcastle disease (thermostable I-2 or LaSota/Komarov as advised) — it is the main killer of village chickens.",
+   "Provide a night shelter that keeps out predators (dogs, cats, hawks, snakes) and rain; supplement scavenging with grain and kitchen waste.",
+   "Deworm strategically and check for mites and lice; scavenging birds carry heavy worm burdens.",
+   "Weights and egg numbers are approximate and vary widely between flocks and seasons."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.024,
+     "max": 0.032
+    },
+    {
+     "age": 4,
+     "min": 0.068,
+     "max": 0.16
+    },
+    {
+     "age": 8,
+     "min": 0.171,
+     "max": 0.4
+    },
+    {
+     "age": 12,
+     "min": 0.291,
+     "max": 0.68
+    },
+    {
+     "age": 16,
+     "min": 0.427,
+     "max": 1
+    },
+    {
+     "age": 20,
+     "min": 0.556,
+     "max": 1.3
+    },
+    {
+     "age": 26,
+     "min": 0.701,
+     "max": 1.64
+    },
+    {
+     "age": 36,
+     "min": 0.855,
+     "max": 2
+    }
+   ]
+  },
+  "sources": [
+   "ajayi-2010",
+   "sonaiya-swan-2004",
+   "bamidele-2020"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "nigerian-frizzle",
+  "name": "Nigerian Frizzle-feathered ecotype",
+  "altNames": [
+   "Frizzle",
+   "Frizzled local chicken"
+  ],
+  "origin": "Nigeria / West Africa (frizzle gene, F)",
+  "localRelevance": "Found in village flocks across Nigeria; valued for heat tolerance and used in local breeding research.",
+  "purpose": [
+   "meat",
+   "eggs"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    1.3,
+    2
+   ],
+   "female": [
+    0.9,
+    1.4
+   ]
+  },
+  "lifespanYears": [
+   5,
+   10
+  ],
+  "appearance": "Feathers curl outward and forward, giving a ruffled look; any colour.",
+  "temperament": "Similar to other local chickens — alert and active.",
+  "productionTraits": "Similar to normal-feathered local hens; the frizzle gene improves heat loss and may help egg output in hot conditions.",
+  "healthPredispositions": [
+   "Better heat tolerance than normal-feathered birds",
+   "Feathers are brittle; birds carrying two copies of the gene can have very poor feather cover and chill easily when wet",
+   "High exposure to Newcastle disease, fowl pox and Gumboro if unvaccinated",
+   "Heavy worm and external parasite burdens when scavenging"
+  ],
+  "careNotes": [
+   "Do not breed frizzle to frizzle repeatedly — mate frizzles to normal-feathered birds to avoid poorly feathered chicks.",
+   "Vaccinate against Newcastle disease (thermostable I-2 or LaSota/Komarov as advised) — it is the main killer of village chickens.",
+   "Provide a night shelter that keeps out predators (dogs, cats, hawks, snakes) and rain; supplement scavenging with grain and kitchen waste.",
+   "Deworm strategically and check for mites and lice; scavenging birds carry heavy worm burdens.",
+   "Weights and egg numbers are approximate and vary widely between flocks and seasons."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.024,
+     "max": 0.032
+    },
+    {
+     "age": 4,
+     "min": 0.068,
+     "max": 0.16
+    },
+    {
+     "age": 8,
+     "min": 0.171,
+     "max": 0.4
+    },
+    {
+     "age": 12,
+     "min": 0.291,
+     "max": 0.68
+    },
+    {
+     "age": 16,
+     "min": 0.427,
+     "max": 1
+    },
+    {
+     "age": 20,
+     "min": 0.556,
+     "max": 1.3
+    },
+    {
+     "age": 26,
+     "min": 0.701,
+     "max": 1.64
+    },
+    {
+     "age": 36,
+     "min": 0.855,
+     "max": 2
+    }
+   ]
+  },
+  "sources": [
+   "peters-2011",
+   "ajayi-2010",
+   "sonaiya-swan-2004"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "nigerian-naked-neck",
+  "name": "Nigerian Naked-neck ecotype",
+  "altNames": [
+   "Naked neck",
+   "Turken-type local chicken"
+  ],
+  "origin": "Nigeria / West Africa (naked-neck gene, Na)",
+  "localRelevance": "Common in village flocks; the Na gene is used in improvement programmes for hot climates.",
+  "purpose": [
+   "meat",
+   "eggs"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    1.4,
+    2.1
+   ],
+   "female": [
+    1,
+    1.5
+   ]
+  },
+  "lifespanYears": [
+   5,
+   10
+  ],
+  "appearance": "Bare red skin on the neck with a small tuft of feathers at the front; about 30–40 % fewer feathers overall.",
+  "temperament": "Hardy, active forager.",
+  "productionTraits": "Often slightly better growth and egg output than normal-feathered local birds in hot weather; higher PCV and haemoglobin reported in Nigerian cocks.",
+  "healthPredispositions": [
+   "Good heat tolerance",
+   "Sunburn and pecking wounds on the bare neck",
+   "High exposure to Newcastle disease, fowl pox and Gumboro if unvaccinated",
+   "Heavy worm and external parasite burdens when scavenging"
+  ],
+  "careNotes": [
+   "Provide shade; check the bare neck for wounds and pecking.",
+   "Vaccinate against Newcastle disease (thermostable I-2 or LaSota/Komarov as advised) — it is the main killer of village chickens.",
+   "Provide a night shelter that keeps out predators (dogs, cats, hawks, snakes) and rain; supplement scavenging with grain and kitchen waste.",
+   "Deworm strategically and check for mites and lice; scavenging birds carry heavy worm burdens.",
+   "Weights and egg numbers are approximate and vary widely between flocks and seasons."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.025,
+     "max": 0.034
+    },
+    {
+     "age": 4,
+     "min": 0.076,
+     "max": 0.168
+    },
+    {
+     "age": 8,
+     "min": 0.19,
+     "max": 0.42
+    },
+    {
+     "age": 12,
+     "min": 0.323,
+     "max": 0.714
+    },
+    {
+     "age": 16,
+     "min": 0.475,
+     "max": 1.05
+    },
+    {
+     "age": 20,
+     "min": 0.617,
+     "max": 1.365
+    },
+    {
+     "age": 26,
+     "min": 0.779,
+     "max": 1.722
+    },
+    {
+     "age": 36,
+     "min": 0.95,
+     "max": 2.1
+    }
+   ]
+  },
+  "sources": [
+   "ladokun-2008",
+   "peters-2011",
+   "ajayi-2010"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "fulani-ecotype",
+  "name": "Fulani ecotype",
+  "altNames": [
+   "Fulani chicken"
+  ],
+  "origin": "Northern Nigeria (Fulani communities)",
+  "localRelevance": "Indigenous ecotype tested as the local reference in Nigerian on-station trials.",
+  "purpose": [
+   "meat",
+   "eggs"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    1.5,
+    2.1
+   ],
+   "female": [
+    1.1,
+    1.6
+   ]
+  },
+  "lifespanYears": [
+   5,
+   10
+  ],
+  "appearance": "Medium-small, upright local bird; many colours, often red or brown with long legs.",
+  "temperament": "Alert, hardy forager.",
+  "productionTraits": "On station: first egg at about 126 days, egg weight about 40 g, about 88 hen-housed eggs over the trial; males about 1.3 kg at 20 weeks.",
+  "healthPredispositions": [
+   "High exposure to Newcastle disease, fowl pox and Gumboro if unvaccinated",
+   "Heavy worm and external parasite burdens when scavenging",
+   "High chick losses to predators, cold and wet in the first weeks",
+   "Generally hardy and disease-tolerant compared with commercial hybrids"
+  ],
+  "careNotes": [
+   "Vaccinate against Newcastle disease (thermostable I-2 or LaSota/Komarov as advised) — it is the main killer of village chickens.",
+   "Provide a night shelter that keeps out predators (dogs, cats, hawks, snakes) and rain; supplement scavenging with grain and kitchen waste.",
+   "Deworm strategically and check for mites and lice; scavenging birds carry heavy worm burdens.",
+   "Weights and egg numbers are approximate and vary widely between flocks and seasons."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.021,
+     "max": 0.029
+    },
+    {
+     "age": 6,
+     "min": 0.162,
+     "max": 0.242
+    },
+    {
+     "age": 8,
+     "min": 0.276,
+     "max": 0.421
+    },
+    {
+     "age": 14,
+     "min": 0.541,
+     "max": 0.97
+    },
+    {
+     "age": 20,
+     "min": 0.864,
+     "max": 1.519
+    },
+    {
+     "age": 72,
+     "min": 1.392,
+     "max": 2.175
+    }
+   ]
+  },
+  "sources": [
+   "bamidele-2020"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "yoruba-ecotype",
+  "name": "Yoruba ecotype",
+  "altNames": [
+   "South-western Nigerian local chicken"
+  ],
+  "origin": "South-west Nigeria",
+  "localRelevance": "Indigenous ecotype of the humid south-west, described in Nigerian genetic-resource studies.",
+  "purpose": [
+   "meat",
+   "eggs"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    1.2,
+    1.9
+   ],
+   "female": [
+    0.9,
+    1.3
+   ]
+  },
+  "lifespanYears": [
+   5,
+   10
+  ],
+  "appearance": "Small local bird of mixed colours.",
+  "temperament": "Active forager, good mother.",
+  "productionTraits": "Similar to other village chickens; low egg number, high broodiness.",
+  "healthPredispositions": [
+   "High exposure to Newcastle disease, fowl pox and Gumboro if unvaccinated",
+   "Heavy worm and external parasite burdens when scavenging",
+   "High chick losses to predators, cold and wet in the first weeks",
+   "Generally hardy and disease-tolerant compared with commercial hybrids"
+  ],
+  "careNotes": [
+   "Vaccinate against Newcastle disease (thermostable I-2 or LaSota/Komarov as advised) — it is the main killer of village chickens.",
+   "Provide a night shelter that keeps out predators (dogs, cats, hawks, snakes) and rain; supplement scavenging with grain and kitchen waste.",
+   "Deworm strategically and check for mites and lice; scavenging birds carry heavy worm burdens.",
+   "Weights and egg numbers are approximate and vary widely between flocks and seasons.",
+   "Published data for this ecotype are limited; figures are taken from general Nigerian indigenous chicken data."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.024,
+     "max": 0.032
+    },
+    {
+     "age": 4,
+     "min": 0.068,
+     "max": 0.152
+    },
+    {
+     "age": 8,
+     "min": 0.171,
+     "max": 0.38
+    },
+    {
+     "age": 12,
+     "min": 0.291,
+     "max": 0.646
+    },
+    {
+     "age": 16,
+     "min": 0.427,
+     "max": 0.95
+    },
+    {
+     "age": 20,
+     "min": 0.556,
+     "max": 1.235
+    },
+    {
+     "age": 26,
+     "min": 0.701,
+     "max": 1.558
+    },
+    {
+     "age": 36,
+     "min": 0.855,
+     "max": 1.9
+    }
+   ]
+  },
+  "sources": [
+   "ajayi-2010",
+   "sonaiya-swan-2004"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "hausa-ecotype",
+  "name": "Hausa ecotype",
+  "altNames": [
+   "Northern Nigerian local chicken"
+  ],
+  "origin": "Northern Nigeria",
+  "localRelevance": "Village chickens of the Sudan and Guinea savanna zones.",
+  "purpose": [
+   "meat",
+   "eggs"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    1.3,
+    2
+   ],
+   "female": [
+    0.9,
+    1.4
+   ]
+  },
+  "lifespanYears": [
+   5,
+   10
+  ],
+  "appearance": "Light, long-legged local bird; varied plumage.",
+  "temperament": "Hardy, tolerant of the hot dry season.",
+  "productionTraits": "Low egg number; birds raised mainly for meat and sale in local markets.",
+  "healthPredispositions": [
+   "High exposure to Newcastle disease, fowl pox and Gumboro if unvaccinated",
+   "Heavy worm and external parasite burdens when scavenging",
+   "High chick losses to predators, cold and wet in the first weeks",
+   "Generally hardy and disease-tolerant compared with commercial hybrids",
+   "Heat and water shortage in the dry season"
+  ],
+  "careNotes": [
+   "Vaccinate against Newcastle disease (thermostable I-2 or LaSota/Komarov as advised) — it is the main killer of village chickens.",
+   "Provide a night shelter that keeps out predators (dogs, cats, hawks, snakes) and rain; supplement scavenging with grain and kitchen waste.",
+   "Deworm strategically and check for mites and lice; scavenging birds carry heavy worm burdens.",
+   "Weights and egg numbers are approximate and vary widely between flocks and seasons.",
+   "Published data for this ecotype are limited; figures are taken from general Nigerian indigenous chicken data."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.024,
+     "max": 0.032
+    },
+    {
+     "age": 4,
+     "min": 0.068,
+     "max": 0.16
+    },
+    {
+     "age": 8,
+     "min": 0.171,
+     "max": 0.4
+    },
+    {
+     "age": 12,
+     "min": 0.291,
+     "max": 0.68
+    },
+    {
+     "age": 16,
+     "min": 0.427,
+     "max": 1
+    },
+    {
+     "age": 20,
+     "min": 0.556,
+     "max": 1.3
+    },
+    {
+     "age": 26,
+     "min": 0.701,
+     "max": 1.64
+    },
+    {
+     "age": 36,
+     "min": 0.855,
+     "max": 2
+    }
+   ]
+  },
+  "sources": [
+   "ajayi-2010",
+   "sonaiya-swan-2004"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "igbo-ecotype",
+  "name": "Igbo (Ibo) ecotype",
+  "altNames": [
+   "Ibo local chicken",
+   "South-eastern Nigerian local chicken"
+  ],
+  "origin": "South-east Nigeria",
+  "localRelevance": "Village chickens of the humid south-east, important in traditional ceremonies.",
+  "purpose": [
+   "meat",
+   "eggs"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    1.2,
+    1.9
+   ],
+   "female": [
+    0.8,
+    1.3
+   ]
+  },
+  "lifespanYears": [
+   5,
+   10
+  ],
+  "appearance": "Small local bird of mixed colours; frizzle and naked-neck types also occur.",
+  "temperament": "Active forager, good mother.",
+  "productionTraits": "Low egg number; slow growth on scavenging.",
+  "healthPredispositions": [
+   "High exposure to Newcastle disease, fowl pox and Gumboro if unvaccinated",
+   "Heavy worm and external parasite burdens when scavenging",
+   "High chick losses to predators, cold and wet in the first weeks",
+   "Generally hardy and disease-tolerant compared with commercial hybrids"
+  ],
+  "careNotes": [
+   "Vaccinate against Newcastle disease (thermostable I-2 or LaSota/Komarov as advised) — it is the main killer of village chickens.",
+   "Provide a night shelter that keeps out predators (dogs, cats, hawks, snakes) and rain; supplement scavenging with grain and kitchen waste.",
+   "Deworm strategically and check for mites and lice; scavenging birds carry heavy worm burdens.",
+   "Weights and egg numbers are approximate and vary widely between flocks and seasons.",
+   "Published data for this ecotype are limited; figures are taken from general Nigerian indigenous chicken data."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.024,
+     "max": 0.032
+    },
+    {
+     "age": 4,
+     "min": 0.061,
+     "max": 0.152
+    },
+    {
+     "age": 8,
+     "min": 0.152,
+     "max": 0.38
+    },
+    {
+     "age": 12,
+     "min": 0.258,
+     "max": 0.646
+    },
+    {
+     "age": 16,
+     "min": 0.38,
+     "max": 0.95
+    },
+    {
+     "age": 20,
+     "min": 0.494,
+     "max": 1.235
+    },
+    {
+     "age": 26,
+     "min": 0.623,
+     "max": 1.558
+    },
+    {
+     "age": 36,
+     "min": 0.76,
+     "max": 1.9
+    }
+   ]
+  },
+  "sources": [
+   "ajayi-2010",
+   "sonaiya-swan-2004"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "funaab-alpha",
+  "name": "FUNAAB Alpha",
+  "altNames": [
+   "FUNAAB-Alpha"
+  ],
+  "origin": "Federal University of Agriculture, Abeokuta, Nigeria (improved indigenous)",
+  "localRelevance": "Nigerian-developed improved indigenous breed registered by NACGRAB; recommended for dual-purpose smallholder use.",
+  "purpose": [
+   "meat",
+   "eggs"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    1.9,
+    2.6
+   ],
+   "female": [
+    1.5,
+    2
+   ]
+  },
+  "lifespanYears": [
+   4,
+   8
+  ],
+  "appearance": "Medium-sized local-type bird with varied plumage, including frizzle and naked-neck types.",
+  "temperament": "Hardy, adapted to scavenging and semi-intensive systems.",
+  "productionTraits": "On station: first egg at about 120 days, egg weight about 49 g, about 190 hen-housed eggs over the trial; males about 2.1 kg at 20 weeks. The breeder reports 200–250 eggs/year (not independently confirmed).",
+  "healthPredispositions": [
+   "Higher brooding mortality than some other strains on station",
+   "Newcastle disease and Gumboro if unvaccinated"
+  ],
+  "careNotes": [
+   "Vaccinate as for commercial birds; provide supplementary feed for best production.",
+   "Growth band is approximate (±15–25 % around on-station means)."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.027,
+     "max": 0.036
+    },
+    {
+     "age": 6,
+     "min": 0.303,
+     "max": 0.455
+    },
+    {
+     "age": 8,
+     "min": 0.505,
+     "max": 0.788
+    },
+    {
+     "age": 14,
+     "min": 0.9,
+     "max": 1.6
+    },
+    {
+     "age": 20,
+     "min": 1.39,
+     "max": 2.412
+    },
+    {
+     "age": 72,
+     "min": 1.706,
+     "max": 2.666
+    }
+   ]
+  },
+  "sources": [
+   "bamidele-2020",
+   "funaab-alpha"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "noiler",
+  "name": "Noiler",
+  "altNames": [],
+  "origin": "Nigeria (Amo Farm Sieberer Hatchery, dual-purpose hybrid)",
+  "localRelevance": "Widely distributed to Nigerian smallholders as day-old chicks; recommended for dual-purpose use.",
+  "purpose": [
+   "meat",
+   "eggs"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    2.3,
+    3
+   ],
+   "female": [
+    1.8,
+    2.4
+   ]
+  },
+  "lifespanYears": [
+   4,
+   8
+  ],
+  "appearance": "Coloured (mostly brown, black, mottled) heavier bird resembling a large local chicken.",
+  "temperament": "Calm, adapted to semi-scavenging.",
+  "productionTraits": "On station: first egg at about 130 days, egg weight about 56 g, about 173 hen-housed eggs; males about 2.6 kg at 20 weeks; low brooding mortality.",
+  "healthPredispositions": [
+   "Newcastle disease, Gumboro and coccidiosis if unvaccinated or on wet litter",
+   "Leg problems if overfed in confinement"
+  ],
+  "careNotes": [
+   "Supplement scavenging with a balanced feed for good egg output.",
+   "Growth band is approximate (±15–25 % around on-station means)."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.032,
+     "max": 0.043
+    },
+    {
+     "age": 6,
+     "min": 0.595,
+     "max": 0.893
+    },
+    {
+     "age": 8,
+     "min": 0.83,
+     "max": 1.356
+    },
+    {
+     "age": 14,
+     "min": 1.22,
+     "max": 2.172
+    },
+    {
+     "age": 20,
+     "min": 1.738,
+     "max": 2.989
+    },
+    {
+     "age": 72,
+     "min": 1.884,
+     "max": 2.944
+    }
+   ]
+  },
+  "sources": [
+   "bamidele-2020"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "kuroiler",
+  "name": "Kuroiler",
+  "altNames": [],
+  "origin": "India (Keggfarms), introduced to Nigeria and East Africa",
+  "localRelevance": "Introduced in Nigerian improvement programmes (e.g. ACGG); recommended mainly for meat.",
+  "purpose": [
+   "meat",
+   "eggs"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    2.5,
+    3.3
+   ],
+   "female": [
+    2,
+    2.7
+   ]
+  },
+  "lifespanYears": [
+   4,
+   8
+  ],
+  "appearance": "Multi-coloured heavy bird with single comb.",
+  "temperament": "Docile, forages well.",
+  "productionTraits": "On station: first egg at about 120 days, egg weight about 54 g, about 127 hen-housed eggs; males about 2.9 kg at 20 weeks.",
+  "healthPredispositions": [
+   "High brooding mortality reported on Nigerian stations (33 %)",
+   "Leg weakness when heavy"
+  ],
+  "careNotes": [
+   "Brood carefully with good heat and hygiene.",
+   "Growth band is approximate (±15–25 % around on-station means)."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.034,
+     "max": 0.046
+    },
+    {
+     "age": 6,
+     "min": 0.478,
+     "max": 0.718
+    },
+    {
+     "age": 8,
+     "min": 0.708,
+     "max": 1.114
+    },
+    {
+     "age": 14,
+     "min": 1.31,
+     "max": 2.221
+    },
+    {
+     "age": 20,
+     "min": 2.05,
+     "max": 3.328
+    },
+    {
+     "age": 72,
+     "min": 1.938,
+     "max": 3.028
+    }
+   ]
+  },
+  "sources": [
+   "bamidele-2020"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "sasso",
+  "name": "Sasso",
+  "altNames": [
+   "SASSO coloured broiler"
+  ],
+  "origin": "France (Hendrix Genetics), coloured slow-growing line",
+  "localRelevance": "Introduced to Nigeria in improvement programmes; recommended for meat.",
+  "purpose": [
+   "meat",
+   "eggs"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    2.6,
+    3.5
+   ],
+   "female": [
+    2,
+    2.7
+   ]
+  },
+  "lifespanYears": [
+   4,
+   8
+  ],
+  "appearance": "Red/brown or coloured plumage, yellow shanks, heavy body.",
+  "temperament": "Calm.",
+  "productionTraits": "On station: highest body weight (males about 3.0 kg at 20 weeks), first egg about 133 days, egg weight about 55 g, but only about 75 hen-housed eggs.",
+  "healthPredispositions": [
+   "High growing-phase mortality in males on station",
+   "Heat stress when heavy"
+  ],
+  "careNotes": [
+   "Best used for meat; feed a grower ration and avoid overcrowding.",
+   "Growth band is approximate (±15–25 % around on-station means)."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.033,
+     "max": 0.045
+    },
+    {
+     "age": 6,
+     "min": 0.396,
+     "max": 0.594
+    },
+    {
+     "age": 8,
+     "min": 0.726,
+     "max": 1.058
+    },
+    {
+     "age": 14,
+     "min": 1.288,
+     "max": 2.232
+    },
+    {
+     "age": 20,
+     "min": 1.985,
+     "max": 3.406
+    },
+    {
+     "age": 72,
+     "min": 2.107,
+     "max": 3.292
+    }
+   ]
+  },
+  "sources": [
+   "bamidele-2020",
+   "hendrix-sasso"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "shika-brown",
+  "name": "Shika Brown",
+  "altNames": [
+   "Shika-Brown"
+  ],
+  "origin": "Nigeria (National Animal Production Research Institute, Shika-Zaria)",
+  "localRelevance": "Nigerian-developed brown egg-type bird; highest hen-housed egg number in Nigerian on-station trials.",
+  "purpose": [
+   "eggs"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    1.8,
+    2.4
+   ],
+   "female": [
+    1.5,
+    2.1
+   ]
+  },
+  "lifespanYears": [
+   4,
+   8
+  ],
+  "appearance": "Brown egg-type layer.",
+  "temperament": "Calm, adapted to local conditions.",
+  "productionTraits": "On station: first egg at about 119 days, egg weight about 56 g, about 192 hen-housed eggs; lowest brooding mortality (2 %).",
+  "healthPredispositions": [
+   "Egg peritonitis and salpingitis, reproductive tumours in older hens",
+   "Keel bone fractures and osteoporosis (cage-layer fatigue)",
+   "Fatty liver haemorrhagic syndrome"
+  ],
+  "careNotes": [
+   "Feed layer ration from first egg with oyster shell or limestone grit; never give layer feed to young chicks.",
+   "Keep 14–16 hours of light during lay; sudden reductions in light stop laying.",
+   "Manage heat: shade, ventilation and cool water.",
+   "Body weight band is approximate and based on breeder management-guide targets."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.024,
+     "max": 0.032
+    },
+    {
+     "age": 6,
+     "min": 0.223,
+     "max": 0.335
+    },
+    {
+     "age": 8,
+     "min": 0.401,
+     "max": 0.577
+    },
+    {
+     "age": 14,
+     "min": 0.73,
+     "max": 1.259
+    },
+    {
+     "age": 20,
+     "min": 1.135,
+     "max": 1.941
+    },
+    {
+     "age": 72,
+     "min": 1.637,
+     "max": 2.557
+    }
+   ]
+  },
+  "sources": [
+   "bamidele-2020"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "isa-brown",
+  "name": "ISA Brown",
+  "altNames": [
+   "Isa Brown"
+  ],
+  "origin": "France (Hendrix Genetics), commercial brown-egg hybrid",
+  "localRelevance": "One of the most common commercial layers in Nigeria and worldwide.",
+  "purpose": [
+   "eggs"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    2.5,
+    3
+   ],
+   "female": [
+    1.8,
+    2.1
+   ]
+  },
+  "lifespanYears": [
+   4,
+   7
+  ],
+  "appearance": "Red-brown hens with white feather tips in the tail; sex-linked so day-old females are brown, males white.",
+  "temperament": "Docile and friendly.",
+  "productionTraits": "Breeder target about 300–330 brown eggs (about 62–63 g) in the first year of lay; tropical field performance is often lower.",
+  "healthPredispositions": [
+   "Egg peritonitis and salpingitis, reproductive tumours in older hens",
+   "Keel bone fractures and osteoporosis (cage-layer fatigue)",
+   "Fatty liver haemorrhagic syndrome",
+   "Prolapse and vent pecking at peak lay",
+   "Heat stress in the tropics"
+  ],
+  "careNotes": [
+   "Feed layer ration from first egg with oyster shell or limestone grit; never give layer feed to young chicks.",
+   "Keep 14–16 hours of light during lay; sudden reductions in light stop laying.",
+   "Manage heat: shade, ventilation and cool water.",
+   "Body weight band is approximate and based on breeder management-guide targets."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.033,
+     "max": 0.044
+    },
+    {
+     "age": 4,
+     "min": 0.24,
+     "max": 0.326
+    },
+    {
+     "age": 8,
+     "min": 0.58,
+     "max": 0.735
+    },
+    {
+     "age": 12,
+     "min": 0.88,
+     "max": 1.103
+    },
+    {
+     "age": 16,
+     "min": 1.18,
+     "max": 1.47
+    },
+    {
+     "age": 20,
+     "min": 1.48,
+     "max": 1.806
+    },
+    {
+     "age": 30,
+     "min": 1.75,
+     "max": 2.1
+    },
+    {
+     "age": 60,
+     "min": 1.85,
+     "max": 2.257
+    }
+   ]
+  },
+  "sources": [
+   "hendrix-isa"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "lohmann-brown",
+  "name": "Lohmann Brown",
+  "altNames": [
+   "Lohmann Brown-Classic",
+   "Lohmann Brown Lite"
+  ],
+  "origin": "Germany (Lohmann Breeders), commercial brown-egg hybrid",
+  "localRelevance": "Widely used commercial layer in Nigeria.",
+  "purpose": [
+   "eggs"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    2.5,
+    3
+   ],
+   "female": [
+    1.9,
+    2.1
+   ]
+  },
+  "lifespanYears": [
+   4,
+   7
+  ],
+  "appearance": "Brown hens with white feathering in the tail; sex-linked chicks.",
+  "temperament": "Calm.",
+  "productionTraits": "Breeder target about 310–320 eggs to 72 weeks, egg weight about 63–64 g.",
+  "healthPredispositions": [
+   "Egg peritonitis and salpingitis, reproductive tumours in older hens",
+   "Keel bone fractures and osteoporosis (cage-layer fatigue)",
+   "Fatty liver haemorrhagic syndrome",
+   "Prolapse and vent pecking at peak lay",
+   "Heat stress in the tropics"
+  ],
+  "careNotes": [
+   "Feed layer ration from first egg with oyster shell or limestone grit; never give layer feed to young chicks.",
+   "Keep 14–16 hours of light during lay; sudden reductions in light stop laying.",
+   "Manage heat: shade, ventilation and cool water.",
+   "Body weight band is approximate and based on breeder management-guide targets."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.034,
+     "max": 0.044
+    },
+    {
+     "age": 4,
+     "min": 0.245,
+     "max": 0.326
+    },
+    {
+     "age": 8,
+     "min": 0.592,
+     "max": 0.735
+    },
+    {
+     "age": 12,
+     "min": 0.898,
+     "max": 1.103
+    },
+    {
+     "age": 16,
+     "min": 1.204,
+     "max": 1.47
+    },
+    {
+     "age": 20,
+     "min": 1.51,
+     "max": 1.806
+    },
+    {
+     "age": 30,
+     "min": 1.785,
+     "max": 2.1
+    },
+    {
+     "age": 60,
+     "min": 1.887,
+     "max": 2.257
+    }
+   ]
+  },
+  "sources": [
+   "lohmann"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "hy-line-brown",
+  "name": "Hy-Line Brown",
+  "altNames": [],
+  "origin": "USA (Hy-Line International), commercial brown-egg hybrid",
+  "localRelevance": "Common commercial layer in Nigeria and West Africa.",
+  "purpose": [
+   "eggs"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    2.5,
+    3
+   ],
+   "female": [
+    1.9,
+    2.2
+   ]
+  },
+  "lifespanYears": [
+   4,
+   7
+  ],
+  "appearance": "Red-brown hens; sex-linked chicks.",
+  "temperament": "Docile.",
+  "productionTraits": "Breeder target about 320–330 eggs per hen housed to 80 weeks; egg weight about 62–63 g.",
+  "healthPredispositions": [
+   "Egg peritonitis and salpingitis, reproductive tumours in older hens",
+   "Keel bone fractures and osteoporosis (cage-layer fatigue)",
+   "Fatty liver haemorrhagic syndrome",
+   "Prolapse and vent pecking at peak lay",
+   "Heat stress in the tropics"
+  ],
+  "careNotes": [
+   "Feed layer ration from first egg with oyster shell or limestone grit; never give layer feed to young chicks.",
+   "Keep 14–16 hours of light during lay; sudden reductions in light stop laying.",
+   "Manage heat: shade, ventilation and cool water.",
+   "Body weight band is approximate and based on breeder management-guide targets."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.034,
+     "max": 0.045
+    },
+    {
+     "age": 4,
+     "min": 0.245,
+     "max": 0.335
+    },
+    {
+     "age": 8,
+     "min": 0.592,
+     "max": 0.756
+    },
+    {
+     "age": 12,
+     "min": 0.898,
+     "max": 1.134
+    },
+    {
+     "age": 16,
+     "min": 1.204,
+     "max": 1.512
+    },
+    {
+     "age": 20,
+     "min": 1.51,
+     "max": 1.858
+    },
+    {
+     "age": 30,
+     "min": 1.785,
+     "max": 2.16
+    },
+    {
+     "age": 60,
+     "min": 1.887,
+     "max": 2.322
+    }
+   ]
+  },
+  "sources": [
+   "hyline"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "hy-line-w36",
+  "name": "Hy-Line W-36 (white layer)",
+  "altNames": [
+   "White Leghorn hybrid"
+  ],
+  "origin": "USA (Hy-Line International), White Leghorn-based hybrid",
+  "localRelevance": "White-egg layers are less common in Nigeria, where brown eggs are preferred.",
+  "purpose": [
+   "eggs"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    2,
+    2.5
+   ],
+   "female": [
+    1.45,
+    1.6
+   ]
+  },
+  "lifespanYears": [
+   4,
+   7
+  ],
+  "appearance": "Small white hens with large single comb.",
+  "temperament": "Nervous and flighty.",
+  "productionTraits": "Breeder target over 330 white eggs to 80 weeks with very low feed intake (about 90–100 g/day).",
+  "healthPredispositions": [
+   "Egg peritonitis and salpingitis, reproductive tumours in older hens",
+   "Keel bone fractures and osteoporosis (cage-layer fatigue)",
+   "Fatty liver haemorrhagic syndrome",
+   "Prolapse and vent pecking at peak lay",
+   "Heat stress in the tropics",
+   "Feather pecking and hysteria in crowded flocks"
+  ],
+  "careNotes": [
+   "Feed layer ration from first egg with oyster shell or limestone grit; never give layer feed to young chicks.",
+   "Keep 14–16 hours of light during lay; sudden reductions in light stop laying.",
+   "Manage heat: shade, ventilation and cool water.",
+   "Body weight band is approximate and based on breeder management-guide targets."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.027,
+     "max": 0.034
+    },
+    {
+     "age": 4,
+     "min": 0.199,
+     "max": 0.254
+    },
+    {
+     "age": 8,
+     "min": 0.481,
+     "max": 0.574
+    },
+    {
+     "age": 12,
+     "min": 0.73,
+     "max": 0.861
+    },
+    {
+     "age": 16,
+     "min": 0.979,
+     "max": 1.148
+    },
+    {
+     "age": 20,
+     "min": 1.228,
+     "max": 1.41
+    },
+    {
+     "age": 30,
+     "min": 1.452,
+     "max": 1.64
+    },
+    {
+     "age": 60,
+     "min": 1.536,
+     "max": 1.763
+    }
+   ]
+  },
+  "sources": [
+   "hyline"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "cobb-500",
+  "name": "Cobb 500",
+  "altNames": [
+   "Cobb broiler"
+  ],
+  "origin": "USA (Cobb-Vantress), commercial broiler",
+  "localRelevance": "One of the most common broilers in Nigerian commercial production.",
+  "purpose": [
+   "meat"
+  ],
+  "sizeClass": "giant",
+  "adultWeightKg": {
+   "male": [
+    4.5,
+    5.5
+   ],
+   "female": [
+    3.4,
+    4.2
+   ]
+  },
+  "lifespanYears": [
+   1,
+   2
+  ],
+  "appearance": "White, broad-breasted, very fast-growing bird.",
+  "temperament": "Placid, inactive near market weight.",
+  "productionTraits": "Breeder objective roughly 2.5–3 kg live weight at 6 weeks (mixed sex) with feed conversion about 1.6; usually slaughtered at 5–8 weeks. Adult weights are for parent stock on restricted feeding.",
+  "healthPredispositions": [
+   "Ascites (water belly) and sudden death syndrome",
+   "Leg disorders and lameness",
+   "Heat stress — very poor heat tolerance near market weight",
+   "Coccidiosis and necrotic enteritis",
+   "Breast blisters and foot-pad dermatitis on wet litter"
+  ],
+  "careNotes": [
+   "Brood at about 32–34 °C at day-old, reducing gradually; watch chick behaviour (huddling = cold, panting = hot).",
+   "Feed starter, grower and finisher rations in sequence; keep water clean and always available.",
+   "Ventilate well and avoid overcrowding; feed during the cooler hours in hot weather.",
+   "Growth band is approximate, based on published breeder objectives for mixed-sex flocks under good conditions; tropical field performance is often lower."
+  ],
+  "growth": {
+   "ageUnit": "days",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.036,
+     "max": 0.046
+    },
+    {
+     "age": 7,
+     "min": 0.16,
+     "max": 0.21
+    },
+    {
+     "age": 14,
+     "min": 0.42,
+     "max": 0.56
+    },
+    {
+     "age": 21,
+     "min": 0.85,
+     "max": 1.12
+    },
+    {
+     "age": 28,
+     "min": 1.35,
+     "max": 1.8
+    },
+    {
+     "age": 35,
+     "min": 1.9,
+     "max": 2.5
+    },
+    {
+     "age": 42,
+     "min": 2.4,
+     "max": 3.15
+    },
+    {
+     "age": 49,
+     "min": 2.9,
+     "max": 3.75
+    },
+    {
+     "age": 56,
+     "min": 3.3,
+     "max": 4.3
+    }
+   ]
+  },
+  "sources": [
+   "cobb-500"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "ross-308",
+  "name": "Ross 308",
+  "altNames": [
+   "Ross broiler"
+  ],
+  "origin": "UK/USA (Aviagen), commercial broiler",
+  "localRelevance": "Widely used in Nigeria and worldwide.",
+  "purpose": [
+   "meat"
+  ],
+  "sizeClass": "giant",
+  "adultWeightKg": {
+   "male": [
+    4.5,
+    5.5
+   ],
+   "female": [
+    3.4,
+    4.2
+   ]
+  },
+  "lifespanYears": [
+   1,
+   2
+  ],
+  "appearance": "White, broad-breasted broiler.",
+  "temperament": "Placid.",
+  "productionTraits": "Breeder objective roughly 2.5–3.2 kg at 6 weeks (mixed sex); slaughtered at 5–8 weeks. Adult weights are for parent stock on restricted feeding.",
+  "healthPredispositions": [
+   "Ascites (water belly) and sudden death syndrome",
+   "Leg disorders and lameness",
+   "Heat stress — very poor heat tolerance near market weight",
+   "Coccidiosis and necrotic enteritis",
+   "Breast blisters and foot-pad dermatitis on wet litter"
+  ],
+  "careNotes": [
+   "Brood at about 32–34 °C at day-old, reducing gradually; watch chick behaviour (huddling = cold, panting = hot).",
+   "Feed starter, grower and finisher rations in sequence; keep water clean and always available.",
+   "Ventilate well and avoid overcrowding; feed during the cooler hours in hot weather.",
+   "Growth band is approximate, based on published breeder objectives for mixed-sex flocks under good conditions; tropical field performance is often lower."
+  ],
+  "growth": {
+   "ageUnit": "days",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.036,
+     "max": 0.046
+    },
+    {
+     "age": 7,
+     "min": 0.16,
+     "max": 0.21
+    },
+    {
+     "age": 14,
+     "min": 0.42,
+     "max": 0.56
+    },
+    {
+     "age": 21,
+     "min": 0.85,
+     "max": 1.12
+    },
+    {
+     "age": 28,
+     "min": 1.35,
+     "max": 1.8
+    },
+    {
+     "age": 35,
+     "min": 1.9,
+     "max": 2.5
+    },
+    {
+     "age": 42,
+     "min": 2.4,
+     "max": 3.15
+    },
+    {
+     "age": 49,
+     "min": 2.9,
+     "max": 3.75
+    },
+    {
+     "age": 56,
+     "min": 3.3,
+     "max": 4.3
+    }
+   ]
+  },
+  "sources": [
+   "aviagen-ross308"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "arbor-acres",
+  "name": "Arbor Acres",
+  "altNames": [
+   "Arbor Acres Plus"
+  ],
+  "origin": "USA (Aviagen), commercial broiler",
+  "localRelevance": "Common broiler strain in Nigerian hatcheries.",
+  "purpose": [
+   "meat"
+  ],
+  "sizeClass": "giant",
+  "adultWeightKg": {
+   "male": [
+    4.5,
+    5.5
+   ],
+   "female": [
+    3.3,
+    4.1
+   ]
+  },
+  "lifespanYears": [
+   1,
+   2
+  ],
+  "appearance": "White, broad-breasted broiler.",
+  "temperament": "Placid.",
+  "productionTraits": "Breeder objective similar to other modern broilers (about 2.4–3 kg at 6 weeks, mixed sex). Adult weights are for parent stock on restricted feeding.",
+  "healthPredispositions": [
+   "Ascites (water belly) and sudden death syndrome",
+   "Leg disorders and lameness",
+   "Heat stress — very poor heat tolerance near market weight",
+   "Coccidiosis and necrotic enteritis",
+   "Breast blisters and foot-pad dermatitis on wet litter"
+  ],
+  "careNotes": [
+   "Brood at about 32–34 °C at day-old, reducing gradually; watch chick behaviour (huddling = cold, panting = hot).",
+   "Feed starter, grower and finisher rations in sequence; keep water clean and always available.",
+   "Ventilate well and avoid overcrowding; feed during the cooler hours in hot weather.",
+   "Growth band is approximate, based on published breeder objectives for mixed-sex flocks under good conditions; tropical field performance is often lower."
+  ],
+  "growth": {
+   "ageUnit": "days",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.035,
+     "max": 0.045
+    },
+    {
+     "age": 7,
+     "min": 0.155,
+     "max": 0.204
+    },
+    {
+     "age": 14,
+     "min": 0.407,
+     "max": 0.543
+    },
+    {
+     "age": 21,
+     "min": 0.825,
+     "max": 1.086
+    },
+    {
+     "age": 28,
+     "min": 1.31,
+     "max": 1.746
+    },
+    {
+     "age": 35,
+     "min": 1.843,
+     "max": 2.425
+    },
+    {
+     "age": 42,
+     "min": 2.328,
+     "max": 3.055
+    },
+    {
+     "age": 49,
+     "min": 2.813,
+     "max": 3.637
+    },
+    {
+     "age": 56,
+     "min": 3.201,
+     "max": 4.171
+    }
+   ]
+  },
+  "sources": [
+   "aviagen-arbor-acres"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "rhode-island-red",
+  "name": "Rhode Island Red",
+  "altNames": [
+   "RIR"
+  ],
+  "origin": "USA",
+  "localRelevance": "Used in Nigerian crossbreeding with local hens and as a backyard dual-purpose bird.",
+  "purpose": [
+   "eggs",
+   "meat"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    3.2,
+    3.9
+   ],
+   "female": [
+    2.3,
+    2.9
+   ]
+  },
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "appearance": "Deep mahogany-red plumage with black in tail and wings; single or rose comb; yellow shanks.",
+  "temperament": "Hardy; cocks can be aggressive.",
+  "productionTraits": "About 200–280 brown eggs a year (utility strains).",
+  "healthPredispositions": [
+   "Egg peritonitis and reproductive disorders in older hens",
+   "Heat stress in heavy birds"
+  ],
+  "careNotes": [
+   "Good for crossing with local chickens to improve size and eggs.",
+   "Growth band is approximate, derived from standard adult weights."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.03,
+     "max": 0.045
+    },
+    {
+     "age": 4,
+     "min": 0.175,
+     "max": 0.312
+    },
+    {
+     "age": 8,
+     "min": 0.481,
+     "max": 0.858
+    },
+    {
+     "age": 12,
+     "min": 0.83,
+     "max": 1.482
+    },
+    {
+     "age": 16,
+     "min": 1.158,
+     "max": 2.067
+    },
+    {
+     "age": 20,
+     "min": 1.464,
+     "max": 2.613
+    },
+    {
+     "age": 26,
+     "min": 1.792,
+     "max": 3.198
+    },
+    {
+     "age": 36,
+     "min": 2.185,
+     "max": 3.9
+    }
+   ]
+  },
+  "sources": [
+   "apa-standard",
+   "pcgb-standards"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "leghorn",
+  "name": "Leghorn",
+  "altNames": [
+   "White Leghorn",
+   "Brown Leghorn"
+  ],
+  "origin": "Italy",
+  "localRelevance": "Ancestor of most commercial white-egg layers.",
+  "purpose": [
+   "eggs"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    2.4,
+    2.7
+   ],
+   "female": [
+    1.8,
+    2
+   ]
+  },
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "appearance": "Slim, upright bird with large single comb (folds over in hens), white earlobes, yellow legs.",
+  "temperament": "Active, flighty, good flier.",
+  "productionTraits": "About 250–300 white eggs a year; non-broody.",
+  "healthPredispositions": [
+   "Comb injuries and frostbite in cold climates",
+   "Reproductive disorders in high layers",
+   "Feather pecking when confined"
+  ],
+  "careNotes": [
+   "Needs space and high fences or covered runs.",
+   "Growth band is approximate, derived from standard adult weights."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.03,
+     "max": 0.045
+    },
+    {
+     "age": 4,
+     "min": 0.137,
+     "max": 0.216
+    },
+    {
+     "age": 8,
+     "min": 0.376,
+     "max": 0.594
+    },
+    {
+     "age": 12,
+     "min": 0.65,
+     "max": 1.026
+    },
+    {
+     "age": 16,
+     "min": 0.906,
+     "max": 1.431
+    },
+    {
+     "age": 20,
+     "min": 1.146,
+     "max": 1.809
+    },
+    {
+     "age": 26,
+     "min": 1.402,
+     "max": 2.214
+    },
+    {
+     "age": 36,
+     "min": 1.71,
+     "max": 2.7
+    }
+   ]
+  },
+  "sources": [
+   "apa-standard",
+   "pcgb-standards"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "light-sussex",
+  "name": "Sussex (Light Sussex)",
+  "altNames": [
+   "Speckled Sussex",
+   "Red Sussex"
+  ],
+  "origin": "England",
+  "localRelevance": "Popular backyard dual-purpose breed worldwide.",
+  "purpose": [
+   "eggs",
+   "meat"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    3.6,
+    4.1
+   ],
+   "female": [
+    2.7,
+    3.2
+   ]
+  },
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "appearance": "White body with black-striped hackles, black tail and wing tips (Light); speckled and red varieties.",
+  "temperament": "Calm, friendly.",
+  "productionTraits": "About 180–250 cream to light brown eggs a year; may go broody.",
+  "healthPredispositions": [
+   "Obesity in confined backyard birds",
+   "Heat stress"
+  ],
+  "careNotes": [
+   "Provide shade in the tropics.",
+   "Growth band is approximate, derived from standard adult weights."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.03,
+     "max": 0.045
+    },
+    {
+     "age": 4,
+     "min": 0.205,
+     "max": 0.328
+    },
+    {
+     "age": 8,
+     "min": 0.564,
+     "max": 0.902
+    },
+    {
+     "age": 12,
+     "min": 0.975,
+     "max": 1.558
+    },
+    {
+     "age": 16,
+     "min": 1.359,
+     "max": 2.173
+    },
+    {
+     "age": 20,
+     "min": 1.719,
+     "max": 2.747
+    },
+    {
+     "age": 26,
+     "min": 2.103,
+     "max": 3.362
+    },
+    {
+     "age": 36,
+     "min": 2.565,
+     "max": 4.1
+    }
+   ]
+  },
+  "sources": [
+   "pcgb-standards"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "plymouth-rock",
+  "name": "Plymouth Rock",
+  "altNames": [
+   "Barred Rock"
+  ],
+  "origin": "USA",
+  "localRelevance": "Parent of many broiler and coloured dual-purpose crosses.",
+  "purpose": [
+   "eggs",
+   "meat"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    3.4,
+    4.3
+   ],
+   "female": [
+    2.7,
+    3.4
+   ]
+  },
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "appearance": "Barred black-and-white plumage (most common), also white and buff; single comb, yellow legs.",
+  "temperament": "Docile.",
+  "productionTraits": "About 200–250 brown eggs a year.",
+  "healthPredispositions": [
+   "Heat stress",
+   "Obesity and reproductive disorders"
+  ],
+  "careNotes": [
+   "Growth band is approximate, derived from standard adult weights."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.03,
+     "max": 0.045
+    },
+    {
+     "age": 4,
+     "min": 0.205,
+     "max": 0.344
+    },
+    {
+     "age": 8,
+     "min": 0.564,
+     "max": 0.946
+    },
+    {
+     "age": 12,
+     "min": 0.975,
+     "max": 1.634
+    },
+    {
+     "age": 16,
+     "min": 1.359,
+     "max": 2.279
+    },
+    {
+     "age": 20,
+     "min": 1.719,
+     "max": 2.881
+    },
+    {
+     "age": 26,
+     "min": 2.103,
+     "max": 3.526
+    },
+    {
+     "age": 36,
+     "min": 2.565,
+     "max": 4.3
+    }
+   ]
+  },
+  "sources": [
+   "apa-standard"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "orpington",
+  "name": "Orpington",
+  "altNames": [
+   "Buff Orpington",
+   "Black Orpington"
+  ],
+  "origin": "England",
+  "localRelevance": "Backyard dual-purpose breed; Black Orpington was used to develop the Australorp.",
+  "purpose": [
+   "eggs",
+   "meat",
+   "show"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    3.6,
+    4.5
+   ],
+   "female": [
+    2.7,
+    3.6
+   ]
+  },
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "appearance": "Large, broad, deeply feathered bird; buff, black, white or blue.",
+  "temperament": "Very calm, often broody.",
+  "productionTraits": "About 150–200 light brown eggs a year.",
+  "healthPredispositions": [
+   "Heat stress because of dense feathering",
+   "Obesity",
+   "Lice and mites hidden in thick feathering"
+  ],
+  "careNotes": [
+   "Needs good shade and ventilation in Nigeria.",
+   "Growth band is approximate, derived from standard adult weights."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.03,
+     "max": 0.045
+    },
+    {
+     "age": 4,
+     "min": 0.205,
+     "max": 0.36
+    },
+    {
+     "age": 8,
+     "min": 0.564,
+     "max": 0.99
+    },
+    {
+     "age": 12,
+     "min": 0.975,
+     "max": 1.71
+    },
+    {
+     "age": 16,
+     "min": 1.359,
+     "max": 2.385
+    },
+    {
+     "age": 20,
+     "min": 1.719,
+     "max": 3.015
+    },
+    {
+     "age": 26,
+     "min": 2.103,
+     "max": 3.69
+    },
+    {
+     "age": 36,
+     "min": 2.565,
+     "max": 4.5
+    }
+   ]
+  },
+  "sources": [
+   "apa-standard",
+   "pcgb-standards"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "australorp",
+  "name": "Australorp",
+  "altNames": [
+   "Black Australorp"
+  ],
+  "origin": "Australia",
+  "localRelevance": "Used in African crossbreeding (e.g. with local hens) as a hardy dual-purpose bird.",
+  "purpose": [
+   "eggs",
+   "meat"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    3.2,
+    3.9
+   ],
+   "female": [
+    2.3,
+    2.9
+   ]
+  },
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "appearance": "Glossy black with green sheen, single comb, dark legs.",
+  "temperament": "Calm.",
+  "productionTraits": "About 220–280 brown eggs a year (utility strains).",
+  "healthPredispositions": [
+   "Heat stress in black-feathered birds in full sun"
+  ],
+  "careNotes": [
+   "Provide shade.",
+   "Growth band is approximate, derived from standard adult weights."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.03,
+     "max": 0.045
+    },
+    {
+     "age": 4,
+     "min": 0.175,
+     "max": 0.312
+    },
+    {
+     "age": 8,
+     "min": 0.481,
+     "max": 0.858
+    },
+    {
+     "age": 12,
+     "min": 0.83,
+     "max": 1.482
+    },
+    {
+     "age": 16,
+     "min": 1.158,
+     "max": 2.067
+    },
+    {
+     "age": 20,
+     "min": 1.464,
+     "max": 2.613
+    },
+    {
+     "age": 26,
+     "min": 1.792,
+     "max": 3.198
+    },
+    {
+     "age": 36,
+     "min": 2.185,
+     "max": 3.9
+    }
+   ]
+  },
+  "sources": [
+   "apa-standard"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "brahma",
+  "name": "Brahma",
+  "altNames": [
+   "Light Brahma",
+   "Dark Brahma"
+  ],
+  "origin": "USA (from Asian stock)",
+  "localRelevance": "Occasionally kept as an ornamental bird in Nigeria.",
+  "purpose": [
+   "meat",
+   "show",
+   "companion"
+  ],
+  "sizeClass": "giant",
+  "adultWeightKg": {
+   "male": [
+    4.5,
+    5.5
+   ],
+   "female": [
+    3.2,
+    4.5
+   ]
+  },
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "appearance": "Very large bird with feathered shanks and feet, pea comb.",
+  "temperament": "Very docile, slow-maturing.",
+  "productionTraits": "About 120–150 brown eggs a year; slow to mature (6–8 months).",
+  "healthPredispositions": [
+   "Scaly-leg mites and mud or droppings balling on feathered feet",
+   "Bumblefoot from heavy weight",
+   "Heat stress"
+  ],
+  "careNotes": [
+   "Keep litter dry and check feathered feet weekly.",
+   "Growth band is approximate, derived from standard adult weights; Brahmas grow slowly."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.035,
+     "max": 0.05
+    },
+    {
+     "age": 4,
+     "min": 0.243,
+     "max": 0.44
+    },
+    {
+     "age": 8,
+     "min": 0.608,
+     "max": 1.1
+    },
+    {
+     "age": 12,
+     "min": 1.034,
+     "max": 1.87
+    },
+    {
+     "age": 16,
+     "min": 1.429,
+     "max": 2.585
+    },
+    {
+     "age": 20,
+     "min": 1.824,
+     "max": 3.3
+    },
+    {
+     "age": 26,
+     "min": 2.28,
+     "max": 4.125
+    },
+    {
+     "age": 40,
+     "min": 3.04,
+     "max": 5.5
+    }
+   ]
+  },
+  "sources": [
+   "apa-standard",
+   "pcgb-standards"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "silkie",
+  "name": "Silkie",
+  "altNames": [
+   "Silky"
+  ],
+  "origin": "East Asia (China)",
+  "localRelevance": "Kept as a pet and broody hen for hatching eggs.",
+  "purpose": [
+   "companion",
+   "show",
+   "eggs"
+  ],
+  "sizeClass": "toy",
+  "adultWeightKg": {
+   "male": [
+    1.4,
+    1.8
+   ],
+   "female": [
+    1,
+    1.4
+   ]
+  },
+  "lifespanYears": [
+   7,
+   10
+  ],
+  "appearance": "Fluffy hair-like feathers that cannot shed water, crest, black skin and bones, five toes, feathered feet, blue earlobes.",
+  "temperament": "Very gentle, often broody.",
+  "productionTraits": "About 80–120 small cream eggs a year; famous sitters.",
+  "healthPredispositions": [
+   "Marek's disease (often said to be susceptible)",
+   "Crest blocking vision; eye infections",
+   "Scaly-leg mites on feathered feet",
+   "Chilling when wet (feathers not waterproof)"
+  ],
+  "careNotes": [
+   "Keep dry in the rainy season; trim crest feathers around the eyes if needed.",
+   "Growth band is approximate, derived from standard adult weights."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.025,
+     "max": 0.035
+    },
+    {
+     "age": 4,
+     "min": 0.076,
+     "max": 0.144
+    },
+    {
+     "age": 8,
+     "min": 0.209,
+     "max": 0.396
+    },
+    {
+     "age": 12,
+     "min": 0.361,
+     "max": 0.684
+    },
+    {
+     "age": 16,
+     "min": 0.503,
+     "max": 0.954
+    },
+    {
+     "age": 20,
+     "min": 0.636,
+     "max": 1.206
+    },
+    {
+     "age": 26,
+     "min": 0.779,
+     "max": 1.476
+    },
+    {
+     "age": 36,
+     "min": 0.95,
+     "max": 1.8
+    }
+   ]
+  },
+  "sources": [
+   "pcgb-standards",
+   "apa-standard"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "wyandotte",
+  "name": "Wyandotte",
+  "altNames": [
+   "Silver-laced Wyandotte"
+  ],
+  "origin": "USA",
+  "localRelevance": "Popular backyard breed worldwide.",
+  "purpose": [
+   "eggs",
+   "meat",
+   "show"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    3.2,
+    3.9
+   ],
+   "female": [
+    2.5,
+    2.9
+   ]
+  },
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "appearance": "Rounded body, rose comb; laced, white, black and other varieties.",
+  "temperament": "Calm.",
+  "productionTraits": "About 180–240 brown eggs a year.",
+  "healthPredispositions": [
+   "Heat stress",
+   "Obesity"
+  ],
+  "careNotes": [
+   "Growth band is approximate, derived from standard adult weights."
+  ],
+  "growth": {
+   "ageUnit": "weeks",
+   "points": [
+    {
+     "age": 0,
+     "min": 0.03,
+     "max": 0.045
+    },
+    {
+     "age": 4,
+     "min": 0.19,
+     "max": 0.312
+    },
+    {
+     "age": 8,
+     "min": 0.522,
+     "max": 0.858
+    },
+    {
+     "age": 12,
+     "min": 0.902,
+     "max": 1.482
+    },
+    {
+     "age": 16,
+     "min": 1.259,
+     "max": 2.067
+    },
+    {
+     "age": 20,
+     "min": 1.591,
+     "max": 2.613
+    },
+    {
+     "age": 26,
+     "min": 1.947,
+     "max": 3.198
+    },
+    {
+     "age": 36,
+     "min": 2.375,
+     "max": 3.9
+    }
+   ]
+  },
+  "sources": [
+   "apa-standard"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

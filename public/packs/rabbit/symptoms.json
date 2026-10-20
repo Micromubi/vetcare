@@ -1,0 +1,207 @@
+[
+ {
+  "id": "no-droppings",
+  "label": "Not eating or no droppings for 12 hours",
+  "urgency": "emergency",
+  "systems": [
+   "organs",
+   "muscular"
+  ],
+  "focus": [
+   "stomach",
+   "small-intestine",
+   "caecum",
+   "colon",
+   "abdominal-wall"
+  ],
+  "advice": "Go to a vet today — immediately if the belly is tight and swollen or the rabbit is hunched and grinding its teeth. Keep the rabbit warm, offer hay, greens and water; do not massage a swollen belly or give oils or laxatives.",
+  "possibleCauses": [
+   "GI stasis",
+   "Intestinal blockage (hair, carpet, seeds)",
+   "Gastric dilation (bloat)",
+   "Dental pain",
+   "Stress or other pain"
+  ]
+ },
+ {
+  "id": "breathing-difficulty",
+  "label": "Breathing with the mouth open or laboured breathing",
+  "urgency": "emergency",
+  "systems": [
+   "organs",
+   "circulatory"
+  ],
+  "focus": [
+   "nasal-cavity",
+   "lungs",
+   "trachea",
+   "heart",
+   "thymus"
+  ],
+  "advice": "Keep calm, cool and quiet; transport in a covered carrier to a vet now.",
+  "possibleCauses": [
+   "Pneumonia",
+   "Heat stroke",
+   "Severe snuffles",
+   "Thymoma or tumour spread",
+   "Heart disease"
+  ]
+ },
+ {
+  "id": "heat-stroke",
+  "label": "Panting, hot red ears, weak or floppy in hot weather",
+  "urgency": "emergency",
+  "systems": [
+   "circulatory",
+   "integumentary"
+  ],
+  "focus": [
+   "ear-pinna",
+   "marginal-ear-vein",
+   "heart",
+   "lungs"
+  ],
+  "advice": "Move to shade, wet ears and fur with cool (not ice-cold) water, use a fan, and go to a vet.",
+  "possibleCauses": [
+   "Heat stroke",
+   "Poor ventilation",
+   "Transport in a hot vehicle"
+  ]
+ },
+ {
+  "id": "maggots",
+  "label": "Maggots, eggs or a foul smell around the bottom",
+  "urgency": "emergency",
+  "systems": [
+   "integumentary"
+  ],
+  "focus": [
+   "skin-fur",
+   "sacrum-tail"
+  ],
+  "advice": "Go to a vet immediately. Do not pour kerosene, oil or insecticide on the rabbit.",
+  "possibleCauses": [
+   "Fly strike",
+   "Underlying dirty bottom from diet, obesity or dental disease"
+  ]
+ },
+ {
+  "id": "hindleg-weakness",
+  "label": "Sudden dragging or weakness of the back legs",
+  "urgency": "emergency",
+  "systems": [
+   "skeletal",
+   "muscular",
+   "organs"
+  ],
+  "focus": [
+   "lumbar-spine",
+   "hindlimb-muscles",
+   "brain"
+  ],
+  "advice": "Keep the rabbit still in a small padded box and go to a vet now.",
+  "possibleCauses": [
+   "Spinal fracture from a fall or struggle",
+   "Encephalitozoon cuniculi",
+   "Severe pain or weakness"
+  ]
+ },
+ {
+  "id": "watery-diarrhoea",
+  "label": "Watery diarrhoea",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "small-intestine",
+   "caecum",
+   "colon"
+  ],
+  "advice": "See a vet urgently, especially kits and weaners. Keep warm, offer hay and water; never give oral amoxicillin, clindamycin or lincomycin.",
+  "possibleCauses": [
+   "Coccidiosis",
+   "Enterotoxaemia",
+   "Bacterial enteritis",
+   "Sudden diet change"
+  ]
+ },
+ {
+  "id": "head-tilt",
+  "label": "Head tilt, rolling or loss of balance",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "ear-canal",
+   "brain"
+  ],
+  "advice": "See a vet the same day; keep the rabbit in a small, padded space to prevent injury and hand-feed if needed.",
+  "possibleCauses": [
+   "Middle/inner-ear infection",
+   "Encephalitozoon cuniculi",
+   "Head injury"
+  ]
+ },
+ {
+  "id": "drooling-dropping-food",
+  "label": "Wet chin, drooling or dropping food",
+  "urgency": "soon",
+  "systems": [
+   "organs",
+   "skeletal"
+  ],
+  "focus": [
+   "cheek-teeth",
+   "incisors",
+   "mandible",
+   "dewlap"
+  ],
+  "advice": "Book a vet visit within 1–2 days; sooner if the rabbit stops eating.",
+  "possibleCauses": [
+   "Cheek-tooth spurs",
+   "Incisor malocclusion",
+   "Tooth-root abscess"
+  ]
+ },
+ {
+  "id": "sneezing-discharge",
+  "label": "Sneezing with nose or eye discharge",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "nasal-cavity",
+   "nasolacrimal-duct",
+   "eyes"
+  ],
+  "advice": "Isolate from other rabbits and see a vet within a few days; immediately if breathing is laboured.",
+  "possibleCauses": [
+   "Snuffles (Pasteurella)",
+   "Blocked tear duct from dental disease",
+   "Dust or ammonia irritation"
+  ]
+ },
+ {
+  "id": "sticky-bottom",
+  "label": "Soft droppings stuck to the bottom (otherwise eating well)",
+  "urgency": "monitor",
+  "systems": [
+   "organs",
+   "integumentary"
+  ],
+  "focus": [
+   "caecum",
+   "sacrum-tail",
+   "skin-fur"
+  ],
+  "advice": "Clean and dry the area, cut pellets and treats, increase hay, and check twice daily for flies. See a vet if it continues beyond a few days or the rabbit seems unwell.",
+  "possibleCauses": [
+   "Uneaten caecotrophs from rich diet",
+   "Obesity",
+   "Dental pain or arthritis"
+  ]
+ }
+]

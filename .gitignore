@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+Thumbs.db
+*.blend1
+
+# Reference books and papers stay local (copyright)
+*.pdf
+
+# 3D pipeline working files
+tools/models/source/
+tools/models/profiles/

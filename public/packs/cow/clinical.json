@@ -1,0 +1,1878 @@
+{
+ "review": {
+  "status": "draft",
+  "reviewer": null,
+  "reviewedAt": null,
+  "note": "Draft clinical reference for cattle. Reference ranges vary by laboratory, breed, age, altitude and climate; always use the ranges supplied by the testing laboratory. No drug doses are given. Must be reviewed by a licensed veterinarian (VCN-registered in Nigeria) before release."
+ },
+ "vitals": [
+  {
+   "id": "temperature",
+   "label": "Rectal temperature",
+   "unit": "°C",
+   "adult": [
+    38,
+    39.3
+   ],
+   "young": [
+    38.5,
+    39.5
+   ],
+   "howTo": "Lubricated digital thermometer in the rectum, tip angled against the rectal wall, for about 1 minute. Take it in the cool of the morning and with the animal at rest.",
+   "notes": "MSD gives dairy cows 38.0–39.3 °C and beef cows 36.7–39.1 °C. Healthy cattle standing in hot sun or after being driven can read up to about 39.5–40 °C; recheck after 30–60 minutes in shade. Calves run slightly higher. Below 37.5 °C in a sick or recently calved cow is serious (shock, milk fever).",
+   "sources": [
+    "msd-temp",
+    "constable-2017"
+   ]
+  },
+  {
+   "id": "heart-rate",
+   "label": "Heart rate",
+   "unit": "beats/min",
+   "adult": [
+    48,
+    84
+   ],
+   "young": [
+    90,
+    140
+   ],
+   "howTo": "Stethoscope on the left chest wall behind the elbow, under the point of the shoulder; count for 30 seconds and double. The pulse can also be felt at the tail (coccygeal) artery under the tail.",
+   "notes": "MSD lists dairy cows 48–84 and oxen/beef 36–60 beats/min. Young-calf range is an approximate textbook range; neonates may be higher. Excitement raises it.",
+   "sources": [
+    "msd-heart",
+    "constable-2017"
+   ]
+  },
+  {
+   "id": "respiratory-rate",
+   "label": "Breathing rate (at rest)",
+   "unit": "breaths/min",
+   "adult": [
+    26,
+    50
+   ],
+   "young": [
+    30,
+    60
+   ],
+   "howTo": "Watch the flank rise and fall for 1 minute while the animal stands or lies quietly in shade.",
+   "notes": "MSD lists dairy cows 26–50 breaths/min. Rates rise sharply with heat; open-mouth breathing with the tongue out is an emergency. The calf range is approximate.",
+   "sources": [
+    "msd-resp",
+    "constable-2017"
+   ]
+  },
+  {
+   "id": "rumen-contractions",
+   "label": "Rumen contractions",
+   "unit": "per minute",
+   "adult": [
+    1,
+    3
+   ],
+   "howTo": "Press a fist into the upper left flank (the hollow behind the last rib) or listen with a stethoscope for 2 minutes; count the rolling contractions and gurgling.",
+   "notes": "Approximate textbook range. Absent or very weak contractions occur with bloat, hardware disease, milk fever, acidosis and many fevers.",
+   "sources": [
+    "constable-2017"
+   ]
+  },
+  {
+   "id": "capillary-refill",
+   "label": "Mucous membranes",
+   "unit": "seconds (refill)",
+   "adult": [
+    1,
+    2
+   ],
+   "howTo": "Look at the gums, inside of the lower eyelid or vulva: normally moist and pink. Press the gum and count how long the colour takes to return.",
+   "notes": "Pale or white membranes suggest anaemia (ticks, worms, trypanosomes, redwater); yellow suggests jaundice (redwater, anaplasmosis, liver disease); dark red or blue suggests shock or poisoning. Black-skinned zebu: use the eye or vulva.",
+   "sources": [
+    "constable-2017"
+   ]
+  }
+ ],
+ "haematology": [
+  {
+   "analyte": "PCV (haematocrit)",
+   "unit": "%",
+   "range": [
+    24,
+    46
+   ],
+   "notes": "Low PCV in Nigerian cattle is most often from trypanosomes, ticks/tick-borne parasites or worms (Haemonchus, liver fluke).",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "Haemoglobin",
+   "unit": "g/L",
+   "range": [
+    80,
+    150
+   ],
+   "notes": "Converted from 8–15 g/dL.",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "Red blood cells",
+   "unit": "×10¹²/L",
+   "range": [
+    5,
+    10
+   ],
+   "notes": "",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "MCV",
+   "unit": "fL",
+   "range": [
+    40,
+    60
+   ],
+   "notes": "Rises when the marrow is responding to blood loss or destruction (regeneration).",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "MCH",
+   "unit": "pg",
+   "range": [
+    11,
+    17
+   ],
+   "notes": "",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "MCHC",
+   "unit": "g/L",
+   "range": [
+    300,
+    360
+   ],
+   "notes": "Converted from 30–36 g/dL.",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "White blood cells",
+   "unit": "×10⁹/L",
+   "range": [
+    4,
+    12
+   ],
+   "notes": "Cattle normally have more lymphocytes than neutrophils; acute infection often first causes a fall in neutrophils.",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "Neutrophils (segmented)",
+   "unit": "×10⁹/L",
+   "range": [
+    0.6,
+    4
+   ],
+   "notes": "15–33 % of white cells.",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "Lymphocytes",
+   "unit": "×10⁹/L",
+   "range": [
+    2.5,
+    7.5
+   ],
+   "notes": "45–75 % of white cells. Persistent lymphocytosis can occur with bovine leukaemia virus.",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "Monocytes",
+   "unit": "×10⁹/L",
+   "range": [
+    0,
+    0.9
+   ],
+   "notes": "",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "Eosinophils",
+   "unit": "×10⁹/L",
+   "range": [
+    0,
+    2.4
+   ],
+   "notes": "Often raised with parasites.",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "Basophils",
+   "unit": "×10⁹/L",
+   "range": [
+    0,
+    0.2
+   ],
+   "notes": "",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "Platelets",
+   "unit": "×10⁹/L",
+   "range": [
+    100,
+    800
+   ],
+   "notes": "",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "Fibrinogen",
+   "unit": "g/L",
+   "range": [
+    1,
+    6
+   ],
+   "notes": "Converted from 100–600 mg/dL. A sensitive marker of inflammation in cattle (e.g. hardware disease, abscesses).",
+   "sources": [
+    "msd-haematology"
+   ]
+  },
+  {
+   "analyte": "Total plasma protein",
+   "unit": "g/L",
+   "range": [
+    60,
+    80
+   ],
+   "notes": "Converted from 6.0–8.0 g/dL. In calves, serum total protein is used to check colostrum intake (lab will advise cut-offs).",
+   "sources": [
+    "msd-haematology"
+   ]
+  }
+ ],
+ "biochemistry": [
+  {
+   "analyte": "Urea",
+   "unit": "mmol/L",
+   "range": [
+    3.6,
+    8.9
+   ],
+   "notes": "Reported as urea nitrogen. Strongly affected by diet protein; high values with dehydration or kidney disease.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Creatinine",
+   "unit": "µmol/L",
+   "range": [
+    44,
+    194
+   ],
+   "notes": "Kidney function and muscle mass.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Glucose",
+   "unit": "mmol/L",
+   "range": [
+    2.2,
+    5.6
+   ],
+   "notes": "Ruminants run lower glucose than monogastric animals. Stress raises it.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Total protein (serum)",
+   "unit": "g/L",
+   "range": [
+    67,
+    75
+   ],
+   "notes": "MSD range is narrow; many laboratories quote wider ranges (about 60–80 g/L).",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Albumin",
+   "unit": "g/L",
+   "range": [
+    25,
+    38
+   ],
+   "notes": "Low with liver fluke, chronic disease, Johne's disease or poor nutrition.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Globulin",
+   "unit": "g/L",
+   "range": [
+    30,
+    35
+   ],
+   "notes": "MSD range; rises with chronic infection (abscesses, tuberculosis). Lab ranges are often wider.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Calcium (total)",
+   "unit": "mmol/L",
+   "range": [
+    2,
+    2.8
+   ],
+   "notes": "Low in milk fever (around calving).",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Phosphorus (inorganic)",
+   "unit": "mmol/L",
+   "range": [
+    1.8,
+    2.6
+   ],
+   "notes": "Low phosphorus is common on unsupplemented tropical dry-season pasture (pica, bone chewing, poor fertility).",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Magnesium",
+   "unit": "mmol/L",
+   "range": [
+    0.6,
+    1.2
+   ],
+   "notes": "Low in grass tetany (lush pasture, transport).",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Sodium",
+   "unit": "mmol/L",
+   "range": [
+    136,
+    144
+   ],
+   "notes": "",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Potassium",
+   "unit": "mmol/L",
+   "range": [
+    3.6,
+    4.9
+   ],
+   "notes": "Often low in cows that have stopped eating.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Chloride",
+   "unit": "mmol/L",
+   "range": [
+    99,
+    107
+   ],
+   "notes": "Low chloride with metabolic alkalosis suggests abomasal displacement or outflow problems.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Bicarbonate",
+   "unit": "mmol/L",
+   "range": [
+    20,
+    30
+   ],
+   "notes": "Low in grain overload/acidosis and in scouring calves.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Total bilirubin",
+   "unit": "µmol/L",
+   "range": [
+    0,
+    27.4
+   ],
+   "notes": "Raised with red-cell destruction (redwater, anaplasmosis) and liver disease.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Cholesterol",
+   "unit": "mmol/L",
+   "range": [
+    0.93,
+    1.4
+   ],
+   "notes": "MSD range; rises with lactation and feed intake, so laboratory ranges vary.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "AST",
+   "unit": "U/L",
+   "range": [
+    60,
+    125
+   ],
+   "notes": "Liver and muscle; interpret with CK and GGT.",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Creatine kinase (CK)",
+   "unit": "U/L",
+   "range": [
+    0,
+    350
+   ],
+   "notes": "Muscle damage (downer cows, blackleg, injections, transport).",
+   "sources": [
+    "msd-biochemistry"
+   ]
+  },
+  {
+   "analyte": "Beta-hydroxybutyrate (BHB)",
+   "unit": "mmol/L",
+   "range": [
+    0,
+    1.2
+   ],
+   "notes": "A value of 1.2 mmol/L or more in early lactation is the usual threshold for subclinical ketosis; cow-side meters exist.",
+   "sources": [
+    "duffield-2000"
+   ]
+  }
+ ],
+ "reproduction": [
+  {
+   "label": "Gestation",
+   "value": "About 279–290 days (average ~283); zebu and some large breeds are often a few days longer."
+  },
+  {
+   "label": "Oestrous (heat) cycle",
+   "value": "18–24 days (average 21)"
+  },
+  {
+   "label": "Standing heat",
+   "value": "Roughly 6–18 hours; zebu cows often have short, quiet heats, mostly at night — watch at dawn and dusk."
+  },
+  {
+   "label": "Ovulation",
+   "value": "About 24–32 hours after the start of standing heat; AI is commonly done about 12 hours after heat is first seen (morning–evening rule)."
+  },
+  {
+   "label": "Puberty",
+   "value": "Exotic dairy heifers about 9–15 months with good feeding; Nigerian zebu heifers commonly 24–36 months or later under pastoral management. Breed by weight (about 55–65 % of adult weight), not only age."
+  },
+  {
+   "label": "Age at first calving",
+   "value": "Dairy targets 22–26 months; White Fulani and other zebu typically 36–54 months in traditional herds."
+  },
+  {
+   "label": "Calving interval",
+   "value": "Target 12–13 months; 15–24 months is common in traditional zebu herds, mostly due to poor dry-season nutrition and suckling."
+  },
+  {
+   "label": "Return to heat after calving",
+   "value": "About 30–60 days in well-fed dairy cows; often 90–200+ days in suckled zebu cows."
+  },
+  {
+   "label": "Placenta (afterbirth)",
+   "value": "Normally passed within 6–12 hours of calving; still attached after 24 hours = retained placenta (call a vet)."
+  },
+  {
+   "label": "Signs of approaching calving",
+   "value": "Udder filling, waxy teat plugs, relaxed tail-head ligaments and swollen vulva in the last days; restlessness and separation from the herd."
+  },
+  {
+   "label": "Colostrum",
+   "value": "Calf should suck or be fed colostrum within 2 hours of birth, and receive roughly 10–12 % of its body weight in colostrum during the first 12–24 hours. Do not discard colostrum."
+  },
+  {
+   "label": "Breeding soundness",
+   "value": "Bulls should have a breeding soundness examination (scrotum, semen, legs, eyes) before each season; one mature bull typically serves about 25–40 cows under natural service (fewer for young bulls)."
+  }
+ ],
+ "nutrition": [
+  {
+   "label": "Dry-matter intake",
+   "value": "About 2–3 % of body weight per day; high-yielding dairy cows up to about 3.5–4 %."
+  },
+  {
+   "label": "Water",
+   "value": "Roughly 30–60 L/day for dry or beef cattle and 60–100+ L/day for lactating cows (about 3–5 L extra per litre of milk); rises steeply in hot weather. Offer clean water at least twice daily."
+  },
+  {
+   "label": "Roughage",
+   "value": "Forage should make up most of the diet (at least ~40–50 % of dry matter) to keep the rumen healthy. Introduce grain, brewer's grains and cassava peel gradually over 2–3 weeks."
+  },
+  {
+   "label": "Dry-season feeding",
+   "value": "Store hay, crop residues (groundnut and cowpea haulms, sorghum/millet stover) and use legume fodder banks or browse; supplementing protein improves use of poor straw."
+  },
+  {
+   "label": "Minerals and salt",
+   "value": "Provide salt and a cattle mineral lick free-choice; phosphorus deficiency is common on tropical pasture. Do not give sheep/goat or poultry mixes (copper and other levels differ)."
+  },
+  {
+   "label": "Urea and NPN",
+   "value": "Only for adult ruminants, in properly formulated blocks or rations, introduced slowly. Fertiliser urea in water troughs or loose is a common cause of fatal poisoning."
+  },
+  {
+   "label": "Calf milk",
+   "value": "Roughly 10–12 % of body weight per day in milk for hand-reared calves, split into at least two feeds; offer water, palatable starter and good hay from the first week."
+  },
+  {
+   "label": "Weaning",
+   "value": "Dairy calves about 8–12 weeks once eating starter well; suckler/zebu calves usually 6–9 months."
+  },
+  {
+   "label": "Avoid",
+   "value": "Mouldy feed (aflatoxin), polythene bags and wire near feeding areas, wilted or young sorghum regrowth (cyanide), and raw cassava leaves/peel without proper processing."
+  }
+ ],
+ "bodyCondition": {
+  "scale": "1–9",
+  "ideal": [
+   5,
+   6
+  ],
+  "note": "Nine-point visual scale for zebu and other tropical cattle (after Nicholson & Butterworth 1986). Dairy herds often use a 1–5 scale (Edmonson et al. 1989); 1–9 score 5–6 is roughly 1–5 score 3–3.5. Aim for 5–6 at calving and breeding; avoid more than 1 point loss in the dry season.",
+  "levels": [
+   {
+    "score": 1,
+    "label": "Emaciated",
+    "description": "Extremely thin, weak; all ribs, spine, hip and pin bones sharp with no fat or much muscle; may be unable to rise."
+   },
+   {
+    "score": 2,
+    "label": "Very thin",
+    "description": "Ribs, spine and hip bones clearly visible and sharp; muscle wasting over the hindquarters; tail head sunken."
+   },
+   {
+    "score": 3,
+    "label": "Thin",
+    "description": "All ribs visible; spine prominent; hook and pin bones prominent but some muscle cover; no fat."
+   },
+   {
+    "score": 4,
+    "label": "Moderately thin",
+    "description": "Last 2–3 ribs visible; spine visible but less sharp; slight hollow beside the tail head."
+   },
+   {
+    "score": 5,
+    "label": "Moderate",
+    "description": "Ribs just felt, not seen; back is smooth; hook and pin bones visible but rounded; good muscle over the hindquarters."
+   },
+   {
+    "score": 6,
+    "label": "Good",
+    "description": "Ribs covered and felt with firm pressure; smooth rounded back; fat starting around the tail head."
+   },
+   {
+    "score": 7,
+    "label": "Fleshy",
+    "description": "Ribs hard to feel; spongy fat over ribs and around the tail head; hook bones rounded."
+   },
+   {
+    "score": 8,
+    "label": "Fat",
+    "description": "Animal looks square and smooth; bone structure hard to feel; obvious fat patches at the tail head and brisket."
+   },
+   {
+    "score": 9,
+    "label": "Very fat",
+    "description": "Very heavy fat cover, mobility reduced; tail head buried in fat; high risk of calving difficulty, fatty liver and ketosis."
+   }
+  ],
+  "sources": [
+   "nicholson-butterworth-1986",
+   "edmonson-1989"
+  ]
+ },
+ "ageing": [
+  {
+   "label": "Dental formula (adult)",
+   "value": "2 × (incisors 0/3, canines 0/1, premolars 3/3, molars 3/3) = 32 teeth; no upper incisors or canines — a hard dental pad instead. The lower canine looks and works like a fourth incisor."
+  },
+  {
+   "label": "Milk (deciduous) teeth",
+   "value": "20 teeth; most milk incisors are present at birth or erupt in the first 2–3 weeks."
+  },
+  {
+   "label": "First pair of permanent incisors (central) — \"2-tooth\"",
+   "value": "About 18–24 months"
+  },
+  {
+   "label": "Second pair — \"4-tooth\"",
+   "value": "About 24–30 months"
+  },
+  {
+   "label": "Third pair — \"6-tooth\"",
+   "value": "About 30–36 months"
+  },
+  {
+   "label": "Fourth pair (corners) — \"full mouth\"",
+   "value": "About 36–48 months"
+  },
+  {
+   "label": "After full mouth",
+   "value": "Age is judged from wear: incisors level and then wear to stubs (\"broken mouth\") at roughly 8–12+ years, faster on sandy grazing."
+  },
+  {
+   "label": "Caution",
+   "value": "Eruption is later in many slow-maturing zebu and poorly fed cattle and earlier in well-fed exotic breeds, so dentition gives an age band, not an exact age. Horn rings are an unreliable rough guide."
+  }
+ ],
+ "vaccination": [
+  {
+   "disease": "Contagious bovine pleuropneumonia (CBPP)",
+   "schedule": "Usually annual vaccination of all cattle in endemic areas, as organised by the state/federal veterinary service.",
+   "core": true,
+   "notes": "Endemic and notifiable in Nigeria. Live vaccine; some local reactions occur. Vaccines are produced by the National Veterinary Research Institute (NVRI), Vom."
+  },
+  {
+   "disease": "Anthrax",
+   "schedule": "Annual vaccination, before the rains, in herds or areas with a history of anthrax.",
+   "core": true,
+   "notes": "Zoonotic and notifiable. Live spore vaccine — antibiotics given around vaccination can inactivate it; follow the vet's timing and meat-withholding advice."
+  },
+  {
+   "disease": "Blackleg (blackquarter)",
+   "schedule": "Calves from about 3–6 months with a booster as per label, then yearly in endemic areas.",
+   "core": true,
+   "notes": "Clostridial vaccine; combined clostridial vaccines are also available."
+  },
+  {
+   "disease": "Haemorrhagic septicaemia",
+   "schedule": "Annual, ideally a few weeks before the rainy season.",
+   "core": true,
+   "notes": "Pasteurella multocida; outbreaks follow stress, wet weather and crowding."
+  },
+  {
+   "disease": "Lumpy skin disease",
+   "schedule": "Annual vaccination where the disease occurs; calves of vaccinated cows from a few months of age as per label.",
+   "core": true,
+   "notes": "Notifiable (WOAH-listed). Insect-borne; vaccinate before the rainy season if possible."
+  },
+  {
+   "disease": "Foot-and-mouth disease",
+   "schedule": "Only where a vaccine matched to the circulating serotypes is available; usually twice yearly when used.",
+   "core": false,
+   "notes": "Notifiable. Several serotypes circulate in West Africa and protection is serotype-specific; ask the state veterinary service."
+  },
+  {
+   "disease": "Brucellosis",
+   "schedule": "Heifer calves (commonly 3–8 months) where a national/vet-supervised programme exists.",
+   "core": false,
+   "notes": "Zoonotic. Vaccines can interfere with testing and some are infective to people; only use under veterinary supervision."
+  },
+  {
+   "disease": "Rabies",
+   "schedule": "In areas where dog or wildlife bites of cattle occur, as advised by the vet.",
+   "core": false,
+   "notes": "Zoonotic. Any cow bitten by a dog should be reported to a vet."
+  },
+  {
+   "disease": "Calf scours (rota/corona/E. coli)",
+   "schedule": "Vaccinate pregnant cows in late pregnancy so colostrum protects the calf (dairy herds with a scours problem).",
+   "core": false,
+   "notes": "Only works if the calf drinks enough colostrum early."
+  },
+  {
+   "disease": "General note",
+   "schedule": "Schedules differ by state, vaccine and season — confirm with a VCN-registered veterinarian or the state veterinary office before vaccinating.",
+   "core": false,
+   "notes": "Keep the cold chain (vaccines kept cool and out of sun), use clean needles, record batch numbers and observe any meat/milk withholding times on the label. Rinderpest was eradicated worldwide in 2011 — no rinderpest vaccination is done."
+  }
+ ],
+ "parasiteControl": [
+  {
+   "parasite": "Ticks (Amblyomma, Rhipicephalus/Boophilus, Hyalomma)",
+   "schedule": "Regular acaricide spraying, dipping or pour-on through the rainy season (interval per product label, often every 1–3 weeks), less in the dry season; hand-remove ticks between treatments.",
+   "notes": "Carry heartwater, redwater, anaplasmosis and worsen dermatophilosis. Use products only as labelled, rotate chemical groups to slow resistance, and observe meat/milk withdrawal times."
+  },
+  {
+   "parasite": "Tsetse flies and trypanosomes",
+   "schedule": "Avoid tsetse-infested river areas where possible; insecticide-treated cattle (pour-on/spray of legs and belly), traps and targets; vet-directed trypanocide use.",
+   "notes": "Trypanocide resistance is widespread; do not use under-doses or buy unlabelled drugs from markets."
+  },
+  {
+   "parasite": "Gastro-intestinal worms (Haemonchus, Cooperia, Oesophagostomum, etc.)",
+   "schedule": "Strategic deworming at the start and end of the rainy season, focusing on calves and young stock; use faecal egg counts where available.",
+   "notes": "Young cattle are most affected. Avoid deworming the whole herd too often (resistance)."
+  },
+  {
+   "parasite": "Toxocara vitulorum (calf roundworm)",
+   "schedule": "Young zebu calves are infected through the dam's milk; vets often treat calves in the first weeks of life.",
+   "notes": "Causes diarrhoea, poor growth and deaths in calves under 3 months."
+  },
+  {
+   "parasite": "Liver fluke (Fasciola gigantica)",
+   "schedule": "Treat (with a product effective against the stage present) in the late rainy/early dry season and again as advised; fence off or avoid snail habitats around ponds and swamps.",
+   "notes": "Common in cattle grazing flood plains and dams; condemned livers at slaughter are a useful herd indicator."
+  },
+  {
+   "parasite": "Tapeworms (Moniezia) and coccidia",
+   "schedule": "Treat calves only when diagnosed; keep calf pens dry and clean.",
+   "notes": "Coccidiosis gives bloody diarrhoea in calves 3 weeks–6 months old."
+  },
+  {
+   "parasite": "Biting flies, lice and mange",
+   "schedule": "Fly control in the wet season (manure management, insecticide where needed); treat lice/mange when seen.",
+   "notes": "Stable flies and screwworm flies lay eggs in wounds — treat wounds promptly."
+  },
+  {
+   "parasite": "Zoonotic tapeworm cysts (Taenia saginata cysticercosis)",
+   "schedule": "Prevent by good human sanitation (latrines) near grazing and water; meat inspection at slaughter.",
+   "notes": "People get the tapeworm from undercooked beef (\"measly beef\")."
+  }
+ ],
+ "diseases": [
+  {
+   "id": "cbpp",
+   "name": "Contagious bovine pleuropneumonia (CBPP)",
+   "cause": "Mycoplasma mycoides subsp. mycoides, spread by close contact and coughing between cattle.",
+   "clinicalSigns": [
+    "Fever, loss of appetite",
+    "Cough, fast or painful breathing, head stretched out",
+    "Elbows turned out, reluctance to move",
+    "Deaths in a herd; chronic carriers"
+   ],
+   "diagnosis": [
+    "Post-mortem lungs with marbling and fluid in the chest",
+    "Laboratory tests (culture, PCR, serology) through the state vet"
+   ],
+   "treatmentOverview": "Antibiotic treatment is restricted in many countries because it creates carriers; control is by vaccination, movement control and slaughter decided by the veterinary authorities.",
+   "prevention": [
+    "Annual vaccination",
+    "Quarantine new cattle",
+    "Avoid mixing with unknown herds at markets and watering points"
+   ],
+   "zoonotic": false,
+   "notifiable": true,
+   "urgency": "emergency",
+   "focus": [
+    "lungs",
+    "trachea"
+   ]
+  },
+  {
+   "id": "foot-and-mouth",
+   "name": "Foot-and-mouth disease (FMD)",
+   "cause": "Aphthovirus (several serotypes), highly contagious by contact, air, milk, vehicles and people.",
+   "clinicalSigns": [
+    "High fever, drop in milk",
+    "Blisters and raw ulcers on the tongue, gums and dental pad; drooling and lip smacking",
+    "Blisters between the claws and at the coronary band; lameness",
+    "Teat blisters; deaths in young calves (heart damage)"
+   ],
+   "diagnosis": [
+    "Clinical signs plus laboratory confirmation (samples taken by vets)"
+   ],
+   "treatmentOverview": "No cure; supportive care (soft feed, water, wound care, preventing secondary infection) under veterinary direction.",
+   "prevention": [
+    "Report suspected cases immediately",
+    "Movement restrictions and quarantine",
+    "Matched vaccines where available",
+    "Disinfect vehicles, boots and equipment"
+   ],
+   "zoonotic": false,
+   "notifiable": true,
+   "urgency": "emergency",
+   "focus": [
+    "teeth-dental-pad",
+    "hooves",
+    "interdigital-space",
+    "teats"
+   ]
+  },
+  {
+   "id": "anthrax",
+   "name": "Anthrax",
+   "cause": "Bacillus anthracis spores that survive in soil for decades; outbreaks after rains or soil disturbance.",
+   "clinicalSigns": [
+    "Sudden death, often with no warning",
+    "Dark tarry blood from nose, mouth or anus that does not clot",
+    "Carcass bloats fast and does not stiffen",
+    "High fever and swellings in animals found alive"
+   ],
+   "diagnosis": [
+    "A vet takes a blood smear from a peripheral vein — the carcass must NOT be opened"
+   ],
+   "treatmentOverview": "Early antibiotic treatment by a vet may save in-contact animals; the herd is vaccinated and quarantined.",
+   "prevention": [
+    "Annual vaccination in risk areas",
+    "Never open, butcher, eat or sell an animal that died suddenly",
+    "Burn or deeply bury carcasses under veterinary direction"
+   ],
+   "zoonotic": true,
+   "notifiable": true,
+   "urgency": "emergency",
+   "focus": [
+    "spleen",
+    "heart",
+    "lymph-nodes"
+   ]
+  },
+  {
+   "id": "blackleg",
+   "name": "Blackleg (blackquarter)",
+   "cause": "Clostridium chauvoei spores in soil, activated in muscle of young, fast-growing cattle (6 months–2 years).",
+   "clinicalSigns": [
+    "Sudden death of a well-grown young animal",
+    "Severe lameness with a hot then cold, crackling (gassy) swelling of a hind or front quarter",
+    "Fever, depression"
+   ],
+   "diagnosis": [
+    "Post-mortem by a vet (dark, gas-filled muscle) and laboratory tests"
+   ],
+   "treatmentOverview": "Usually fatal; very early antibiotic treatment by a vet occasionally works. Vaccinate the rest of the group.",
+   "prevention": [
+    "Clostridial vaccination of calves",
+    "Dispose of carcasses safely"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "hindquarter-muscles",
+    "neck-muscles"
+   ]
+  },
+  {
+   "id": "haemorrhagic-septicaemia",
+   "name": "Haemorrhagic septicaemia",
+   "cause": "Pasteurella multocida (serotypes B:2 / E:2), often after stress, transport or the onset of rains.",
+   "clinicalSigns": [
+    "High fever, depression",
+    "Hot painful swelling of the throat, dewlap and brisket",
+    "Difficult, noisy breathing; drooling",
+    "Death within 1–3 days"
+   ],
+   "diagnosis": [
+    "Clinical picture and laboratory culture of blood"
+   ],
+   "treatmentOverview": "Early antibiotic treatment by a vet can save animals in the first stage; later cases usually die.",
+   "prevention": [
+    "Annual vaccination before the rains",
+    "Reduce crowding and stress"
+   ],
+   "zoonotic": false,
+   "notifiable": true,
+   "urgency": "emergency",
+   "focus": [
+    "dewlap",
+    "lymph-nodes",
+    "lungs",
+    "trachea"
+   ]
+  },
+  {
+   "id": "lumpy-skin-disease",
+   "name": "Lumpy skin disease",
+   "cause": "Capripoxvirus spread mainly by biting insects and ticks.",
+   "clinicalSigns": [
+    "Fever and drop in milk",
+    "Firm round skin nodules 1–5 cm all over the body",
+    "Swollen lymph nodes and legs; nasal and eye discharge",
+    "Nodules may ulcerate and get fly-struck; abortion; infertile bulls"
+   ],
+   "diagnosis": [
+    "Clinical signs and laboratory PCR on skin samples"
+   ],
+   "treatmentOverview": "No specific cure; vets treat secondary infection and pain, and protect wounds from flies.",
+   "prevention": [
+    "Vaccination",
+    "Insect control",
+    "Movement control during outbreaks"
+   ],
+   "zoonotic": false,
+   "notifiable": true,
+   "urgency": "soon",
+   "focus": [
+    "hide-skin",
+    "lymph-nodes"
+   ]
+  },
+  {
+   "id": "tuberculosis",
+   "name": "Bovine tuberculosis",
+   "cause": "Mycobacterium bovis, spread by breath and milk.",
+   "clinicalSigns": [
+    "Slow weight loss despite eating",
+    "Chronic cough",
+    "Enlarged lymph nodes",
+    "Often no signs until advanced"
+   ],
+   "diagnosis": [
+    "Tuberculin skin test by a vet",
+    "Lesions found at meat inspection"
+   ],
+   "treatmentOverview": "Treatment of cattle is not recommended; control is by testing and removal.",
+   "prevention": [
+    "Boil or pasteurise milk (fura da nono and other raw milk products carry risk)",
+    "Test before buying",
+    "Separate coughing, thin animals"
+   ],
+   "zoonotic": true,
+   "notifiable": true,
+   "urgency": "soon",
+   "focus": [
+    "lungs",
+    "lymph-nodes",
+    "udder"
+   ]
+  },
+  {
+   "id": "brucellosis",
+   "name": "Brucellosis",
+   "cause": "Brucella abortus, spread by aborted foetuses, afterbirth, uterine discharge and milk.",
+   "clinicalSigns": [
+    "Abortion in the last third of pregnancy",
+    "Retained afterbirth, weak calves, infertility",
+    "Hygromas (fluid swellings) on knees",
+    "Swollen testicles in bulls"
+   ],
+   "diagnosis": [
+    "Blood tests (serology) and laboratory culture"
+   ],
+   "treatmentOverview": "Not treated in cattle; test-and-removal and vaccination programmes.",
+   "prevention": [
+    "Wear gloves when handling births and abortions; bury afterbirths",
+    "Boil milk",
+    "Test bought-in cattle"
+   ],
+   "zoonotic": true,
+   "notifiable": true,
+   "urgency": "soon",
+   "focus": [
+    "uterus-ovaries",
+    "udder",
+    "lymph-nodes"
+   ]
+  },
+  {
+   "id": "trypanosomiasis",
+   "name": "Trypanosomiasis (nagana)",
+   "cause": "Trypanosoma congolense, T. vivax and T. brucei transmitted by tsetse flies (and T. vivax also by other biting flies).",
+   "clinicalSigns": [
+    "Intermittent fever, dullness",
+    "Progressive weight loss, rough coat",
+    "Pale gums (anaemia), swollen lymph nodes",
+    "Abortion, infertility; tears from the eyes"
+   ],
+   "diagnosis": [
+    "Blood smear or buffy-coat examination, PCV; repeated tests may be needed"
+   ],
+   "treatmentOverview": "Trypanocidal drugs prescribed by a vet; drug resistance is common, so genuine products and correct use matter.",
+   "prevention": [
+    "Avoid tsetse habitats",
+    "Insecticide-treated cattle, traps",
+    "Trypanotolerant breeds (N'Dama, Muturu) in high-risk zones"
+   ],
+   "zoonotic": false,
+   "notifiable": true,
+   "urgency": "soon",
+   "focus": [
+    "spleen",
+    "lymph-nodes",
+    "heart",
+    "jugular-vein"
+   ]
+  },
+  {
+   "id": "babesiosis",
+   "name": "Babesiosis (redwater)",
+   "cause": "Babesia bigemina / B. bovis blood parasites transmitted by Rhipicephalus (Boophilus) ticks.",
+   "clinicalSigns": [
+    "High fever",
+    "Red to dark brown urine",
+    "Pale then yellow gums",
+    "Weakness; nervous signs with B. bovis"
+   ],
+   "diagnosis": [
+    "Blood smear by a vet or laboratory"
+   ],
+   "treatmentOverview": "Specific anti-babesial drugs and sometimes blood transfusion by a vet; handle gently to avoid collapse.",
+   "prevention": [
+    "Tick control",
+    "Avoid moving susceptible exotic cattle into tick areas without protection"
+   ],
+   "zoonotic": false,
+   "notifiable": true,
+   "urgency": "emergency",
+   "focus": [
+    "spleen",
+    "kidneys",
+    "bladder"
+   ]
+  },
+  {
+   "id": "anaplasmosis",
+   "name": "Anaplasmosis",
+   "cause": "Anaplasma marginale, spread by ticks, biting flies and re-used needles.",
+   "clinicalSigns": [
+    "Fever, severe anaemia (pale gums), yellow gums later",
+    "Weakness, rapid breathing, aggression from lack of oxygen",
+    "Mostly in adult cattle; urine is NOT red"
+   ],
+   "diagnosis": [
+    "Blood smear, PCV"
+   ],
+   "treatmentOverview": "Antibiotic treatment by a vet; stress-free handling.",
+   "prevention": [
+    "Tick and fly control",
+    "One clean needle per animal"
+   ],
+   "zoonotic": false,
+   "notifiable": true,
+   "urgency": "emergency",
+   "focus": [
+    "spleen",
+    "liver",
+    "gallbladder"
+   ]
+  },
+  {
+   "id": "heartwater",
+   "name": "Heartwater (cowdriosis)",
+   "cause": "Ehrlichia ruminantium transmitted by Amblyomma (bont) ticks.",
+   "clinicalSigns": [
+    "High fever",
+    "Nervous signs: high-stepping walk, chewing, circling, convulsions",
+    "Sudden death"
+   ],
+   "diagnosis": [
+    "Brain smear at post-mortem, PCR"
+   ],
+   "treatmentOverview": "Early antibiotic treatment by a vet is often effective; late cases usually die.",
+   "prevention": [
+    "Control Amblyomma ticks",
+    "Extra care with newly introduced exotic cattle"
+   ],
+   "zoonotic": false,
+   "notifiable": true,
+   "urgency": "emergency",
+   "focus": [
+    "brain",
+    "heart",
+    "lungs"
+   ]
+  },
+  {
+   "id": "dermatophilosis",
+   "name": "Dermatophilosis (streptothricosis, \"kirchi\")",
+   "cause": "Dermatophilus congolensis; worse in the rainy season and with Amblyomma tick infestation.",
+   "clinicalSigns": [
+    "Matted tufts of hair (\"paintbrush\" lesions) and thick crusts on back, neck, udder and legs",
+    "Raw skin under the crusts",
+    "Weight loss, deaths in severe cases"
+   ],
+   "diagnosis": [
+    "Stained smear of crust material"
+   ],
+   "treatmentOverview": "Vet-prescribed antibiotics plus tick control; gentle removal of crusts.",
+   "prevention": [
+    "Tick control",
+    "Shelter from heavy rain",
+    "Isolate badly affected animals"
+   ],
+   "zoonotic": true,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "hide-skin",
+    "dewlap",
+    "hump"
+   ]
+  },
+  {
+   "id": "bloat",
+   "name": "Bloat (ruminal tympany)",
+   "cause": "Frothy bloat from lush legumes or finely ground grain; free-gas bloat from choke or rumen stasis.",
+   "clinicalSigns": [
+    "Swollen left flank",
+    "Discomfort, kicking at belly",
+    "Laboured mouth breathing",
+    "Collapse and death"
+   ],
+   "diagnosis": [
+    "Clinical; stomach tube passed by a vet tells frothy from free-gas"
+   ],
+   "treatmentOverview": "Antifoaming agents, stomach tube or emergency trocar by a vet.",
+   "prevention": [
+    "Introduce lush pasture and grain gradually",
+    "Provide hay before turnout"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "rumen",
+    "oesophagus",
+    "abdominal-wall"
+   ]
+  },
+  {
+   "id": "mastitis",
+   "name": "Mastitis",
+   "cause": "Bacterial infection of the udder (Staph. aureus, streptococci, E. coli and others).",
+   "clinicalSigns": [
+    "Clots, flakes or watery milk",
+    "Hot, hard, painful quarter",
+    "Severe cases: fever, off feed, cold quarter (gangrenous)"
+   ],
+   "diagnosis": [
+    "Strip cup, California Mastitis Test, milk culture"
+   ],
+   "treatmentOverview": "Vet-prescribed intramammary or systemic antibiotics and anti-inflammatories; frequent stripping.",
+   "prevention": [
+    "Clean hands and teats, post-milking teat dip",
+    "Milk infected cows last",
+    "Dry-cow therapy by vet advice"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "udder",
+    "teats"
+   ]
+  },
+  {
+   "id": "milk-fever",
+   "name": "Milk fever (hypocalcaemia)",
+   "cause": "Sudden drop in blood calcium at the start of lactation, mainly in older high-yielding dairy cows.",
+   "clinicalSigns": [
+    "Within ~72 hours of calving",
+    "Wobbly, trembling, then down on the chest with head turned to the flank",
+    "Cold ears, dry nose, no rumen movement",
+    "Unconsciousness and death if untreated"
+   ],
+   "diagnosis": [
+    "Clinical; blood calcium"
+   ],
+   "treatmentOverview": "Calcium given by a vet (into a vein is risky to the heart if done wrongly).",
+   "prevention": [
+    "Correct dry-cow diet (avoid excess calcium/potassium before calving)",
+    "Do not over-fatten dry cows"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "heart",
+    "rumen",
+    "hindquarter-muscles"
+   ]
+  },
+  {
+   "id": "hardware-disease",
+   "name": "Traumatic reticuloperitonitis (hardware disease)",
+   "cause": "Swallowed wire, nails or other sharp metal piercing the reticulum; plastic bags cause impaction.",
+   "clinicalSigns": [
+    "Sudden drop in appetite and milk",
+    "Arched back, grunting when lying down or pressed under the chest",
+    "Reluctance to walk downhill",
+    "Heart involvement: swollen brisket, distended jugular veins"
+   ],
+   "diagnosis": [
+    "Clinical tests by a vet, fibrinogen, ultrasound, metal detector"
+   ],
+   "treatmentOverview": "Vet may give a magnet, antibiotics and rest; surgery (rumenotomy) in some cases.",
+   "prevention": [
+    "Keep wire, nails and polythene out of feed and grazing",
+    "Preventive rumen magnets in high-risk herds"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "reticulum",
+    "diaphragm",
+    "heart",
+    "rumen"
+   ]
+  },
+  {
+   "id": "fasciolosis",
+   "name": "Liver fluke (fasciolosis)",
+   "cause": "Fasciola gigantica, picked up from grass near water where snails live.",
+   "clinicalSigns": [
+    "Weight loss, poor growth",
+    "Bottle jaw (swelling under the jaw)",
+    "Pale gums, reduced milk",
+    "Condemned livers at slaughter"
+   ],
+   "diagnosis": [
+    "Faecal sedimentation test, abattoir findings"
+   ],
+   "treatmentOverview": "Flukicide selected by a vet for the season and fluke stage; observe withdrawal.",
+   "prevention": [
+    "Avoid or fence wet grazing near water",
+    "Strategic dosing"
+   ],
+   "zoonotic": true,
+   "notifiable": false,
+   "urgency": "monitor",
+   "focus": [
+    "liver",
+    "gallbladder"
+   ]
+  },
+  {
+   "id": "parasitic-gastroenteritis",
+   "name": "Parasitic gastroenteritis (stomach and intestinal worms)",
+   "cause": "Haemonchus, Cooperia, Oesophagostomum, Trichostrongylus and others; worst in the rainy season and in young stock.",
+   "clinicalSigns": [
+    "Poor growth, rough coat",
+    "Diarrhoea",
+    "Pale gums, bottle jaw (Haemonchus)"
+   ],
+   "diagnosis": [
+    "Faecal egg count"
+   ],
+   "treatmentOverview": "Anthelmintic chosen by a vet; check effectiveness with repeat egg counts.",
+   "prevention": [
+    "Strategic deworming",
+    "Rotational grazing",
+    "Good nutrition"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "monitor",
+   "focus": [
+    "abomasum",
+    "small-intestine"
+   ]
+  },
+  {
+   "id": "calf-scours",
+   "name": "Calf diarrhoea (scours)",
+   "cause": "E. coli, rotavirus, coronavirus, Cryptosporidium, Salmonella, coccidia; made worse by poor colostrum and dirty pens.",
+   "clinicalSigns": [
+    "Watery yellow, white or bloody faeces",
+    "Sunken eyes, skin tent stays up",
+    "Weak suck, cold mouth, collapse"
+   ],
+   "diagnosis": [
+    "Clinical; faecal tests to find cause"
+   ],
+   "treatmentOverview": "Oral or intravenous fluids and electrolytes are the main treatment; antibiotics only as prescribed.",
+   "prevention": [
+    "Colostrum early",
+    "Clean, dry calving and calf areas",
+    "Scours vaccines for dams"
+   ],
+   "zoonotic": true,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "small-intestine",
+    "caecum-colon",
+    "abomasum"
+   ]
+  },
+  {
+   "id": "pneumonia",
+   "name": "Pneumonia (bovine respiratory disease)",
+   "cause": "Viruses plus bacteria (Mannheimia, Pasteurella, Mycoplasma bovis), triggered by transport, crowding, dust and weather changes.",
+   "clinicalSigns": [
+    "Fever, cough, nasal discharge",
+    "Fast or laboured breathing",
+    "Dullness and reduced appetite"
+   ],
+   "diagnosis": [
+    "Clinical exam, lung auscultation, ultrasound"
+   ],
+   "treatmentOverview": "Vet-prescribed antibiotics and anti-inflammatories; good ventilation.",
+   "prevention": [
+    "Reduce stress at transport and markets",
+    "Ventilated, dry housing",
+    "Colostrum for calves"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "lungs",
+    "trachea"
+   ]
+  },
+  {
+   "id": "foot-rot",
+   "name": "Foot rot (interdigital phlegmon)",
+   "cause": "Fusobacterium necrophorum and other bacteria entering damaged skin between the claws, in mud and stony ground.",
+   "clinicalSigns": [
+    "Sudden lameness of one foot",
+    "Swelling of both claws and the coronet",
+    "Foul-smelling crack between the claws"
+   ],
+   "diagnosis": [
+    "Clinical; rule out foreign bodies and FMD"
+   ],
+   "treatmentOverview": "Cleaning and vet-prescribed systemic antibiotics; often quick improvement.",
+   "prevention": [
+    "Dry standing areas",
+    "Remove sharp stones and stubble",
+    "Footbaths in dairy herds"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "interdigital-space",
+    "hooves",
+    "digits"
+   ]
+  },
+  {
+   "id": "pinkeye",
+   "name": "Pinkeye (infectious keratoconjunctivitis)",
+   "cause": "Moraxella bovis, spread by flies, dust and tall grass; UV light worsens it.",
+   "clinicalSigns": [
+    "Tears, squinting, sensitivity to light",
+    "White or blue cloudy cornea, ulcer",
+    "Can rupture the eye"
+   ],
+   "diagnosis": [
+    "Clinical"
+   ],
+   "treatmentOverview": "Vet-prescribed antibiotic eye treatment, eye patch, shade.",
+   "prevention": [
+    "Fly control",
+    "Shade"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "eyes"
+   ]
+  },
+  {
+   "id": "rabies",
+   "name": "Rabies",
+   "cause": "Rabies virus from the bite of a rabid dog or wild animal.",
+   "clinicalSigns": [
+    "Behaviour change, bellowing, straining",
+    "Drooling, apparent \"choke\" (unable to swallow)",
+    "Paralysis, death within days"
+   ],
+   "diagnosis": [
+    "Only by laboratory examination of the brain after death"
+   ],
+   "treatmentOverview": "No treatment; suspected cases are isolated and reported.",
+   "prevention": [
+    "Vaccinate dogs; report dog bites of cattle",
+    "NEVER put your hand in the mouth of a \"choking\" cow without gloves and veterinary advice"
+   ],
+   "zoonotic": true,
+   "notifiable": true,
+   "urgency": "emergency",
+   "focus": [
+    "brain",
+    "oesophagus"
+   ]
+  },
+  {
+   "id": "retained-placenta-metritis",
+   "name": "Retained placenta and metritis",
+   "cause": "Failure to pass the afterbirth within 24 hours (after twins, difficult calving, abortion, milk fever, mineral deficiency), leading to uterine infection.",
+   "clinicalSigns": [
+    "Membranes hanging from the vulva",
+    "Foul-smelling brown discharge",
+    "Fever, off feed, milk drop"
+   ],
+   "diagnosis": [
+    "Clinical; vaginal exam by a vet"
+   ],
+   "treatmentOverview": "Vet-directed; manual removal is usually NOT advised; antibiotics if the cow is sick.",
+   "prevention": [
+    "Good mineral and energy nutrition in late pregnancy",
+    "Clean calving areas"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "uterus-ovaries"
+   ]
+  }
+ ],
+ "toxins": [
+  {
+   "name": "Urea (fertiliser or feed urea)",
+   "source": "Fertiliser bags left near cattle, urea added to water, poorly mixed feed or licks.",
+   "signs": "Within 30–60 minutes: trembling, drooling, colic, bloat, staggering, breathing difficulty, death.",
+   "notes": "Emergency — call a vet. Store fertiliser securely."
+  },
+  {
+   "name": "Organophosphate / carbamate pesticides and acaricides",
+   "source": "Overdose or wrong mixing of dips and sprays, crop-spray drift, sprayed grass, empty containers used for water.",
+   "signs": "Drooling, tears, diarrhoea, muscle twitching, small pupils, breathing difficulty.",
+   "notes": "Wash the animal with water and soap if exposed on the skin (wear gloves); call a vet; bring the label."
+  },
+  {
+   "name": "Cyanide (prussic acid) plants",
+   "source": "Young or drought-stressed or frost-damaged sorghum/Sudan grass regrowth, cassava leaves and peel, some Acacia and other browse.",
+   "signs": "Rapid onset: fast breathing, bright red blood/gums, trembling, collapse, death.",
+   "notes": "Process cassava peel (sun-dry/ferment) before feeding; avoid grazing young sorghum regrowth."
+  },
+  {
+   "name": "Nitrate",
+   "source": "Heavily fertilised forages, weeds, drought-stressed crops; fertiliser.",
+   "signs": "Brown (\"chocolate\") blood and gums, weakness, laboured breathing, abortion.",
+   "notes": "Feed tests can measure nitrate."
+  },
+  {
+   "name": "Aflatoxins and other mycotoxins",
+   "source": "Mouldy maize, groundnut cake, cottonseed cake and brewer's grains stored wet.",
+   "signs": "Poor appetite and growth, drop in milk, liver damage, immune suppression; aflatoxin M1 passes into milk.",
+   "notes": "Store feeds dry; discard visibly mouldy feed."
+  },
+  {
+   "name": "Lead",
+   "source": "Old batteries, used engine oil, paint, burnt rubbish sites.",
+   "signs": "Blindness, head pressing, chomping, convulsions, sudden death, mostly in calves.",
+   "notes": "Cattle lick batteries out of curiosity; keep dumping sites fenced."
+  },
+  {
+   "name": "Lantana camara",
+   "source": "Ornamental and invasive hedge shrub with multicoloured flowers.",
+   "signs": "Photosensitisation (raw, peeling skin on white areas), jaundice, constipation, liver damage.",
+   "notes": "Keep cattle in shade and call a vet; animals often eat it when hungry in the dry season."
+  },
+  {
+   "name": "Dichapetalum (\"poison leaf\")",
+   "source": "Woody climbers of West African forest and savanna (e.g. Dichapetalum species) containing fluoroacetate.",
+   "signs": "Sudden death often after exercise or drinking; heart failure.",
+   "notes": "Learn to recognise local poisonous plants from experienced herders and the local vet."
+  },
+  {
+   "name": "Crotalaria and other pyrrolizidine alkaloid plants",
+   "source": "Rattlepod (Crotalaria spp.) weeds in crops and pastures.",
+   "signs": "Chronic liver damage: weight loss, jaundice, photosensitisation, nervous signs.",
+   "notes": "Damage is cumulative and may appear weeks after eating the plant."
+  },
+  {
+   "name": "Oleander (Nerium oleander) and yellow oleander (Cascabela/Thevetia)",
+   "source": "Ornamental hedges and clippings.",
+   "signs": "Diarrhoea, irregular heartbeat, sudden death.",
+   "notes": "Never throw hedge clippings to cattle."
+  },
+  {
+   "name": "Gossypol (cottonseed)",
+   "source": "Excess whole cottonseed or cottonseed cake, especially in young calves.",
+   "signs": "Breathing difficulty, heart failure, poor fertility in bulls.",
+   "notes": "Feed cottonseed products only within formulated limits; avoid for young calves."
+  },
+  {
+   "name": "Plastics and polythene bags (foreign bodies)",
+   "source": "Refuse dumps, markets and urban grazing.",
+   "signs": "Gradual loss of appetite and weight, recurrent bloat, reduced dung.",
+   "notes": "Not a poison but a major cause of disease in urban cattle in Nigeria; often found in the rumen at slaughter."
+  },
+  {
+   "name": "Grain or cassava overload (rumen acidosis)",
+   "source": "Sudden access to large amounts of grain, bread, cassava or brewer's waste.",
+   "signs": "Off feed, diarrhoea, dehydration, staggering, lying down, laminitis later.",
+   "notes": "Emergency — call a vet; prevent by gradual introduction."
+  }
+ ],
+ "monitoring": {
+  "metrics": [
+   {
+    "id": "weight",
+    "label": "Body weight",
+    "unit": "kg",
+    "frequency": "monthly",
+    "help": "Use a weighbridge or a cattle girth (weigh) tape around the chest just behind the front legs; use the same method each time. Girth tapes are approximate for zebu."
+   },
+   {
+    "id": "bcs",
+    "label": "Body condition score (1–9)",
+    "unit": "",
+    "frequency": "monthly",
+    "help": "Look and feel over the ribs, spine, hook and pin bones and tail head; see the body condition chart."
+   },
+   {
+    "id": "temperature",
+    "label": "Rectal temperature",
+    "unit": "°C",
+    "frequency": "when unwell",
+    "help": "Take in the morning at rest; after calving check daily for the first 10 days."
+   },
+   {
+    "id": "heartRate",
+    "label": "Heart rate",
+    "unit": "beats/min",
+    "frequency": "when unwell",
+    "help": "Listen behind the left elbow or feel the tail artery; count for 30 s and double."
+   },
+   {
+    "id": "respRate",
+    "label": "Breathing rate (at rest)",
+    "unit": "breaths/min",
+    "frequency": "when unwell",
+    "help": "Count flank movements for 1 minute in shade."
+   },
+   {
+    "id": "appetite",
+    "label": "Appetite / cud chewing",
+    "unit": "",
+    "frequency": "daily",
+    "help": "Normal cattle chew the cud for many hours a day; not eating or not chewing cud is an early warning sign."
+   },
+   {
+    "id": "faeces",
+    "label": "Dung",
+    "unit": "",
+    "frequency": "daily",
+    "help": "Normal dung forms a soft pat; watery, bloody or no dung needs attention."
+   },
+   {
+    "id": "milk",
+    "label": "Milk yield",
+    "unit": "L/day",
+    "frequency": "daily",
+    "help": "Record morning + evening; a sudden drop is often the first sign of mastitis, ketosis or fever."
+   },
+   {
+    "id": "feedIntake",
+    "label": "Feed intake",
+    "unit": "kg/day",
+    "frequency": "weekly",
+    "help": "For housed or zero-grazed animals: feed offered minus feed left."
+   },
+   {
+    "id": "waterIntake",
+    "label": "Water intake",
+    "unit": "L/day",
+    "frequency": "when unwell",
+    "help": "Estimate from buckets or trough refills."
+   },
+   {
+    "id": "activity",
+    "label": "Alertness / activity",
+    "unit": "",
+    "frequency": "daily",
+    "help": "Dull, isolated animals that lag behind the herd need checking."
+   }
+  ],
+  "alerts": [
+   {
+    "id": "weight-loss",
+    "metric": "weight",
+    "rule": {
+     "type": "pctChange",
+     "windowDays": 30,
+     "threshold": -8
+    },
+    "urgency": "soon",
+    "message": "Weight has fallen by 8 % or more in a month. Check feed and water, worms, ticks, trypanosomes and teeth; ask a vet to examine the animal."
+   },
+   {
+    "id": "below-growth",
+    "metric": "weight",
+    "rule": {
+     "type": "belowGrowthCurve"
+    },
+    "urgency": "monitor",
+    "message": "Growth is below the typical band for this breed and age. Review nutrition, parasite control and disease history with your vet or extension officer."
+   },
+   {
+    "id": "fever-or-low-temp",
+    "metric": "temperature",
+    "rule": {
+     "type": "outOfRange",
+     "range": [
+      37.5,
+      39.5
+     ]
+    },
+    "urgency": "soon",
+    "message": "Temperature is outside the normal range. Re-check after 30 minutes in shade; a fever above 39.5 °C or a low temperature (especially after calving) needs a vet today."
+   },
+   {
+    "id": "heart-rate",
+    "metric": "heartRate",
+    "rule": {
+     "type": "outOfRange",
+     "range": [
+      40,
+      90
+     ]
+    },
+    "urgency": "soon",
+    "message": "Heart rate is abnormal for a resting adult cow. Contact a vet, especially if the animal is dull, not eating or has pale gums."
+   },
+   {
+    "id": "breathing",
+    "metric": "respRate",
+    "rule": {
+     "type": "outOfRange",
+     "range": [
+      20,
+      60
+     ]
+    },
+    "urgency": "soon",
+    "message": "Breathing rate is abnormal. Move to shade with water; open-mouth breathing, coughing or grunting needs a vet urgently."
+   },
+   {
+    "id": "milk-drop",
+    "metric": "milk",
+    "rule": {
+     "type": "pctChange",
+     "windowDays": 7,
+     "threshold": -20
+    },
+    "urgency": "soon",
+    "message": "Milk yield dropped by 20 % or more in a week. Check the udder and milk for mastitis, take the temperature and check appetite; ask a vet."
+   },
+   {
+    "id": "feed-drop",
+    "metric": "feedIntake",
+    "rule": {
+     "type": "pctChange",
+     "windowDays": 7,
+     "threshold": -20
+    },
+    "urgency": "soon",
+    "message": "Feed intake has dropped by 20 % or more. Check for fever, bloat, lameness, hardware disease or poor feed quality."
+   },
+   {
+    "id": "water-drop",
+    "metric": "waterIntake",
+    "rule": {
+     "type": "pctChange",
+     "windowDays": 3,
+     "threshold": -30
+    },
+    "urgency": "soon",
+    "message": "Water intake fell sharply. Check the water supply and quality first; a cow that stops drinking is usually ill."
+   },
+   {
+    "id": "bcs-range",
+    "metric": "bcs",
+    "rule": {
+     "type": "outOfRange",
+     "range": [
+      4,
+      7
+     ]
+    },
+    "urgency": "monitor",
+    "message": "Body condition is outside the target range (4–7 on the 1–9 scale). Adjust feeding before breeding or calving and check for disease if the animal is thin."
+   },
+   {
+    "id": "no-weight-log",
+    "metric": "weight",
+    "rule": {
+     "type": "missingLog",
+     "days": 45
+    },
+    "urgency": "monitor",
+    "message": "No weight recorded for over 6 weeks. Regular weighing or girth-tape measurement helps catch problems early."
+   },
+   {
+    "id": "no-milk-log",
+    "metric": "milk",
+    "rule": {
+     "type": "missingLog",
+     "days": 3
+    },
+    "urgency": "monitor",
+    "message": "No milk record for 3 days (ignore if the cow is dry)."
+   }
+  ]
+ },
+ "sources": [
+  {
+   "id": "msd-vet-manual",
+   "citation": "MSD Veterinary Manual (Merck & Co., Rahway, NJ, USA).",
+   "url": "https://www.msdvetmanual.com/"
+  },
+  {
+   "id": "msd-haematology",
+   "citation": "MSD Veterinary Manual — Reference Guides: Hematologic reference ranges.",
+   "url": "https://www.msdvetmanual.com/special-subjects/reference-guides/hematologic-reference-ranges"
+  },
+  {
+   "id": "msd-biochemistry",
+   "citation": "MSD Veterinary Manual — Reference Guides: Serum biochemical reference ranges.",
+   "url": "https://www.msdvetmanual.com/special-subjects/reference-guides/serum-biochemical-reference-ranges"
+  },
+  {
+   "id": "msd-temp",
+   "citation": "MSD Veterinary Manual — Reference Guides: Normal rectal temperature ranges.",
+   "url": "https://www.msdvetmanual.com/special-subjects/reference-guides/normal-rectal-temperature-ranges"
+  },
+  {
+   "id": "msd-heart",
+   "citation": "MSD Veterinary Manual — Reference Guides: Resting heart rates.",
+   "url": "https://www.msdvetmanual.com/special-subjects/reference-guides/resting-heart-rates"
+  },
+  {
+   "id": "msd-resp",
+   "citation": "MSD Veterinary Manual — Reference Guides: Resting respiratory rates.",
+   "url": "https://www.msdvetmanual.com/special-subjects/reference-guides/resting-respiratory-rates"
+  },
+  {
+   "id": "constable-2017",
+   "citation": "Constable PD, Hinchcliff KW, Done SH, Grünberg W. Veterinary Medicine: A Textbook of the Diseases of Cattle, Horses, Sheep, Pigs and Goats, 11th ed. Elsevier, 2017.",
+   "url": ""
+  },
+  {
+   "id": "dyce-2010",
+   "citation": "Dyce KM, Sack WO, Wensing CJG. Textbook of Veterinary Anatomy, 4th ed. Saunders/Elsevier, 2010.",
+   "url": ""
+  },
+  {
+   "id": "woah-diseases",
+   "citation": "World Organisation for Animal Health (WOAH). Animal diseases / WOAH-listed diseases and Terrestrial Manual.",
+   "url": "https://www.woah.org/en/what-we-do/animal-health-and-welfare/animal-diseases/"
+  },
+  {
+   "id": "nicholson-butterworth-1986",
+   "citation": "Nicholson MJ, Butterworth MH. A guide to condition scoring of zebu cattle. International Livestock Centre for Africa (ILCA), Addis Ababa, 1986.",
+   "url": ""
+  },
+  {
+   "id": "edmonson-1989",
+   "citation": "Edmonson AJ, Lean IJ, Weaver LD, Farver T, Webster G. A body condition scoring chart for Holstein dairy cows. Journal of Dairy Science 72:68–78, 1989.",
+   "url": ""
+  },
+  {
+   "id": "duffield-2000",
+   "citation": "Duffield T. Subclinical ketosis in lactating dairy cattle. Veterinary Clinics of North America: Food Animal Practice 16(2):231–253, 2000.",
+   "url": ""
+  },
+  {
+   "id": "nrc-dairy-2001",
+   "citation": "National Research Council. Nutrient Requirements of Dairy Cattle, 7th revised ed. National Academies Press, 2001.",
+   "url": "https://nap.nationalacademies.org/"
+  },
+  {
+   "id": "walker-2003",
+   "citation": "Walker AR, Bouattour A, Camicas J-L, et al. Ticks of Domestic Animals in Africa: a Guide to Identification of Species. Bioscience Reports, Edinburgh, 2003.",
+   "url": ""
+  },
+  {
+   "id": "fao-dad-is",
+   "citation": "FAO Domestic Animal Diversity Information System (DAD-IS) — cattle breed records.",
+   "url": "https://www.fao.org/dad-is/"
+  },
+  {
+   "id": "dagris-ilri",
+   "citation": "ILRI Domestic Animal Genetic Resources Information System (DAGRIS).",
+   "url": "https://dagris.ilri.cgiar.org/"
+  },
+  {
+   "id": "osu-breeds",
+   "citation": "Oklahoma State University, Department of Animal and Food Sciences — Breeds of Livestock: Cattle.",
+   "url": "https://breeds.okstate.edu/cattle/"
+  },
+  {
+   "id": "rege-1999",
+   "citation": "Rege JEO. The state of African cattle genetic resources I. Classification framework and identification of threatened and extinct breeds. Animal Genetic Resources Information 25:1–25, 1999.",
+   "url": ""
+  },
+  {
+   "id": "blench-1999",
+   "citation": "Blench R. Traditional livestock breeds: geographical distribution and dynamics in relation to the ecology of West Africa. ODI Working Paper 122, Overseas Development Institute, London, 1999.",
+   "url": ""
+  },
+  {
+   "id": "hall-1991",
+   "citation": "Hall SJG. Body dimensions of Nigerian cattle, sheep and goats. (ILRI/CGSpace record), 1991.",
+   "url": "https://cgspace.cgiar.org/items/8e8a991c-199e-48c8-b64f-6bc0a1ab2b62"
+  },
+  {
+   "id": "buvanendran-1980",
+   "citation": "Buvanendran V, et al. An evaluation of body size as related to weight of three West African breeds of cattle in Nigeria. 1980 (ILRI/CGSpace record).",
+   "url": "https://cgspace.cgiar.org/"
+  },
+  {
+   "id": "njap-2024-morphometrics",
+   "citation": "Body-weight and morphometric attributes of some cattle breeds in Nigeria. Nigerian Journal of Animal Production, 2024.",
+   "url": "https://njap.org.ng/index.php/njap/article/view/4119"
+  },
+  {
+   "id": "lrrd-2014-growth",
+   "citation": "Growth curve modelling of White Fulani and N'Dama cattle (University of Ibadan herd). Livestock Research for Rural Development 26(5), article 91, 2014.",
+   "url": "https://www.lrrd.org/lrrd26/5/sala26091.htm"
+  },
+  {
+   "id": "alawa-2002",
+   "citation": "Alawa JP, Jokthan GE, Akut K. Ethnoveterinary medical practice for ruminants in the subhumid zone of northern Nigeria. Preventive Veterinary Medicine 54(1):79–90, 2002.",
+   "url": ""
+  },
+  {
+   "id": "nwude-ibrahim-1980",
+   "citation": "Nwude N, Ibrahim MA. Plants used in traditional veterinary medical practice in Nigeria. Journal of Veterinary Pharmacology and Therapeutics 3(4):261–273, 1980.",
+   "url": ""
+  },
+  {
+   "id": "farad",
+   "citation": "Food Animal Residue Avoidance Databank (FARAD) — withdrawal interval guidance.",
+   "url": "https://www.farad.org/"
+  },
+  {
+   "id": "nigeria-adca",
+   "citation": "Animal Diseases (Control) Act, Cap. A17, Laws of the Federation of Nigeria 2004.",
+   "url": ""
+  }
+ ]
+}

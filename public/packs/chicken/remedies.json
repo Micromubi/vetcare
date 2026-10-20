@@ -1,0 +1,361 @@
+[
+ {
+  "id": "coccidiosis",
+  "condition": "Coccidiosis (bloody or mucoid droppings)",
+  "modern": {
+   "approach": "Vet-advised anticoccidial treatment in drinking water (e.g. amprolium or toltrazuril), coccidiostat-containing feed or coccidiosis vaccine for prevention, plus dry litter.",
+   "notes": "Treat the whole group, not just the sick birds. Observe the egg and meat withdrawal periods on the product label (or as set by your vet) — do not sell or eat eggs or meat from treated birds until they have passed."
+  },
+  "traditional": {
+   "approach": "Bitter leaf (Vernonia amygdalina), pawpaw leaf, neem leaf or garlic added to water or feed.",
+   "notes": "Some lab and small field studies suggest these plants may reduce coccidia, but results are inconsistent and they do not reliably stop an outbreak."
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Coccidiosis can kill chicks within days — do not delay proven treatment while trying herbs.",
+   "Do not combine coccidiostat feed with water treatments unless your vet advises it."
+  ],
+  "seeVetIf": [
+   "Blood in droppings",
+   "Chicks huddled, not eating",
+   "Deaths in the batch"
+  ],
+  "focus": [
+   "small-intestine",
+   "ceca"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "newcastle-disease",
+  "condition": "Newcastle disease (twisted neck, green diarrhoea, sudden deaths)",
+  "modern": {
+   "approach": "No treatment cures the virus. Prevention is vaccination (Hitchner B1/LaSota, Komarov or as advised) and biosecurity. In an outbreak, report to veterinary authorities and follow their control measures.",
+   "notes": "Newcastle disease is a notifiable (reportable) disease. Supportive care and antibiotics (for secondary bacteria) only on vet advice, with egg and meat withdrawal periods observed."
+  },
+  "traditional": {
+   "approach": "Bitter leaf, garlic, scent leaf or aloe in drinking water are commonly given by farmers during outbreaks.",
+   "notes": "There is no good evidence that herbs protect against or cure Newcastle disease. They must never replace vaccination or reporting."
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "Report suspected Newcastle disease to your state veterinary services; do not sell, move or eat sick birds.",
+   "Do not throw dead birds into the bush or water — this spreads the virus."
+  ],
+  "seeVetIf": [
+   "Twisted neck, paralysis or tremors",
+   "Green watery diarrhoea",
+   "Several sudden deaths"
+  ],
+  "focus": [
+   "brain",
+   "cervical-vertebrae",
+   "trachea",
+   "proventriculus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "crd-mycoplasma",
+  "condition": "Chronic respiratory disease (Mycoplasma / CRD)",
+  "modern": {
+   "approach": "Vet-diagnosed antimicrobial treatment (e.g. tylosin, tiamulin or doxycycline as prescribed), better ventilation and dust/ammonia control; buy mycoplasma-free stock; vaccination in some systems.",
+   "notes": "Treatment reduces signs but birds often remain carriers. Observe the egg and meat withdrawal periods on the product label (or as set by your vet) — do not sell or eat eggs or meat from treated birds until they have passed."
+  },
+  "traditional": {
+   "approach": "Garlic, ginger or onion in water; scent leaf (Ocimum) or eucalyptus steam near the house.",
+   "notes": "Evidence is limited; smoke or strong vapours can irritate bird airways further."
+  },
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Do not burn materials inside the house to make smoke or vapour — it damages bird lungs.",
+   "Use only antibiotics prescribed for poultry, at label dose, for the full course."
+  ],
+  "seeVetIf": [
+   "Swollen face or foamy eyes in several birds",
+   "Rattling breath with rising deaths",
+   "Drop in egg production"
+  ],
+  "focus": [
+   "air-sacs",
+   "trachea",
+   "eyes",
+   "lungs"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "worms",
+  "condition": "Intestinal worms (roundworms, caecal worms, tapeworms)",
+  "modern": {
+   "approach": "Faecal egg checks, then a poultry-licensed dewormer (e.g. a benzimidazole such as flubendazole or fenbendazole, or levamisole/piperazine as advised) for the whole flock; rotate pasture and keep litter dry.",
+   "notes": "Some dewormers have egg and meat withdrawal periods; check the label — do not sell eggs or birds before they have passed."
+  },
+  "traditional": {
+   "approach": "Pawpaw seeds, pumpkin seeds, neem leaf, bitter leaf or garlic in feed.",
+   "notes": "Some studies show partial reduction in worm eggs, but effect is inconsistent and much less reliable than licensed dewormers."
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Do not use dog or cattle dewormers on birds without vet advice.",
+   "Overuse of dewormers leads to resistance — treat based on need."
+  ],
+  "seeVetIf": [
+   "Weight loss despite good appetite",
+   "Worms visible in droppings",
+   "Pale comb and poor laying"
+  ],
+  "focus": [
+   "small-intestine",
+   "ceca",
+   "gizzard"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "mites-lice",
+  "condition": "Mites and lice",
+  "modern": {
+   "approach": "Poultry-licensed insecticide/acaricide sprays or powders for birds and housing (e.g. permethrin, or other approved products), repeated as the label says; clean and treat cracks and perches for red mite.",
+   "notes": "Check the label for any egg/meat withdrawal period. Treat all birds and the house at the same time."
+  },
+  "traditional": {
+   "approach": "Dust baths with wood ash or fine dry sand; neem leaves in nests; diatomaceous earth sprinkled in the coop.",
+   "notes": "Dust bathing is natural and helpful for prevention. Wood ash may have some effect against lice. Evidence for neem is limited. Diatomaceous earth is dusty and can irritate lungs."
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Avoid breathing dusts yourself and keep dust low around birds.",
+   "Never use kerosene, engine oil or agricultural pesticides not labelled for poultry."
+  ],
+  "seeVetIf": [
+   "Pale comb with weakness (anaemia from red mite)",
+   "Heavy infestation despite treatment",
+   "Scabs or feather loss with sickness"
+  ],
+  "focus": [
+   "feathers",
+   "shanks-scales",
+   "comb-wattles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "fowl-pox",
+  "condition": "Fowl pox",
+  "modern": {
+   "approach": "Prevention by wing-web vaccination; mosquito control; in outbreaks vaccinate unaffected birds as advised and support affected birds with soft feed and water. Antibiotics only if a vet diagnoses secondary infection.",
+   "notes": "Dry pox heals in 2–4 weeks; wet (diphtheritic) pox in the mouth and windpipe is more dangerous."
+  },
+  "traditional": {
+   "approach": "Dabbing scabs with iodine, shea butter, or crushed herbal pastes; isolating birds.",
+   "notes": "Antiseptic on scabs may reduce secondary infection but does not stop the virus. Isolation is sensible."
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Do not pick off scabs.",
+   "Do not apply caustic substances (e.g. battery acid, potash) to lesions."
+  ],
+  "seeVetIf": [
+   "Yellow plaques in the mouth or throat",
+   "Bird cannot eat or breathe properly",
+   "Many birds affected"
+  ],
+  "focus": [
+   "comb-wattles",
+   "beak",
+   "trachea"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "heat-stress",
+  "condition": "Heat stress",
+  "modern": {
+   "approach": "Shade, ventilation, fans, cool clean water with more drinkers, lower stocking density, feed in the cooler hours; vet-advised electrolytes or vitamin C in water during heat waves.",
+   "notes": "Heavy broilers and layers in peak lay are most at risk."
+  },
+  "traditional": {
+   "approach": "Wetting roofs, hanging wet sacks, planting shade trees, adding cool water through the day.",
+   "notes": "Shade and roof cooling are sound, low-cost measures; do not soak the birds themselves in humid weather."
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "safetyFlags": [
+   "Do not chase or handle birds in the heat of the day.",
+   "Do not drench birds in cold water — sudden chilling can cause shock."
+  ],
+  "seeVetIf": [
+   "Birds collapsing or not responding",
+   "Open-mouth panting with wings held out that does not ease after cooling",
+   "Deaths in hot weather"
+  ],
+  "focus": [
+   "lungs",
+   "air-sacs",
+   "comb-wattles",
+   "heart"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "egg-binding",
+  "condition": "Egg binding",
+  "modern": {
+   "approach": "Vet examination; calcium supplementation if deficient, lubrication and, if needed, veterinary assistance to deliver the egg safely.",
+   "notes": "Underlying causes include low calcium, obesity, oversized eggs and young age."
+  },
+  "traditional": {
+   "approach": "Warm-water bath, a quiet warm box, gently lubricating around the vent.",
+   "notes": "Warmth and rest are reasonable first aid; if no egg passes within a few hours the hen needs a vet."
+  },
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Never pull the egg out by force or crush it inside the hen — broken shell can tear the oviduct and cause fatal infection."
+  ],
+  "seeVetIf": [
+   "No egg after a few hours of straining",
+   "Hen weak, collapsing, or tissue protruding from the vent"
+  ],
+  "focus": [
+   "oviduct",
+   "cloaca",
+   "pelvis"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "bumblefoot",
+  "condition": "Bumblefoot (footpad infection)",
+  "modern": {
+   "approach": "Vet cleaning and treatment (may include removal of the core, wound dressing and antibiotics); correct perches and dry litter.",
+   "notes": "Observe the egg and meat withdrawal periods on the product label (or as set by your vet) — do not sell or eat eggs or meat from treated birds until they have passed."
+  },
+  "traditional": {
+   "approach": "Soaking the foot in warm salty water; applying honey or herbal antiseptic paste under a clean dressing.",
+   "notes": "Soaking and clean dressings can help mild cases; honey has some evidence as a wound dressing. Deep infections need veterinary treatment."
+  },
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Do not cut into the foot with unsterilised tools.",
+   "Keep the bird on clean, dry bedding while healing."
+  ],
+  "seeVetIf": [
+   "Swelling spreading up the leg",
+   "Bird will not stand",
+   "No improvement within a week"
+  ],
+  "focus": [
+   "feet-footpads"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "diarrhoea",
+  "condition": "Diarrhoea (non-bloody, flock)",
+  "modern": {
+   "approach": "Find the cause: check water, feed, heat, coccidiosis, worms or bacterial infection with a vet and faecal test. Supportive electrolytes; antimicrobials only if prescribed.",
+   "notes": "Many cases are from heat, feed changes or dirty water. Observe the egg and meat withdrawal periods on the product label (or as set by your vet) — do not sell or eat eggs or meat from treated birds until they have passed."
+  },
+  "traditional": {
+   "approach": "Bitter leaf, guava leaf or charcoal in water; plain probiotic yoghurt in feed.",
+   "notes": "Evidence is limited. These may be tolerated but do not treat specific infections."
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "White watery droppings with many sick chicks can be Gumboro or salmonella — get a diagnosis.",
+   "Do not give antibiotics \"just in case\" — it drives resistance and leaves residues in eggs and meat."
+  ],
+  "seeVetIf": [
+   "Blood in droppings",
+   "Rising deaths",
+   "Birds not drinking"
+  ],
+  "focus": [
+   "small-intestine",
+   "ceca",
+   "colon-rectum",
+   "kidneys"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

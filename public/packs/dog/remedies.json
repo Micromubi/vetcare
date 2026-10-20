@@ -1,0 +1,1445 @@
+[
+ {
+  "id": "mild-diarrhoea",
+  "condition": "Mild diarrhoea (adult dog, otherwise well)",
+  "modern": {
+   "approach": "Short-term vet-recommended bland or gastrointestinal diet, fresh water, veterinary probiotics; faecal test if it persists.",
+   "notes": "Fasting is no longer routinely advised for adult dogs; small frequent meals help the gut recover."
+  },
+  "traditional": {
+   "approach": "Plain cooked pumpkin (pure, not pie filling) or boiled white rice with boiled skinless chicken.",
+   "notes": "Adds soluble fibre / easily digested food. Does not treat parasites or infections.",
+   "practices": [
+    {
+     "name": "Rice water or thin pap (ogi/akamu) water",
+     "region": "Nigeria / West Africa",
+     "description": "The starchy water from boiled rice, or thin fermented maize pap, is offered to drink in place of normal meals.",
+     "evidence": "limited",
+     "risks": "Low in protein, so use only for a day or so. Do not add sugar, pepper or seasoning cubes."
+    },
+    {
+     "name": "Guava leaf decoction (Psidium guajava)",
+     "region": "Nigeria / West Africa",
+     "description": "Young guava leaves are boiled and the cooled liquid is offered to drink or mixed with food.",
+     "evidence": "limited",
+     "risks": "Some laboratory evidence of antimicrobial and antidiarrhoeal activity, but no controlled studies in dogs. It does not treat parasites, parvovirus or dehydration, and may delay care."
+    },
+    {
+     "name": "Wood charcoal",
+     "region": "Nigeria / West Africa",
+     "description": "Crushed household or wood charcoal is mixed into food or water as a \"binder\".",
+     "evidence": "none",
+     "risks": "Household charcoal is not activated charcoal and may contain contaminants. It can also bind any medicine the vet gives. Activated charcoal for poisoning is a vet decision."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Puppies, seniors and small dogs dehydrate fast — call a vet early.",
+   "Never give human anti-diarrhoea drugs without vet advice."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Blood in stool or black tarry stool",
+   "Vomiting too",
+   "Lethargy or diarrhoea over 48 hours",
+   "Young unvaccinated puppy (parvovirus risk)"
+  ],
+  "focus": [
+   "small-intestine",
+   "colon"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Keep fresh water available at all times. Feed small, frequent meals of a bland, low-fat food (boiled skinless chicken or white fish with plain boiled rice) for 2–3 days, then mix back to the normal diet. Pick up stools so you can see colour, blood and worms.",
+   "notes": "For puppies, old dogs and toy breeds, call a vet the same day instead of waiting. Unvaccinated puppies with diarrhoea may have parvovirus."
+  },
+  "references": [
+   "msd-vet-manual",
+   "nwude-ibrahim-1980",
+   "uwagie-ero-2017"
+  ]
+ },
+ {
+  "id": "itchy-skin",
+  "condition": "Itchy skin / allergies",
+  "modern": {
+   "approach": "Strict flea control first, then vet-prescribed anti-itch medicines, medicated shampoos, diet trials and allergy testing.",
+   "notes": "Itch is usually allergy or parasites; secondary infections need specific treatment."
+  },
+  "traditional": {
+   "approach": "Lukewarm colloidal oatmeal baths; omega-3 fatty acids in the diet for skin barrier support.",
+   "notes": "Oatmeal can soothe temporarily; omega-3s have moderate evidence as an add-on.",
+   "practices": [
+    {
+     "name": "Neem (dogonyaro) leaf wash",
+     "region": "Nigeria / West Africa",
+     "description": "Fresh neem leaves are boiled, cooled and strained, and the water is poured over the coat as a final rinse.",
+     "evidence": "limited",
+     "risks": "Can irritate sensitive or broken skin. Neem oil must not be swallowed in quantity. Does not cure mange or allergy."
+    },
+    {
+     "name": "Aloe vera gel",
+     "region": "Worldwide, common in Nigerian homes",
+     "description": "Gel from the inside of a fresh aloe leaf is dabbed onto small itchy or red patches.",
+     "evidence": "limited",
+     "risks": "The yellow latex under the skin of the leaf is a laxative and toxic if licked. Use only the clear inner gel and prevent licking."
+    },
+    {
+     "name": "Palm kernel oil (adin) rub",
+     "region": "Nigeria / West Africa",
+     "description": "Dark palm kernel oil is rubbed onto dry or scaly skin, often for puppies.",
+     "evidence": "none",
+     "risks": "Greasy coats attract dirt and flies and can worsen bacterial or yeast infection. Does not kill mites."
+    },
+    {
+     "name": "Used engine oil, kerosene or sulphur-in-oil mixtures (HARMFUL)",
+     "region": "Nigeria / West Africa",
+     "description": "Applied to the whole coat for \"craw-craw\" (mange) or itch.",
+     "evidence": "none",
+     "risks": "HARMFUL: causes chemical burns, poisoning by licking, and aspiration. Never use. Wash off with mild dish soap and see a vet."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Never apply tea tree or other essential oils.",
+   "Don't use human steroid creams — dogs lick them off."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "seeVetIf": [
+   "Broken, oozing or smelly skin",
+   "Hair loss",
+   "Itch disturbing sleep"
+  ],
+  "focus": [
+   "skin-coat",
+   "ear-canal"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Check carefully for fleas, ticks and mites. Bathe with a mild dog shampoo and lukewarm water, and dry fully. Stop self-trauma with a soft cone or T-shirt. Note what the dog ate and where it walked before the itch began.",
+   "notes": "Never use human steroid creams or antiseptics without vet advice. Dogs lick them off."
+  },
+  "references": [
+   "msd-vet-manual",
+   "troccap-ecto",
+   "aspca-apcc"
+  ]
+ },
+ {
+  "id": "fleas-ticks",
+  "condition": "Fleas & ticks",
+  "modern": {
+   "approach": "Vet-recommended spot-ons, tablets or collars used consistently; treat all pets in the house and the environment.",
+   "notes": "Ticks spread diseases such as ehrlichiosis and babesiosis, which are common in tropical regions."
+  },
+  "traditional": {
+   "approach": "Daily combing, washing bedding hot, vacuuming. Neem (dogonyaro) oil or leaf washes are traditionally used as repellents.",
+   "notes": "Neem has some insect-repellent activity, but it is not proven to control infestations and can irritate skin.",
+   "practices": [
+    {
+     "name": "Neem leaf or neem oil repellent",
+     "region": "Nigeria / West Africa",
+     "description": "Neem leaf water is used as a rinse, or a little neem oil is diluted and wiped on the coat to repel insects.",
+     "evidence": "limited",
+     "risks": "Short-lived repellent effect at best, and does not prevent tick-borne disease. Can irritate skin. Never a substitute for registered tick control."
+    },
+    {
+     "name": "Hand-picking and burning ticks",
+     "region": "Nigeria / West Africa",
+     "description": "Ticks are pulled off by hand and thrown into the fire.",
+     "evidence": "moderate",
+     "risks": "Removing ticks helps, but pulling by the body can leave mouthparts and squeeze infected fluid in. Use a tick hook or gloves. Bare hands risk human tick-borne infection."
+    },
+    {
+     "name": "Wood ash dusting",
+     "region": "Nigeria / West Africa",
+     "description": "Fine wood ash is rubbed into the coat and kennel floor.",
+     "evidence": "none",
+     "risks": "Ash is alkaline and can irritate skin and eyes. No proven effect on ticks."
+    },
+    {
+     "name": "Agricultural insecticides, livestock dips or \"Sniper\" (dichlorvos) (HARMFUL)",
+     "region": "Nigeria / West Africa",
+     "description": "Farm insecticides or household pesticide sprays are used to wash or spray dogs and kennels.",
+     "evidence": "none",
+     "risks": "HARMFUL: organophosphate and carbamate poisoning is a leading cause of dog deaths in Nigeria. Livestock pour-ons can be fatal for dogs. Use only products registered for dogs."
+    },
+    {
+     "name": "Tobacco leaf infusion (HARMFUL)",
+     "region": "West Africa and elsewhere",
+     "description": "Tobacco leaves are soaked in water and the liquid is used as a wash against fleas and ticks.",
+     "evidence": "none",
+     "risks": "HARMFUL: nicotine is absorbed through skin and by licking, causing vomiting, tremors and death."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Garlic is NOT a safe flea remedy — it damages dogs' red blood cells.",
+   "Do not use neem products on cats; patch-test any product on dogs.",
+   "Don't burn, squeeze or apply oil to attached ticks."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Pale gums, weakness, fever or dark urine after tick exposure",
+   "Heavy flea burden in a puppy (anaemia risk)"
+  ],
+  "focus": [
+   "skin-coat",
+   "spleen"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Check the dog all over daily, especially ears, between toes, neck and under the tail. Remove attached ticks with a tick hook or fine tweezers by gripping close to the skin and pulling steadily. Wash bedding hot, sweep and clean kennel cracks. Start a vet-recommended dog product.",
+   "notes": "Do not squeeze, burn or apply oil or kerosene to attached ticks. Check gum colour: pale or yellow gums after tick exposure need a vet the same day."
+  },
+  "references": [
+   "troccap-ecto",
+   "msd-vet-manual",
+   "aspca-apcc"
+  ]
+ },
+ {
+  "id": "travel-nausea",
+  "condition": "Travel sickness / nausea",
+  "modern": {
+   "approach": "Vet-prescribed anti-nausea medicine (e.g. maropitant) before trips; gradual car desensitisation.",
+   "notes": "Effective and well studied in dogs."
+  },
+  "traditional": {
+   "approach": "Small amounts of ginger; travel on an emptier stomach; fresh air and short trips.",
+   "notes": "Ginger evidence in dogs is limited; amounts must be small.",
+   "practices": [
+    {
+     "name": "Ginger",
+     "region": "Worldwide, common in Nigeria",
+     "description": "A small piece of fresh ginger or a ginger biscuit is given before the journey.",
+     "evidence": "limited",
+     "risks": "Evidence comes mainly from humans. Ginger biscuits often contain sugar, and some contain xylitol or raisins, which are toxic. Check labels."
+    },
+    {
+     "name": "Travelling on an empty stomach",
+     "region": "Worldwide",
+     "description": "Food is withheld before a journey.",
+     "evidence": "moderate",
+     "risks": "Reasonable for adults over a few hours. Puppies and toy breeds must not be fasted long (low blood sugar)."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Do not give human travel-sickness tablets without a vet — doses and ingredients differ."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Vomiting outside of travel",
+   "Vomiting with lethargy or abdominal pain"
+  ],
+  "focus": [
+   "stomach",
+   "brain"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Feed a small meal 3–4 hours before travel, not just before. Keep the car cool and well ventilated and the dog secure (crate or harness). Take breaks and start with short, positive trips.",
+   "notes": "Never give human travel-sickness tablets without vet advice. Some contain ingredients toxic to dogs."
+  },
+  "references": [
+   "msd-vet-manual"
+  ]
+ },
+ {
+  "id": "joint-stiffness",
+  "condition": "Joint stiffness / arthritis",
+  "modern": {
+   "approach": "Vet diagnosis, dog-specific anti-inflammatories or anti-NGF injections, weight loss, controlled exercise and physiotherapy.",
+   "notes": "Weight loss alone can noticeably reduce lameness in overweight dogs."
+  },
+  "traditional": {
+   "approach": "Omega-3 fish oil, green-lipped mussel, glucosamine/chondroitin; warm bedding; massage; acupuncture.",
+   "notes": "Omega-3 has the best supporting evidence; glucosamine results are mixed; turmeric evidence is weak.",
+   "practices": [
+    {
+     "name": "Shea butter massage (Vitellaria paradoxa)",
+     "region": "Nigeria / West Africa",
+     "description": "Warmed shea butter is massaged into the muscles around stiff joints.",
+     "evidence": "limited",
+     "risks": "Massage may help comfort, but shea butter itself has no proven joint effect. Avoid on broken skin. Keep the dog from licking off large amounts."
+    },
+    {
+     "name": "Warm compress",
+     "region": "Nigeria / West Africa",
+     "description": "A cloth soaked in warm (not hot) water is held over stiff joints.",
+     "evidence": "limited",
+     "risks": "Test the temperature on your wrist, because burns are possible. Do not use on a freshly swollen or injured joint."
+    },
+    {
+     "name": "Turmeric",
+     "region": "South Asia, increasingly worldwide",
+     "description": "Turmeric powder is added to food, often with oil and black pepper.",
+     "evidence": "limited",
+     "risks": "Weak evidence in dogs. It can upset the stomach and may interact with medicines (e.g. anticoagulants). Tell your vet."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "NEVER give ibuprofen, naproxen, diclofenac or paracetamol — can cause fatal stomach, kidney or liver damage.",
+   "Supplements can interact with medicines; tell your vet what you give."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "seeVetIf": [
+   "Sudden lameness or not bearing weight",
+   "Swollen joints",
+   "Yelping on movement"
+  ],
+  "focus": [
+   "pelvis",
+   "femur",
+   "tibia-fibula",
+   "lumbar-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Keep the dog lean. Give short, regular, gentle walks on soft ground instead of long bursts. Provide thick soft bedding off a cold floor, non-slip mats and ramps. Gentle massage and warm (not hot) compresses can be soothing.",
+   "notes": "Never give human painkillers such as paracetamol, ibuprofen or diclofenac. They can be fatal to dogs."
+  },
+  "references": [
+   "msd-vet-manual",
+   "wsava-nutrition-2011"
+  ]
+ },
+ {
+  "id": "minor-wounds",
+  "condition": "Minor cuts & grazes",
+  "modern": {
+   "approach": "Clip hair around the wound, flush with sterile saline, prevent licking with a cone; vet for anything deeper than the skin or from a bite.",
+   "notes": "Bites often look small but hide deep damage and infection."
+  },
+  "traditional": {
+   "approach": "Medical-grade honey dressings; clean salt-water rinses (1 tsp salt in 500 ml boiled, cooled water).",
+   "notes": "Medical-grade (sterile) honey has good evidence for wound healing; raw kitchen honey is not sterile.",
+   "practices": [
+    {
+     "name": "Honey dressing",
+     "region": "Worldwide, common in West Africa",
+     "description": "Honey is spread on the wound under a light dressing.",
+     "evidence": "moderate",
+     "risks": "Sterile medical-grade honey has good evidence. Ordinary market honey is not sterile and attracts flies and ants, and a dog will lick it off."
+    },
+    {
+     "name": "Scent leaf (Ocimum gratissimum, nchanwu / efirin) poultice",
+     "region": "Nigeria / West Africa",
+     "description": "Fresh leaves are crushed and the juice or paste is applied to fresh cuts.",
+     "evidence": "limited",
+     "risks": "Some antimicrobial activity in laboratory studies, but crushed leaves are not sterile and can contaminate wounds. Not for deep or bite wounds."
+    },
+    {
+     "name": "Palm oil smearing",
+     "region": "Nigeria / West Africa",
+     "description": "Red palm oil is smeared over sores and wounds.",
+     "evidence": "none",
+     "risks": "Greasy, attracts flies (myiasis risk), and keeps wounds wet. Not recommended."
+    },
+    {
+     "name": "Packing wounds with soil, ash, cow dung or powdered herbs (HARMFUL)",
+     "region": "Nigeria / West Africa",
+     "description": "Material is packed into the wound to stop bleeding.",
+     "evidence": "none",
+     "risks": "HARMFUL: high risk of tetanus, deep infection and myiasis. Never pack wounds with non-sterile material."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Avoid repeated hydrogen peroxide — it damages healing tissue.",
+   "Herbal pastes and powders can contaminate wounds."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "seeVetIf": [
+   "Bite wounds, punctures or gaping cuts",
+   "Bleeding beyond 5–10 minutes of pressure",
+   "Swelling, heat or pus"
+  ],
+  "focus": [
+   "skin-coat",
+   "cephalic-vein"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Restrain the dog safely (a muzzle if needed, because hurt dogs bite). Apply firm pressure with clean cloth for bleeding. Rinse with clean, cooled boiled water or saline, trim hair around the edge, and stop licking with a cone. Keep it clean and dry and check twice a day for swelling, smell or discharge.",
+   "notes": "Any bite wound from another animal, and especially from a dog of unknown rabies status, needs a vet. Report it if rabies is possible."
+  },
+  "references": [
+   "msd-vet-manual",
+   "uwagie-ero-2017"
+  ]
+ },
+ {
+  "id": "ear-problems",
+  "condition": "Smelly or itchy ears",
+  "modern": {
+   "approach": "Vet otoscope exam and ear cytology, then targeted ear drops; manage underlying allergies.",
+   "notes": "The right drop depends on whether it's yeast, bacteria or mites — and whether the eardrum is intact."
+  },
+  "traditional": {
+   "approach": "Dilute vinegar or witch-hazel rinses are used by some owners for routine cleaning.",
+   "notes": "Can sting inflamed ears and are not a treatment for infection.",
+   "practices": [
+    {
+     "name": "Warm palm kernel oil or other oil drops",
+     "region": "Nigeria / West Africa",
+     "description": "A few drops of warmed oil are put into the ear to \"soften wax\" or kill mites.",
+     "evidence": "none",
+     "risks": "Can trap moisture and feed yeast, burns are possible if too hot, and it is dangerous with a ruptured eardrum. Not recommended."
+    },
+    {
+     "name": "Dilute vinegar rinse",
+     "region": "Worldwide",
+     "description": "Water mixed with vinegar is used to wipe or rinse the ear.",
+     "evidence": "limited",
+     "risks": "Stings inflamed or ulcerated ears and does not treat established infection. Use only on healthy ears for routine cleaning, if at all."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Never put anything in the ear if the eardrum may be ruptured (head tilt, pain).",
+   "No cotton buds, oils or hydrogen peroxide in the canal."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Head shaking, discharge, bad smell",
+   "Head tilt or loss of balance",
+   "Painful to touch"
+  ],
+  "focus": [
+   "ear-canal",
+   "ear-pinna"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Look into both ears with a torch. Gently wipe only the visible outer ear with cotton wool moistened with a vet-approved ear cleaner. Stop scratching with a cone if needed. Book a vet visit before using any drops.",
+   "notes": "Never push cotton buds deep into the canal, and never put oil, kerosene or anything else into an ear that may have a ruptured eardrum."
+  },
+  "references": [
+   "msd-vet-manual"
+  ]
+ },
+ {
+  "id": "dental-breath",
+  "condition": "Bad breath & tartar",
+  "modern": {
+   "approach": "Daily brushing with pet toothpaste; professional cleaning under anaesthesia with dental X-rays when needed.",
+   "notes": "Bad breath usually means gum disease."
+  },
+  "traditional": {
+   "approach": "Raw carrots or appropriate rubber chew toys for mechanical cleaning.",
+   "notes": "Chewing helps a little but cannot replace brushing.",
+   "practices": [
+    {
+     "name": "Chewing bones (cooked or raw)",
+     "region": "Nigeria / West Africa",
+     "description": "Leftover chicken, goat or fish bones are given to \"clean teeth\".",
+     "evidence": "none",
+     "risks": "HARMFUL when cooked: splinters cause choking, mouth and gut perforation, and broken teeth. Raw bones also carry bacterial and parasite risk."
+    },
+    {
+     "name": "Raw carrot or sugarcane chewing",
+     "region": "Nigeria / West Africa",
+     "description": "Pieces of raw carrot or peeled sugarcane are given to chew.",
+     "evidence": "limited",
+     "risks": "A mild mechanical effect only. Sugarcane fibres can lodge in the mouth or gut, and its sugar feeds plaque."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "No human toothpaste (xylitol, fluoride).",
+   "No cooked bones, antlers or hooves — common causes of fractured teeth.",
+   "Wooden sticks splinter and can injure the mouth."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Bleeding gums, loose or broken teeth",
+   "Facial swelling",
+   "Drooling or not eating"
+  ],
+  "focus": [
+   "teeth",
+   "mandible"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Brush the teeth daily with a soft dog toothbrush or finger brush and dog toothpaste, building up gradually. Look for red gums, broken teeth or swellings. Offer safe chew toys sized for the dog.",
+   "notes": "Human toothpaste (fluoride, sometimes xylitol) must not be used. Cooked bones break teeth and cause choking and gut blockage."
+  },
+  "references": [
+   "wsava-dental-2020",
+   "msd-vet-manual"
+  ]
+ },
+ {
+  "id": "worms",
+  "condition": "Intestinal worms",
+  "modern": {
+   "approach": "Vet-recommended dewormers on a regular schedule; faecal testing.",
+   "notes": "Many worms infect people too — regular deworming protects children."
+  },
+  "traditional": {
+   "approach": "Pumpkin seeds and papaya seeds are traditionally used as natural dewormers.",
+   "notes": "There is no reliable evidence they clear worm infections in dogs.",
+   "practices": [
+    {
+     "name": "Pawpaw (papaya) seeds",
+     "region": "Nigeria / West Africa",
+     "description": "Dried and ground papaya seeds are mixed into food.",
+     "evidence": "limited",
+     "risks": "Some activity reported in livestock and laboratory studies, but no reliable evidence in dogs and no reliable amount. Do not rely on it, especially for puppies."
+    },
+    {
+     "name": "Bitter leaf (Vernonia amygdalina) water",
+     "region": "Nigeria / West Africa",
+     "description": "Bitter leaf is squeezed or boiled and the bitter water is given to drink.",
+     "evidence": "limited",
+     "risks": "Used for livestock in Nigerian ethnoveterinary practice, with some laboratory anthelmintic activity. Not validated in dogs."
+    },
+    {
+     "name": "Garlic or onion \"deworming\" (HARMFUL)",
+     "region": "Worldwide",
+     "description": "Raw garlic or onion is fed to expel worms.",
+     "evidence": "none",
+     "risks": "HARMFUL: onion-family plants damage dogs' red blood cells and cause anaemia. No proven effect on worms."
+    },
+    {
+     "name": "Pumpkin seeds",
+     "region": "Worldwide",
+     "description": "Ground pumpkin seeds are added to food.",
+     "evidence": "none",
+     "risks": "No good evidence in dogs. Harmless in small amounts but not a treatment."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Do not rely on seeds instead of a proven dewormer — puppies with heavy worm loads can die.",
+   "Garlic is toxic to dogs."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "seeVetIf": [
+   "Pot-bellied puppy, poor growth",
+   "Worms in vomit or stool",
+   "Diarrhoea or weight loss"
+  ],
+  "focus": [
+   "small-intestine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Pick up faeces daily and keep kennel floors dry. Wash hands after handling dogs and soil, especially children. Bring a fresh stool sample to the vet and follow a regular deworming schedule for all dogs in the household.",
+   "notes": "Pale gums, pot belly, weakness or bloody stools in a puppy can mean a heavy hookworm burden, which can kill. See a vet urgently."
+  },
+  "references": [
+   "troccap-endo",
+   "esccap-gl1",
+   "nwude-ibrahim-1980",
+   "uwagie-ero-2017"
+  ]
+ },
+ {
+  "id": "noise-anxiety",
+  "condition": "Noise fear & anxiety (fireworks, storms)",
+  "modern": {
+   "approach": "Behaviour plan (desensitisation and counter-conditioning), safe den, vet-prescribed situational anti-anxiety medicines.",
+   "notes": "Starting medication before the event works best."
+  },
+  "traditional": {
+   "approach": "Calming music, pressure wraps, chamomile, synthetic dog-appeasing pheromone diffusers.",
+   "notes": "Pressure wraps and pheromones help some dogs; chamomile evidence is weak.",
+   "practices": [
+    {
+     "name": "Confining in a dark storeroom",
+     "region": "Nigeria / West Africa",
+     "description": "The dog is shut in a dark, enclosed room during fireworks or storms.",
+     "evidence": "limited",
+     "risks": "A familiar, comfortable den helps. Shutting a panicking dog alone in an unfamiliar room can cause injury and more fear, and storerooms may hold poisons."
+    },
+    {
+     "name": "Chamomile or lemongrass tea",
+     "region": "Worldwide / West Africa",
+     "description": "Cooled herbal tea is offered to drink or mixed in food to calm the dog.",
+     "evidence": "limited",
+     "risks": "Weak evidence. Never sweeten. Discuss with your vet if the dog takes other medicines."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Never sedate with human sleeping pills or antihistamines without vet advice.",
+   "Avoid strong essential oil diffusers in small rooms."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Self-injury or destruction when afraid",
+   "Anxiety affecting daily life"
+  ],
+  "focus": [
+   "brain"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Before festive fireworks (Christmas/New Year, Sallah) or storms, create a quiet den indoors with bedding, close windows and curtains, and play steady background sound. Stay calm and comfort the dog if it seeks you. Keep the dog indoors with secure doors and gates and an ID tag, since frightened dogs bolt.",
+   "notes": "Do not punish fear. Do not tie the dog outside during fireworks. Never give human sedatives."
+  },
+  "references": [
+   "msd-vet-manual"
+  ]
+ },
+ {
+  "id": "tick-fever",
+  "condition": "Suspected tick fever (babesiosis / ehrlichiosis)",
+  "modern": {
+   "approach": "Same-day vet visit for blood smear, PCR or snap test and CBC, followed by specific antiprotozoal or antibiotic treatment, supportive care and sometimes transfusion.",
+   "notes": "Tick-borne diseases are very common in Nigeria. Babesia rossi can kill within days, and German Shepherds are prone to severe ehrlichiosis."
+  },
+  "home": {
+   "approach": "Keep the dog cool, calm and resting, with water within reach. Check gum colour and temperature and note urine colour. Remove any ticks. Take the dog to a vet the same day.",
+   "notes": "Do not give human antimalarials or painkillers. Do not wait for the fever to \"pass\"."
+  },
+  "traditional": {
+   "approach": "Herbal decoctions (agbo) and bitter herbs are sometimes given for \"fever\".",
+   "notes": "There is no evidence these clear Babesia or Ehrlichia. Delay is the main danger.",
+   "practices": [
+    {
+     "name": "Herbal fever decoctions (agbo, bitter leaf, lemongrass, neem bark)",
+     "region": "Nigeria / West Africa",
+     "description": "Mixed herbs are boiled and the liquid is drenched into the dog.",
+     "evidence": "none",
+     "risks": "Forced drenching can cause aspiration pneumonia. Some herbal mixtures are toxic to the liver and kidneys, which are already under stress. Never a substitute for diagnosis and treatment."
+    },
+    {
+     "name": "Smoking kennels with burning neem leaves",
+     "region": "Nigeria / West Africa",
+     "description": "Neem leaves are burnt in or near the kennel so the smoke drives away ticks, flies and mosquitoes.",
+     "evidence": "limited",
+     "risks": "Smoke irritates the dog's airways and eyes, and fire is a risk. It does not kill ticks hidden in cracks and does nothing for a dog that is already ill."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "Pale, white or yellow gums or red-brown urine mean severe anaemia: this is an emergency.",
+   "Never use livestock trypanocides or antiprotozoals on dogs without a vet; some are fatal to dogs."
+  ],
+  "seeVetIf": [
+   "Fever, lethargy or not eating after tick exposure",
+   "Pale or yellow gums",
+   "Dark or red urine",
+   "Nosebleeds or bruising",
+   "Collapse or rapid breathing"
+  ],
+  "focus": [
+   "spleen",
+   "liver",
+   "kidneys"
+  ],
+  "references": [
+   "troccap-ecto",
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "puppy-vomiting-diarrhoea",
+  "condition": "Puppy vomiting and bloody diarrhoea (suspected parvovirus)",
+  "modern": {
+   "approach": "Emergency vet care: parvovirus test, intravenous fluids, anti-nausea treatment, nutrition and isolation. Early hospitalisation greatly improves survival.",
+   "notes": "Most common in puppies 6 weeks to 6 months that have not finished their vaccine course."
+  },
+  "home": {
+   "approach": "Go to a vet now. Keep the puppy warm. Offer small sips of water only if it is not vomiting. Isolate it from other dogs, and clean and disinfect the area with diluted household bleach (keep pets away until dry).",
+   "notes": "Puppies can die within 24–48 h from dehydration and sepsis. Home care alone is not enough."
+  },
+  "traditional": {
+   "approach": "Home oral rehydration solutions, local herbs and forced feeding are commonly tried.",
+   "notes": "Oral fluids cannot replace intravenous fluids when a puppy is vomiting.",
+   "practices": [
+    {
+     "name": "Home sugar-salt solution",
+     "region": "Nigeria / West Africa",
+     "description": "Water with sugar and salt (as used for people) is given by mouth.",
+     "evidence": "limited",
+     "risks": "Can help mild dehydration, but a vomiting puppy cannot absorb enough, and the wrong salt mix is dangerous. Get vet fluids."
+    },
+    {
+     "name": "Forced feeding of pap or milk",
+     "region": "Nigeria / West Africa",
+     "description": "Pap, evaporated milk or raw egg is forced into the puppy's mouth.",
+     "evidence": "none",
+     "risks": "Risk of choking and aspiration pneumonia, and milk worsens diarrhoea. Do not force-feed."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "An emergency in any young puppy, unvaccinated dog or dog with blood in vomit or stool.",
+   "Parvovirus survives months in soil and on shoes, so disinfect and keep new puppies away."
+  ],
+  "seeVetIf": [
+   "Any vomiting with diarrhoea in a puppy",
+   "Blood in stool or vomit",
+   "Lethargy, cold body or pale gums",
+   "Not drinking"
+  ],
+  "focus": [
+   "small-intestine",
+   "colon",
+   "stomach"
+  ],
+  "references": [
+   "wsava-vacc-2024",
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "mange",
+  "condition": "Mange (sarcoptic or demodectic, \"craw-craw\")",
+  "modern": {
+   "approach": "Vet skin scrapings to identify the mite, then registered acaricides or parasiticides, treatment of secondary infection, and treatment of in-contact dogs for sarcoptic mange.",
+   "notes": "Sarcoptic mange is contagious and zoonotic. Demodicosis reflects immune status, and adults need a check for underlying disease."
+  },
+  "home": {
+   "approach": "Wear gloves, isolate the dog from other dogs and children until a vet has seen it, and wash bedding hot. Feed well and keep the dog clean and dry.",
+   "notes": "Itchy red bumps on your own arms or waist after handling the dog may be Sarcoptes. See a doctor."
+  },
+  "traditional": {
+   "approach": "Oils, sulphur mixtures and herbal washes are widely used in Nigeria.",
+   "notes": "Some are dangerous. None is proven to cure mange.",
+   "practices": [
+    {
+     "name": "Neem leaf wash or neem-oil mix",
+     "region": "Nigeria / West Africa",
+     "description": "The dog is washed in neem leaf water or rubbed with a neem-oil mixture.",
+     "evidence": "limited",
+     "risks": "Possible mild antiparasitic activity. Skin irritation is possible, and it does not reliably cure mange."
+    },
+    {
+     "name": "Sulphur powder in palm oil",
+     "region": "Nigeria / West Africa",
+     "description": "Sulphur is mixed into palm oil and rubbed over affected skin.",
+     "evidence": "limited",
+     "risks": "Lime-sulphur dips are an old veterinary treatment, but home mixtures are of unknown strength, can burn skin and are toxic if licked. Get a vet-supplied product instead."
+    },
+    {
+     "name": "Used engine oil, kerosene or petrol (HARMFUL)",
+     "region": "Nigeria / West Africa",
+     "description": "Oil or fuel is smeared on the coat to \"suffocate the mites\".",
+     "evidence": "none",
+     "risks": "HARMFUL: skin burns, poisoning and aspiration pneumonia, and the dog may die. Never use."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Sarcoptic mange spreads to people and other dogs.",
+   "Never apply engine oil, fuel or agricultural chemicals to dogs."
+  ],
+  "seeVetIf": [
+   "Hair loss with crusts or intense itching",
+   "Skin infection, smell or swollen feet",
+   "A puppy with spreading bald patches",
+   "People in the household develop itchy rashes"
+  ],
+  "focus": [
+   "skin-coat",
+   "ear-pinna"
+  ],
+  "references": [
+   "troccap-ecto",
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "tumbu-fly",
+  "condition": "Tumbu fly boils (Cordylobia myiasis)",
+  "modern": {
+   "approach": "A vet removes the larvae (occlusion of the breathing hole, then gentle expression or minor surgical removal), cleans the wounds and treats secondary infection. Kennel and bedding hygiene follow.",
+   "notes": "Very common in Nigerian puppies during the rainy season. The same fly affects people."
+  },
+  "home": {
+   "approach": "Count the boils and keep the puppy clean and dry. Wash and sun-dry or iron bedding, and keep it off the ground. Ask your vet before trying to remove larvae.",
+   "notes": "Squeezing hard can burst the larva and cause severe inflammation and infection."
+  },
+  "traditional": {
+   "approach": "Covering the hole with oil or petroleum jelly and squeezing the larva out is widely practised.",
+   "notes": "Occlusion is a recognised method, but it should be done by or under the guidance of a vet.",
+   "practices": [
+    {
+     "name": "Occluding the breathing hole with palm oil or petroleum jelly",
+     "region": "Nigeria / West Africa",
+     "description": "Oil or jelly is spread over the boil's opening until the larva pushes out for air, then it is gently lifted out.",
+     "evidence": "moderate",
+     "risks": "Larvae can die inside and cause abscesses. Many boils in a small puppy need a vet. Wash hands, because it is zoonotic."
+    },
+    {
+     "name": "Ironing or sun-drying bedding (prevention)",
+     "region": "Nigeria / West Africa",
+     "description": "Bedding and cloths are dried off the ground in strong sun or ironed to kill eggs.",
+     "evidence": "moderate",
+     "risks": "Low risk. This is good practice and also protects people."
+    },
+    {
+     "name": "Squeezing boils hard by hand",
+     "region": "Nigeria / West Africa",
+     "description": "The boil is squeezed until the larva pops out.",
+     "evidence": "none",
+     "risks": "Risk of rupturing the larva, severe reaction and infection, and painful for the puppy."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "safetyFlags": [
+   "Zoonotic: wear gloves and dry family clothes off the ground too.",
+   "Many lesions in a small puppy can cause severe illness."
+  ],
+  "seeVetIf": [
+   "More than one or two boils",
+   "Boils near eyes, mouth, genitals or paws",
+   "Fever, swelling or pus",
+   "Puppy is dull or not eating"
+  ],
+  "focus": [
+   "skin-coat"
+  ],
+  "references": [
+   "troccap-ecto",
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "rabies-exposure",
+  "condition": "Bite from a suspect rabid animal / suspected rabies (NOTIFIABLE)",
+  "notifiable": true,
+  "modern": {
+   "approach": "Rabies is notifiable: report to the state veterinary authority or nearest government vet. A vaccinated dog bitten by a suspect animal needs immediate vet assessment and booster vaccination per regulations. An unvaccinated exposed dog is handled under official guidance (strict confinement or euthanasia). A dog that bit a person is confined and observed under veterinary supervision for 10 days.",
+   "notes": "Every person bitten or scratched must wash the wound for 15 minutes with soap and running water and go immediately to a health facility for post-exposure prophylaxis. Rabies is almost 100% fatal once signs appear and almost 100% preventable with prompt PEP."
+  },
+  "home": {
+   "approach": "Do not handle a dog showing strange behaviour, drooling or paralysis. Confine it safely without touching it (shut it in a room or pen), keep people and animals away, and call the vet or veterinary authority. Wear gloves if you must handle a bitten pet, and wash its wounds with soap and water.",
+   "notes": "Do not kill and bury a suspect dog yourself. The brain must be tested, and the observation period protects the bite victim's treatment decisions."
+  },
+  "traditional": {
+   "approach": "Herbal \"rabies cures\" from traditional healers and applying herbs to bite wounds are reported in Nigeria.",
+   "notes": "No herbal remedy prevents or cures rabies. Relying on them has caused human deaths.",
+   "practices": [
+    {
+     "name": "Herbal rabies remedies (e.g. reported use of local plants such as \"Apa-asa\", \"Imi-esu\", goat weed, okra)",
+     "region": "North Central Nigeria (reported in surveys)",
+     "description": "Herbal preparations are given to bitten people or dogs, or applied to the bite.",
+     "evidence": "none",
+     "risks": "HARMFUL when used instead of PEP and vaccination: rabies is fatal. These remedies are unvalidated."
+    },
+    {
+     "name": "Killing the biting dog immediately",
+     "region": "Nigeria / West Africa",
+     "description": "The dog is beaten to death or buried soon after a bite.",
+     "evidence": "none",
+     "risks": "Prevents observation and destroys the brain sample needed for diagnosis, and handling a rabid dog exposes more people. Report instead."
+    },
+    {
+     "name": "Applying hot oil, herbs or ash to bite wounds",
+     "region": "Nigeria / West Africa",
+     "description": "Wounds are cauterised or packed with material.",
+     "evidence": "none",
+     "risks": "HARMFUL: does not kill the virus and adds burns and infection. Wash with soap and water and seek PEP."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "NOTIFIABLE disease in Nigeria: report suspect cases to veterinary authorities.",
+   "Any human bite or scratch: wash 15 min with soap and water and get post-exposure prophylaxis immediately.",
+   "Never handle a suspect animal with bare hands."
+  ],
+  "seeVetIf": [
+   "Any bite from a stray, wild or unvaccinated animal",
+   "Behaviour change, drooling, difficulty swallowing, paralysis",
+   "Your dog has bitten someone (observation is required)"
+  ],
+  "focus": [
+   "brain",
+   "masticatory-muscles"
+  ],
+  "references": [
+   "who-rabies-trs1012",
+   "woah-rabies",
+   "ng-animal-diseases-act",
+   "rabies-ik-ncnigeria-2017"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "heatstroke",
+  "condition": "Heatstroke",
+  "modern": {
+   "approach": "Emergency vet care: controlled cooling, intravenous fluids, oxygen, and monitoring for clotting, kidney and brain complications.",
+   "notes": "Flat-faced, thick-coated, obese and heavy breeds (Bulldogs, Frenchies, Huskies, Caucasian shepherds) are at highest risk in Nigerian heat, especially in parked cars."
+  },
+  "home": {
+   "approach": "Move the dog into shade or a cool room at once. Pour or spray cool (not ice-cold) tap water over the body and keep it running, use a fan, and offer small amounts of water if the dog is alert. Then go to the vet immediately, cooling on the way.",
+   "notes": "Stop active cooling when the rectal temperature reaches about 39.4 °C to avoid overshooting. Never leave a dog in a parked car."
+  },
+  "traditional": {
+   "approach": "Ice water, wet sacks left on the dog, and rubbing with oils or alcohol are sometimes used.",
+   "notes": "Prompt cooling with running cool water is the best first aid.",
+   "practices": [
+    {
+     "name": "Pouring cool water from a bucket or tap",
+     "region": "Nigeria / West Africa",
+     "description": "Water is poured continuously over the dog in the shade.",
+     "evidence": "strong",
+     "risks": "Good first aid. Use cool rather than ice water and keep water away from the nose and mouth of a collapsed dog."
+    },
+    {
+     "name": "Covering with wet sacks or towels and leaving them",
+     "region": "Nigeria / West Africa",
+     "description": "Wet cloths are draped over the dog and left.",
+     "evidence": "limited",
+     "risks": "Cloths left on the body heat up and trap heat. Keep re-wetting them or use running water and airflow."
+    },
+    {
+     "name": "Ice-water immersion or rubbing with alcohol or menthol balm",
+     "region": "Worldwide",
+     "description": "The dog is plunged into ice water or rubbed with spirits or menthol.",
+     "evidence": "none",
+     "risks": "Ice water constricts skin vessels and can slow cooling. Alcohol and menthol are toxic if licked and irritate the skin."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "safetyFlags": [
+   "Heatstroke kills quickly: always see a vet even if the dog seems to recover.",
+   "Never muzzle a panting, overheated dog."
+  ],
+  "seeVetIf": [
+   "Heavy panting, drooling, bright red or purple gums",
+   "Vomiting, diarrhoea, wobbliness or collapse",
+   "Temperature above 40 °C",
+   "Seizures"
+  ],
+  "focus": [
+   "brain",
+   "lungs",
+   "kidneys"
+  ],
+  "references": [
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "suspected-poisoning",
+  "condition": "Suspected poisoning (pesticides, rat poison, toxic plants or foods)",
+  "modern": {
+   "approach": "Emergency vet care: decontamination (induced vomiting or activated charcoal when appropriate), specific antidotes (e.g. atropine for organophosphates, vitamin K1 for anticoagulant rodenticides), and supportive care.",
+   "notes": "Organophosphate and carbamate poisoning (Sniper/dichlorvos, carbofuran, \"Otapiapia\") is common in Nigeria and can kill within an hour."
+  },
+  "home": {
+   "approach": "Remove the dog from the source and keep it calm. Take the packaging, label or plant to the vet. If a chemical is on the coat, wash it off with mild dish soap and lots of water while wearing gloves. Phone the vet on the way.",
+   "notes": "Do not make the dog vomit unless the vet tells you to, and never if it is drowsy, seizing, or swallowed a corrosive or petroleum product."
+  },
+  "traditional": {
+   "approach": "Red palm oil, milk, raw eggs and salt water are commonly given to \"neutralise\" poisons in Nigeria.",
+   "notes": "None are antidotes, and some make poisoning worse.",
+   "practices": [
+    {
+     "name": "Giving red palm oil to drink",
+     "region": "Nigeria / West Africa",
+     "description": "Palm oil is poured into the dog's mouth after suspected poisoning.",
+     "evidence": "none",
+     "risks": "No antidote effect. Fat can increase absorption of some fat-soluble poisons (e.g. some pesticides), and forced drenching causes aspiration pneumonia. Delays real treatment."
+    },
+    {
+     "name": "Milk or raw egg",
+     "region": "Nigeria / West Africa",
+     "description": "Milk or raw eggs are given to \"coat the stomach\".",
+     "evidence": "none",
+     "risks": "Not an antidote. Aspiration risk if forced, and it delays care."
+    },
+    {
+     "name": "Salt water to induce vomiting (HARMFUL)",
+     "region": "Worldwide",
+     "description": "Salty water is forced down to make the dog vomit.",
+     "evidence": "none",
+     "risks": "HARMFUL: can cause fatal salt poisoning. Only a vet should decide on and give emetics."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "Poisoning is an emergency: go to a vet immediately with the packaging.",
+   "Never force liquids into a drowsy, twitching or seizing dog."
+  ],
+  "seeVetIf": [
+   "Drooling, twitching, pin-point pupils or seizures",
+   "Vomiting or diarrhoea after eating something unknown",
+   "Bleeding, bruising or pale gums days after rat poison access",
+   "Any known ingestion of chocolate, xylitol, grapes, medicines, toxic plants or pesticides"
+  ],
+  "focus": [
+   "brain",
+   "stomach",
+   "liver",
+   "kidneys"
+  ],
+  "references": [
+   "aspca-apcc",
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "snakebite",
+  "condition": "Snakebite (carpet viper, cobra, puff adder)",
+  "modern": {
+   "approach": "Emergency vet care: assessment of clotting and swelling, antivenom where available and indicated, pain relief, fluids, wound care, and ventilation support for neurotoxic bites.",
+   "notes": "Carpet viper (Echis ocellatus) bites cause bleeding disorders and are common in northern Nigeria. Cobras cause paralysis, and spitting cobras eye injuries."
+  },
+  "home": {
+   "approach": "Keep the dog calm and still, and carry it if possible. Remove the collar if the head or neck is swelling. Note the time and, only if safe, the snake's appearance (a phone photo from a distance). Go straight to a vet. Flush eyes with lots of clean water after cobra spit.",
+   "notes": "Do not cut, suck, apply ice, tourniquets, electricity or herbs to the bite."
+  },
+  "traditional": {
+   "approach": "Snake stones, herbal antidotes, incisions and tourniquets are widely used.",
+   "notes": "None neutralise venom, and several cause additional harm.",
+   "practices": [
+    {
+     "name": "Black stone / \"snake stone\"",
+     "region": "West Africa and worldwide",
+     "description": "A porous charred bone stone is pressed onto the bite to \"draw out venom\".",
+     "evidence": "none",
+     "risks": "No effect on venom. Delays antivenom and vet care."
+    },
+    {
+     "name": "Cutting and sucking the wound, or tight tourniquets",
+     "region": "Nigeria / West Africa",
+     "description": "The bite is cut and sucked, or a cord is tied tightly above it.",
+     "evidence": "none",
+     "risks": "HARMFUL: increases tissue damage and bleeding (especially with viper venom) and can cost the limb."
+    },
+    {
+     "name": "Herbal snakebite antidotes",
+     "region": "Nigeria / West Africa",
+     "description": "Herbal preparations are applied or drenched.",
+     "evidence": "none",
+     "risks": "Some plant extracts show anti-venom activity in laboratory studies, but none are proven in dogs. Drenching risks aspiration. Never delay vet care."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "Snakebite is an emergency: delay increases the risk of death.",
+   "Bleeding from gums or wounds after a bite means viper envenomation."
+  ],
+  "seeVetIf": [
+   "Any suspected snakebite",
+   "Rapid swelling, bleeding or bruising",
+   "Drooling, weakness, wobbliness or difficulty breathing",
+   "Venom in the eyes"
+  ],
+  "focus": [
+   "skin-coat",
+   "heart",
+   "brain"
+  ],
+  "references": [
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "kennel-cough",
+  "condition": "Kennel cough (mild infectious cough)",
+  "modern": {
+   "approach": "Vet examination to rule out pneumonia, heart disease, heartworm and foreign bodies, then rest and vet-prescribed treatment where needed. Vaccinate at-risk dogs.",
+   "notes": "Bright, eating dogs often recover in 1–3 weeks. Puppies and flat-faced breeds can develop pneumonia."
+  },
+  "home": {
+   "approach": "Rest, a harness instead of a collar, and a well-ventilated, smoke-free room. Steam from a bathroom shower can ease coughing. Keep the dog away from other dogs for about 2 weeks.",
+   "notes": "Do not give human cough syrups. Many contain xylitol, codeine or decongestants that are toxic to dogs."
+  },
+  "traditional": {
+   "approach": "Honey, lemon and ginger mixtures and steam inhalation are popular.",
+   "notes": "They soothe the throat at best and do not treat infection.",
+   "practices": [
+    {
+     "name": "Honey",
+     "region": "Worldwide",
+     "description": "A little honey is given on the tongue or in warm water.",
+     "evidence": "limited",
+     "risks": "Possible soothing effect (human evidence). Avoid in diabetic dogs and give only small amounts."
+    },
+    {
+     "name": "Steam inhalation",
+     "region": "Worldwide",
+     "description": "The dog sits in a steamy bathroom or near (not over) a bowl of hot water.",
+     "evidence": "limited",
+     "risks": "Burns or scalds if too close to hot water. Do not add menthol, eucalyptus or camphor balm, which are toxic."
+    },
+    {
+     "name": "Rubbing menthol or camphor balm on the chest or nose (HARMFUL)",
+     "region": "Nigeria / West Africa",
+     "description": "Mentholated balm is rubbed on the dog's chest or nose.",
+     "evidence": "none",
+     "risks": "HARMFUL: camphor and menthol are toxic if licked or inhaled closely, and irritate the eyes and skin."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "A cough with fever, fast breathing or poor appetite may be pneumonia or distemper.",
+   "In older dogs a cough may be heart disease, so do not assume kennel cough."
+  ],
+  "seeVetIf": [
+   "Cough lasting more than 1 week or getting worse",
+   "Fever, lethargy or not eating",
+   "Fast or laboured breathing",
+   "Puppy, flat-faced breed or unvaccinated dog",
+   "Eye or nose discharge (distemper risk)"
+  ],
+  "focus": [
+   "trachea",
+   "lungs"
+  ],
+  "references": [
+   "wsava-vacc-2024",
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "sore-eyes",
+  "condition": "Sore, red or discharging eyes",
+  "modern": {
+   "approach": "Vet eye exam with fluorescein stain for ulcers, tear test and pressure check, then specific treatment. Eye problems can worsen quickly.",
+   "notes": "Never use leftover eye ointments: steroid drops on an ulcer can cause the eye to rupture."
+  },
+  "home": {
+   "approach": "Gently wipe discharge away from the eye with cotton wool soaked in cooled boiled water, using a new piece for each eye. Stop rubbing with a cone. Keep the dog out of dust and bright sun until it is seen.",
+   "notes": "A squinting, painful eye, a cloudy cornea or a bulging eye is an emergency."
+  },
+  "traditional": {
+   "approach": "Breast milk, urine, herbal juices and salt water are put in eyes in some communities.",
+   "notes": "Several of these are harmful.",
+   "practices": [
+    {
+     "name": "Cooled boiled water or weak salt water bathing",
+     "region": "Worldwide",
+     "description": "The eyelids are bathed with clean cooled boiled water, sometimes with a little salt.",
+     "evidence": "limited",
+     "risks": "Safe for cleaning discharge if clean and not too salty. It does not treat infection, ulcers or glaucoma."
+    },
+    {
+     "name": "Breast milk, urine or herbal leaf juice in the eye (HARMFUL)",
+     "region": "Nigeria / West Africa",
+     "description": "Fluids are dripped into the eye to \"cure\" redness or cloudiness.",
+     "evidence": "none",
+     "risks": "HARMFUL: introduces bacteria and fungi, and can cause severe corneal infection and blindness."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "Never put anything into a dog's eye that is not prescribed for that eye.",
+   "Cloudy eyes with weight loss and fever may be trypanosomiasis or ehrlichiosis."
+  ],
+  "seeVetIf": [
+   "Squinting or pawing at the eye",
+   "Cloudy or blue cornea",
+   "Thick yellow-green discharge",
+   "Eye looks bigger, bulging or sunken",
+   "Any eye injury"
+  ],
+  "focus": [
+   "eyes"
+  ],
+  "references": [
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "bloat",
+  "condition": "Bloat / swollen belly with retching (possible GDV)",
+  "modern": {
+   "approach": "Immediate emergency surgery centre or vet: X-ray, stomach decompression, shock treatment and surgery (gastropexy).",
+   "notes": "Large deep-chested breeds (GSD, Boerboel, Great Dane, Caucasian shepherd) are most at risk. Death can occur within hours."
+  },
+  "home": {
+   "approach": "Go to a vet at once and phone ahead so they can prepare. Keep the dog calm and do not give food or water.",
+   "notes": "Do not walk the dog around to \"let the gas out\", and do not wait."
+  },
+  "traditional": {
+   "approach": "Walking, belly massage, palm oil, baking soda or herbal drinks are sometimes tried.",
+   "notes": "None untwist the stomach, and all waste critical time.",
+   "practices": [
+    {
+     "name": "Walking or massaging the belly",
+     "region": "Nigeria / West Africa",
+     "description": "The dog is walked or its belly rubbed to relieve \"gas\".",
+     "evidence": "none",
+     "risks": "Delays surgery. A twisted stomach cannot untwist by massage."
+    },
+    {
+     "name": "Palm oil, baking soda or herbal drinks",
+     "region": "Nigeria / West Africa",
+     "description": "Liquids are forced into the dog to \"release wind\".",
+     "evidence": "none",
+     "risks": "HARMFUL: vomiting and aspiration, and baking soda produces more gas. Never give anything by mouth."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "GDV is one of the most urgent emergencies in dogs.",
+   "Ask your vet about preventive gastropexy for high-risk breeds."
+  ],
+  "seeVetIf": [
+   "Swollen, tight belly",
+   "Retching without vomiting",
+   "Restlessness, drooling, pale gums or collapse"
+  ],
+  "focus": [
+   "stomach",
+   "spleen"
+  ],
+  "references": [
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "overweight",
+  "condition": "Overweight and obesity",
+  "modern": {
+   "approach": "Vet weight-loss plan: confirm target weight and body condition score, rule out hypothyroidism, use a measured or prescription weight-loss diet, recheck monthly and increase activity gradually.",
+   "notes": "Aim for about 1–2% body weight loss per week under vet guidance. Obesity shortens life and worsens arthritis, diabetes, heat stroke and breathing problems."
+  },
+  "home": {
+   "approach": "Weigh food with a kitchen scale and count treats in the daily allowance. Stop table scraps and leftover stew. Use part of the daily food for training rewards. Add daily walks in cool hours and log weight and BCS in the tracker.",
+   "notes": "Do not starve a dog or cut food abruptly by large amounts. Rapid loss is unsafe."
+  },
+  "traditional": {
+   "approach": "Leftover-based feeding and \"a fat dog is a healthy dog\" beliefs are common.",
+   "notes": "Most Nigerian household leftovers are high in fat, salt, onion and pepper and unsuitable for dogs.",
+   "practices": [
+    {
+     "name": "Feeding household leftovers (rice, stew, swallow)",
+     "region": "Nigeria / West Africa",
+     "description": "The dog eats what is left after family meals, in unmeasured amounts.",
+     "evidence": "none",
+     "risks": "Unbalanced and often fattening. Onion, seasoning cubes and pepper cause illness, and bones cause injury."
+    },
+    {
+     "name": "Replacing part of the meal with vegetables",
+     "region": "Worldwide",
+     "description": "Some food is swapped for plain cooked vegetables (green beans, carrots, pumpkin) to add bulk.",
+     "evidence": "limited",
+     "risks": "Reasonable in moderation. Avoid onion, garlic and seasoning, and too much dilutes essential nutrients unless vet-guided."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Sudden weight gain without eating more can mean hypothyroidism or other disease.",
+   "Never use human slimming products on dogs."
+  ],
+  "seeVetIf": [
+   "BCS 7 or more",
+   "Weight gain despite less food",
+   "Breathlessness, heat intolerance or lameness",
+   "Increased thirst or urination"
+  ],
+  "focus": [
+   "abdominal-wall",
+   "thyroid",
+   "pancreas"
+  ],
+  "references": [
+   "wsava-nutrition-2011",
+   "laflamme-bcs-1997"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

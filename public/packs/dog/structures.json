@@ -1,0 +1,3753 @@
+[
+ {
+  "id": "skin-coat",
+  "name": "Skin & coat",
+  "latin": "Integumentum commune",
+  "system": "integumentary",
+  "function": "The body's largest organ: a waterproof barrier against germs and parasites, temperature control, touch and pain sensation, and storage of fat and water.",
+  "commonConditions": [
+   "Allergic dermatitis (environmental or food)",
+   "Flea allergy dermatitis",
+   "Hot spots (acute moist dermatitis)",
+   "Mange (Demodex or Sarcoptes mites)",
+   "Ringworm (can spread to people)"
+  ],
+  "careTips": [
+   "Brush regularly — it spreads natural oils and lets you spot lumps, ticks and wounds early.",
+   "Check for fleas and ticks weekly, especially around the neck, ears, armpits and tail base.",
+   "Bathe only when needed and only with a pet shampoo; human shampoo has the wrong pH for pet skin."
+  ],
+  "vetNotes": [
+   "Persistent itch is usually a symptom, not a disease: vets rule out parasites first, then infection, then allergy.",
+   "Skin scrapes, tape cytology and fungal cultures are quick, inexpensive diagnostics."
+  ],
+  "traditionalNotes": [
+   "Colloidal oatmeal baths are widely used to soothe itchy skin and are generally considered low risk.",
+   "Aloe vera gel is sometimes applied topically; the leaf latex (yellow sap) is toxic if swallowed."
+  ],
+  "safetyFlags": [
+   "Never apply tea tree oil or other undiluted essential oils — toxic through the skin.",
+   "Do not use human medicated creams without vet advice; pets lick them off."
+  ],
+  "seeVetIf": [
+   "Open sores, oozing or a bad smell",
+   "Patchy or rapid hair loss",
+   "Scratching that disturbs sleep or breaks the skin"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "skin-coat"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.05,
+     0.52,
+     0
+    ],
+    "scale": [
+     0.48,
+     0.17,
+     0.15
+    ],
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.38,
+     0.62,
+     0
+    ],
+    "to": [
+     0.6,
+     0.7,
+     0
+    ],
+    "radius": 0.085,
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.66,
+     0.71,
+     0
+    ],
+    "scale": [
+     0.08,
+     0.08,
+     0.075
+    ],
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.74,
+     0.63,
+     0
+    ],
+    "to": [
+     0.87,
+     0.605,
+     0
+    ],
+    "radius": 0.035,
+    "mirror": false
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.56,
+      0.5,
+      0
+     ],
+     [
+      -0.66,
+      0.43,
+      0
+     ],
+     [
+      -0.78,
+      0.38,
+      0
+     ],
+     [
+      -0.88,
+      0.355,
+      0
+     ]
+    ],
+    "radius": 0.03,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "paw-pads-claws",
+  "name": "Paw pads & claws",
+  "latin": "Tori et ungues",
+  "system": "integumentary",
+  "function": "Thick, cushioned pads absorb shock, insulate and grip; the claws dig, grip and (in cats) climb and hunt. Pads also contain sweat glands.",
+  "commonConditions": [
+   "Overgrown nails changing posture",
+   "Burns from hot tarmac",
+   "Interdigital cysts (bumps between toes)",
+   "Torn dewclaw"
+  ],
+  "careTips": [
+   "Check pads after walks; remove grit and look for cuts.",
+   "Hot-ground test: hold the back of your hand on the surface for 7 seconds — too hot for you is too hot for paws.",
+   "Trim nails little and often, staying well clear of the pink 'quick' that holds the blood vessel and nerve."
+  ],
+  "vetNotes": [
+   "A bleeding quick can be controlled with styptic powder and firm pressure; persistent bleeding needs a vet.",
+   "Limping with a swollen toe can indicate infection or a nail-bed tumour."
+  ],
+  "traditionalNotes": [
+   "Natural paw balms (beeswax, plant butters) are used to protect dry pads; choose unscented pet-safe products."
+  ],
+  "safetyFlags": [
+   "Never trim into the quick — painful and bleeds heavily.",
+   "Avoid balms with essential oils, zinc oxide or xylitol — pets lick their paws."
+  ],
+  "seeVetIf": [
+   "Bleeding that doesn't stop within 5–10 minutes of pressure",
+   "Limping lasting more than a day",
+   "Swelling, pus or a nail growing into the pad"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "paw-pads-claws"
+  ],
+  "color": "#4a3b36",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.12,
+     0.015,
+     0.075
+    ],
+    "scale": [
+     0.035,
+     0.015,
+     0.03
+    ],
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.73,
+     0.015,
+     -0.065
+    ],
+    "scale": [
+     0.035,
+     0.015,
+     0.03
+    ],
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.22,
+     0.015,
+     0.09
+    ],
+    "scale": [
+     0.035,
+     0.015,
+     0.03
+    ],
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.7,
+     0.015,
+     -0.055
+    ],
+    "scale": [
+     0.03,
+     0.015,
+     0.03
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "ear-pinna",
+  "name": "Ear flap (pinna)",
+  "latin": "Auricula",
+  "system": "integumentary",
+  "function": "Collects and funnels sound into the ear canal and helps communicate emotion (ear position).",
+  "commonConditions": [
+   "Aural haematoma (blood blister from head shaking)",
+   "Bite wounds and tears",
+   "Fly-strike on ear tips in outdoor animals"
+  ],
+  "careTips": [
+   "Look inside the ear flaps weekly — skin should be pale pink, clean and odour-free.",
+   "Frequent head shaking means something is irritating the ear canal; get it checked."
+  ],
+  "vetNotes": [
+   "Haematomas usually need drainage or surgery and treatment of the underlying ear problem."
+  ],
+  "traditionalNotes": [
+   "Fly-repellent barriers are used on outdoor animals; only use products labelled for the species."
+  ],
+  "safetyFlags": [
+   "Don't pierce or 'drain' a swollen ear flap at home."
+  ],
+  "seeVetIf": [
+   "A soft swelling on the ear flap",
+   "Wounds that keep reopening"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "ear-pinna"
+  ],
+  "color": "#c9a07a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.64,
+      0.79,
+      0.055
+     ],
+     [
+      0.645,
+      0.84,
+      0.075
+     ],
+     [
+      0.65,
+      0.89,
+      0.085
+     ]
+    ],
+    "radius": 0.02,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "skull",
+  "name": "Skull",
+  "latin": "Cranium",
+  "system": "skeletal",
+  "function": "Protects the brain, eyes and inner ears, and anchors the jaw muscles and teeth.",
+  "commonConditions": [
+   "Head trauma",
+   "Brachycephalic airway syndrome in flat-faced breeds (pugs, bulldogs)"
+  ],
+  "careTips": [
+   "Use a harness and secure carriers in cars to prevent head injuries."
+  ],
+  "vetNotes": [
+   "Skull shape varies hugely between breeds; flat-faced (brachycephalic) dogs often have narrowed nostrils and airway problems."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Do not give pain medication after a head injury without a vet."
+  ],
+  "seeVetIf": [
+   "Any head injury with changes in behaviour, balance or pupils"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "skull"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.575,
+     0.79,
+     0
+    ],
+    "scale": [
+     0.075,
+     0.055,
+     0.06
+    ],
+    "mirror": false
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.64,
+     0.76,
+     0
+    ],
+    "to": [
+     0.76,
+     0.725,
+     0
+    ],
+    "radius": 0.03,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "mandible",
+  "name": "Lower jaw",
+  "latin": "Mandibula",
+  "system": "skeletal",
+  "function": "The movable lower jaw that holds the lower teeth for biting, chewing and carrying.",
+  "commonConditions": [
+   "Jaw fracture",
+   "Dental abscess eroding bone",
+   "Oral tumours"
+  ],
+  "careTips": [
+   "Offer chews that bend or dent under a thumbnail; very hard items can fracture teeth."
+  ],
+  "vetNotes": [
+   "Swelling under the eye or along the jaw often comes from an infected tooth root."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Cooked bones splinter and can fracture teeth or block the gut."
+  ],
+  "seeVetIf": [
+   "Unable to close mouth, drooling blood",
+   "Facial swelling"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "mandible"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.555,
+     0.715,
+     0.035
+    ],
+    "to": [
+     0.765,
+     0.695,
+     0.012
+    ],
+    "radius": 0.012,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "cervical-spine",
+  "name": "Neck vertebrae",
+  "latin": "Vertebrae cervicales",
+  "system": "skeletal",
+  "function": "Seven vertebrae that support and move the head and protect the spinal cord in the neck.",
+  "commonConditions": [
+   "Neck disc disease",
+   "Wobbler syndrome (large-breed dogs)",
+   "Injury from collar jerks"
+  ],
+  "careTips": [
+   "Use a harness for dogs that pull hard on the lead, to reduce pressure on the neck."
+  ],
+  "vetNotes": [
+   "Neck pain often shows as a low head carriage, reluctance to lower the head to eat, and yelping when touched."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never give human painkillers — many are toxic to pets."
+  ],
+  "seeVetIf": [
+   "Yelping when the head is moved",
+   "Weakness or wobbliness in the legs"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cervical-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.37,
+      0.665,
+      0
+     ],
+     [
+      0.45,
+      0.69,
+      0
+     ],
+     [
+      0.52,
+      0.745,
+      0
+     ]
+    ],
+    "radius": 0.018,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "thoracic-spine",
+  "name": "Thoracic spine",
+  "latin": "Vertebrae thoracicae",
+  "system": "skeletal",
+  "function": "Thirteen vertebrae that carry the ribs and protect the spinal cord through the chest.",
+  "commonConditions": [
+   "Spondylosis (bony bridging) in older animals",
+   "Disc disease near the thoracolumbar junction"
+  ],
+  "careTips": [
+   "Keep a lean body weight to reduce load on the spine."
+  ],
+  "vetNotes": [
+   "Sudden hind-leg weakness with a hunched back is a spinal emergency."
+  ],
+  "traditionalNotes": [
+   "Massage and gentle physiotherapy are used as complementary support after vet diagnosis."
+  ],
+  "safetyFlags": [
+   "Don't let a dog with suspected back pain jump or climb stairs."
+  ],
+  "seeVetIf": [
+   "Hunched posture, crying when picked up",
+   "Dragging or knuckling the back feet"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "thoracic-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0,
+      0.67,
+      0
+     ],
+     [
+      0.2,
+      0.655,
+      0
+     ],
+     [
+      0.37,
+      0.66,
+      0
+     ]
+    ],
+    "radius": 0.017,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "lumbar-spine",
+  "name": "Lumbar spine",
+  "latin": "Vertebrae lumbales",
+  "system": "skeletal",
+  "function": "The lower back (seven vertebrae) — powerful, flexible segments that transmit drive from the hind legs.",
+  "commonConditions": [
+   "IVDD — very common in Dachshunds, Corgis, French Bulldogs",
+   "Lumbosacral stenosis in large working breeds",
+   "Arthritis"
+  ],
+  "careTips": [
+   "Use ramps for long-backed breeds; discourage jumping off high furniture."
+  ],
+  "vetNotes": [
+   "Loss of deep pain sensation in the hind feet after a disc rupture requires surgery within hours for the best outcome."
+  ],
+  "traditionalNotes": [
+   "Acupuncture has some supporting evidence for back pain in dogs when combined with veterinary treatment."
+  ],
+  "safetyFlags": [
+   "Strict crate rest is often part of treatment — do not let the pet 'test' the back."
+  ],
+  "seeVetIf": [
+   "Sudden inability to walk",
+   "Loss of bladder control with back pain"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lumbar-spine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.25,
+      0.665,
+      0
+     ],
+     [
+      -0.12,
+      0.685,
+      0
+     ],
+     [
+      0,
+      0.67,
+      0
+     ]
+    ],
+    "radius": 0.019,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "sacrum-tail",
+  "name": "Sacrum & tail",
+  "latin": "Os sacrum et vertebrae caudales",
+  "system": "skeletal",
+  "function": "The sacrum joins the spine to the pelvis; tail vertebrae aid balance and communication.",
+  "commonConditions": [
+   "Tail fractures",
+   "Tail-pull injury (can affect bladder and bowel nerves)",
+   "Happy-tail wounds from wagging"
+  ],
+  "careTips": [
+   "Never lift or pull a pet by the tail."
+  ],
+  "vetNotes": [
+   "A limp tail with incontinence after an accident points to nerve damage at the tail base."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "A limp tail after trauma is a vet visit, not a wait-and-see."
+  ],
+  "seeVetIf": [
+   "Limp tail plus difficulty urinating or passing stool"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "sacrum-tail"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.25,
+      0.665,
+      0
+     ],
+     [
+      -0.33,
+      0.63,
+      0
+     ],
+     [
+      -0.39,
+      0.56,
+      0
+     ],
+     [
+      -0.42,
+      0.46,
+      0
+     ],
+     [
+      -0.47,
+      0.36,
+      0
+     ],
+     [
+      -0.535,
+      0.302,
+      0
+     ]
+    ],
+    "radius": 0.011,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "rib-cage",
+  "name": "Ribs & sternum",
+  "latin": "Costae et sternum",
+  "system": "skeletal",
+  "function": "Thirteen pairs of ribs and the breastbone form a protective, expandable cage around the heart and lungs.",
+  "commonConditions": [
+   "Rib fractures from trauma",
+   "Obesity masking the ribs"
+  ],
+  "careTips": [
+   "Body-condition check: you should feel the ribs easily with light pressure, like the back of your hand, without seeing them prominently.",
+   "If you have to press hard to find the ribs, your pet is likely overweight."
+  ],
+  "vetNotes": [
+   "Body condition scoring (1–9 scale) is a more useful guide than the number on the scale."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Fast, shallow breathing after chest trauma is an emergency."
+  ],
+  "seeVetIf": [
+   "Laboured breathing after a fall or accident"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "rib-cage"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.09,
+      0.65,
+      0
+     ],
+     [
+      0.086,
+      0.637,
+      0.045
+     ],
+     [
+      0.082,
+      0.601,
+      0.078
+     ],
+     [
+      0.078,
+      0.553,
+      0.09
+     ],
+     [
+      0.073,
+      0.504,
+      0.078
+     ],
+     [
+      0.069,
+      0.468,
+      0.045
+     ],
+     [
+      0.065,
+      0.455,
+      0.008
+     ]
+    ],
+    "radius": 0.006,
+    "mirror": true
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.17,
+      0.65,
+      0
+     ],
+     [
+      0.166,
+      0.635,
+      0.045
+     ],
+     [
+      0.162,
+      0.594,
+      0.078
+     ],
+     [
+      0.158,
+      0.538,
+      0.09
+     ],
+     [
+      0.153,
+      0.481,
+      0.078
+     ],
+     [
+      0.149,
+      0.44,
+      0.045
+     ],
+     [
+      0.145,
+      0.425,
+      0.008
+     ]
+    ],
+    "radius": 0.006,
+    "mirror": true
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.25,
+      0.65,
+      0
+     ],
+     [
+      0.246,
+      0.634,
+      0.045
+     ],
+     [
+      0.242,
+      0.59,
+      0.078
+     ],
+     [
+      0.238,
+      0.53,
+      0.09
+     ],
+     [
+      0.233,
+      0.47,
+      0.078
+     ],
+     [
+      0.229,
+      0.426,
+      0.045
+     ],
+     [
+      0.225,
+      0.41,
+      0.008
+     ]
+    ],
+    "radius": 0.006,
+    "mirror": true
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.33,
+      0.65,
+      0
+     ],
+     [
+      0.326,
+      0.635,
+      0.045
+     ],
+     [
+      0.322,
+      0.593,
+      0.078
+     ],
+     [
+      0.318,
+      0.535,
+      0.09
+     ],
+     [
+      0.313,
+      0.478,
+      0.078
+     ],
+     [
+      0.309,
+      0.435,
+      0.045
+     ],
+     [
+      0.305,
+      0.42,
+      0.008
+     ]
+    ],
+    "radius": 0.006,
+    "mirror": true
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.41,
+      0.65,
+      0
+     ],
+     [
+      0.406,
+      0.637,
+      0.04
+     ],
+     [
+      0.402,
+      0.603,
+      0.069
+     ],
+     [
+      0.397,
+      0.555,
+      0.08
+     ],
+     [
+      0.393,
+      0.508,
+      0.069
+     ],
+     [
+      0.389,
+      0.473,
+      0.04
+     ],
+     [
+      0.385,
+      0.46,
+      0.008
+     ]
+    ],
+    "radius": 0.006,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     0.4,
+     0.455,
+     0
+    ],
+    "to": [
+     0.11,
+     0.43,
+     0
+    ],
+    "radius": 0.01,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "scapula",
+  "name": "Shoulder blade",
+  "latin": "Scapula",
+  "system": "skeletal",
+  "function": "A flat bone held to the body by muscle only (no collarbone joint), giving a long, springy stride.",
+  "commonConditions": [
+   "Shoulder instability",
+   "Osteochondritis dissecans (OCD) in young large-breed dogs"
+  ],
+  "careTips": [
+   "Avoid forced, repetitive jumping in growing puppies."
+  ],
+  "vetNotes": [
+   "Shoulder lameness in young large dogs warrants X-rays to check cartilage development."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Front-leg lameness lasting more than 2–3 days"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "scapula"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.33,
+     0.645,
+     0.085
+    ],
+    "to": [
+     0.405,
+     0.49,
+     0.08
+    ],
+    "radius": 0.02,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "humerus",
+  "name": "Upper foreleg bone",
+  "latin": "Humerus",
+  "system": "skeletal",
+  "function": "Connects shoulder to elbow; anchors the main muscles for reaching and bearing weight.",
+  "commonConditions": [
+   "Fractures",
+   "Elbow dysplasia (at its lower end)",
+   "Bone tumours (large-breed dogs)"
+  ],
+  "careTips": [
+   "Keep growing large-breed puppies on a large-breed puppy diet to support steady bone growth."
+  ],
+  "vetNotes": [
+   "Persistent lameness and swelling near a joint in a large older dog should be X-rayed promptly to rule out bone cancer."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Non-weight-bearing lameness",
+   "A firm swelling on the leg"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "humerus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.405,
+     0.47,
+     0.08
+    ],
+    "to": [
+     0.335,
+     0.33,
+     0.08
+    ],
+    "radius": 0.02,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "radius-ulna",
+  "name": "Forearm bones",
+  "latin": "Radius et ulna",
+  "system": "skeletal",
+  "function": "Two bones from elbow to wrist; the ulna forms the point of the elbow.",
+  "commonConditions": [
+   "Fractures (toy breeds are prone)",
+   "Growth-plate abnormalities"
+  ],
+  "careTips": [
+   "Lift small dogs down from furniture rather than letting them jump."
+  ],
+  "vetNotes": [
+   "Toy-breed forearm fractures heal poorly without proper fixation — see a vet the same day."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Don't splint a suspected fracture yourself with rigid materials; support and transport."
+  ],
+  "seeVetIf": [
+   "Sudden lameness after a jump",
+   "Visible deformity"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "radius-ulna"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.335,
+     0.32,
+     0.08
+    ],
+    "to": [
+     0.34,
+     0.13,
+     0.082
+    ],
+    "radius": 0.016,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "carpus-forepaw",
+  "name": "Wrist & front paw",
+  "latin": "Carpus, metacarpus, phalanges",
+  "system": "skeletal",
+  "function": "Wrist, palm and toe bones that flex for grip and absorb impact when landing.",
+  "commonConditions": [
+   "Carpal hyperextension injury",
+   "Toe fractures",
+   "Arthritis"
+  ],
+  "careTips": [
+   "Keep nails short so the toes sit correctly on the ground."
+  ],
+  "vetNotes": [
+   "A dropped wrist after a fall from height needs X-rays and often surgery."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "A sagging wrist",
+   "Swollen toe"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "carpus-forepaw"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     0.34,
+     0.12,
+     0.083
+    ],
+    "to": [
+     0.38,
+     0.018,
+     0.1
+    ],
+    "radius": 0.016,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "pelvis",
+  "name": "Pelvis & hip joints",
+  "latin": "Os coxae",
+  "system": "skeletal",
+  "function": "Connects the hind legs to the spine; the hip sockets carry the head of each femur.",
+  "commonConditions": [
+   "Hip dysplasia (Labradors, German Shepherds, Rottweilers and more)",
+   "Pelvic fractures",
+   "Osteoarthritis"
+  ],
+  "careTips": [
+   "Keep pets lean — every extra kilogram adds load to the hips.",
+   "Gentle, regular exercise (walking, swimming) protects joints better than occasional intense activity."
+  ],
+  "vetNotes": [
+   "Hip scoring (e.g. PennHIP or radiographic schemes) helps breeders reduce dysplasia."
+  ],
+  "traditionalNotes": [
+   "Omega-3 fatty acids (fish oil) have reasonable evidence for reducing arthritis discomfort; dose must come from a vet."
+  ],
+  "safetyFlags": [
+   "Never give ibuprofen, naproxen, aspirin or paracetamol for joint pain — these can cause fatal kidney, liver or stomach damage."
+  ],
+  "seeVetIf": [
+   "Bunny-hopping gait, difficulty rising",
+   "Inability to bear weight after an accident"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pelvis"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.2,
+     0.64,
+     0.055
+    ],
+    "to": [
+     -0.33,
+     0.585,
+     0.07
+    ],
+    "radius": 0.022,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "femur",
+  "name": "Thigh bone",
+  "latin": "Femur",
+  "system": "skeletal",
+  "function": "The largest bone of the hind leg; its ball-shaped head fits into the hip socket and its lower end forms the knee (stifle) with the kneecap.",
+  "commonConditions": [
+   "Patellar luxation (slipping kneecap)",
+   "Fractures",
+   "Legg–Calvé–Perthes disease (small dogs)"
+  ],
+  "careTips": [
+   "Notice 'skipping' steps — a hop on three legs for a few strides can mean a slipping kneecap."
+  ],
+  "vetNotes": [
+   "Patellar luxation is graded 1–4; higher grades often need surgery."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Intermittent skipping or holding up a hind leg"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "femur"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.23,
+     0.565,
+     0.085
+    ],
+    "to": [
+     -0.205,
+     0.395,
+     0.09
+    ],
+    "radius": 0.02,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "tibia-fibula",
+  "name": "Shin bones & knee",
+  "latin": "Tibia et fibula",
+  "system": "skeletal",
+  "function": "The shin bones carry weight from the knee to the hock; the cruciate ligaments inside the knee stabilise them.",
+  "commonConditions": [
+   "Cranial cruciate ligament rupture",
+   "Fractures"
+  ],
+  "careTips": [
+   "Warm up active dogs before ball-chasing; sudden twisting stresses the knee."
+  ],
+  "vetNotes": [
+   "Cruciate rupture is the most common cause of hind-leg lameness in dogs; surgery (e.g. TPLO) is often recommended for larger dogs."
+  ],
+  "traditionalNotes": [
+   "Hydrotherapy and physiotherapy are used to rehabilitate after surgery."
+  ],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Sudden hind-leg lameness, toe-touching",
+   "Knee swelling"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tibia-fibula"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.21,
+     0.385,
+     0.09
+    ],
+    "to": [
+     -0.36,
+     0.205,
+     0.078
+    ],
+    "radius": 0.016,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "tarsus-hindpaw",
+  "name": "Hock & hind paw",
+  "latin": "Tarsus, metatarsus, phalanges",
+  "system": "skeletal",
+  "function": "The hock (ankle) is the backward-pointing joint that acts as a lever for propulsion; the Achilles tendon attaches here.",
+  "commonConditions": [
+   "Achilles tendon injury",
+   "Hock arthritis",
+   "Toe injuries"
+  ],
+  "careTips": [
+   "Check between the toes after walks in long grass for grass seeds."
+  ],
+  "vetNotes": [
+   "A dropped hock (walking flat on the lower leg) suggests Achilles damage — or, in diabetic cats, nerve disease."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Walking flat-footed on the hind legs"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "tarsus-hindpaw"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.37,
+     0.2,
+     0.078
+    ],
+    "to": [
+     -0.37,
+     0.05,
+     0.088
+    ],
+    "radius": 0.015,
+    "mirror": true
+   },
+   {
+    "type": "capsule",
+    "from": [
+     -0.37,
+     0.05,
+     0.088
+    ],
+    "to": [
+     -0.32,
+     0.015,
+     0.1
+    ],
+    "radius": 0.014,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "masticatory-muscles",
+  "name": "Jaw muscles",
+  "latin": "Mm. temporalis et masseter",
+  "system": "muscular",
+  "function": "Powerful chewing muscles that close the jaw; the temporalis sits on top of the skull, the masseter on the cheek.",
+  "commonConditions": [
+   "Masticatory muscle myositis (dogs)",
+   "Muscle wasting with age or illness"
+  ],
+  "careTips": [
+   "Notice if the top of the head looks 'sunken' — muscle loss there is an early sign of illness."
+  ],
+  "vetNotes": [
+   "Inability to open the jaw and painful jaw muscles can be an immune disease (masticatory myositis); early treatment matters."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Pain or difficulty opening the mouth",
+   "Rapid head-muscle wasting"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "masticatory-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.68,
+     0.645,
+     0.055
+    ],
+    "scale": [
+     0.05,
+     0.045,
+     0.022
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "epaxial-muscles",
+  "name": "Back muscles",
+  "latin": "Mm. epaxiales (longissimus, iliocostalis)",
+  "system": "muscular",
+  "function": "Long muscles running along both sides of the spine that extend and stabilise the back.",
+  "commonConditions": [
+   "Muscle strain",
+   "Muscle wasting in older or sick animals"
+  ],
+  "careTips": [
+   "Run your hands along the spine monthly — you should feel muscle on both sides, not sharp vertebrae."
+  ],
+  "vetNotes": [
+   "Muscle condition scoring is separate from body-fat scoring; an animal can be overweight yet losing muscle."
+  ],
+  "traditionalNotes": [
+   "Massage can relax tight back muscles; avoid pressing directly on the spine."
+  ],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Back pain, sensitivity to touch along the spine"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "epaxial-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.45,
+     0.625,
+     0.04
+    ],
+    "to": [
+     0.35,
+     0.68,
+     0.04
+    ],
+    "radius": 0.032,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "shoulder-muscles",
+  "name": "Shoulder muscles",
+  "latin": "Mm. trapezius, deltoideus, supraspinatus",
+  "system": "muscular",
+  "function": "Hold the shoulder blade to the body and swing the front leg forward.",
+  "commonConditions": [
+   "Strains in athletic dogs",
+   "Tendinopathy (supraspinatus, biceps)"
+  ],
+  "careTips": [
+   "Build exercise gradually after periods of rest."
+  ],
+  "vetNotes": [
+   "Shoulder tendon problems are a common cause of front-leg lameness in active dogs."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Front-leg lameness that worsens after exercise"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "shoulder-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.33,
+     0.6,
+     0.11
+    ],
+    "scale": [
+     0.07,
+     0.09,
+     0.03
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "triceps",
+  "name": "Triceps",
+  "latin": "M. triceps brachii",
+  "system": "muscular",
+  "function": "The big muscle behind the upper foreleg that straightens the elbow to support body weight.",
+  "commonConditions": [
+   "Muscle wasting after long-term lameness",
+   "Injection site (not used for vaccines in cats)"
+  ],
+  "careTips": [
+   "Compare both front legs by feel — one thinner side suggests the pet is favouring a leg."
+  ],
+  "vetNotes": [
+   "Asymmetric muscle wasting is an objective clue to chronic lameness."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "One leg noticeably thinner than the other"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "triceps"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.2,
+     0.38,
+     0.1
+    ],
+    "scale": [
+     0.05,
+     0.08,
+     0.035
+    ],
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     0.38,
+     0.38,
+     -0.1
+    ],
+    "scale": [
+     0.05,
+     0.08,
+     0.035
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "pectorals",
+  "name": "Chest muscles",
+  "latin": "Mm. pectorales",
+  "system": "muscular",
+  "function": "Pull the front legs toward the body and support the chest during movement.",
+  "commonConditions": [
+   "Bite wounds",
+   "Lumps (lipomas are common under the skin here)"
+  ],
+  "careTips": [
+   "Feel the chest and armpits monthly for new lumps; note their size."
+  ],
+  "vetNotes": [
+   "Any new lump should be sampled (fine-needle aspirate) — you can't tell a benign lump from a cancerous one by touch."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "A new lump, or one that grows or changes"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pectorals"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.36,
+     0.35,
+     0.05
+    ],
+    "scale": [
+     0.08,
+     0.035,
+     0.035
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "abdominal-wall",
+  "name": "Abdominal wall",
+  "latin": "Mm. abdominis",
+  "system": "muscular",
+  "function": "Layers of muscle that support and protect the abdominal organs and help with breathing, urinating and passing stool.",
+  "commonConditions": [
+   "Umbilical or inguinal hernia",
+   "Spay incision complications"
+  ],
+  "careTips": [
+   "Check spay/neuter incisions daily for swelling or discharge; prevent licking."
+  ],
+  "vetNotes": [
+   "A painful, tight or swollen belly can indicate internal bleeding, bloat or peritonitis — an emergency."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "A swollen, hard belly with retching is an emergency (possible bloat)."
+  ],
+  "seeVetIf": [
+   "A soft bulge near the belly button or groin",
+   "Tense, painful abdomen"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "abdominal-wall"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.2,
+     0.37,
+     0
+    ],
+    "scale": [
+     0.22,
+     0.035,
+     0.12
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "gluteals",
+  "name": "Gluteal muscles",
+  "latin": "Mm. glutei",
+  "system": "muscular",
+  "function": "Hip extensors that power pushing off, jumping and climbing.",
+  "commonConditions": [
+   "Muscle wasting with hip arthritis"
+  ],
+  "careTips": [
+   "Controlled hill walking builds hind-end strength in arthritic pets (vet-approved programme)."
+  ],
+  "vetNotes": [
+   "Hind-end muscle loss is a common sign of hip or spinal pain."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Bony hips, difficulty rising"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "gluteals"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.47,
+     0.6,
+     0.08
+    ],
+    "scale": [
+     0.07,
+     0.045,
+     0.035
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "quadriceps",
+  "name": "Quadriceps",
+  "latin": "M. quadriceps femoris",
+  "system": "muscular",
+  "function": "The front-of-thigh muscle group that straightens the knee via the kneecap.",
+  "commonConditions": [
+   "Wasting after cruciate injury",
+   "Contracture in young animals after fracture"
+  ],
+  "careTips": [
+   "After knee surgery, follow the physiotherapy plan — it rebuilds this muscle."
+  ],
+  "vetNotes": [
+   "Rapid thigh-muscle loss after an injury is normal but reversible with guided rehab."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Stiff, non-bending knee"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "quadriceps"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.35,
+     0.43,
+     0.12
+    ],
+    "scale": [
+     0.045,
+     0.1,
+     0.035
+    ],
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.37,
+     0.41,
+     -0.12
+    ],
+    "scale": [
+     0.045,
+     0.1,
+     0.035
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "hamstrings",
+  "name": "Hamstrings",
+  "latin": "Mm. biceps femoris, semitendinosus, semimembranosus",
+  "system": "muscular",
+  "function": "Back-of-thigh muscles that drive the hind leg backward — the main engine for running.",
+  "commonConditions": [
+   "Strains in sprinting dogs",
+   "Fibrotic myopathy (German Shepherds)"
+  ],
+  "careTips": [
+   "Warm up with a walk before sprinting or fetch."
+  ],
+  "vetNotes": [
+   "A shortened, 'slapping' hind-leg stride can indicate fibrotic myopathy."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Abnormal hind-leg stride",
+   "Sudden pain after sprinting"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "hamstrings"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.47,
+     0.44,
+     0.11
+    ],
+    "scale": [
+     0.05,
+     0.1,
+     0.035
+    ],
+    "mirror": false
+   },
+   {
+    "type": "sphere",
+    "pos": [
+     -0.49,
+     0.42,
+     -0.11
+    ],
+    "scale": [
+     0.05,
+     0.1,
+     0.035
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "diaphragm",
+  "name": "Diaphragm",
+  "latin": "Diaphragma",
+  "system": "muscular",
+  "function": "The dome-shaped muscle separating chest from abdomen; contracting it draws air into the lungs.",
+  "commonConditions": [
+   "Diaphragmatic hernia after trauma (abdominal organs slip into chest)"
+  ],
+  "careTips": [
+   "Count resting breaths: most healthy pets breathe under 30 times per minute when asleep."
+  ],
+  "vetNotes": [
+   "Laboured breathing after a car accident or fall can mean a torn diaphragm, even days later."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never ignore breathing difficulty — keep the pet calm and go to a vet."
+  ],
+  "seeVetIf": [
+   "Sleeping breathing rate consistently above 30/min",
+   "Breathing with the belly heaving"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "diaphragm"
+  ],
+  "color": "#b0453f",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "box",
+    "pos": [
+     0.06,
+     0.5,
+     0
+    ],
+    "size": [
+     0.012,
+     0.32,
+     0.25
+    ],
+    "rot": [
+     0,
+     0,
+     0.35
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "brain",
+  "name": "Brain",
+  "latin": "Encephalon",
+  "system": "organs",
+  "function": "Controls movement, senses, behaviour, hormones, breathing and heart rate.",
+  "commonConditions": [
+   "Epilepsy / seizures",
+   "Cognitive dysfunction (dementia) in seniors",
+   "Toxin effects (e.g. some poisons, xylitol-induced low sugar)"
+  ],
+  "careTips": [
+   "Mental enrichment — puzzle feeders, training, scent games — keeps ageing brains sharp.",
+   "Keep a log of any seizures: date, time, length and what happened before."
+  ],
+  "vetNotes": [
+   "A seizure longer than 5 minutes, or clusters of seizures, is an emergency."
+  ],
+  "traditionalNotes": [
+   "Diets enriched with antioxidants and medium-chain triglycerides (MCT) have some evidence for supporting senior brain health — use vet-formulated diets."
+  ],
+  "safetyFlags": [
+   "During a seizure, keep hands away from the mouth; clear the area and time it."
+  ],
+  "seeVetIf": [
+   "Any first seizure",
+   "Head tilt, circling, sudden blindness or confusion"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "brain"
+  ],
+  "color": "#e8b8b0",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.645,
+     0.72,
+     0
+    ],
+    "scale": [
+     0.055,
+     0.045,
+     0.045
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "eyes",
+  "name": "Eyes",
+  "latin": "Oculi",
+  "system": "organs",
+  "function": "Vision, with excellent low-light and motion detection; a third eyelid adds protection.",
+  "commonConditions": [
+   "Conjunctivitis",
+   "Corneal ulcers (especially flat-faced breeds)",
+   "Dry eye (KCS)",
+   "Cataracts (diabetes is a common cause)",
+   "Cherry eye"
+  ],
+  "careTips": [
+   "Gently wipe discharge from the eye corners with a clean, damp cotton pad (fresh pad per eye).",
+   "Watch for squinting — eye pain is often shown by squinting, not rubbing."
+  ],
+  "vetNotes": [
+   "A painful, squinting eye can worsen within hours; corneal ulcers need prompt treatment.",
+   "A red, cloudy, bulging eye can be glaucoma — an emergency."
+  ],
+  "traditionalNotes": [
+   "Saline (sterile salt water) wipes are commonly used for gentle cleaning."
+  ],
+  "safetyFlags": [
+   "Never put human eye drops (especially steroid or 'red-eye' drops) into pet eyes without vet advice.",
+   "Do not use tea or herbal infusions in eyes — risk of infection and irritation."
+  ],
+  "seeVetIf": [
+   "Squinting or holding an eye closed",
+   "Cloudy, red or bulging eye",
+   "Sudden vision loss"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "eyes"
+  ],
+  "color": "#3b4a5c",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.74,
+     0.715,
+     0.045
+    ],
+    "scale": [
+     0.018,
+     0.018,
+     0.018
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "ear-canal",
+  "name": "Ear canal",
+  "latin": "Meatus acusticus externus",
+  "system": "organs",
+  "function": "Carries sound to the eardrum. In dogs and cats it runs down vertically and then turns horizontally (L-shape), which traps moisture and debris.",
+  "commonConditions": [
+   "Otitis externa — very common in floppy-eared and allergic dogs (Spaniels, Retrievers)",
+   "Grass seeds",
+   "Yeast overgrowth"
+  ],
+  "careTips": [
+   "Clean only the visible part with a vet-approved cleaner and cotton wool — never push anything down the canal.",
+   "Dry the ears after swimming or bathing."
+  ],
+  "vetNotes": [
+   "Ear infections are often secondary to allergies; recurring infections need the allergy managed.",
+   "The vet checks the eardrum before prescribing drops — some drops are harmful if the eardrum is ruptured."
+  ],
+  "traditionalNotes": [
+   "Dilute vinegar or alcohol solutions are sometimes used as home ear rinses; they sting inflamed ears and must never be used if the eardrum may be damaged."
+  ],
+  "safetyFlags": [
+   "No cotton buds deep in the ear.",
+   "Do not pour oils or hydrogen peroxide into the ears."
+  ],
+  "seeVetIf": [
+   "Head shaking, scratching ears, bad smell or discharge",
+   "Head tilt or loss of balance"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "ear-canal"
+  ],
+  "color": "#d99a8a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.64,
+      0.8,
+      0.055
+     ],
+     [
+      0.645,
+      0.75,
+      0.055
+     ],
+     [
+      0.66,
+      0.71,
+      0.04
+     ]
+    ],
+    "radius": 0.009,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "teeth",
+  "name": "Teeth & gums",
+  "latin": "Dentes et gingiva",
+  "system": "organs",
+  "function": "Seize, tear and grind food. Adult dogs have 42 teeth; the large upper 4th premolar (carnassial) is a common site for root abscesses.",
+  "commonConditions": [
+   "Plaque and tartar",
+   "Periodontal (gum) disease — the most common disease in adult pets",
+   "Fractured teeth"
+  ],
+  "careTips": [
+   "Brush daily with a pet toothpaste — the outer surfaces of the cheek teeth and canines matter most.",
+   "Lift the lip weekly: healthy gums are pink with no red line at the tooth edge.",
+   "Check gum colour in emergencies: pale, blue or bright red gums are a warning sign."
+  ],
+  "vetNotes": [
+   "Most dental disease is below the gumline; a full cleaning needs general anaesthesia and dental X-rays.",
+   "'Anaesthesia-free' scaling only cleans the visible crown and can hide disease."
+  ],
+  "traditionalNotes": [
+   "Chew toys and dental chews provide some mechanical cleaning; look for products with veterinary oral health approval."
+  ],
+  "safetyFlags": [
+   "Never use human toothpaste — fluoride and xylitol can poison pets.",
+   "Avoid cooked bones, antlers and very hard chews — common causes of fractured teeth."
+  ],
+  "seeVetIf": [
+   "Bad breath, drooling, pawing at the mouth",
+   "Bleeding gums or a broken tooth",
+   "Eating on one side or dropping food"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "teeth"
+  ],
+  "color": "#fbf7ee",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.7,
+      0.575,
+      0.04
+     ],
+     [
+      0.8,
+      0.57,
+      0.03
+     ],
+     [
+      0.865,
+      0.59,
+      0.012
+     ],
+     [
+      0.878,
+      0.592,
+      0
+     ],
+     [
+      0.865,
+      0.59,
+      -0.012
+     ],
+     [
+      0.8,
+      0.57,
+      -0.03
+     ],
+     [
+      0.7,
+      0.575,
+      -0.04
+     ]
+    ],
+    "radius": 0.008,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "thyroid",
+  "name": "Thyroid gland",
+  "latin": "Glandula thyroidea",
+  "system": "organs",
+  "function": "Two small glands in the neck that set metabolic rate via thyroid hormones.",
+  "commonConditions": [
+   "Hypothyroidism (underactive): weight gain, lethargy, thin coat, recurrent skin infections — common in middle-aged dogs"
+  ],
+  "careTips": [
+   "Weigh your pet monthly — unexplained weight change is an early clue to hormone disease."
+  ],
+  "vetNotes": [
+   "Diagnosed by blood test; treatment is usually lifelong and needs periodic monitoring."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never adjust thyroid medication doses on your own."
+  ],
+  "seeVetIf": [
+   "Unexplained weight change, coat changes, or change in appetite"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "thyroid"
+  ],
+  "color": "#b85c5c",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.57,
+     0.56,
+     0.015
+    ],
+    "scale": [
+     0.012,
+     0.007,
+     0.006
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "trachea",
+  "name": "Windpipe",
+  "latin": "Trachea",
+  "system": "organs",
+  "function": "A tube of cartilage rings carrying air from the throat to the lungs.",
+  "commonConditions": [
+   "Kennel cough (infectious tracheobronchitis)",
+   "Tracheal collapse (toy breeds)"
+  ],
+  "careTips": [
+   "Use a harness instead of a collar for small dogs and dogs that cough when pulling."
+  ],
+  "vetNotes": [
+   "A 'goose-honk' cough in a small dog suggests tracheal collapse."
+  ],
+  "traditionalNotes": [
+   "Honey is sometimes given to soothe coughs in dogs; avoid in diabetic or puppy patients and never substitute for a vet check."
+  ],
+  "safetyFlags": [
+   "Coughing with laboured breathing or blue gums is an emergency."
+  ],
+  "seeVetIf": [
+   "Cough lasting more than a few days",
+   "Breathing difficulty"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "trachea"
+  ],
+  "color": "#e7c9b5",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.63,
+      0.57,
+      0
+     ],
+     [
+      0.52,
+      0.55,
+      0
+     ],
+     [
+      0.4,
+      0.53,
+      0
+     ],
+     [
+      0.28,
+      0.52,
+      0
+     ]
+    ],
+    "radius": 0.012,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "esophagus",
+  "name": "Oesophagus (gullet)",
+  "latin": "Oesophagus",
+  "system": "organs",
+  "function": "Muscular tube that moves swallowed food from the throat to the stomach.",
+  "commonConditions": [
+   "Megaoesophagus (food regurgitated without effort)",
+   "Obstruction by bones or toys",
+   "Inflammation from pills stuck in the gullet"
+  ],
+  "careTips": [
+   "Follow tablets with water or a small amount of food so they don't lodge in the gullet."
+  ],
+  "vetNotes": [
+   "Regurgitation (passive, undigested food) is different from vomiting (active heaving) — tell your vet which you see."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Repeated gagging, drooling and inability to swallow can mean an obstruction."
+  ],
+  "seeVetIf": [
+   "Regurgitating food",
+   "Repeated swallowing, drooling, gagging"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "esophagus"
+  ],
+  "color": "#d58b7e",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.63,
+      0.59,
+      0
+     ],
+     [
+      0.48,
+      0.575,
+      0.012
+     ],
+     [
+      0.3,
+      0.565,
+      0.01
+     ],
+     [
+      0.1,
+      0.545,
+      0
+     ],
+     [
+      -0.03,
+      0.51,
+      -0.03
+     ]
+    ],
+    "radius": 0.008,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "lungs",
+  "name": "Lungs",
+  "latin": "Pulmones",
+  "system": "organs",
+  "function": "Exchange oxygen and carbon dioxide between air and blood.",
+  "commonConditions": [
+   "Pneumonia",
+   "Fluid on the lungs (often from heart disease)",
+   "Lungworm and heartworm effects"
+  ],
+  "careTips": [
+   "Know your pet's normal sleeping breathing rate — count breaths for 30 seconds and double it.",
+   "Keep pets away from smoke and strong aerosol sprays."
+  ],
+  "vetNotes": [
+   "A rising resting breathing rate is the earliest home sign of heart failure in pets with heart disease."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Blue or grey gums, open-mouth breathing at rest — go to a vet immediately."
+  ],
+  "seeVetIf": [
+   "Resting breathing rate above 30/min",
+   "Laboured or noisy breathing"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "lungs"
+  ],
+  "color": "#ef9fa6",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.2,
+     0.53,
+     0.055
+    ],
+    "scale": [
+     0.15,
+     0.1,
+     0.055
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "liver",
+  "name": "Liver",
+  "latin": "Hepar",
+  "system": "organs",
+  "function": "Processes nutrients, filters toxins and drugs, makes bile, proteins and clotting factors.",
+  "commonConditions": [
+   "Toxin damage (xylitol, blue-green algae, some mushrooms)",
+   "Leptospirosis (also infects people)",
+   "Copper storage disease (some breeds)",
+   "Portosystemic shunts"
+  ],
+  "careTips": [
+   "Keep all human medicines, sugar-free gum and sweets (xylitol) locked away."
+  ],
+  "vetNotes": [
+   "Yellow gums or eye-whites (jaundice) mean the liver, gall bladder or red blood cells are in trouble."
+  ],
+  "traditionalNotes": [
+   "Milk thistle (silymarin) and SAMe are given as complementary liver support; only under veterinary guidance and with vet-quality products."
+  ],
+  "safetyFlags": [
+   "Paracetamol, xylitol and many herbal products can severely damage the liver."
+  ],
+  "seeVetIf": [
+   "Yellow tinge to gums, skin or eyes",
+   "Vomiting, not eating, unusual drowsiness"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "liver"
+  ],
+  "color": "#7a2a24",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0,
+     0.47,
+     0.02
+    ],
+    "scale": [
+     0.055,
+     0.12,
+     0.12
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "stomach",
+  "name": "Stomach",
+  "latin": "Ventriculus (gaster)",
+  "system": "organs",
+  "function": "Stores and begins digesting food with strong acid and enzymes.",
+  "commonConditions": [
+   "Gastritis (vomiting from eating something unsuitable)",
+   "Foreign bodies",
+   "Gastric dilatation–volvulus (bloat)"
+  ],
+  "careTips": [
+   "Change diets gradually over 5–7 days.",
+   "Feed large deep-chested dogs two or three smaller meals rather than one big meal."
+  ],
+  "vetNotes": [
+   "Bloat (GDV) — retching without producing anything plus a swelling belly — is fatal within hours without surgery."
+  ],
+  "traditionalNotes": [
+   "Ginger is used traditionally for nausea; evidence in pets is limited and it should not delay a vet visit."
+  ],
+  "safetyFlags": [
+   "Unproductive retching with a swollen belly is an emergency — go now.",
+   "Do not induce vomiting at home unless a vet or poison line tells you to."
+  ],
+  "seeVetIf": [
+   "Vomiting more than twice in a day, or with blood",
+   "Vomiting plus lethargy or not eating"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "stomach"
+  ],
+  "color": "#d98880",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.06,
+     0.5,
+     -0.05
+    ],
+    "scale": [
+     0.065,
+     0.06,
+     0.055
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "spleen",
+  "name": "Spleen",
+  "latin": "Lien",
+  "system": "organs",
+  "function": "Filters old red blood cells, stores blood and supports the immune system.",
+  "commonConditions": [
+   "Splenic tumours (haemangiosarcoma in older dogs)",
+   "Splenic rupture after trauma"
+  ],
+  "careTips": [
+   "Sudden weakness with pale gums in an older dog can be internal bleeding — an emergency."
+  ],
+  "vetNotes": [
+   "Pets can live normally without a spleen if it must be removed."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Collapse with pale gums — go to a vet immediately."
+  ],
+  "seeVetIf": [
+   "Sudden weakness, pale gums, swollen belly"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "spleen"
+  ],
+  "color": "#6e2c4a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.1,
+     0.44,
+     -0.1
+    ],
+    "scale": [
+     0.07,
+     0.016,
+     0.02
+    ],
+    "rot": [
+     0,
+     0,
+     0.6
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "pancreas",
+  "name": "Pancreas",
+  "latin": "Pancreas",
+  "system": "organs",
+  "function": "Makes digestive enzymes and the hormones insulin and glucagon that control blood sugar.",
+  "commonConditions": [
+   "Pancreatitis (fatty food triggers; Miniature Schnauzers predisposed)",
+   "Diabetes mellitus (needs insulin)",
+   "Exocrine pancreatic insufficiency (German Shepherds)"
+  ],
+  "careTips": [
+   "Avoid feeding fatty table scraps, especially at festive meals — a classic pancreatitis trigger."
+  ],
+  "vetNotes": [
+   "Increased thirst and urination plus weight loss can signal diabetes — a simple blood and urine test."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Never give extra insulin 'to be safe' — low blood sugar can be fatal."
+  ],
+  "seeVetIf": [
+   "Vomiting with belly pain (praying position)",
+   "Drinking and urinating much more than usual"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pancreas"
+  ],
+  "color": "#e8c07d",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "capsule",
+    "from": [
+     -0.03,
+     0.42,
+     0.03
+    ],
+    "to": [
+     -0.13,
+     0.44,
+     -0.03
+    ],
+    "radius": 0.009,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "kidneys",
+  "name": "Kidneys",
+  "latin": "Renes",
+  "system": "organs",
+  "function": "Filter blood, remove waste into urine, balance water and salts, regulate blood pressure and stimulate red blood cell production.",
+  "commonConditions": [
+   "Chronic kidney disease",
+   "Acute kidney injury from toxins (antifreeze, grapes/raisins in dogs, lilies in cats)",
+   "Kidney infection"
+  ],
+  "careTips": [
+   "Always provide fresh water; notice if your pet starts drinking much more.",
+   "Annual blood and urine tests for pets over 7 years catch kidney disease early."
+  ],
+  "vetNotes": [
+   "Early kidney disease is invisible — around two-thirds of function is lost before blood values rise; SDMA tests help detect it sooner."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Grapes, raisins, sultanas and currants can cause kidney failure in dogs — even small amounts.",
+   "Antifreeze is deadly — wipe spills immediately."
+  ],
+  "seeVetIf": [
+   "Increased thirst or urination",
+   "Weight loss, vomiting, bad breath with poor appetite"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "kidneys"
+  ],
+  "color": "#8c3a2f",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.15,
+     0.6,
+     0.045
+    ],
+    "scale": [
+     0.032,
+     0.022,
+     0.02
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "small-intestine",
+  "name": "Small intestine",
+  "latin": "Intestinum tenue",
+  "system": "organs",
+  "function": "Where most digestion and nutrient absorption happen; the longest part of the gut.",
+  "commonConditions": [
+   "Diarrhoea from diet change or infection",
+   "Parasites (roundworm, hookworm, tapeworm, Giardia)",
+   "Foreign body obstruction"
+  ],
+  "careTips": [
+   "Deworm on the schedule your vet recommends — puppies and kittens need it most often.",
+   "Pick up faeces promptly to break the worm life cycle."
+  ],
+  "vetNotes": [
+   "Some worms (e.g. roundworm, hookworm) can infect people, especially children."
+  ],
+  "traditionalNotes": [
+   "Plain cooked pumpkin is used for mild diarrhoea; it adds soluble fibre but doesn't treat infections."
+  ],
+  "safetyFlags": [
+   "Puppies and kittens with diarrhoea can dehydrate within hours.",
+   "Bloody diarrhoea in a young unvaccinated dog may be parvovirus — emergency."
+  ],
+  "seeVetIf": [
+   "Diarrhoea lasting over 24–48 h, or with blood, vomiting or lethargy",
+   "Worms seen in stool or vomit"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "small-intestine"
+  ],
+  "color": "#e5a594",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.135,
+      0.4,
+      0
+     ],
+     [
+      -0.149,
+      0.403,
+      0.044
+     ],
+     [
+      -0.186,
+      0.406,
+      0.068
+     ],
+     [
+      -0.228,
+      0.409,
+      0.063
+     ],
+     [
+      -0.259,
+      0.411,
+      0.03
+     ],
+     [
+      -0.263,
+      0.414,
+      -0.016
+     ],
+     [
+      -0.241,
+      0.417,
+      -0.055
+     ],
+     [
+      -0.2,
+      0.42,
+      -0.07
+     ],
+     [
+      -0.159,
+      0.423,
+      -0.055
+     ],
+     [
+      -0.137,
+      0.426,
+      -0.016
+     ],
+     [
+      -0.141,
+      0.429,
+      0.03
+     ],
+     [
+      -0.172,
+      0.431,
+      0.063
+     ],
+     [
+      -0.214,
+      0.434,
+      0.068
+     ],
+     [
+      -0.251,
+      0.437,
+      0.044
+     ],
+     [
+      -0.265,
+      0.44,
+      0
+     ],
+     [
+      -0.251,
+      0.443,
+      -0.044
+     ],
+     [
+      -0.214,
+      0.446,
+      -0.068
+     ],
+     [
+      -0.172,
+      0.449,
+      -0.063
+     ],
+     [
+      -0.141,
+      0.451,
+      -0.03
+     ],
+     [
+      -0.137,
+      0.454,
+      0.016
+     ],
+     [
+      -0.159,
+      0.457,
+      0.055
+     ],
+     [
+      -0.2,
+      0.46,
+      0.07
+     ],
+     [
+      -0.241,
+      0.463,
+      0.055
+     ],
+     [
+      -0.263,
+      0.466,
+      0.016
+     ],
+     [
+      -0.259,
+      0.469,
+      -0.03
+     ],
+     [
+      -0.228,
+      0.471,
+      -0.063
+     ],
+     [
+      -0.186,
+      0.474,
+      -0.068
+     ],
+     [
+      -0.149,
+      0.477,
+      -0.044
+     ],
+     [
+      -0.135,
+      0.48,
+      0
+     ]
+    ],
+    "radius": 0.011,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "colon",
+  "name": "Large intestine (colon)",
+  "latin": "Colon",
+  "system": "organs",
+  "function": "Absorbs water and forms and stores faeces.",
+  "commonConditions": [
+   "Colitis (mucousy diarrhoea, straining)",
+   "Constipation"
+  ],
+  "careTips": [
+   "Healthy stool is firm, log-shaped and easy to pick up.",
+   "Adequate water and fibre support regularity."
+  ],
+  "vetNotes": [
+   "Straining can mean constipation OR a blocked bladder — they look similar. Male cats straining in the litter tray need urgent care."
+  ],
+  "traditionalNotes": [
+   "Pumpkin and extra water are used for mild constipation."
+  ],
+  "safetyFlags": [
+   "Never give human laxatives or enemas — some (phosphate enemas) are toxic to pets."
+  ],
+  "seeVetIf": [
+   "No stool for more than 48 hours",
+   "Straining with little or nothing produced"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "colon"
+  ],
+  "color": "#c98a6b",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.08,
+      0.5,
+      0.05
+     ],
+     [
+      -0.06,
+      0.57,
+      0
+     ],
+     [
+      -0.22,
+      0.56,
+      -0.04
+     ],
+     [
+      -0.4,
+      0.53,
+      0
+     ],
+     [
+      -0.54,
+      0.51,
+      0
+     ]
+    ],
+    "radius": 0.014,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "bladder",
+  "name": "Urinary bladder",
+  "latin": "Vesica urinaria",
+  "system": "organs",
+  "function": "Stores urine until the pet chooses to empty it.",
+  "commonConditions": [
+   "Urinary tract infections (more common in female dogs)",
+   "Bladder stones (struvite, oxalate — breed-linked)",
+   "Urinary incontinence after spaying"
+  ],
+  "careTips": [
+   "Give regular toilet opportunities; dogs shouldn't hold urine for very long periods.",
+   "Watch the colour and amount of urine."
+  ],
+  "vetNotes": [
+   "Bring a fresh urine sample (collected in a clean container) if your pet has urinary signs."
+  ],
+  "traditionalNotes": [
+   "Cranberry supplements are used to prevent bacterial adherence; evidence in pets is weak and they do not dissolve stones."
+  ],
+  "safetyFlags": [
+   "Straining with no urine produced is an emergency."
+  ],
+  "seeVetIf": [
+   "Blood in urine",
+   "Frequent small urinations or accidents in the house"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "bladder"
+  ],
+  "color": "#e8d27a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.4,
+     0.42,
+     0
+    ],
+    "scale": [
+     0.04,
+     0.032,
+     0.032
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "urethra",
+  "name": "Urethra",
+  "latin": "Urethra",
+  "system": "organs",
+  "function": "The tube carrying urine from the bladder to outside the body.",
+  "commonConditions": [
+   "Urethral obstruction by stones or plugs",
+   "Inflammation"
+  ],
+  "careTips": [
+   "Know the difference between straining to urinate and straining to defecate — look in the litter tray or on the grass."
+  ],
+  "vetNotes": [
+   "A blocked urethra causes rising potassium levels that can stop the heart."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "A blocked urethra can be fatal within 24–48 hours."
+  ],
+  "seeVetIf": [
+   "Straining with little or no urine",
+   "Crying while trying to urinate"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "urethra"
+  ],
+  "color": "#e0c36a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.42,
+      0.4,
+      0
+     ],
+     [
+      -0.49,
+      0.41,
+      0
+     ],
+     [
+      -0.545,
+      0.45,
+      0
+     ]
+    ],
+    "radius": 0.0045,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "anal-glands",
+  "name": "Anal sacs",
+  "latin": "Sacculi anales",
+  "system": "organs",
+  "function": "Two small scent glands beside the anus that empty during defecation and mark territory.",
+  "commonConditions": [
+   "Impaction",
+   "Infection or abscess",
+   "Anal sac tumours (rare)"
+  ],
+  "careTips": [
+   "Firm stools help the sacs empty naturally; adequate fibre helps.",
+   "Scooting or licking the bottom often means full or irritated sacs."
+  ],
+  "vetNotes": [
+   "Recurrent problems are often linked to soft stools, obesity or allergies."
+  ],
+  "traditionalNotes": [
+   "Added dietary fibre (e.g. pumpkin, psyllium) is used to bulk stools for natural emptying."
+  ],
+  "safetyFlags": [
+   "Don't squeeze anal sacs at home without training — it can rupture an infected sac."
+  ],
+  "seeVetIf": [
+   "Swelling beside the anus",
+   "Scooting that continues for days",
+   "Bleeding or discharge near the bottom"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "anal-glands"
+  ],
+  "color": "#a0705a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     -0.55,
+     0.5,
+     0.018
+    ],
+    "scale": [
+     0.009,
+     0.009,
+     0.009
+    ],
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "heart",
+  "name": "Heart",
+  "latin": "Cor",
+  "system": "circulatory",
+  "function": "A four-chambered muscular pump that moves blood through the lungs and body.",
+  "commonConditions": [
+   "Mitral valve disease (very common in small breeds, e.g. Cavalier King Charles Spaniel)",
+   "Dilated cardiomyopathy (large breeds; some linked to diet)",
+   "Heartworm disease — transmitted by mosquitoes, common in tropical regions"
+  ],
+  "careTips": [
+   "Feel the heartbeat on the left side of the chest behind the elbow.",
+   "In mosquito areas, use year-round heartworm prevention as your vet advises.",
+   "Track resting breathing rate weekly if your pet has a heart murmur."
+  ],
+  "vetNotes": [
+   "Normal resting heart rate is roughly 60–140 beats/min depending on size (smaller dogs faster).",
+   "Heartworm treatment is long and risky; prevention is far safer and cheaper."
+  ],
+  "traditionalNotes": [
+   "Taurine and omega-3 supplements are used in some heart conditions — only under vet direction."
+  ],
+  "safetyFlags": [
+   "Fainting, coughing at night or fast breathing at rest in a pet with a murmur needs urgent care."
+  ],
+  "seeVetIf": [
+   "Fainting or collapse",
+   "Fast breathing at rest",
+   "Swollen belly, coughing at night"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "heart"
+  ],
+  "color": "#a3222e",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "sphere",
+    "pos": [
+     0.26,
+     0.42,
+     -0.01
+    ],
+    "scale": [
+     0.06,
+     0.075,
+     0.055
+    ],
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "aorta",
+  "name": "Aorta",
+  "latin": "Aorta",
+  "system": "circulatory",
+  "function": "The main artery carrying oxygen-rich blood from the heart to the whole body.",
+  "commonConditions": [
+   "Aortic stenosis (birth defect, some breeds)",
+   "Aortic thromboembolism (clots — mainly cats)"
+  ],
+  "careTips": [
+   "Pre-breeding heart screening helps reduce inherited heart defects."
+  ],
+  "vetNotes": [
+   "Narrowing near the aortic valve causes a loud murmur detectable in puppies."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Exercise intolerance, fainting"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "aorta"
+  ],
+  "color": "#d1293a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.26,
+      0.48,
+      0
+     ],
+     [
+      0.24,
+      0.57,
+      0
+     ],
+     [
+      0.17,
+      0.6,
+      0
+     ],
+     [
+      -0.05,
+      0.6,
+      0
+     ],
+     [
+      -0.3,
+      0.58,
+      0
+     ],
+     [
+      -0.42,
+      0.56,
+      0
+     ]
+    ],
+    "radius": 0.008,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "caudal-vena-cava",
+  "name": "Caudal vena cava",
+  "latin": "Vena cava caudalis",
+  "system": "circulatory",
+  "function": "The large vein returning blood from the abdomen and hind legs to the heart.",
+  "commonConditions": [
+   "Caval syndrome (severe heartworm)",
+   "Compression from tumours"
+  ],
+  "careTips": [
+   "Prevent heartworm — in severe cases worms obstruct the great veins."
+  ],
+  "vetNotes": [
+   "Ultrasound of this vessel helps vets assess fluid status in emergencies."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Sudden collapse with dark urine in a heartworm-positive dog"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "caudal-vena-cava"
+  ],
+  "color": "#3557a8",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.22,
+      0.42,
+      0.02
+     ],
+     [
+      0.02,
+      0.49,
+      0.025
+     ],
+     [
+      -0.2,
+      0.56,
+      0.02
+     ],
+     [
+      -0.4,
+      0.54,
+      0.015
+     ]
+    ],
+    "radius": 0.008,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "pulmonary-vessels",
+  "name": "Pulmonary vessels",
+  "latin": "Aa. et vv. pulmonales",
+  "system": "circulatory",
+  "function": "Carry blood from the heart to the lungs to pick up oxygen and back again.",
+  "commonConditions": [
+   "Pulmonary hypertension",
+   "Heartworm and lungworm damage"
+  ],
+  "careTips": [
+   "Lungworm (from slugs and snails) prevention is advised in some regions — ask your vet."
+  ],
+  "vetNotes": [
+   "Lungworm (Angiostrongylus) can cause bleeding disorders as well as cough."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Cough with tiring easily",
+   "Unexplained bruising or bleeding"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "pulmonary-vessels"
+  ],
+  "color": "#7a4fa0",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.26,
+      0.47,
+      0
+     ],
+     [
+      0.23,
+      0.51,
+      0.03
+     ],
+     [
+      0.17,
+      0.53,
+      0.06
+     ]
+    ],
+    "radius": 0.005,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "carotid-arteries",
+  "name": "Carotid arteries",
+  "latin": "Aa. carotides communes",
+  "system": "circulatory",
+  "function": "Paired arteries in the neck supplying blood to the head and brain.",
+  "commonConditions": [
+   "Injury from neck wounds"
+  ],
+  "careTips": [
+   "Neck bite wounds can be deeper than they look — always get them checked."
+  ],
+  "vetNotes": [
+   "Pulse is usually checked at the femoral artery rather than the neck in pets."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Apply firm pressure with a clean cloth to any heavily bleeding wound and go to a vet."
+  ],
+  "seeVetIf": [
+   "Any deep neck wound"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "carotid-arteries"
+  ],
+  "color": "#d1293a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.26,
+      0.5,
+      0.01
+     ],
+     [
+      0.42,
+      0.55,
+      0.02
+     ],
+     [
+      0.55,
+      0.57,
+      0.025
+     ],
+     [
+      0.63,
+      0.6,
+      0.03
+     ]
+    ],
+    "radius": 0.005,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "jugular-veins",
+  "name": "Jugular veins",
+  "latin": "Vv. jugulares externae",
+  "system": "circulatory",
+  "function": "Large veins on each side of the neck returning blood from the head; a common site for blood samples.",
+  "commonConditions": [
+   "Distension in right-sided heart failure"
+  ],
+  "careTips": [
+   "Vets often take blood from here — it's quick and well tolerated."
+  ],
+  "vetNotes": [
+   "Jugular samples give good-quality blood for testing; a visible pulsing jugular can signal heart disease."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Avoid tight collars or choke chains that compress the neck."
+  ],
+  "seeVetIf": [
+   "Swelling along the neck"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "jugular-veins"
+  ],
+  "color": "#3557a8",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.3,
+      0.48,
+      0.04
+     ],
+     [
+      0.42,
+      0.52,
+      0.065
+     ],
+     [
+      0.55,
+      0.55,
+      0.065
+     ],
+     [
+      0.64,
+      0.58,
+      0.055
+     ]
+    ],
+    "radius": 0.0065,
+    "mirror": true
+   }
+  ]
+ },
+ {
+  "id": "cephalic-vein",
+  "name": "Cephalic vein",
+  "latin": "V. cephalica",
+  "system": "circulatory",
+  "function": "A vein running along the front of the foreleg — the most common site for IV catheters and injections.",
+  "commonConditions": [
+   "Bruising after blood draw",
+   "Phlebitis from catheters"
+  ],
+  "careTips": [
+   "After a blood test, keep the bandage on for the time advised (usually 5–15 minutes) to prevent bruising."
+  ],
+  "vetNotes": [
+   "Hair is clipped over this vein for catheter placement — normal after hospital visits."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Remove catheter bandages exactly when advised; forgotten bandages cause swelling."
+  ],
+  "seeVetIf": [
+   "Swollen paw below a bandage"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "cephalic-vein"
+  ],
+  "color": "#3557a8",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.1,
+      0.1,
+      0.09
+     ],
+     [
+      0.12,
+      0.2,
+      0.09
+     ],
+     [
+      0.15,
+      0.29,
+      0.1
+     ]
+    ],
+    "radius": 0.005,
+    "mirror": false
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.55,
+      0.11,
+      -0.085
+     ],
+     [
+      0.5,
+      0.19,
+      -0.09
+     ],
+     [
+      0.45,
+      0.28,
+      -0.095
+     ]
+    ],
+    "radius": 0.005,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "femoral-artery",
+  "name": "Femoral artery (pulse point)",
+  "latin": "A. femoralis",
+  "system": "circulatory",
+  "function": "Main artery of the hind leg; runs along the inner thigh where you can feel the pulse.",
+  "commonConditions": [
+   "Weak pulse in shock",
+   "Absent pulse with an aortic clot (cats)"
+  ],
+  "careTips": [
+   "Practise finding the pulse: place two fingers high on the inner thigh where the leg meets the body, while your pet is calm.",
+   "Count beats for 15 seconds and multiply by 4."
+  ],
+  "vetNotes": [
+   "Comparing pulse with heartbeat helps detect arrhythmias (pulse deficits)."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [
+   "Weak, rapid pulse with pale gums means shock — get to a vet immediately."
+  ],
+  "seeVetIf": [
+   "Weak or very fast pulse",
+   "Cold limbs with no pulse"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "femoral-artery"
+  ],
+  "color": "#d1293a",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.4,
+      0.52,
+      0.06
+     ],
+     [
+      -0.37,
+      0.42,
+      0.07
+     ],
+     [
+      -0.33,
+      0.33,
+      0.07
+     ]
+    ],
+    "radius": 0.005,
+    "mirror": false
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.42,
+      0.52,
+      -0.06
+     ],
+     [
+      -0.4,
+      0.4,
+      -0.07
+     ],
+     [
+      -0.37,
+      0.3,
+      -0.06
+     ]
+    ],
+    "radius": 0.005,
+    "mirror": false
+   }
+  ]
+ },
+ {
+  "id": "saphenous-vein",
+  "name": "Saphenous vein",
+  "latin": "V. saphena lateralis (dog) / medialis (cat)",
+  "system": "circulatory",
+  "function": "Superficial vein on the hind leg, commonly used for blood samples.",
+  "commonConditions": [
+   "Bruising after sampling"
+  ],
+  "careTips": [
+   "Gentle restraint and treats make blood sampling easier for nervous pets."
+  ],
+  "vetNotes": [
+   "In dogs the lateral saphenous (outside of hock) is used; in cats the medial saphenous (inside thigh)."
+  ],
+  "traditionalNotes": [],
+  "safetyFlags": [],
+  "seeVetIf": [
+   "Persistent bleeding after a blood test"
+  ],
+  "mediaRefs": [],
+  "meshNames": [
+   "saphenous-vein"
+  ],
+  "color": "#3557a8",
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "geometry": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.38,
+      0.14,
+      0.09
+     ],
+     [
+      -0.36,
+      0.22,
+      0.095
+     ],
+     [
+      -0.33,
+      0.3,
+      0.1
+     ]
+    ],
+    "radius": 0.005,
+    "mirror": false
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      -0.63,
+      0.19,
+      -0.08
+     ],
+     [
+      -0.52,
+      0.22,
+      -0.085
+     ],
+     [
+      -0.4,
+      0.26,
+      -0.09
+     ]
+    ],
+    "radius": 0.005,
+    "mirror": false
+   }
+  ]
+ }
+]

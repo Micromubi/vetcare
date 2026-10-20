@@ -1,0 +1,1335 @@
+[
+ {
+  "id": "bloat",
+  "condition": "Bloat (frothy or free-gas)",
+  "modern": {
+   "approach": "Frothy bloat: antifoaming drench (poloxalene or vegetable/mineral oil) given by stomach tube or careful drench. Free-gas bloat or choke: stomach tube by a trained person, emergency trocar through the left flank if life-threatening.",
+   "notes": "Prevent by introducing legumes and grain slowly and providing roughage. Choke must be ruled out."
+  },
+  "traditional": {
+   "approach": "Drenching vegetable oil (e.g. groundnut oil); placing a stick or rope bit in the mouth to encourage chewing and belching; walking the animal with the front end uphill; stabbing the left flank with a knife in desperate cases.",
+   "notes": "Oil does reduce froth and overlaps with modern first aid. A mouth bit and gentle walking may help belching. Knife stabbing can release gas but often causes fatal peritonitis. Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Vegetable / groundnut oil drench",
+     "region": "Northern and middle-belt Nigeria, widely in West Africa",
+     "description": "Edible oil is poured slowly into the side of the mouth with the head held level to break down froth.",
+     "evidence": "moderate",
+     "risks": "Aspiration pneumonia if drenched fast or with the head held high; does not help free-gas bloat or choke."
+    },
+    {
+     "name": "Kanwa (potash / trona) water",
+     "region": "Northern Nigeria (Hausa and Fulani herders)",
+     "description": "Natural potash dissolved in water is drenched for bloat and indigestion.",
+     "evidence": "limited",
+     "risks": "Strong alkali — can burn the mouth and oesophagus and cause metabolic alkalosis; concentration is uncontrolled."
+    },
+    {
+     "name": "Mouth bit and walking",
+     "region": "Widespread",
+     "description": "A stick, rope or twisted grass is tied across the mouth and the animal is walked slowly to stimulate chewing and belching.",
+     "evidence": "limited",
+     "risks": "Safe if gentle; do not exhaust a severely bloated animal."
+    },
+    {
+     "name": "Flank stabbing with a knife",
+     "region": "Widespread in emergencies",
+     "description": "The swollen left flank is stabbed to release gas when the animal is dying.",
+     "evidence": "limited",
+     "risks": "HARMFUL in most cases: frequently causes fatal peritonitis, bleeding and wound infection; useless for frothy bloat. Only a vet or trained person with a trocar should do this."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Drench slowly with the head level — liquid in the lungs causes fatal pneumonia.",
+   "Never puncture the right side; flank puncture only as a last resort on the LEFT.",
+   "Do not use kerosene, petrol or engine oil as drenches — poisonous.",
+   "Oils such as poloxalene/mineral oil may carry withdrawal periods; check labels."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "seeVetIf": [
+   "Left flank tight and swelling quickly",
+   "Breathing with an open mouth, staggering or lying down",
+   "Drooling with neck stretched (possible choke)"
+  ],
+  "focus": [
+   "rumen",
+   "abdominal-wall",
+   "oesophagus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Keep the animal standing and walking slowly, front end uphill if possible; remove it from the lush pasture or grain; place a smooth stick or rope across the mouth (like a bit) to encourage chewing and belching; call a vet immediately.",
+   "notes": "Do not drench a cow that is struggling to breathe or cannot swallow. If the animal is collapsing and no vet can arrive, a trained person may need to release gas on the LEFT flank — this is a last resort."
+  },
+  "references": [
+   "constable-2017",
+   "alawa-2002",
+   "msd-vet-manual"
+  ]
+ },
+ {
+  "id": "mastitis",
+  "condition": "Mastitis",
+  "modern": {
+   "approach": "Frequent stripping of the affected quarter, vet-prescribed intramammary and/or injected antibiotics (ideally after milk culture), anti-inflammatory drugs, fluids for toxic cases. Prevent with milking hygiene, teat dipping, CMT screening and dry-cow therapy.",
+   "notes": "All treatments have milk withdrawal periods; discard milk until they end."
+  },
+  "traditional": {
+   "approach": "Warm water compresses and massage, frequent hand stripping; herbal pastes (neem, aloe, local leaves) or shea butter rubbed on the udder; inserting sticks, feathers or grass stems into teats to \"open\" them.",
+   "notes": "Warm compresses and stripping are helpful supportive care. Pastes on the skin do not reach infection inside. Objects in teats are harmful — they carry bacteria deep into the gland. Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Warm-water massage and stripping",
+     "region": "Widespread",
+     "description": "The udder is bathed with warm water, massaged and hand-stripped frequently.",
+     "evidence": "moderate",
+     "risks": "Helpful supportive care; water must be clean and not hot enough to scald."
+    },
+    {
+     "name": "Shea butter or herbal pastes on the udder",
+     "region": "Northern Nigeria / Sahel",
+     "description": "Shea butter or pastes of local leaves (e.g. neem, aloe) are rubbed onto the udder skin.",
+     "evidence": "limited",
+     "risks": "Does not reach infection inside the gland; dirty pastes can contaminate teats."
+    },
+    {
+     "name": "Inserting sticks, feathers or grass into the teat",
+     "region": "Reported widely",
+     "description": "Objects are pushed into the teat canal to \"open\" a blocked teat.",
+     "evidence": "none",
+     "risks": "HARMFUL: carries bacteria into the udder, damages the teat canal and can destroy the quarter."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Never insert sticks, straws, feathers or grass into the teat canal.",
+   "Discard milk from treated cows for the full label withdrawal period.",
+   "Boil milk for the household — raw milk can carry brucellosis and TB."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Hot, hard, painful quarter",
+   "Cow off feed, shivering, with fever or down",
+   "Blood or watery milk",
+   "Repeated cases in the same cow or many cows"
+  ],
+  "focus": [
+   "udder",
+   "teats"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Milk the affected quarter out completely several times a day into a container (discard the milk, do not give it to calves or people); apply warm compresses; keep bedding dry and clean; milk this cow last; call a vet if the cow is sick or the quarter is hard.",
+   "notes": "Use a strip cup or the California Mastitis Test to check every quarter. Wash and dry hands and teats before milking."
+  },
+  "references": [
+   "constable-2017",
+   "alawa-2002"
+  ]
+ },
+ {
+  "id": "ticks-tick-borne",
+  "condition": "Ticks & tick-borne diseases (redwater, anaplasmosis, heartwater, dermatophilosis)",
+  "modern": {
+   "approach": "Labelled acaricides (spray, dip, pour-on) on a seasonal schedule; vet-diagnosed treatment of babesiosis, anaplasmosis and heartwater; pasture management. Vaccines exist for some diseases in some countries.",
+   "notes": "Resistance develops when products are underdosed or misused. Tick-borne diseases kill quickly once signs appear."
+  },
+  "traditional": {
+   "approach": "Hand-picking ticks (widely practised by Fulani herders); neem (dogonyaro) leaf or seed extracts; wood ash rubbed on the coat; used engine oil, kerosene or petrol smeared on tick sites.",
+   "notes": "Careful hand removal reduces tick burden. Neem shows some repellent effect in studies, but control in cattle is unproven. Ash has no proven effect. Engine oil, kerosene and petrol are harmful — skin burns and poisoning (including lead). Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Hand-picking ticks",
+     "region": "Fulani herds across West Africa",
+     "description": "Herders pull off engorged ticks by hand, especially from the ears, udder and tail.",
+     "evidence": "moderate",
+     "risks": "Reduces tick burden but misses small larvae and nymphs; mouthparts left behind can cause abscesses."
+    },
+    {
+     "name": "Neem (dogonyaro) leaf or seed extract",
+     "region": "Nigeria and the Sahel",
+     "description": "Leaves or seeds are soaked or pounded and the liquid is washed or sprayed onto the coat.",
+     "evidence": "limited",
+     "risks": "Effect is weaker and shorter than labelled acaricides; strength is unknown."
+    },
+    {
+     "name": "Tobacco leaf water",
+     "region": "Reported in West Africa",
+     "description": "Tobacco leaves are soaked in water and the liquid is washed over the coat.",
+     "evidence": "limited",
+     "risks": "Nicotine can poison cattle and the person applying it, especially calves or on broken skin."
+    },
+    {
+     "name": "Used engine oil, kerosene or petrol",
+     "region": "Widespread",
+     "description": "Oil or fuel is smeared on tick-infested areas.",
+     "evidence": "none",
+     "risks": "HARMFUL: skin burns, lead and hydrocarbon poisoning if licked; fire risk; residues in meat and milk."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Never apply engine oil, kerosene or petrol to cattle — HARMFUL.",
+   "Wear gloves when removing ticks and do not crush them with bare hands (Crimean–Congo haemorrhagic fever risk to people).",
+   "Follow the acaricide label and its milk and meat withdrawal period."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Fever, pale or yellow gums, or red/brown urine",
+   "Circling, high-stepping or fits (possible heartwater)",
+   "Widespread scabs and matted hair"
+  ],
+  "focus": [
+   "hide-skin",
+   "dewlap",
+   "spleen",
+   "kidneys"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Check cattle daily in the rainy season (ears, dewlap, udder/scrotum, under the tail, between the legs); remove ticks by grasping close to the skin and pulling steadily; apply a labelled acaricide as directed; isolate and call a vet for any animal with fever, red urine, pale or yellow gums or nervous signs.",
+   "notes": "Wear gloves; destroy removed ticks (fire or acaricide), do not crush them with bare fingers."
+  },
+  "references": [
+   "walker-2003",
+   "alawa-2002",
+   "nwude-ibrahim-1980"
+  ]
+ },
+ {
+  "id": "worms-liver-fluke",
+  "condition": "Internal worms & liver fluke",
+  "modern": {
+   "approach": "Strategic deworming of young stock at the start and end of the rains; flukicides timed to local fluke seasons; faecal egg counts; avoiding wet, snail-infested grazing; rotational grazing.",
+   "notes": "Different drugs kill different worms and fluke stages. Overuse causes resistance. Observe milk and meat withdrawal periods — some flukicides cannot be used in milking cows."
+  },
+  "traditional": {
+   "approach": "Drenches of bitter leaf (Vernonia amygdalina), neem leaves or bark, pawpaw seeds and other local plants; moving herds away from swampy areas during the rains.",
+   "notes": "Some plants show anti-parasite activity in laboratory or small trials, but reliable control in cattle is unproven. Avoiding wet grazing genuinely reduces fluke risk. Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Bitter leaf (Vernonia amygdalina) drench",
+     "region": "Southern and middle-belt Nigeria",
+     "description": "Leaves are squeezed in water and the liquid is drenched.",
+     "evidence": "limited",
+     "risks": "Unknown strength; does not reliably kill worms or fluke; aspiration if drenched carelessly."
+    },
+    {
+     "name": "African mahogany bark (Khaya senegalensis, \"madaci\")",
+     "region": "Northern Nigeria (Hausa and Fulani)",
+     "description": "Bark is soaked or boiled and the bitter liquid is drenched for worms and general ill-thrift.",
+     "evidence": "limited",
+     "risks": "Toxicity at high strength is possible; no proven dosing."
+    },
+    {
+     "name": "Avoiding wet grazing during the rains",
+     "region": "Pastoralist practice across the Sahel",
+     "description": "Herders move cattle away from swampy valleys and flood plains during the rains.",
+     "evidence": "moderate",
+     "risks": "Sound practice that reduces fluke and worm exposure."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Herbal drenches can be toxic in large amounts and carry aspiration risk — drench carefully.",
+   "Do not use dewormers labelled only for other species.",
+   "Check the milk/meat withdrawal period of every dewormer and flukicide."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Bottle jaw (swelling under the jaw)",
+   "Pale gums, weight loss or diarrhoea in several young animals",
+   "Poor growth despite good feed"
+  ],
+  "focus": [
+   "liver",
+   "gallbladder",
+   "abomasum",
+   "small-intestine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Keep calves and young stock on the cleanest, driest grazing; avoid grazing around ponds and swamps (fluke snails); provide good feeding; ask a vet for faecal egg counts and a strategic deworming plan.",
+   "notes": "Bottle jaw, pale gums or rapid weight loss need prompt veterinary attention."
+  },
+  "references": [
+   "nwude-ibrahim-1980",
+   "alawa-2002",
+   "constable-2017"
+  ]
+ },
+ {
+  "id": "trypanosomiasis",
+  "condition": "Trypanosomiasis (sleeping sickness of cattle, \"nagana\")",
+  "modern": {
+   "approach": "Diagnosis by blood smear or test, then vet-prescribed trypanocides (curative e.g. diminazene; protective e.g. isometamidium); tsetse control with insecticide-treated cattle, targets and traps.",
+   "notes": "Drug resistance is widespread where trypanocides are bought and used without diagnosis. Trypanocides have withdrawal periods; follow the label."
+  },
+  "traditional": {
+   "approach": "Seasonal movement away from tsetse zones (transhumance), grazing at times of low fly activity, keeping trypanotolerant breeds (Muturu, N'Dama); herbal drenches and smoke to repel flies.",
+   "notes": "Avoiding tsetse areas and trypanotolerant breeds are effective, well-documented strategies. Herbal drenches have no proven effect on the parasite. Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Transhumance away from tsetse zones",
+     "region": "Fulani pastoralists, Nigeria and the Sahel",
+     "description": "Herds move north in the rains and south only in the dry season when tsetse challenge is lower.",
+     "evidence": "moderate",
+     "risks": "Effective but limited by land conflicts and climate change."
+    },
+    {
+     "name": "Smoke fires around the herd",
+     "region": "Widespread",
+     "description": "Dung or green leaves are burned near night enclosures to repel biting flies.",
+     "evidence": "limited",
+     "risks": "Some fly reduction; fire and smoke-inhalation hazard."
+    },
+    {
+     "name": "Khaya senegalensis bark drenches",
+     "region": "Northern Nigeria",
+     "description": "Bark decoctions are given to sick, thin animals.",
+     "evidence": "limited",
+     "risks": "No proven effect on trypanosomes; delays effective treatment."
+    },
+    {
+     "name": "Keeping trypanotolerant breeds",
+     "region": "Southern Nigeria, Guinea, Côte d'Ivoire",
+     "description": "Muturu, N'Dama and other shorthorns are kept where zebu cannot survive.",
+     "evidence": "strong",
+     "risks": "Tolerance is lost with starvation, overwork or heavy challenge."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Do not repeatedly self-treat with trypanocides bought in markets — resistance and fake drugs are common.",
+   "Observe milk and meat withdrawal periods for trypanocides."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "seeVetIf": [
+   "Weight loss, anaemia (pale gums) and fever in a tsetse area",
+   "Enlarged lymph nodes, watery eyes, dull coat",
+   "Abortion in several cows"
+  ],
+  "focus": [
+   "spleen",
+   "lymph-nodes",
+   "hump",
+   "jugular-vein"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Keep cattle away from tsetse-infested riverine bush; provide good feeding and water; separate animals that are losing weight, have pale gums or swollen lymph nodes and call a vet for a blood test.",
+   "notes": "Buy trypanocides only through a vet or registered pharmacy — fake and under-strength products are common and cause resistance."
+  },
+  "references": [
+   "msd-vet-manual",
+   "woah-diseases",
+   "blench-1999"
+  ]
+ },
+ {
+  "id": "foot-rot",
+  "condition": "Foot rot & lameness",
+  "modern": {
+   "approach": "Clean and examine the foot; vet-prescribed systemic antibiotic for foot rot; hoof trimming and blocks for sole ulcers; footbaths (copper or zinc sulphate) and dry yards for prevention.",
+   "notes": "Early treatment cures most foot rot within days. Lameness with mouth sores in many animals may be FMD (notifiable). Observe withdrawal periods."
+  },
+  "traditional": {
+   "approach": "Packing the cleft with hot ash, mud or cow dung; applying used engine oil or battery acid; firing (hot-iron cauterisation) of the leg or foot.",
+   "notes": "Mud may soothe briefly. Dung adds bacteria. Engine oil, battery acid and firing are harmful — burns, pain and poisoning — and do not treat infection. Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Salt-water foot washing",
+     "region": "Widespread",
+     "description": "Feet are washed with salty water.",
+     "evidence": "limited",
+     "risks": "Cleans the foot; does not treat deep infection."
+    },
+    {
+     "name": "Packing the cleft with ash, mud or dung",
+     "region": "Widespread",
+     "description": "Hot ash, mud or dung is packed between the claws.",
+     "evidence": "none",
+     "risks": "Dung and mud can worsen infection; hot ash can burn."
+    },
+    {
+     "name": "Engine oil, battery acid or hot-iron firing",
+     "region": "Reported widely",
+     "description": "Corrosive liquids are poured on the foot or the leg is burned with a hot iron.",
+     "evidence": "none",
+     "risks": "HARMFUL: severe burns, tissue death, pain; delays effective treatment."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Firing/cauterisation of legs is HARMFUL — it causes severe pain and scarring.",
+   "Never apply engine oil or battery acid to feet.",
+   "Report lameness with drooling in several animals (possible FMD).",
+   "Follow milk and meat withdrawal periods for antibiotics."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "seeVetIf": [
+   "Swelling between or above the claws with a foul smell",
+   "Lameness more than 2 days",
+   "Many animals lame, especially with drooling"
+  ],
+  "focus": [
+   "interdigital-space",
+   "hooves",
+   "digits"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Move the animal to a dry, clean, soft area; wash the foot with clean water and look between the claws for stones, thorns or wire; keep it rested and call a vet, especially if several animals are lame or there are blisters in the mouth (possible FMD).",
+   "notes": "Do not cut deep into the hoof without training."
+  },
+  "references": [
+   "constable-2017",
+   "alawa-2002"
+  ]
+ },
+ {
+  "id": "calf-diarrhoea",
+  "condition": "Diarrhoea in calves (scours)",
+  "modern": {
+   "approach": "Oral rehydration solution (ORS) for calves between milk feeds, continued milk feeding, warmth, and vet treatment (IV fluids, antibiotics only when indicated). Prevent with early colostrum, clean calving areas and navel dipping.",
+   "notes": "Dehydration kills. Some causes (Cryptosporidium, Salmonella) infect people. Antibiotics have withdrawal periods for calves destined for meat."
+  },
+  "traditional": {
+   "approach": "Withholding colostrum or milk (\"first milk is dirty\"); bark or leaf decoctions; charcoal; kanwa (potash) water; burnt grain porridge.",
+   "notes": "Withholding colostrum is HARMFUL and a major cause of calf deaths. Charcoal may bind some toxins but is no substitute for fluids. Other decoctions are unproven. Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Withholding colostrum or milk",
+     "region": "Reported among some pastoralists",
+     "description": "First milk is discarded or calves are kept off milk when scouring.",
+     "evidence": "none",
+     "risks": "HARMFUL: calves without colostrum have no immunity; starving a scouring calf weakens it."
+    },
+    {
+     "name": "Charcoal and burnt grain porridge",
+     "region": "Northern Nigeria",
+     "description": "Ground charcoal or burnt grain is mixed into water or pap and given to the calf.",
+     "evidence": "limited",
+     "risks": "Little proven value; risk of aspiration and of replacing needed milk and fluids."
+    },
+    {
+     "name": "Bark or leaf decoctions (e.g. Guiera senegalensis)",
+     "region": "Sahel and northern Nigeria",
+     "description": "Leaves or bark are boiled and the liquid drenched.",
+     "evidence": "limited",
+     "risks": "Unknown strength and contamination; must not replace fluids and milk."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Discarding or withholding colostrum is HARMFUL — calves need it within hours of birth.",
+   "Do not stop milk for more than a feed; give ORS in addition.",
+   "Wash hands after handling scouring calves (zoonoses)."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Calf weak, cold, not sucking or with sunken eyes",
+   "Blood in the dung",
+   "Several calves scouring"
+  ],
+  "focus": [
+   "small-intestine",
+   "caecum-colon",
+   "abomasum"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Keep feeding milk or letting the calf suck, and give oral rehydration solution between milk feeds (separately); keep the calf warm, dry and in shade; clean the pen; call a vet if the calf cannot stand, will not suck, has a cold mouth or blood in the dung.",
+   "notes": "A home ORS can be made from clean boiled water, salt and sugar while help is arranged, but commercial calf electrolytes are better. Wash hands after handling — some causes infect people."
+  },
+  "references": [
+   "constable-2017",
+   "nwude-ibrahim-1980"
+  ]
+ },
+ {
+  "id": "wounds-myiasis",
+  "condition": "Wounds & maggot infestation (myiasis)",
+  "modern": {
+   "approach": "Clean with clean water or saline, remove maggots, trim dead tissue, apply wound sprays labelled for livestock with fly repellent; vet-prescribed antibiotics for deep wounds; tetanus protection where advised.",
+   "notes": "Check wounds daily in the fly season. Many wound sprays have meat and milk withdrawal periods."
+  },
+  "traditional": {
+   "approach": "Honey; neem leaf paste; wood ash; cow dung or mud; used engine oil, kerosene or petrol poured on to kill maggots; hot-iron cauterisation.",
+   "notes": "Honey has good evidence for wound healing in people and some in animals. Neem may repel flies. Dung and mud cause infection and tetanus. Kerosene, petrol and engine oil burn tissue and can poison. Cauterisation is painful and harmful. Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Honey on wounds",
+     "region": "Widespread",
+     "description": "Clean honey is spread over a cleaned wound.",
+     "evidence": "moderate",
+     "risks": "Honey has evidence for wound healing in other species; attracts flies if not covered."
+    },
+    {
+     "name": "Neem leaf paste",
+     "region": "Nigeria and the Sahel",
+     "description": "Pounded neem leaves are applied to the wound to repel flies.",
+     "evidence": "limited",
+     "risks": "Dirty pastes contaminate wounds."
+    },
+    {
+     "name": "Engine oil, kerosene or petrol to kill maggots",
+     "region": "Widespread",
+     "description": "Fuel or used oil is poured into the wound.",
+     "evidence": "none",
+     "risks": "HARMFUL: chemical burns, poisoning, delayed healing."
+    },
+    {
+     "name": "Hot-iron cauterisation",
+     "region": "Widespread",
+     "description": "The wound edges are burned with a heated iron.",
+     "evidence": "none",
+     "risks": "HARMFUL: pain, deeper tissue death, infection."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Never use kerosene, petrol, engine oil, dung or mud on wounds — HARMFUL.",
+   "Wear gloves; check the wound daily for new maggots.",
+   "Follow milk and meat withdrawal periods for wound sprays and antibiotics."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Deep wounds, wounds near joints, eyes or the udder",
+   "Maggots that keep returning or a foul smell",
+   "Animal stiff, with locked jaw (possible tetanus)"
+  ],
+  "focus": [
+   "hide-skin",
+   "horns",
+   "neck-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Restrain safely, flush the wound with plenty of clean water or saline, remove visible maggots with clean tweezers, cover with a labelled livestock wound spray/fly repellent, and check twice daily; call a vet for deep, large or infected wounds.",
+   "notes": "Keep wounded animals in shade, away from flies; treat castration, dehorning and tick bite wounds promptly."
+  },
+  "references": [
+   "constable-2017",
+   "alawa-2002"
+  ]
+ },
+ {
+  "id": "pinkeye",
+  "condition": "Pinkeye (infectious keratoconjunctivitis)",
+  "modern": {
+   "approach": "Vet-prescribed antibiotic (eye ointment, injection under the eyelid membrane or systemic), eye patches, fly control and isolation of affected animals.",
+   "notes": "Treat early to prevent ulcers and permanent scarring. Observe withdrawal periods."
+  },
+  "traditional": {
+   "approach": "Blowing salt, crushed herbs, chewed tobacco, kanwa (potash), sugar or ash into the eye; washing with urine; cauterising around the eye.",
+   "notes": "These are HARMFUL: they cause pain, ulceration and blindness. Washing gently with clean, cooled boiled water is harmless while awaiting treatment. Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Blowing salt, sugar, ash, kanwa or crushed herbs into the eye",
+     "region": "Widespread in Nigeria",
+     "description": "Powders are blown or rubbed into the affected eye.",
+     "evidence": "none",
+     "risks": "HARMFUL: abrasive and caustic — worsens corneal ulcers and can cause blindness."
+    },
+    {
+     "name": "Chewed tobacco or kola nut juice spat into the eye",
+     "region": "Reported in West Africa",
+     "description": "Chewed material is spat into the eye.",
+     "evidence": "none",
+     "risks": "HARMFUL: irritant and contaminated with mouth bacteria."
+    },
+    {
+     "name": "Shading and fly control",
+     "region": "Widespread",
+     "description": "Animals are kept under trees or shelters; smoke is used against flies.",
+     "evidence": "moderate",
+     "risks": "Helpful supportive measure."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Never put salt, tobacco, powders, urine or chemicals into the eye.",
+   "Isolate affected animals — pinkeye spreads via flies."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "seeVetIf": [
+   "Cloudy, white or blue eye",
+   "Eye ulcer or bulging eye",
+   "Several animals affected"
+  ],
+  "focus": [
+   "eyes"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Keep the animal in shade, away from dust and flies; gently clean discharge with clean water and a fresh cloth; separate affected animals; call a vet early — eye ulcers can rupture within days.",
+   "notes": "Do not put anything into the eye except vet-prescribed treatment."
+  },
+  "references": [
+   "constable-2017",
+   "alawa-2002"
+  ]
+ },
+ {
+  "id": "retained-placenta",
+  "condition": "Retained afterbirth (placenta)",
+  "modern": {
+   "approach": "Leave the afterbirth in place unless the cow is sick; trim hanging membranes to prevent soiling; vet treatment (antibiotics, anti-inflammatories) if fever or uterine infection develops; investigate causes (difficult calving, twins, mineral deficiency, brucellosis).",
+   "notes": "Manual removal is no longer recommended. Antibiotics carry milk withdrawal periods."
+  },
+  "traditional": {
+   "approach": "Tying a stone or weight to the hanging membranes; pulling manually; herbal drenches (e.g. okra, local leaves) given to \"push out\" the afterbirth.",
+   "notes": "Weights and pulling are HARMFUL — they can tear the uterus or cause prolapse and bleeding. Herbal drenches are unproven. Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Tying a weight to the membranes",
+     "region": "Widespread",
+     "description": "A stone or bottle is tied to the hanging membranes to pull them out.",
+     "evidence": "none",
+     "risks": "HARMFUL: can tear the uterus, cause bleeding or turn the uterus inside out (prolapse)."
+    },
+    {
+     "name": "Manual pulling",
+     "region": "Widespread",
+     "description": "The afterbirth is pulled out by hand.",
+     "evidence": "none",
+     "risks": "HARMFUL when forced: damages the uterus and spreads infection; brucellosis risk to the person."
+    },
+    {
+     "name": "Herbal drenches",
+     "region": "Nigeria (various plants)",
+     "description": "Decoctions of local plants are drenched to \"push out\" the afterbirth.",
+     "evidence": "none",
+     "risks": "No proven effect; aspiration risk; delays care."
+    }
+   ]
+  },
+  "safetyFlags": [
+   "Never tie weights to the afterbirth or pull it out — HARMFUL.",
+   "Wear gloves — brucellosis spreads to people via birth fluids.",
+   "Bury or burn the afterbirth; keep dogs away.",
+   "Discard milk for the full withdrawal period after treatment."
+  ],
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "none"
+  },
+  "seeVetIf": [
+   "Afterbirth not passed after 24 hours and the cow has a fever, is off feed or has a smelly discharge",
+   "Uterus protruding (prolapse)",
+   "Several abortions or retained afterbirths in the herd"
+  ],
+  "focus": [
+   "uterus-ovaries"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Do not pull the afterbirth. Trim hanging membranes to hock height so the cow does not step on them, keep her clean and in a clean area, take her temperature daily and check appetite and milk; call a vet if the membranes are still there after 24 hours, or immediately if she is dull, off feed or has a fever or foul discharge.",
+   "notes": "Wear gloves: afterbirths can carry brucellosis. Bury or burn the afterbirth away from other animals and dogs."
+  },
+  "references": [
+   "constable-2017",
+   "nwude-ibrahim-1980"
+  ]
+ },
+ {
+  "id": "cbpp",
+  "condition": "Contagious bovine pleuropneumonia (CBPP) — NOTIFIABLE",
+  "modern": {
+   "approach": "Report to the state veterinary service. Control is by herd quarantine, movement control, vaccination of the herd and area, and slaughter policies set by the authorities. Antibiotic treatment is only done under veterinary direction because it can create carriers.",
+   "notes": "Annual vaccination is the main prevention in endemic areas such as Nigeria."
+  },
+  "home": {
+   "approach": "Separate coughing or breathing-difficulty animals from the herd, keep them in shade with water, stop all sales and movements, and call the vet or state veterinary office.",
+   "notes": "Do not share watering points or grazing with other herds while waiting."
+  },
+  "traditional": {
+   "approach": "Pastoralists historically isolated sick animals and practised \"inoculation\" by placing lung tissue from dead cattle into a cut in the nose or tail.",
+   "notes": "Isolation is sound. The traditional inoculation provides some immunity but spreads disease and causes severe local reactions; modern vaccines replaced it. Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Isolating sick animals",
+     "region": "Fulani and other pastoralists",
+     "description": "Coughing animals are herded and watered separately.",
+     "evidence": "moderate",
+     "risks": "Helpful but does not stop carriers."
+    },
+    {
+     "name": "Lung-tissue inoculation (traditional vaccination)",
+     "region": "West and Central African pastoralists (historical)",
+     "description": "Material from an infected lung is placed in a cut on the bridge of the nose or tail.",
+     "evidence": "limited",
+     "risks": "HARMFUL in current practice: spreads infection, causes tail/nose necrosis; replaced by safe vaccines."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "NOTIFIABLE disease — legally must be reported to the veterinary authorities (Animal Diseases (Control) Act).",
+   "Do not sell or move animals from an affected herd.",
+   "Antibiotics used without veterinary direction can create carrier animals; observe withdrawal periods for meat and milk."
+  ],
+  "seeVetIf": [
+   "Any cattle coughing with fast or painful breathing",
+   "Deaths with chest lesions at slaughter",
+   "Animals standing with elbows out and head stretched forward"
+  ],
+  "focus": [
+   "lungs",
+   "trachea"
+  ],
+  "references": [
+   "woah-diseases",
+   "constable-2017",
+   "nigeria-adca"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "foot-and-mouth",
+  "condition": "Foot-and-mouth disease (FMD) — NOTIFIABLE",
+  "modern": {
+   "approach": "Report suspected cases. Supportive care under veterinary direction: soft feed and water, mouth and foot wound care, anti-inflammatories and treatment of secondary infection. Vaccination with matched vaccines where available; strict movement control.",
+   "notes": "Recovered animals may carry the virus; milk and production losses can last months."
+  },
+  "home": {
+   "approach": "Isolate affected animals, give soft feed (fresh grass, wet bran) and plenty of clean water; keep feet clean and dry; stop all movement and visits; disinfect boots and equipment; call the vet.",
+   "notes": "Young calves can die suddenly from heart damage — keep them quiet."
+  },
+  "traditional": {
+   "approach": "Washing mouth lesions with salty or herbal water; applying honey or shea butter to sores; smearing hot ash or dung on feet.",
+   "notes": "Gentle cleaning and soft feed help. Hot ash, dung or corrosives on lesions worsen them. Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Salt-water or herbal mouth washes",
+     "region": "Northern Nigeria",
+     "description": "The mouth is rinsed with salty water or leaf infusions.",
+     "evidence": "limited",
+     "risks": "Strong salt solutions are painful on raw ulcers."
+    },
+    {
+     "name": "Honey on mouth sores",
+     "region": "Widespread",
+     "description": "Honey is smeared on the gums and tongue.",
+     "evidence": "limited",
+     "risks": "Generally safe; attracts flies to foot lesions if used there."
+    },
+    {
+     "name": "Hot ash, dung or engine oil on feet",
+     "region": "Reported widely",
+     "description": "Materials are packed onto foot lesions.",
+     "evidence": "none",
+     "risks": "HARMFUL: burns and contamination of open wounds."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "NOTIFIABLE disease — report to the state veterinary service immediately.",
+   "Spreads on clothes, vehicles, milk and people — stop visits and movements.",
+   "Any medicines used carry meat and milk withdrawal periods."
+  ],
+  "seeVetIf": [
+   "Drooling, lip-smacking, blisters in the mouth or between the claws",
+   "Several animals suddenly lame",
+   "Sudden deaths of young calves"
+  ],
+  "focus": [
+   "teeth-dental-pad",
+   "hooves",
+   "interdigital-space",
+   "teats"
+  ],
+  "references": [
+   "woah-diseases",
+   "constable-2017",
+   "nigeria-adca"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "lumpy-skin-disease",
+  "condition": "Lumpy skin disease — NOTIFIABLE",
+  "modern": {
+   "approach": "Report suspected cases. Vets treat secondary infection and pain, protect wounds from flies and advise ring vaccination and insect control.",
+   "notes": "Vaccination is the main control measure."
+  },
+  "home": {
+   "approach": "Isolate affected animals under insect netting or in a shaded pen, give water and good feed, clean ulcerated nodules gently and protect them from flies; call the vet.",
+   "notes": "Milk from sick cows should be boiled or discarded as advised."
+  },
+  "traditional": {
+   "approach": "Herbal washes and shea butter on skin nodules; branding or burning nodules.",
+   "notes": "Gentle washes may soothe; burning is harmful. Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Neem or other leaf washes",
+     "region": "Nigeria and the Sahel",
+     "description": "The skin is washed with leaf infusions to soothe lesions and repel flies.",
+     "evidence": "limited",
+     "risks": "Low risk if clean; no antiviral effect."
+    },
+    {
+     "name": "Burning or cutting nodules",
+     "region": "Reported",
+     "description": "Nodules are burned with a hot iron or cut open.",
+     "evidence": "none",
+     "risks": "HARMFUL: opens wounds to flies and infection."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "NOTIFIABLE — report to the veterinary authorities.",
+   "Biting insects spread it: control flies and mosquitoes.",
+   "Observe meat and milk withdrawal periods for any treatment."
+  ],
+  "seeVetIf": [
+   "Firm lumps appearing over the skin with fever",
+   "Swollen legs or lymph nodes",
+   "Breathing difficulty"
+  ],
+  "focus": [
+   "hide-skin",
+   "lymph-nodes"
+  ],
+  "references": [
+   "woah-diseases",
+   "constable-2017"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "dermatophilosis",
+  "condition": "Dermatophilosis (streptothricosis, \"kirchi\")",
+  "modern": {
+   "approach": "Vet-prescribed systemic antibiotics, gentle removal and safe disposal of crusts, strict tick control (especially Amblyomma), shelter from heavy rain.",
+   "notes": "Severe cases in exotic and crossbred cattle can be fatal."
+  },
+  "home": {
+   "approach": "Keep the animal dry under shelter during rain, control ticks, gently soften and remove crusts with clean water and burn them; call a vet for widespread lesions.",
+   "notes": "Wear gloves — it occasionally infects people."
+  },
+  "traditional": {
+   "approach": "Shea butter, neem oil or other plant oils applied to lesions; washing with herbal infusions; burning lesions.",
+   "notes": "Oils may soften crusts; burning is harmful. Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Shea butter or neem oil on crusts",
+     "region": "Northern Nigeria",
+     "description": "Oil or butter is rubbed into crusted areas to soften them.",
+     "evidence": "limited",
+     "risks": "Messy oils can trap dirt; does not treat the infection."
+    },
+    {
+     "name": "Burning lesions",
+     "region": "Reported",
+     "description": "Lesions are burned with a hot iron or flaming grass.",
+     "evidence": "none",
+     "risks": "HARMFUL: burns and spreads infection."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Antibiotics carry meat and milk withdrawal periods.",
+   "Can infect people — wear gloves."
+  ],
+  "seeVetIf": [
+   "Crusts over large areas of the body",
+   "Weight loss or the animal is going down",
+   "Lesions on the udder preventing suckling/milking"
+  ],
+  "focus": [
+   "hide-skin",
+   "dewlap",
+   "hump"
+  ],
+  "references": [
+   "constable-2017",
+   "walker-2003"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "milk-fever",
+  "condition": "Milk fever (low blood calcium) after calving",
+  "modern": {
+   "approach": "Emergency calcium treatment by a vet, followed by oral calcium; prop the cow up on her chest; prevent with correct dry-cow diets.",
+   "notes": "Wrongly given intravenous calcium can stop the heart — leave it to a vet."
+  },
+  "home": {
+   "approach": "Prop the cow on her chest (use straw bales or sacks) with her head up to prevent bloat and choking; keep her in shade with water; do not drench a cow that cannot swallow; call a vet immediately.",
+   "notes": "Roll her to the other side every few hours if she cannot rise, to protect her legs."
+  },
+  "traditional": {
+   "approach": "Drenching with potash (kanwa) water, oils or herbal mixtures; beating or using fire to make the cow rise.",
+   "notes": "Drenching a down cow is dangerous; beating is cruel and useless. Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Drenching a down cow",
+     "region": "Widespread",
+     "description": "Liquids are poured into the mouth of a cow that cannot stand.",
+     "evidence": "none",
+     "risks": "HARMFUL: cows with milk fever cannot swallow properly — high risk of choking and fatal pneumonia."
+    },
+    {
+     "name": "Beating, tail-twisting or fire to make her rise",
+     "region": "Reported",
+     "description": "Pain is used to force the cow to stand.",
+     "evidence": "none",
+     "risks": "HARMFUL and cruel: causes injury; does not correct calcium."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "Emergency: cows can die within hours.",
+   "Never drench a cow that is down or cannot swallow.",
+   "Calcium products may carry milk withdrawal periods — check labels."
+  ],
+  "seeVetIf": [
+   "A cow that is wobbly, trembling or down within 3 days of calving",
+   "Cold ears and a cow lying with her head turned to her flank",
+   "Bloat in a down cow"
+  ],
+  "focus": [
+   "heart",
+   "rumen",
+   "hindquarter-muscles"
+  ],
+  "references": [
+   "constable-2017",
+   "nrc-dairy-2001"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "hardware-plastic",
+  "condition": "Swallowed wire, nails or plastic (hardware disease and rumen impaction)",
+  "modern": {
+   "approach": "Veterinary examination; magnets placed in the reticulum, antibiotics and rest; surgery (rumenotomy) to remove plastics or metal in selected cases.",
+   "notes": "Plastic bags from refuse dumps are a major cause in urban and peri-urban Nigerian cattle."
+  },
+  "home": {
+   "approach": "Keep the animal quiet and confined, on soft feed and water; prevent access to refuse dumps and wire; call a vet if appetite or milk drop suddenly or the animal grunts when moving.",
+   "notes": "Prevention: clean feed troughs, remove wire and nails from fences and feed areas, do not graze rubbish dumps."
+  },
+  "traditional": {
+   "approach": "Drenching oils or potash to \"push out\" swallowed objects; keeping the animal tied with its front end raised.",
+   "notes": "Front-end elevation is a recognised supportive measure; drenches do not remove metal or plastic. Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Front-end elevation",
+     "region": "Widespread",
+     "description": "The animal is kept standing with its front feet higher than its hind feet.",
+     "evidence": "limited",
+     "risks": "Low risk supportive measure."
+    },
+    {
+     "name": "Oil or kanwa drenches",
+     "region": "Northern Nigeria",
+     "description": "Oil or potash water is drenched to clear the stomach.",
+     "evidence": "none",
+     "risks": "Does not remove objects; aspiration and alkali-burn risk."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "Sharp objects can pierce the heart — do not force the animal to work.",
+   "Antibiotics carry meat and milk withdrawal periods."
+  ],
+  "seeVetIf": [
+   "Sudden drop in appetite and milk with an arched back",
+   "Grunting when lying down or walking downhill",
+   "Swelling of the brisket or bulging jugular veins"
+  ],
+  "focus": [
+   "reticulum",
+   "rumen",
+   "diaphragm",
+   "heart"
+  ],
+  "references": [
+   "constable-2017"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "pneumonia",
+  "condition": "Pneumonia and shipping fever",
+  "modern": {
+   "approach": "Veterinary examination, vet-prescribed antibiotics and anti-inflammatories, good ventilation and nursing; reduce transport and market stress; vaccines in some systems.",
+   "notes": "Rule out CBPP (notifiable) in Nigeria."
+  },
+  "home": {
+   "approach": "Move the animal to a shaded, well-ventilated, dust-free place with water and fresh feed; avoid driving or transporting it; take its temperature and call a vet.",
+   "notes": "Isolate coughing animals until a vet has ruled out CBPP and tuberculosis."
+  },
+  "traditional": {
+   "approach": "Smoke inhalation from burning herbs; herbal drenches; branding the chest.",
+   "notes": "Smoke irritates diseased lungs; branding is harmful. Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Herbal smoke inhalation",
+     "region": "Reported in northern Nigeria",
+     "description": "Herbs are burned under the animal's nose.",
+     "evidence": "none",
+     "risks": "HARMFUL to inflamed lungs; fire risk."
+    },
+    {
+     "name": "Chest branding / firing",
+     "region": "Reported",
+     "description": "A hot iron is applied to the chest wall.",
+     "evidence": "none",
+     "risks": "HARMFUL: burns, pain and infection; no benefit."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "Possible CBPP or tuberculosis — both notifiable; TB is zoonotic.",
+   "Antibiotics carry meat and milk withdrawal periods."
+  ],
+  "seeVetIf": [
+   "Fever with cough or nasal discharge",
+   "Fast, laboured or open-mouth breathing",
+   "Several animals coughing after transport or market"
+  ],
+  "focus": [
+   "lungs",
+   "trachea"
+  ],
+  "references": [
+   "constable-2017",
+   "woah-diseases"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "heat-stress",
+  "condition": "Heat stress (especially exotic and crossbred dairy cattle)",
+  "modern": {
+   "approach": "Shade, fans, sprinklers or wetting followed by air movement; cool clean water; feed in the cool of the day; vet treatment for collapse.",
+   "notes": "Holstein, Jersey and high-grade crossbreds suffer far more than zebu in Nigerian heat."
+  },
+  "home": {
+   "approach": "Move the animal into shade, pour cool (not ice-cold) water over the neck, back and legs and fan it; offer water; do not drive or handle cattle in the midday heat.",
+   "notes": "Panting with the mouth open and tongue out is an emergency — call a vet."
+  },
+  "traditional": {
+   "approach": "Grazing early morning and evening; resting under trees; splashing water.",
+   "notes": "These are sound practices. Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Night and early-morning grazing",
+     "region": "Pastoralists across the Sahel",
+     "description": "Herds graze from dawn and again in the evening, resting in shade at midday.",
+     "evidence": "strong",
+     "risks": "Exposes herders to security risks at night."
+    },
+    {
+     "name": "Splashing water on cattle",
+     "region": "Widespread",
+     "description": "Water is splashed over the back and legs at watering points.",
+     "evidence": "moderate",
+     "risks": "Safe; most effective with air movement."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "safetyFlags": [
+   "Do not use ice-cold water on a collapsed animal.",
+   "Do not transport cattle in the heat of the day."
+  ],
+  "seeVetIf": [
+   "Open-mouth breathing or drooling in heat",
+   "Staggering or collapse",
+   "Rectal temperature above 40.5 °C"
+  ],
+  "focus": [
+   "lungs",
+   "heart",
+   "hide-skin"
+  ],
+  "references": [
+   "constable-2017",
+   "nrc-dairy-2001"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "sudden-death",
+  "condition": "Sudden death (anthrax, blackleg) — anthrax NOTIFIABLE",
+  "modern": {
+   "approach": "Do not open the carcass. A vet takes a blood smear to rule out anthrax, arranges safe disposal, treats and vaccinates in-contact cattle.",
+   "notes": "Annual anthrax and blackleg vaccination prevents most cases."
+  },
+  "home": {
+   "approach": "Keep people, dogs and other animals away from the carcass; do not cut, skin, butcher, eat or sell it; cover it and call a vet or the state veterinary office immediately.",
+   "notes": "Wash hands and boots after any contact."
+  },
+  "traditional": {
+   "approach": "Butchering and sharing meat from animals that died suddenly (\"to avoid waste\"); burning carcasses.",
+   "notes": "Eating or selling carcasses of animals that died suddenly causes human anthrax deaths. Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Butchering animals found dead",
+     "region": "Widespread",
+     "description": "The carcass is skinned and the meat eaten or sold.",
+     "evidence": "none",
+     "risks": "HARMFUL and potentially fatal: spreads anthrax spores to people and soil for decades."
+    },
+    {
+     "name": "Burning the carcass",
+     "region": "Widespread",
+     "description": "The carcass is burned whole.",
+     "evidence": "moderate",
+     "risks": "Acceptable when complete and approved by the vet; partial burning spreads spores."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "NOTIFIABLE: anthrax must be reported — it kills people.",
+   "Never open, skin, eat or sell an animal that died suddenly.",
+   "Treated or vaccinated in-contact animals carry meat and milk withdrawal periods."
+  ],
+  "seeVetIf": [
+   "Any unexplained sudden death",
+   "Dark unclotted blood from body openings",
+   "Young cattle with crackling swellings of a leg or neck"
+  ],
+  "focus": [
+   "spleen",
+   "hindquarter-muscles",
+   "lymph-nodes"
+  ],
+  "references": [
+   "woah-diseases",
+   "constable-2017",
+   "nigeria-adca"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "plant-chemical-poisoning",
+  "condition": "Poisoning (urea, pesticides, poisonous plants, cyanide)",
+  "modern": {
+   "approach": "Emergency veterinary treatment depending on the poison (antidotes exist for some, e.g. organophosphates, cyanide, nitrate); remove the source; supportive care.",
+   "notes": "Bring the product label or a sample of the plant to the vet."
+  },
+  "home": {
+   "approach": "Remove all animals from the source immediately; wash pesticides off the skin with water and soap (wear gloves); keep the animal calm and in shade; call a vet.",
+   "notes": "Do not drench unknown remedies — a poisoned animal often cannot swallow safely."
+  },
+  "traditional": {
+   "approach": "Drenching milk, oil, potash or charcoal; bleeding the animal.",
+   "notes": "Activated charcoal is used by vets for some poisons; bleeding is harmful. Traditional practices are listed for information only and are not a replacement for veterinary diagnosis and treatment.",
+   "practices": [
+    {
+     "name": "Drenching milk or oil",
+     "region": "Widespread",
+     "description": "Milk or oil is poured into the mouth.",
+     "evidence": "none",
+     "risks": "Can increase absorption of some poisons; aspiration risk."
+    },
+    {
+     "name": "Charcoal",
+     "region": "Widespread",
+     "description": "Ground charcoal in water is drenched.",
+     "evidence": "limited",
+     "risks": "Household charcoal is much weaker than activated charcoal; drench only if the animal swallows normally."
+    },
+    {
+     "name": "Bleeding (cutting a vein)",
+     "region": "Reported",
+     "description": "A vein is cut to \"let out the poison\".",
+     "evidence": "none",
+     "risks": "HARMFUL: blood loss and infection; no benefit."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "Wear gloves when handling pesticide-contaminated animals.",
+   "Animals treated for poisoning may have long meat and milk withdrawal periods — ask the vet.",
+   "Store fertiliser, pesticides and dips locked away."
+  ],
+  "seeVetIf": [
+   "Drooling, trembling, staggering or convulsions",
+   "Sudden bloat after eating fertiliser or new feed",
+   "Several animals sick at once after grazing a new area"
+  ],
+  "focus": [
+   "rumen",
+   "liver",
+   "brain"
+  ],
+  "references": [
+   "constable-2017",
+   "nwude-ibrahim-1980"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

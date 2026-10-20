@@ -1,0 +1,373 @@
+[
+ {
+  "id": "gi-stasis",
+  "condition": "GI stasis (gut slowdown, not eating, few or no droppings)",
+  "modern": {
+   "approach": "Same-day vet visit: examination and often X-rays to rule out blockage, pain relief, fluids, and syringe feeding of a high-fibre recovery food. Gut stimulants only once a blockage has been ruled out.",
+   "notes": "Stasis is usually triggered by pain, stress, dental disease or low-fibre diets; the trigger must also be treated."
+  },
+  "traditional": {
+   "approach": "Offering fresh grass and favourite greens, gentle exercise, and belly massage. Some keepers give palm oil, vegetable oil, castor oil or pineapple/pawpaw juice.",
+   "notes": "Fresh greens and exercise are sensible support while you arrange veterinary care. Massage can harm a rabbit with a blockage. Oils, laxatives and fruit juices are not effective and can be dangerous."
+  },
+  "safetyFlags": [
+   "No droppings for 12 hours or not eating is an emergency — do not wait to see if home measures work.",
+   "Never massage a tight, swollen belly. Do not give castor oil, laxatives, liquid paraffin or palm oil.",
+   "Rabbits cannot vomit — never try to make them sick."
+  ],
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Not eating or no droppings for 12 hours",
+   "Swollen, tight or painful belly",
+   "Hunched posture, tooth grinding or cold ears"
+  ],
+  "focus": [
+   "stomach",
+   "small-intestine",
+   "caecum",
+   "colon"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "ear-mites",
+  "condition": "Ear mites / ear canker (Psoroptes cuniculi)",
+  "modern": {
+   "approach": "Vet-prescribed anti-parasitic treatment (commonly ivermectin or selamectin), usually repeated, treating all in-contact rabbits; pain relief; clean and disinfect cages.",
+   "notes": "Crusts soften and fall away as mites die — they should not be picked off. Ivermectin and similar drugs have meat withdrawal periods in meat rabbits; follow your vet's advice."
+  },
+  "traditional": {
+   "approach": "Dropping vegetable, groundnut or palm-kernel oil into the ears to soften crusts. In some places kerosene, used engine oil or insecticide is poured into ears.",
+   "notes": "Plain vegetable oil may soften crusts and smother some mites, but it does not reliably clear an infestation. Kerosene, engine oil and insecticides are toxic and cause burns."
+  },
+  "safetyFlags": [
+   "Never put kerosene, petrol, used engine oil or insecticides in the ears.",
+   "Never use fipronil (e.g. Frontline) on rabbits — it can be fatal.",
+   "Do not peel crusts off — painful and causes bleeding."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Crusts in the ears or constant head shaking",
+   "Head tilt or loss of balance",
+   "Rabbit off food or losing weight"
+  ],
+  "focus": [
+   "ear-pinna",
+   "ear-canal"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "mange-fur-mites",
+  "condition": "Mange & fur mites (Sarcoptes, Notoedres, Cheyletiella)",
+  "modern": {
+   "approach": "Vet diagnosis (skin scrape or tape test) and anti-parasitic treatment such as ivermectin or selamectin; treat all in-contact rabbits; clean housing and bedding.",
+   "notes": "Sarcoptic mange and Cheyletiella can spread to people — wash hands. Observe meat withdrawal periods for treated meat rabbits."
+  },
+  "traditional": {
+   "approach": "Neem (dogonyaro) leaf washes or oil, sulphur ointments, and in some places used engine oil, kerosene, Dettol or insecticide sprays.",
+   "notes": "Sulphur-based preparations have some veterinary use under guidance; neem has some anti-parasitic activity in studies but limited evidence in rabbits. Engine oil, kerosene and insecticide sprays are harmful."
+  },
+  "safetyFlags": [
+   "Never apply used engine oil, kerosene, petrol or insecticide sprays to rabbits.",
+   "Never use fipronil or organophosphate dips — they can kill rabbits.",
+   "Do not bathe or dip rabbits."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Crusts on the nose, lips, ears or feet",
+   "Bald patches or heavy dandruff",
+   "Itchy skin in people handling the rabbits"
+  ],
+  "focus": [
+   "skin-fur",
+   "ear-pinna",
+   "claws"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "coccidiosis",
+  "condition": "Coccidiosis (intestinal and liver)",
+  "modern": {
+   "approach": "Vet-confirmed diagnosis (faecal test or post-mortem) and anticoccidial treatment such as toltrazuril or sulfonamides; coccidiostats in feed for prevention on farms; strict hygiene.",
+   "notes": "Young rabbits around weaning are most affected. All anticoccidials used in meat rabbits have meat withdrawal periods that must be followed."
+  },
+  "traditional": {
+   "approach": "Bitter leaf (Vernonia amygdalina), neem leaves, garlic or pawpaw leaves added to feed or water.",
+   "notes": "Some laboratory and small farm studies show anticoccidial activity, but results are inconsistent and these are not proven to control outbreaks. Good hygiene is the most important traditional practice."
+  },
+  "safetyFlags": [
+   "Herbs do not replace veterinary diagnosis and treatment during an outbreak.",
+   "Never use poultry anticoccidials or antibiotics in rabbits without veterinary advice — some are toxic to rabbits.",
+   "Respect withdrawal periods before selling or eating treated rabbits."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Diarrhoea, pot belly or poor growth in young rabbits",
+   "Any deaths in the rabbitry",
+   "Rabbits off their food"
+  ],
+  "focus": [
+   "small-intestine",
+   "caecum",
+   "liver",
+   "gallbladder"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "snuffles",
+  "condition": "Snuffles (Pasteurella and other respiratory infections)",
+  "modern": {
+   "approach": "Vet examination, antibiotics that are safe for rabbits (e.g. enrofloxacin, marbofloxacin or trimethoprim-sulfa as chosen by the vet), sometimes culture and nebulisation; improve ventilation and reduce ammonia and stress.",
+   "notes": "Many rabbits remain carriers. On farms, persistent cases may need to be separated or culled to protect the herd. Observe meat withdrawal periods after treatment."
+  },
+  "traditional": {
+   "approach": "Steam inhalation, herbal smoke, or rubbing mentholated balms on the nose; feeding garlic or ginger.",
+   "notes": "Plain humid air may help loosen mucus, but menthol, camphor and smoke irritate rabbit airways. There is no good evidence garlic or ginger treats Pasteurella."
+  },
+  "safetyFlags": [
+   "Never use menthol or camphor rubs, essential oils or smoke on rabbits.",
+   "Oral amoxicillin, ampicillin, clindamycin and lincomycin can cause fatal gut disease in rabbits.",
+   "Isolate sneezing rabbits from the rest."
+  ],
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "none"
+  },
+  "seeVetIf": [
+   "Thick nasal discharge or eye discharge",
+   "Breathing with the mouth open — emergency",
+   "Head tilt, not eating or weight loss"
+  ],
+  "focus": [
+   "nasal-cavity",
+   "nasolacrimal-duct",
+   "lungs",
+   "trachea"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "dental-overgrowth",
+  "condition": "Overgrown teeth (malocclusion)",
+  "modern": {
+   "approach": "Vet examination including cheek teeth; incisors trimmed with a dental burr; cheek-tooth spurs removed under sedation or anaesthesia; X-rays for roots; extraction of incisors in persistent cases. Change to a hay-based diet.",
+   "notes": "Many rabbits need lifelong regular dental checks. Inherited cases should not be bred from."
+  },
+  "traditional": {
+   "approach": "Clipping teeth with nail clippers, pliers or cutters, or filing them; offering hard sticks and branches to chew.",
+   "notes": "Clipping splits teeth, exposes the nerve and leads to infection and abscesses. Safe branches provide enrichment and some incisor wear but do not fix malocclusion or wear the cheek teeth enough."
+  },
+  "safetyFlags": [
+   "Never clip or cut teeth with clippers or pliers.",
+   "Do not force the mouth open or file teeth on a struggling rabbit — spinal injuries can result."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "seeVetIf": [
+   "Teeth too long, curling or not meeting",
+   "Drooling, wet chin or dropping food",
+   "Facial swelling or eye discharge"
+  ],
+  "focus": [
+   "incisors",
+   "peg-teeth",
+   "cheek-teeth",
+   "mandible"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "diarrhoea",
+  "condition": "Diarrhoea and soft droppings",
+  "modern": {
+   "approach": "First tell apart true watery diarrhoea (serious) from uneaten caecotrophs (diet problem). Watery diarrhoea needs a vet: fluids, warmth, faecal testing for coccidia, and safe treatment. For soft caecotrophs, cut pellets and treats and increase hay.",
+   "notes": "Young rabbits with diarrhoea can die within a day. Enterotoxaemia is often triggered by diet shocks or unsuitable antibiotics."
+  },
+  "traditional": {
+   "approach": "Stopping greens and feeding only hay and water; guava leaves; charcoal; oral rehydration solution.",
+   "notes": "Feeding hay and water is sensible for soft caecotrophs. Guava leaf and charcoal have limited evidence and charcoal can interfere with other treatments. Oral rehydration may help but does not replace veterinary care."
+  },
+  "safetyFlags": [
+   "Never give oral amoxicillin, ampicillin, clindamycin or lincomycin — they can cause fatal enterotoxaemia in rabbits.",
+   "Watery diarrhoea is an emergency, especially in young rabbits.",
+   "Do not starve the rabbit."
+  ],
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Watery diarrhoea",
+   "Diarrhoea in kits or weaners",
+   "Bloated belly, cold ears or lethargy"
+  ],
+  "focus": [
+   "caecum",
+   "colon",
+   "small-intestine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "sore-hocks",
+  "condition": "Sore hocks (pododermatitis)",
+  "modern": {
+   "approach": "Vet assessment (X-rays if deep), pain relief, cleaning and padded dressings, antibiotics if infected; solid, soft, dry flooring and weight loss if overweight.",
+   "notes": "Mild cases improve with flooring changes alone; deep infections can reach tendon and bone and need long treatment."
+  },
+  "traditional": {
+   "approach": "Applying shea butter, palm oil, honey or herbal pastes; lining cages with sacks.",
+   "notes": "Medical-grade honey has wound-healing evidence, but kitchen honey and greasy pastes attract dirt and flies. Providing soft, dry floors is the most useful traditional measure."
+  },
+  "safetyFlags": [
+   "Do not apply salt, ash, kerosene or chemicals to sores.",
+   "Wet sacks or soiled bedding make sore hocks worse.",
+   "Over-tight bandages can cut off blood supply."
+  ],
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Open, bleeding or scabbed sores",
+   "Swelling or pus",
+   "Limping or reluctance to move"
+  ],
+  "focus": [
+   "feet-hocks",
+   "hindfoot",
+   "calf-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "heat-stroke",
+  "condition": "Heat stress / heat stroke",
+  "modern": {
+   "approach": "Move to a cool, shaded, airy place; dampen the ears and fur with cool (not ice-cold) water; use a fan; offer water; go to a vet for fluids and monitoring.",
+   "notes": "Rabbits cannot sweat and pant poorly; temperatures above about 28–30 °C, humidity and poor ventilation are dangerous. Signs: panting, wet nose, red hot ears, weakness, convulsions."
+  },
+  "traditional": {
+   "approach": "Wet sacks over hutches, clay pots or frozen water bottles in cages, shading with leaves and planting trees, cooling ears with water.",
+   "notes": "These evaporative and shading methods are sound and widely used for prevention. Plunging a rabbit into cold water or using ice is harmful."
+  },
+  "safetyFlags": [
+   "Never immerse a rabbit in cold water or use ice — it can cause shock.",
+   "Heat stroke can kill in under an hour; cool and transport at the same time."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "seeVetIf": [
+   "Panting, open-mouth breathing or drooling",
+   "Weakness, collapse or convulsions",
+   "Not improving within 15–20 minutes of cooling"
+  ],
+  "focus": [
+   "ear-pinna",
+   "marginal-ear-vein",
+   "lungs",
+   "heart"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "fly-strike",
+  "condition": "Fly strike (maggots)",
+  "modern": {
+   "approach": "Emergency vet care: clipping and removing all maggots, pain relief, fluids, antibiotics and treatment to kill remaining larvae; treat the cause (dirty bottom, obesity, dental disease). Preventive products (e.g. cyromazine) where available.",
+   "notes": "Fly strike progresses within hours. Check bottoms twice daily in warm weather."
+  },
+  "traditional": {
+   "approach": "Pouring kerosene, petrol, engine oil, salt or insecticide onto wounds to kill maggots; tobacco pastes.",
+   "notes": "These are harmful: they burn damaged tissue, are absorbed and poison the rabbit, and do not remove maggots already under the skin."
+  },
+  "safetyFlags": [
+   "Never pour kerosene, petrol, engine oil or insecticide on a rabbit.",
+   "Do not bathe the whole rabbit — it can cause shock. Remove visible maggots with tweezers only on the way to a vet."
+  ],
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "none"
+  },
+  "seeVetIf": [
+   "Any maggots or eggs on the rabbit — emergency",
+   "Foul smell from the bottom",
+   "Rabbit weak, not eating or hiding"
+  ],
+  "focus": [
+   "skin-fur",
+   "sacrum-tail",
+   "dewlap"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

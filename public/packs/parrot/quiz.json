@@ -1,0 +1,163 @@
+[
+ {
+  "id": "q1",
+  "prompt": "How are a parrot's toes arranged?",
+  "options": [
+   "Three forward, one back",
+   "Two forward, two back (zygodactyl)",
+   "All four forward",
+   "Four forward with a dewclaw"
+  ],
+  "correct": 1,
+  "explanation": "Parrots are zygodactyl: toes 2 and 3 face forward and toes 1 and 4 face backward, giving a strong, hand-like grip.",
+  "focus": [
+   "tarsometatarsus-digits",
+   "feet-nails"
+  ]
+ },
+ {
+  "id": "q2",
+  "prompt": "Your parrot is sitting fluffed up on the cage floor. What should you do?",
+  "options": [
+   "Let it rest overnight",
+   "Offer its favourite treat and wait",
+   "Keep it warm and quiet and see a vet urgently",
+   "Give it a bath to wake it up"
+  ],
+  "correct": 2,
+  "explanation": "Birds hide illness. By the time a bird sits fluffed up on the floor it is usually very sick — keep it warm and get to a vet the same day.",
+  "focus": [
+   "plumage",
+   "leg-muscles"
+  ]
+ },
+ {
+  "id": "q3",
+  "prompt": "Why must you never squeeze a bird's chest when holding it?",
+  "options": [
+   "It damages the feathers",
+   "Birds have no diaphragm and need to move the ribs and keel to breathe",
+   "It makes them talk less",
+   "It hurts the crop"
+  ],
+  "correct": 1,
+  "explanation": "Birds pump air through air sacs by moving the body wall. A tight grip can suffocate a bird in minutes.",
+  "focus": [
+   "ribs",
+   "keel",
+   "air-sacs"
+  ]
+ },
+ {
+  "id": "q4",
+  "prompt": "Which kitchen hazard can kill a pet bird within minutes?",
+  "options": [
+   "Boiling water steam",
+   "Fumes from overheated non-stick (PTFE) pans",
+   "Stainless steel pots",
+   "Fridge noise"
+  ],
+  "correct": 1,
+  "explanation": "Overheated PTFE coatings release fumes that rapidly damage bird lungs. Keep birds out of the kitchen.",
+  "focus": [
+   "lungs",
+   "air-sacs"
+  ]
+ },
+ {
+  "id": "q5",
+  "prompt": "What are the three parts of a normal parrot dropping?",
+  "options": [
+   "Faeces, urates and urine",
+   "Faeces, bile and blood",
+   "Urine, saliva and faeces",
+   "Mucus, urates and seeds"
+  ],
+  "correct": 0,
+  "explanation": "A green-brown faecal part, white urates and some clear urine. Changes in any part are worth noting.",
+  "focus": [
+   "cloaca",
+   "kidneys",
+   "intestine"
+  ]
+ },
+ {
+  "id": "q6",
+  "prompt": "Which fruit is highly toxic to parrots?",
+  "options": [
+   "Banana",
+   "Papaya",
+   "Avocado",
+   "Mango (flesh)"
+  ],
+  "correct": 2,
+  "explanation": "Avocado contains persin, which can cause heart damage, breathing difficulty and death in parrots.",
+  "focus": [
+   "heart"
+  ]
+ },
+ {
+  "id": "q7",
+  "prompt": "African grey parrots are especially prone to which condition?",
+  "options": [
+   "Low blood calcium causing seizures",
+   "Bloat",
+   "Hairballs",
+   "Heartworm"
+  ],
+  "correct": 0,
+  "explanation": "Greys are predisposed to hypocalcaemia. A balanced diet and UVB light (natural sunlight not through glass) help prevent it.",
+  "focus": [
+   "brain",
+   "femur"
+  ]
+ },
+ {
+  "id": "q8",
+  "prompt": "What is the best way to deal with an overgrown beak?",
+  "options": [
+   "Cut it with nail clippers",
+   "File it with sandpaper",
+   "Have a vet reshape it and look for the cause",
+   "Ignore it"
+  ],
+  "correct": 2,
+  "explanation": "Overgrowth often signals liver disease, PBFD or poor diet. Vets reshape the beak safely with a rotary tool.",
+  "focus": [
+   "beak",
+   "liver"
+  ]
+ },
+ {
+  "id": "q9",
+  "prompt": "Where is the crop?",
+  "options": [
+   "Under the tail",
+   "At the base of the neck, just above the chest",
+   "Inside the wing",
+   "Behind the eye"
+  ],
+  "correct": 1,
+  "explanation": "The crop is a pouch of the oesophagus at the base of the neck that stores and softens food.",
+  "focus": [
+   "crop"
+  ]
+ },
+ {
+  "id": "q10",
+  "prompt": "Psittacosis matters to owners because…",
+  "options": [
+   "It only affects feathers",
+   "It can spread from birds to people",
+   "It is caused by diet alone",
+   "It only affects chicks"
+  ],
+  "correct": 1,
+  "explanation": "Chlamydia psittaci can infect people through dried droppings and feather dust. Tell your doctor you keep birds if you develop flu-like illness.",
+  "focus": [
+   "spleen",
+   "liver",
+   "air-sacs"
+  ]
+ }
+]

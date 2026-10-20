@@ -1,0 +1,121 @@
+{
+ "languages": {
+  "en": { "label": "English", "status": "draft" },
+  "pcm": { "label": "Pidgin", "status": "draft — needs review by a native Nigerian Pidgin speaker and a vet" },
+  "ha": { "label": "Hausa", "status": "coming soon" },
+  "yo": { "label": "Yorùbá", "status": "coming soon" },
+  "ig": { "label": "Igbo", "status": "coming soon" }
+ },
+ "ui": {
+  "en": { "title": "Is my dog sick?", "pick": "Touch what you see", "now": "Do this now", "dont": "Do NOT do this", "vet": "Take to the vet", "emergency": "DANGER — go to the vet NOW", "soon": "See a vet today or tomorrow", "monitor": "Watch at home", "back": "Back", "listen": "Listen", "call": "Call my vet", "all": "All signs", "danger": "Danger signs" },
+  "pcm": { "title": "My dog dey sick?", "pick": "Touch wetin you see", "now": "Do am now", "dont": "No do dis one", "vet": "Carry am go vet", "emergency": "DANGER — carry am go vet NOW NOW", "soon": "Make vet see am today or tomorrow", "monitor": "Dey watch am for house", "back": "Go back", "listen": "Hear am", "call": "Call my vet", "all": "All the signs", "danger": "Danger signs" }
+ },
+ "signs": [
+  {
+   "id": "bloody-diarrhoea", "region": "rear", "glyph": "blood", "urgency": "emergency", "symptom": "vomit-diarrhoea",
+   "en": { "label": "Bloody stool, vomiting, very weak (often puppies)", "now": ["Go to a vet now — this can be parvovirus and kills fast", "Keep the dog warm and away from other dogs", "Give small sips of clean water if it is not vomiting"], "dont": ["Do not give human medicine", "Do not wait to see if it gets better"], "vet": "Now. Puppies with bloody diarrhoea can die within a day." },
+   "pcm": { "label": "Shit wey get blood, vomit, weak well well (mostly small dog)", "now": ["Carry am go vet now — fit be parvo, e dey kill quick", "Make am warm, keep am far from other dogs", "Give am small small clean water if e no dey vomit"], "dont": ["No give am human medicine", "No wait make e better by itself"], "vet": "Now now. Small dog wey dey shit blood fit die for one day." }
+  },
+  {
+   "id": "poison", "region": "mouth", "glyph": "poison", "urgency": "emergency",
+   "en": { "label": "Ate poison (rat poison, Sniper, insecticide) or foaming and shaking", "now": ["Go to a vet now and take the poison container with you", "Keep the dog calm and away from more poison", "Wash poison off the skin with soap and plenty of water"], "dont": ["Do not give palm oil, milk, salt water or kerosene", "Do not force the dog to vomit unless a vet tells you"], "vet": "Now. Some poisons have an antidote only a vet can give." },
+   "pcm": { "label": "E chop poison (rat poison, Sniper, insecticide) or e dey foam for mouth dey shake", "now": ["Carry am go vet now, carry the poison container join", "Make am calm, keep am far from the poison", "If poison touch body, wash am with soap and plenty water"], "dont": ["No give palm oil, milk, salt water or kerosene", "No force am to vomit unless vet talk am"], "vet": "Now now. Some poison get medicine wey only vet fit give." }
+  },
+  {
+   "id": "snakebite", "region": "head", "glyph": "snake", "urgency": "emergency",
+   "en": { "label": "Snake bite — sudden swelling, bleeding, weakness", "now": ["Keep the dog still and carry it — walking spreads the venom", "Go to a vet now", "Remember what the snake looked like if you saw it"], "dont": ["Do not cut the bite or suck it", "Do not tie a tight rope above the bite", "Do not put black stone, herbs or kerosene on it"], "vet": "Now. Carpet viper bites cause bleeding that only antivenom stops." },
+   "pcm": { "label": "Snake bite am — e swell sharp sharp, e dey bleed, e weak", "now": ["Make e no waka, carry am — waka dey spread the poison", "Carry am go vet now", "Remember how the snake be if you see am"], "dont": ["No cut the bite, no suck am", "No tie rope tight for the leg", "No put black stone, leaf or kerosene for am"], "vet": "Now now. Carpet viper bite dey cause bleeding wey only antivenom fit stop." }
+  },
+  {
+   "id": "rabies-risk", "region": "mouth", "glyph": "bite", "urgency": "emergency",
+   "en": { "label": "Strange behaviour: biting, drooling, hiding, cannot swallow — or bitten by a strange dog", "now": ["Keep away — tie or cage the dog without touching its mouth", "If a person was bitten: wash the wound with soap and running water for 15 minutes and go to hospital today", "Call a vet or the state veterinary service"], "dont": ["Do not touch saliva with bare hands", "Do not kill and bury the dog before a vet sees it", "Do not treat a human bite with herbs only"], "vet": "Now. Rabies kills people and dogs; it must be reported." },
+   "pcm": { "label": "E dey do strange: dey bite, saliva dey commot, dey hide, no fit swallow — or strange dog bite am", "now": ["Comot body — tie am or cage am, no touch im mouth", "If e bite person: wash the wound with soap and running water 15 minutes, go hospital today", "Call vet or state veterinary people"], "dont": ["No touch the saliva with bare hand", "No kill am bury am before vet see am", "No use only leaf treat person wey dog bite"], "vet": "Now now. Rabies dey kill person and dog; you must report am." }
+  },
+  {
+   "id": "breathing", "region": "chest", "glyph": "breath", "urgency": "emergency", "symptom": "breathing",
+   "en": { "label": "Struggling to breathe, or gums blue / grey / very pale", "now": ["Keep the dog calm in shade with air", "Go to a vet now", "Carry it — do not make it walk"], "dont": ["Do not pour water into its mouth", "Do not give any medicine"], "vet": "Now." },
+   "pcm": { "label": "E dey struggle to breathe, or im mouth (gum) blue / grey / white", "now": ["Make am calm for shade wey air dey", "Carry am go vet now", "Carry am — no make am waka"], "dont": ["No pour water for im mouth", "No give am any medicine"], "vet": "Now now." }
+  },
+  {
+   "id": "heatstroke", "region": "whole", "glyph": "sun", "urgency": "emergency",
+   "en": { "label": "Collapsed in the sun or hot car — panting hard, very hot", "now": ["Move to shade", "Wet the body with cool (not ice-cold) water and fan it", "Go to a vet even if it seems better"], "dont": ["Do not use ice or very cold water", "Do not cover it with a wet cloth that traps heat"], "vet": "Now. Heatstroke damages organs even after the dog looks better." },
+   "pcm": { "label": "E fall for sun or hot motor — dey breathe fast fast, body hot well well", "now": ["Carry am go shade", "Pour cool water (no be ice) for body, fan am", "Carry am go vet even if e don dey better"], "dont": ["No use ice or water wey cold too much", "No cover am with wet cloth wey go hold the heat"], "vet": "Now now. Heat dey spoil inside body even when dog don look better." }
+  },
+  {
+   "id": "bloat", "region": "belly", "glyph": "swelling", "urgency": "emergency", "symptom": "bloat",
+   "en": { "label": "Belly swelling fast, trying to vomit but nothing comes", "now": ["Go to a vet now — this kills within hours", "Keep the dog quiet"], "dont": ["Do not give food or water", "Do not wait until morning"], "vet": "Now." },
+   "pcm": { "label": "Belle dey swell quick quick, e dey try vomit but nothing dey commot", "now": ["Carry am go vet now — e fit kill am for few hours", "Make am rest quiet"], "dont": ["No give food or water", "No wait till morning"], "vet": "Now now." }
+  },
+  {
+   "id": "seizure", "region": "head", "glyph": "fit", "urgency": "emergency", "symptom": "seizure",
+   "en": { "label": "Fits / shaking and falling (seizure)", "now": ["Move things away so it cannot hurt itself", "Time the fit", "Over 5 minutes, or more than one fit: go to the vet now"], "dont": ["Do not put your hand or a spoon in its mouth", "Do not pour water on it"], "vet": "Now if it lasts more than 5 minutes or repeats; otherwise today." },
+   "pcm": { "label": "E dey jerk / shake fall down (fit)", "now": ["Comot things wey fit wound am", "Check how long e take", "If pass 5 minutes or e happen again: carry am go vet now"], "dont": ["No put hand or spoon for im mouth", "No pour water for am"], "vet": "Now if e pass 5 minutes or e repeat; if not, today." }
+  },
+  {
+   "id": "pale-weak-ticks", "region": "mouth", "glyph": "pale", "urgency": "emergency",
+   "en": { "label": "Very weak with pale gums or dark urine, often after ticks", "now": ["Go to a vet now — this can be tick fever (babesiosis, ehrlichiosis)", "Check the body for ticks"], "dont": ["Do not wait for it to pass", "Do not give human anti-malaria drugs"], "vet": "Now. Tick fever destroys blood quickly." },
+   "pcm": { "label": "E weak well well, gum white or urine dark, mostly after tick", "now": ["Carry am go vet now — fit be tick fever", "Check im body for tick"], "dont": ["No wait make e pass", "No give am human malaria medicine"], "vet": "Now now. Tick fever dey finish blood quick." }
+  },
+  {
+   "id": "birth-trouble", "region": "rear", "glyph": "puppy", "urgency": "emergency",
+   "en": { "label": "Giving birth: straining 30 minutes with no puppy, or green/black discharge", "now": ["Go to a vet now", "Keep born puppies warm and dry"], "dont": ["Do not pull a stuck puppy hard", "Do not give herbs to 'push' the puppies"], "vet": "Now." },
+   "pcm": { "label": "E dey born: e push 30 minutes no puppy commot, or green/black thing dey commot", "now": ["Carry am go vet now", "Make the puppies wey don born warm and dry"], "dont": ["No pull stuck puppy with force", "No give am leaf make e push"], "vet": "Now now." }
+  },
+  {
+   "id": "not-urinating", "region": "rear", "glyph": "nodrop", "urgency": "emergency",
+   "en": { "label": "Straining but no urine comes out", "now": ["Go to a vet today — a blocked bladder can kill in 1–2 days"], "dont": ["Do not press hard on the belly"], "vet": "Now / today." },
+   "pcm": { "label": "E dey push but urine no dey commot", "now": ["Carry am go vet today — bladder wey block fit kill am for 1–2 days"], "dont": ["No press im belle hard"], "vet": "Now / today." }
+  },
+  {
+   "id": "not-eating", "region": "mouth", "glyph": "bowl", "urgency": "soon",
+   "en": { "label": "Not eating and very quiet for more than a day", "now": ["Offer clean water and soft, plain food", "Check gums, temperature (if you can) and look for ticks", "See a vet if it does not eat by tomorrow"], "dont": ["Do not force-feed", "Do not give human painkillers (paracetamol, ibuprofen) — they poison dogs"], "vet": "Today or tomorrow; now if it also vomits, has pale gums or cannot stand." },
+   "pcm": { "label": "E no dey chop, e quiet well well pass one day", "now": ["Give am clean water and soft plain food", "Check im gum, check for tick", "Carry am go vet if e no chop by tomorrow"], "dont": ["No force am to chop", "No give am human pain medicine (paracetamol, ibuprofen) — e dey poison dog"], "vet": "Today or tomorrow; now if e dey vomit join, gum white or e no fit stand." }
+  },
+  {
+   "id": "vomit-diarrhoea", "region": "belly", "glyph": "drops", "urgency": "soon", "symptom": "vomit-diarrhoea",
+   "en": { "label": "Vomiting or watery stool (adult dog, still active)", "now": ["Give small amounts of clean water often", "Small meals of plain boiled rice with boiled chicken for 1–2 days", "Keep it apart from puppies"], "dont": ["Do not give human anti-diarrhoea drugs", "Do not give charcoal or kerosene"], "vet": "If it lasts more than a day, has blood, or the dog becomes weak." },
+   "pcm": { "label": "E dey vomit or shit water (big dog wey still dey active)", "now": ["Give am small small clean water many times", "Give small boiled rice with boiled chicken for 1–2 days", "Keep am far from puppies"], "dont": ["No give am human medicine for running stomach", "No give charcoal or kerosene"], "vet": "If e pass one day, get blood, or dog come weak." }
+  },
+  {
+   "id": "wound", "region": "leg", "glyph": "wound", "urgency": "soon",
+   "en": { "label": "Wound, cut or dog-fight bite", "now": ["Press a clean cloth on bleeding for 5 minutes", "Wash with clean water and mild soap", "Cover lightly and keep flies off"], "dont": ["Do not put engine oil, kerosene, ash or cow dung on wounds", "Do not tie a tight cloth for a long time"], "vet": "Today if deep, bleeding a lot, from a bite, or near the eye or belly. Heavy bleeding = now." },
+   "pcm": { "label": "Wound, cut, or dog fight bite am", "now": ["Press clean cloth for where e dey bleed 5 minutes", "Wash am with clean water and small soap", "Cover am small, no let fly enter"], "dont": ["No put engine oil, kerosene, ash or cow dung for wound", "No tie cloth tight for long time"], "vet": "Today if e deep, bleed plenty, na bite, or near eye or belle. Bleeding plenty = now." }
+  },
+  {
+   "id": "maggots", "region": "skin", "glyph": "worm", "urgency": "soon",
+   "en": { "label": "Maggots in a wound, or small boils with a hole (tumbu fly)", "now": ["Take the dog to a vet today to clean and remove them", "Keep other wounds covered", "Iron clothes and bedding dried outside (tumbu fly lays eggs on them)"], "dont": ["Do not pour kerosene, petrol or engine oil", "Do not squeeze boils hard — the worm can burst"], "vet": "Today." },
+   "pcm": { "label": "Worm dey inside wound, or small boil wey get hole (tumbu fly)", "now": ["Carry am go vet today make dem clean am", "Cover other wound", "Iron cloth and bedding wey you dry for outside (tumbu fly dey lay egg for am)"], "dont": ["No pour kerosene, petrol or engine oil", "No squeeze the boil hard — the worm fit burst"], "vet": "Today." }
+  },
+  {
+   "id": "ticks", "region": "ear", "glyph": "bug", "urgency": "soon",
+   "en": { "label": "Ticks on the body (ears, toes, neck)", "now": ["Pull ticks out slowly with tweezers close to the skin", "Ask a vet or agro-vet for a dog tick treatment", "Treat all dogs in the house and clean the sleeping area"], "dont": ["Do not burn ticks off or use kerosene", "Do not use farm cattle dip on dogs unless a vet says it is safe"], "vet": "Soon for tick treatment; NOW if weak, pale gums or dark urine." },
+   "pcm": { "label": "Tick dey im body (ear, leg finger, neck)", "now": ["Pull the tick slowly with tweezers near the skin", "Ask vet or agro-vet for dog tick medicine", "Treat all the dogs for house, clean where dem dey sleep"], "dont": ["No burn the tick or use kerosene", "No use cow dip medicine for dog unless vet talk say e safe"], "vet": "Soon for tick medicine; NOW if e weak, gum white or urine dark." }
+  },
+  {
+   "id": "itching", "region": "skin", "glyph": "itch", "urgency": "monitor", "symptom": "itching",
+   "en": { "label": "Scratching a lot, hair falling off, crusty skin (mange?)", "now": ["Check for fleas and ticks", "Bathe with mild soap and dry well", "See a vet for skin scrapings if it spreads"], "dont": ["Do not use engine oil, kerosene or sulphur mixtures", "Do not shave or burn the skin"], "vet": "Within a week, or sooner if the skin is broken, smelly or the dog is weak." },
+   "pcm": { "label": "E dey scratch well well, hair dey fall, skin dey rough (mange?)", "now": ["Check for flea and tick", "Bath am with small soap, dry am well", "Carry am go vet if e dey spread"], "dont": ["No use engine oil, kerosene or sulphur mix", "No shave or burn im skin"], "vet": "Inside one week, or quick if skin don open, dey smell or dog dey weak." }
+  },
+  {
+   "id": "limping", "region": "leg", "glyph": "limp", "urgency": "soon", "symptom": "limping",
+   "en": { "label": "Limping or not using a leg", "now": ["Rest — short walks on a lead only", "Check the paw for thorns, cuts or stuck objects", "See a vet if not better in 1–2 days"], "dont": ["Do not give human painkillers", "Do not pull or massage a leg that may be broken"], "vet": "Today if the dog will not put the leg down at all." },
+   "pcm": { "label": "E dey limp or no dey use one leg", "now": ["Make am rest — small waka with rope only", "Check im leg for thorn, cut or something wey stuck", "Carry am go vet if e no better for 1–2 days"], "dont": ["No give am human pain medicine", "No pull or massage leg wey fit don break"], "vet": "Today if e no put the leg down at all." }
+  },
+  {
+   "id": "eye", "region": "eye", "glyph": "drops", "urgency": "soon",
+   "en": { "label": "Red eye, discharge, eye kept shut", "now": ["Gently wipe discharge with a clean cloth and boiled, cooled water", "Stop the dog rubbing its eye", "See a vet within a day"], "dont": ["Do not put breast milk, urine, sugar, salt or herbs in the eye", "Do not use old human eye drops"], "vet": "Within a day; now if the eye is injured or bulging." },
+   "pcm": { "label": "Eye red, something dey commot, e dey close eye", "now": ["Wipe am small small with clean cloth and boiled water wey don cold", "No let am rub the eye", "Carry am go vet inside one day"], "dont": ["No put breast milk, urine, sugar, salt or leaf for eye", "No use old human eye drop"], "vet": "Inside one day; now if eye wound or e bulge commot." }
+  },
+  {
+   "id": "ear", "region": "ear", "glyph": "shake", "urgency": "soon", "symptom": "head-shaking",
+   "en": { "label": "Shaking head, scratching ear, bad smell from ear", "now": ["Look inside: dirt, ticks, grass seeds?", "See a vet for ear drops"], "dont": ["Do not push sticks or cotton deep into the ear", "Do not pour oil or kerosene in the ear"], "vet": "Within a few days." },
+   "pcm": { "label": "E dey shake head, scratch ear, ear dey smell", "now": ["Look inside: dirt, tick, grass?", "Carry am go vet for ear medicine"], "dont": ["No push stick or cotton deep for ear", "No pour oil or kerosene for ear"], "vet": "Inside few days." }
+  },
+  {
+   "id": "cough", "region": "chest", "glyph": "cough", "urgency": "soon", "symptom": "cough",
+   "en": { "label": "Coughing", "now": ["Keep it rested and away from other dogs", "Use a harness instead of a neck rope", "See a vet if it lasts more than 3 days"], "dont": ["Do not give human cough syrup"], "vet": "Within a few days; NOW if breathing is hard or gums are blue." },
+   "pcm": { "label": "E dey cough", "now": ["Make am rest, keep am far from other dog", "Use harness, no tie rope for neck", "Carry am go vet if e pass 3 days"], "dont": ["No give human cough syrup"], "vet": "Inside few days; NOW if breathing hard or gum blue." }
+  }
+ ],
+ "review": { "status": "draft", "note": "Simple-mode content drafted for veterinary review; Pidgin needs native-speaker review." }
+}

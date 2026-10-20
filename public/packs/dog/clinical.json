@@ -1,0 +1,1951 @@
+{
+ "vitals": [
+  {
+   "id": "temperature",
+   "label": "Rectal temperature",
+   "unit": "°C",
+   "adult": [
+    37.5,
+    39.2
+   ],
+   "young": [
+    37.5,
+    39.5
+   ],
+   "howTo": "Use a lubricated digital thermometer inserted gently about 2–3 cm into the rectum (less in small dogs and puppies) and hold it against the rectal wall until it beeps. Have a second person steady the dog.",
+   "notes": "MSD gives 37.5–39.2 °C for dogs. Excitement, exercise and hot weather (common in Nigeria) can raise it a little. Above 39.5 °C is fever; above 41 °C, or below 37 °C, is an emergency. Newborn puppies run cooler (about 35–37 °C in week 1) and cannot hold their body temperature.",
+   "sources": [
+    "msd-vitals"
+   ]
+  },
+  {
+   "id": "heartRate",
+   "label": "Resting heart rate",
+   "unit": "beats/min",
+   "adult": [
+    70,
+    120
+   ],
+   "young": [
+    120,
+    220
+   ],
+   "howTo": "Count the heartbeat for 15 seconds, by feel or stethoscope on the left chest just behind the elbow, or by the femoral pulse on the inner thigh, then multiply by 4. Measure when the dog is calm or asleep.",
+   "notes": "MSD resting range is 70–120. Toy and small breeds and anxious dogs often sit higher (up to about 140–160), and large calm dogs lower. Puppy values are approximate. A normal mild variation with breathing (sinus arrhythmia) is common in dogs.",
+   "sources": [
+    "msd-vitals"
+   ]
+  },
+  {
+   "id": "respRate",
+   "label": "Resting respiratory rate",
+   "unit": "breaths/min",
+   "adult": [
+    18,
+    34
+   ],
+   "young": [
+    15,
+    40
+   ],
+   "howTo": "Count chest rises for 30 seconds while the dog sleeps or rests quietly in a cool place, then multiply by 2. Do not count while it is panting.",
+   "notes": "MSD gives 18–34 breaths/min. Panting is normal for cooling. For dogs with known heart disease, vets often track the sleeping rate at home, and a rate that stays above about 30–35 per minute calls for a vet visit (ACVIM MMVD guidance).",
+   "sources": [
+    "msd-vitals",
+    "acvim-mmvd-2019"
+   ]
+  },
+  {
+   "id": "crt",
+   "label": "Capillary refill time",
+   "unit": "seconds",
+   "adult": [
+    0,
+    2
+   ],
+   "young": [
+    0,
+    2
+   ],
+   "howTo": "Lift the lip and press a finger on pink gum until it goes pale, release, and count how long the pink takes to come back.",
+   "notes": "Longer than 2 s suggests poor circulation, shock or dehydration. Pale, white, blue, yellow or brick-red gums need urgent vet care. In dogs with dark gums, check the inner eyelid or the vulva/prepuce instead.",
+   "sources": [
+    "msd-vet-manual"
+   ]
+  },
+  {
+   "id": "systolicBP",
+   "label": "Systolic blood pressure (clinic measurement)",
+   "unit": "mmHg",
+   "adult": [
+    110,
+    140
+   ],
+   "young": [
+    100,
+    140
+   ],
+   "howTo": "Measured by a vet with Doppler or oscillometric equipment after the dog has settled. Not a home measurement.",
+   "notes": "ACVIM 2018 groups dogs as normotensive under 140 mmHg, prehypertensive 140–159, hypertensive 160–179, and severely hypertensive 180 or above. Sighthounds normally run higher.",
+   "sources": [
+    "acvim-ht-2018"
+   ]
+  },
+  {
+   "id": "urineOutput",
+   "label": "Urine output",
+   "unit": "mL/kg/day",
+   "adult": [
+    20,
+    40
+   ],
+   "young": [
+    20,
+    50
+   ],
+   "howTo": "Hard to measure at home. Watch how often the dog urinates and how large the puddles are, and report any obvious increase, straining or lack of urine.",
+   "notes": "This is an approximate physiological range. Persistent output above about 50 mL/kg/day suggests polyuria. A dog that has produced no urine in 24 hours, or is straining with nothing coming out (especially a male), is an emergency.",
+   "sources": [
+    "msd-vet-manual"
+   ]
+  }
+ ],
+ "haematology": [
+  {
+   "analyte": "PCV (haematocrit)",
+   "unit": "%",
+   "range": [
+    35,
+    57
+   ],
+   "notes": "Puppies under about 4 months normally run lower. Sighthounds run higher. Anaemia from tick-borne disease (Babesia, Ehrlichia), hookworms and trypanosomes is common in Nigeria."
+  },
+  {
+   "analyte": "Haemoglobin",
+   "unit": "g/dL",
+   "range": [
+    11.9,
+    18.9
+   ],
+   "notes": ""
+  },
+  {
+   "analyte": "Red blood cells",
+   "unit": "×10¹²/L",
+   "range": [
+    4.95,
+    7.87
+   ],
+   "notes": ""
+  },
+  {
+   "analyte": "MCV",
+   "unit": "fL",
+   "range": [
+    66,
+    77
+   ],
+   "notes": "Low MCV with chronic hookworm or flea infestation suggests iron deficiency. Some Akitas and Shiba Inus normally have small red cells."
+  },
+  {
+   "analyte": "MCH",
+   "unit": "pg",
+   "range": [
+    21,
+    26.2
+   ],
+   "notes": ""
+  },
+  {
+   "analyte": "MCHC",
+   "unit": "g/dL",
+   "range": [
+    32,
+    36.3
+   ],
+   "notes": ""
+  },
+  {
+   "analyte": "Reticulocytes",
+   "unit": "×10⁹/L",
+   "range": [
+    0,
+    80
+   ],
+   "notes": "Above about 80 suggests the bone marrow is responding to anaemia (regenerative)."
+  },
+  {
+   "analyte": "Platelets",
+   "unit": "×10⁹/L",
+   "range": [
+    211,
+    621
+   ],
+   "notes": "Low platelets (thrombocytopenia) are typical of ehrlichiosis and babesiosis. Clumping in the sample can give a falsely low count. Cavalier King Charles Spaniels can have inherited large, low-count platelets."
+  },
+  {
+   "analyte": "White blood cells",
+   "unit": "×10⁹/L",
+   "range": [
+    5,
+    14.1
+   ],
+   "notes": "Very low counts are common in parvovirus."
+  },
+  {
+   "analyte": "Segmented neutrophils",
+   "unit": "×10⁹/L",
+   "range": [
+    2.9,
+    12
+   ],
+   "notes": ""
+  },
+  {
+   "analyte": "Band neutrophils",
+   "unit": "×10⁹/L",
+   "range": [
+    0,
+    0.45
+   ],
+   "notes": "Raised bands (left shift) indicate acute inflammation or infection."
+  },
+  {
+   "analyte": "Lymphocytes",
+   "unit": "×10⁹/L",
+   "range": [
+    0.4,
+    2.9
+   ],
+   "notes": "Many laboratories quote higher upper limits (about 4.8). Stress lowers lymphocytes."
+  },
+  {
+   "analyte": "Monocytes",
+   "unit": "×10⁹/L",
+   "range": [
+    0.1,
+    1.4
+   ],
+   "notes": ""
+  },
+  {
+   "analyte": "Eosinophils",
+   "unit": "×10⁹/L",
+   "range": [
+    0,
+    1.3
+   ],
+   "notes": "Often raised with parasites and allergy."
+  },
+  {
+   "analyte": "Basophils",
+   "unit": "×10⁹/L",
+   "range": [
+    0,
+    0.14
+   ],
+   "notes": ""
+  },
+  {
+   "analyte": "Plasma protein",
+   "unit": "g/L",
+   "range": [
+    60,
+    75
+   ],
+   "notes": "Measured by refractometer."
+  },
+  {
+   "analyte": "Fibrinogen",
+   "unit": "g/L",
+   "range": [
+    1.5,
+    3
+   ],
+   "notes": ""
+  }
+ ],
+ "haematologyNotes": "Dog values from the MSD Veterinary Manual haematologic reference ranges table (msd-haem-ranges). Ranges differ between laboratories, analysers, breeds and ages, so always interpret results against the reporting laboratory's own ranges and with a veterinarian.",
+ "biochemistry": [
+  {
+   "analyte": "Urea",
+   "unit": "mmol/L",
+   "range": [
+    2.9,
+    10
+   ],
+   "notes": "Equivalent to BUN 8–28 mg/dL. A high-protein meal or dehydration raises it. Interpret together with creatinine and urine concentration."
+  },
+  {
+   "analyte": "Creatinine",
+   "unit": "µmol/L",
+   "range": [
+    44,
+    150
+   ],
+   "notes": "Depends on muscle mass: greyhounds run higher and small, thin dogs lower. IRIS staging of chronic kidney disease uses creatinine together with SDMA."
+  },
+  {
+   "analyte": "Glucose",
+   "unit": "mmol/L",
+   "range": [
+    4.2,
+    6.6
+   ],
+   "notes": "Stress causes only mild increases in dogs. Persistently above about 10 mmol/L with glucose in the urine suggests diabetes. Low glucose occurs in toy-breed puppies, xylitol poisoning, sepsis and severe babesiosis."
+  },
+  {
+   "analyte": "ALT",
+   "unit": "U/L",
+   "range": [
+    10,
+    109
+   ],
+   "notes": "Marker of liver-cell injury."
+  },
+  {
+   "analyte": "ALP",
+   "unit": "U/L",
+   "range": [
+    1,
+    114
+   ],
+   "notes": "Normally higher in growing puppies. Corticosteroids, Cushing's disease, bile-flow problems and bone disease raise it."
+  },
+  {
+   "analyte": "Total bilirubin",
+   "unit": "µmol/L",
+   "range": [
+    0,
+    5.1
+   ],
+   "notes": "High in haemolysis (babesiosis), liver disease and leptospirosis."
+  },
+  {
+   "analyte": "Total protein",
+   "unit": "g/L",
+   "range": [
+    54,
+    75
+   ],
+   "notes": ""
+  },
+  {
+   "analyte": "Albumin",
+   "unit": "g/L",
+   "range": [
+    23,
+    31
+   ],
+   "notes": "Low in protein-losing gut or kidney disease, liver failure and heavy hookworm burdens. Many laboratories quote up to about 40 g/L."
+  },
+  {
+   "analyte": "Globulin",
+   "unit": "g/L",
+   "range": [
+    27,
+    44
+   ],
+   "notes": "Raised in chronic infection such as ehrlichiosis."
+  },
+  {
+   "analyte": "Cholesterol",
+   "unit": "mmol/L",
+   "range": [
+    3.5,
+    7.2
+   ],
+   "notes": "Often raised in hypothyroidism, diabetes and Cushing's disease."
+  },
+  {
+   "analyte": "Calcium (total)",
+   "unit": "mmol/L",
+   "range": [
+    2.3,
+    2.9
+   ],
+   "notes": "Low calcium in a nursing bitch (eclampsia) is an emergency. High calcium can indicate cancer, kidney disease or rodenticide (cholecalciferol) poisoning."
+  },
+  {
+   "analyte": "Phosphorus",
+   "unit": "mmol/L",
+   "range": [
+    0.9,
+    1.7
+   ],
+   "notes": "Normally higher in growing puppies."
+  },
+  {
+   "analyte": "Sodium",
+   "unit": "mmol/L",
+   "range": [
+    142,
+    152
+   ],
+   "notes": ""
+  },
+  {
+   "analyte": "Potassium",
+   "unit": "mmol/L",
+   "range": [
+    3.9,
+    5.1
+   ],
+   "notes": "High potassium with low sodium suggests Addison's disease. High potassium also occurs with urinary obstruction."
+  },
+  {
+   "analyte": "Chloride",
+   "unit": "mmol/L",
+   "range": [
+    110,
+    124
+   ],
+   "notes": ""
+  },
+  {
+   "analyte": "Bicarbonate",
+   "unit": "mmol/L",
+   "range": [
+    17,
+    24
+   ],
+   "notes": ""
+  },
+  {
+   "analyte": "Magnesium",
+   "unit": "mmol/L",
+   "range": [
+    0.7,
+    1
+   ],
+   "notes": ""
+  },
+  {
+   "analyte": "Creatine kinase (CK)",
+   "unit": "U/L",
+   "range": [
+    52,
+    368
+   ],
+   "notes": "Raised by muscle injury, intramuscular injection or a difficult blood draw."
+  },
+  {
+   "analyte": "Amylase",
+   "unit": "U/L",
+   "range": [
+    226,
+    1063
+   ],
+   "notes": "Neither sensitive nor specific for pancreatitis in dogs. Pancreatic lipase immunoreactivity (cPLI/Spec cPL) is preferred."
+  }
+ ],
+ "biochemistryNotes": "Dog values from the MSD Veterinary Manual serum biochemical reference ranges table (msd-biochem-ranges). AST and GGT are left out because the extracted table values could not be verified. Laboratory-specific ranges always take priority.",
+ "reproduction": [
+  {
+   "label": "Puberty",
+   "value": "Usually 6–12 months. Large and giant breeds (Boerboel, Caucasian shepherd) can take 18–24 months."
+  },
+  {
+   "label": "Oestrous cycle",
+   "value": "Non-seasonal, with one to two heats a year (interval about 5–12 months, average about 7). Basenjis and many African village dogs (Africanis) usually cycle once a year."
+  },
+  {
+   "label": "Pro-oestrus",
+   "value": "About 9 days (range 3–17): vulval swelling and bloody discharge. The bitch attracts males but refuses mating."
+  },
+  {
+   "label": "Oestrus",
+   "value": "About 9 days (range 3–21): the bitch accepts mating. Ovulation is about 2 days after the LH surge, and the eggs need about 2 more days to mature."
+  },
+  {
+   "label": "Gestation",
+   "value": "About 63 days from ovulation, or 57–72 days from the first mating (wide because sperm survive several days)."
+  },
+  {
+   "label": "Litter size",
+   "value": "Usually 1–4 in toy breeds, 5–8 in medium breeds and 8–12 or more in large breeds."
+  },
+  {
+   "label": "Whelping signs",
+   "value": "Rectal temperature drops by about 1 °C (often below 37.5 °C) 12–24 h before labour, with nesting and restlessness. See a vet if strong straining goes on for 30 minutes with no puppy, or more than 2–4 h pass between puppies."
+  },
+  {
+   "label": "Neonatal milestones",
+   "value": "Eyes open at about 10–14 days and ear canals at about 14–17 days. Walking starts at about 3 weeks, and weaning is from about 4 weeks, finishing at 6–8 weeks."
+  },
+  {
+   "label": "Post-partum risks",
+   "value": "Eclampsia (low blood calcium, 1–4 weeks after whelping, mainly in small breeds with big litters), mastitis, retained placenta and metritis."
+  },
+  {
+   "label": "Pyometra",
+   "value": "Infected uterus, usually 4–8 weeks after a heat in older intact bitches. It is life-threatening, and spaying prevents it."
+  },
+  {
+   "label": "Neutering",
+   "value": "The best age varies by breed, size and sex. Discuss it with your vet, especially for large and giant breeds (orthopaedic and cancer risks). In Nigeria, neutering also reduces roaming, unwanted litters and spread of transmissible venereal tumour (TVT)."
+  }
+ ],
+ "nutrition": [
+  {
+   "label": "Water intake",
+   "value": "About 50–60 mL/kg/day, more in hot weather and when nursing. Persistently above 100 mL/kg/day is abnormal (polydipsia). Always provide shade and clean water."
+  },
+  {
+   "label": "Resting energy requirement (RER)",
+   "value": "RER (kcal/day) = 70 × (body weight in kg)^0.75. This is a nutrition formula, not a medicine dose."
+  },
+  {
+   "label": "Maintenance energy",
+   "value": "About 1.6 × RER for a neutered adult, 1.8 × RER for an intact adult, 1.0–1.4 × RER for weight loss or inactive dogs, and 2–5 × RER for working dogs. Puppies need about 3 × RER until about 4 months, then about 2 × RER. Adjust to body condition score."
+  },
+  {
+   "label": "Protein (dry matter minimum)",
+   "value": "AAFCO minimums are 18% DM for adult maintenance and 22.5% for growth and reproduction. Good-quality complete foods usually exceed these."
+  },
+  {
+   "label": "Fat (dry matter minimum)",
+   "value": "AAFCO minimums are 5.5% DM for adults and 8.5% for growth."
+  },
+  {
+   "label": "Calcium in growth",
+   "value": "Large and giant breed puppies need a food formulated for large-breed growth. Too much calcium or energy raises the risk of developmental orthopaedic disease. Do not add calcium or bone meal to complete foods."
+  },
+  {
+   "label": "Meals",
+   "value": "Puppies: 3–4 meals a day until about 6 months, then 2. Adults: 1–2 meals a day. For deep-chested breeds (GSD, Boerboel), split meals and avoid hard exercise around feeding (bloat risk)."
+  },
+  {
+   "label": "Home-made diets",
+   "value": "Common Nigerian home diets (rice, eba, fish heads, offal, leftover stew) are usually unbalanced, and pepper, onion, seasoning cubes and bones are unsafe. If home-cooking, use a recipe formulated by a veterinary nutritionist. WSAVA advises choosing complete and balanced foods from manufacturers with nutrition expertise and quality control."
+  },
+  {
+   "label": "Food safety",
+   "value": "Store dry food cool and dry. Mouldy maize, groundnut or bread can carry aflatoxin and tremorgenic moulds, so never feed mouldy food."
+  }
+ ],
+ "bodyCondition": {
+  "scale": "1–9",
+  "ideal": [
+   4,
+   5
+  ],
+  "levels": [
+   {
+    "score": 1,
+    "label": "Emaciated",
+    "description": "Ribs, spine, pelvic bones and all bony prominences are visible from a distance. No body fat and obvious loss of muscle mass."
+   },
+   {
+    "score": 2,
+    "label": "Very thin",
+    "description": "Ribs, spine and pelvic bones easily visible. No palpable fat. Some other bony prominences visible and minimal muscle loss."
+   },
+   {
+    "score": 3,
+    "label": "Thin",
+    "description": "Ribs easily felt and may be visible, with no palpable fat. Tops of the lumbar vertebrae visible and pelvic bones becoming prominent. Obvious waist and abdominal tuck."
+   },
+   {
+    "score": 4,
+    "label": "Underweight to ideal",
+    "description": "Ribs easily felt with minimal fat covering. Waist easily seen from above and abdominal tuck evident."
+   },
+   {
+    "score": 5,
+    "label": "Ideal",
+    "description": "Ribs felt without excess fat covering. Waist seen behind the ribs from above and abdomen tucked up from the side."
+   },
+   {
+    "score": 6,
+    "label": "Slightly overweight",
+    "description": "Ribs felt with slight excess fat covering. Waist visible from above but not prominent, and abdominal tuck still present."
+   },
+   {
+    "score": 7,
+    "label": "Overweight",
+    "description": "Ribs felt only with difficulty under heavy fat. Noticeable fat over the lumbar area and tail base. Waist absent or barely visible, and abdominal tuck may be present."
+   },
+   {
+    "score": 8,
+    "label": "Obese",
+    "description": "Ribs cannot be felt under very heavy fat, or only with significant pressure. Heavy fat over the lumbar area and tail base. No waist or abdominal tuck, and the abdomen may be distended."
+   },
+   {
+    "score": 9,
+    "label": "Grossly obese",
+    "description": "Massive fat deposits over the chest, spine and tail base, and fat on the neck and limbs. No waist and obvious abdominal distension."
+   }
+  ],
+  "notes": "WSAVA / Purina 9-point system (Laflamme 1997). Each point above 5 is roughly 10% over ideal weight. Score muscle separately (muscle condition score), because sick and senior dogs can lose muscle while staying fat. Thick-coated breeds (GSD, Caucasian shepherd, Lhasa Apso) must be scored by feel, not by eye.",
+  "sources": [
+   "laflamme-bcs-1997",
+   "wsava-nutrition-2011"
+  ]
+ },
+ "ageing": [
+  {
+   "label": "Dental formula",
+   "value": "Deciduous (28 teeth): 2 × (I 3/3, C 1/1, P 3/3). Permanent (42 teeth): 2 × (I 3/3, C 1/1, P 4/4, M 2/3)."
+  },
+  {
+   "label": "Deciduous teeth",
+   "value": "Incisors and canines erupt at about 3–5 weeks and premolars at about 4–8 weeks. All milk teeth are present by about 8 weeks."
+  },
+  {
+   "label": "Permanent incisors",
+   "value": "Erupt at about 3–5 months."
+  },
+  {
+   "label": "Permanent canines",
+   "value": "Erupt at about 4–6 months. A milk canine still present beside the adult canine after about 6 months (retained deciduous tooth, common in toy breeds) should be checked by a vet."
+  },
+  {
+   "label": "Permanent premolars and molars",
+   "value": "Premolars erupt at about 4–6 months and molars at about 5–7 months. The full adult set is usually present by 7 months."
+  },
+  {
+   "label": "Tooth wear and tartar (rough guide)",
+   "value": "Teeth are white and clean at about 1 year. Yellowing and early tartar on the back teeth appear at about 1–2 years, and wear of the incisor cusps at about 3–5 years. Heavier tartar, gum recession and worn incisors suggest about 5–10 years, and loose or missing teeth older age. Age estimation from teeth is imprecise (diet, chewing and breed change it)."
+  },
+  {
+   "label": "Other ageing signs",
+   "value": "Greying muzzle (from about 5–7 years, earlier in some), bluish haze of the lens (nuclear sclerosis, from about 6–7 years), loss of muscle mass and stiffness."
+  },
+  {
+   "label": "Life stages (AAHA 2019)",
+   "value": "Puppy: birth until rapid growth stops (about 6–9 months, later in giant breeds). Young adult: until 3–4 years. Mature adult: until the last 25% of expected lifespan. Senior: the last 25%. End of life. Giant breeds age faster."
+  }
+ ],
+ "vaccination": [
+  {
+   "disease": "Rabies",
+   "schedule": "Primary vaccination from 12 weeks of age, with a booster at 1 year, then every 1–3 years according to the licensed product and Nigerian/state regulations.",
+   "core": true,
+   "notes": "Rabies is endemic and notifiable in Nigeria, and dog bites cause almost all human rabies deaths. Vaccinate every dog, including guard and village dogs. Keep the vaccination certificate (it is needed for travel and after a bite incident). WHO and WOAH aim for at least 70% dog vaccination coverage to break transmission."
+  },
+  {
+   "disease": "Canine distemper (CDV)",
+   "schedule": "WSAVA: start at 6–8 weeks, repeat every 2–4 weeks until 16 weeks or older, booster at 26 weeks (or 52 weeks), then no more often than every 3 years.",
+   "core": true,
+   "notes": "Usually combined as DHPP/DA2PP. Distemper and parvovirus are common in unvaccinated Nigerian puppies, and maternal antibodies can block early doses, which is why the series continues to at least 16 weeks."
+  },
+  {
+   "disease": "Canine adenovirus (infectious canine hepatitis, CAV-1 via CAV-2 vaccine)",
+   "schedule": "Same schedule as distemper (combined vaccine).",
+   "core": true,
+   "notes": ""
+  },
+  {
+   "disease": "Canine parvovirus (CPV-2)",
+   "schedule": "Same schedule as distemper (combined vaccine).",
+   "core": true,
+   "notes": "Keep puppies away from public areas, markets and unvaccinated dogs until the primary series is complete. Parvovirus survives months in the environment."
+  },
+  {
+   "disease": "Leptospirosis",
+   "schedule": "Two doses 2–4 weeks apart from about 8 weeks, then a yearly booster.",
+   "core": true,
+   "notes": "WSAVA 2024 treats leptospirosis vaccination as core wherever the disease is endemic and suitable vaccines exist. It is common in tropical, flood-prone and rat-infested areas of Nigeria and is zoonotic. Ask your vet whether the locally available vaccine covers relevant serogroups."
+  },
+  {
+   "disease": "Canine parainfluenza and Bordetella bronchiseptica (kennel cough)",
+   "schedule": "Intranasal, oral or injectable products, usually yearly.",
+   "core": false,
+   "notes": "Recommended for dogs that board, attend shows or training, or live in kennels."
+  },
+  {
+   "disease": "Canine coronavirus, Lyme and others",
+   "schedule": "Per product.",
+   "core": false,
+   "notes": "WSAVA does not recommend canine enteric coronavirus vaccine. Others depend on local risk. Your vet will advise."
+  }
+ ],
+ "vaccinationNotes": "Schedules follow the WSAVA 2024 guidelines in outline only. Available products, licensed intervals and legal rabies requirements in Nigeria must be confirmed with a registered veterinarian (VCN). Vaccinate only healthy, dewormed animals.",
+ "parasiteControl": [
+  {
+   "parasite": "Roundworms (Toxocara canis, Toxascaris)",
+   "schedule": "Puppies: deworm from 2 weeks of age every 2 weeks until 2 weeks after weaning, then monthly to 6 months. Adults: at least 4 times a year, and monthly where risk is high (TroCCAP). Treat the bitch too, as advised by the vet.",
+   "notes": "Zoonotic: eggs in soil can cause eye and organ disease in children. Pick up faeces daily."
+  },
+  {
+   "parasite": "Hookworms (Ancylostoma caninum)",
+   "schedule": "Covered by the same deworming programme. Keep kennels dry and clean.",
+   "notes": "A major cause of anaemia and death in Nigerian puppies, transmitted through skin, milk and soil. Zoonotic (skin larva migrans)."
+  },
+  {
+   "parasite": "Tapeworms (Dipylidium, Taenia, Echinococcus)",
+   "schedule": "Use a tapeworm-active product as advised. Dipylidium is controlled with flea control, and Taenia and Echinococcus by not feeding raw offal or carcasses.",
+   "notes": "Echinococcus granulosus is zoonotic (hydatid cysts). Dogs at abattoirs and in pastoral (Fulani) herding areas are at higher risk."
+  },
+  {
+   "parasite": "Heartworm (Dirofilaria immitis) and other filariae",
+   "schedule": "Monthly preventive all year round in endemic tropical areas, after a negative test in dogs older than about 7 months.",
+   "notes": "Mosquito-borne and reported in Nigeria. Prevention is far safer than treatment."
+  },
+  {
+   "parasite": "Ticks (Rhipicephalus sanguineus, Haemaphysalis)",
+   "schedule": "Continuous tick control all year round (long-acting products, as advised by a vet), plus daily checks and kennel treatment.",
+   "notes": "In Nigeria they transmit Babesia, Ehrlichia canis, Anaplasma and Hepatozoon canis. The brown dog tick breeds in kennel walls and cracks."
+  },
+  {
+   "parasite": "Fleas (Ctenocephalides)",
+   "schedule": "Year-round control for all dogs and cats in the household, plus environment cleaning.",
+   "notes": "They cause anaemia in puppies and transmit Dipylidium."
+  },
+  {
+   "parasite": "Tumbu fly (Cordylobia anthropophaga) myiasis",
+   "schedule": "Prevention: avoid drying bedding on the ground, iron or sun-dry bedding well, keep kennels dry and check puppies daily in the rainy season.",
+   "notes": "Boil-like swellings with a breathing hole. Common in West Africa and zoonotic."
+  },
+  {
+   "parasite": "Mange mites (Sarcoptes, Demodex) and ear mites (Otodectes)",
+   "schedule": "No routine schedule. Diagnosis by skin scraping, then vet treatment. Some modern parasiticides also control mites.",
+   "notes": "Sarcoptic mange is zoonotic and contagious, and demodicosis is linked to immunity."
+  },
+  {
+   "parasite": "Giardia and coccidia",
+   "schedule": "Faecal testing for puppies with diarrhoea, and hygiene.",
+   "notes": ""
+  },
+  {
+   "parasite": "Trypanosomes (T. brucei, T. congolense)",
+   "schedule": "No licensed preventive for dogs. Reduce tsetse exposure (hunting and bush areas, riverine vegetation) and do not feed raw bushmeat.",
+   "notes": "Often fatal in dogs in Nigeria. See the diseases list."
+  }
+ ],
+ "parasiteControlNotes": "Based on TroCCAP tropical guidelines and ESCCAP principles. Choose products and intervals with a vet, using only registered veterinary products. Never use livestock pour-ons, agricultural organophosphates or engine oil on dogs.",
+ "diseases": [
+  {
+   "id": "parvovirus",
+   "name": "Canine parvovirus enteritis",
+   "cause": "Canine parvovirus type 2 (CPV-2a/b/c). It spreads by faeces and contaminated environments, shoes and hands, and survives for months.",
+   "clinicalSigns": [
+    "Sudden vomiting",
+    "Severe, often bloody, foul-smelling diarrhoea",
+    "Lethargy and not eating",
+    "Fever or low temperature",
+    "Rapid dehydration and collapse"
+   ],
+   "diagnosis": [
+    "Faecal antigen snap test",
+    "Low white cell count on CBC",
+    "History of incomplete vaccination"
+   ],
+   "treatmentOverview": "Intensive supportive care: intravenous fluids, anti-nausea medication, nutrition, antibiotics for gut bacterial translocation, and strict isolation. Survival is much higher with early hospital care.",
+   "prevention": [
+    "Complete the puppy vaccine series to 16 weeks or older plus booster",
+    "Isolate puppies from unknown dogs and public ground",
+    "Disinfect with bleach or other parvocidal disinfectant"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "small-intestine",
+    "colon",
+    "stomach"
+   ]
+  },
+  {
+   "id": "distemper",
+   "name": "Canine distemper",
+   "cause": "Canine distemper virus (morbillivirus), spread by respiratory secretions.",
+   "clinicalSigns": [
+    "Eye and nose discharge",
+    "Cough and pneumonia",
+    "Fever",
+    "Vomiting and diarrhoea",
+    "Thickened nose and foot pads",
+    "Later twitching, seizures and incoordination"
+   ],
+   "diagnosis": [
+    "Clinical signs and vaccination history",
+    "PCR on conjunctival swab, blood or urine",
+    "Antigen tests"
+   ],
+   "treatmentOverview": "There is no antiviral cure. Supportive care treats secondary infection, dehydration and seizures. Neurological damage can be permanent.",
+   "prevention": [
+    "Core vaccination",
+    "Isolate sick dogs"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "brain",
+    "lungs",
+    "eyes",
+    "paw-pads-claws"
+   ]
+  },
+  {
+   "id": "rabies",
+   "name": "Rabies",
+   "cause": "Rabies lyssavirus, transmitted mainly by bites from infected dogs. Endemic in Nigeria.",
+   "clinicalSigns": [
+    "Behaviour change: unusual aggression or unusual friendliness",
+    "Biting at objects, restlessness",
+    "Drooling and difficulty swallowing",
+    "Dropped jaw and change of bark",
+    "Paralysis, collapse and death within about 10 days of signs"
+   ],
+   "diagnosis": [
+    "Confirmed only by laboratory testing of brain tissue after death (e.g. fluorescent antibody test at the National Veterinary Research Institute, Vom)",
+    "A suspect dog that bit someone must be confined and observed under veterinary/government supervision"
+   ],
+   "treatmentOverview": "There is no treatment once signs start, and it is always fatal. Report suspect cases to the state veterinary authorities. People bitten must wash the wound with soap and running water for 15 minutes and seek post-exposure prophylaxis immediately.",
+   "prevention": [
+    "Rabies vaccination of all dogs, with certificate",
+    "Responsible ownership: no free-roaming dogs",
+    "Report bites and suspect animals"
+   ],
+   "zoonotic": true,
+   "notifiable": true,
+   "urgency": "emergency",
+   "focus": [
+    "brain",
+    "masticatory-muscles"
+   ]
+  },
+  {
+   "id": "leptospirosis",
+   "name": "Leptospirosis",
+   "cause": "Leptospira interrogans and other serovars, carried in urine of rats, livestock and dogs. Spread by contaminated water and soil, especially after floods.",
+   "clinicalSigns": [
+    "Fever, shivering and muscle pain",
+    "Vomiting and not eating",
+    "Increased or decreased urination",
+    "Yellow gums (jaundice)",
+    "Bleeding and breathing difficulty in severe cases"
+   ],
+   "diagnosis": [
+    "Blood and urine tests (kidney and liver values)",
+    "PCR on blood or urine",
+    "Microscopic agglutination test (MAT)"
+   ],
+   "treatmentOverview": "Vet-prescribed antibiotics and intensive supportive care for kidney and liver failure. Handle urine with gloves, because it is zoonotic.",
+   "prevention": [
+    "Leptospirosis vaccination (core where endemic)",
+    "Rodent control",
+    "Stop dogs drinking from puddles, gutters and floodwater"
+   ],
+   "zoonotic": true,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "kidneys",
+    "liver"
+   ]
+  },
+  {
+   "id": "infectious-canine-hepatitis",
+   "name": "Infectious canine hepatitis",
+   "cause": "Canine adenovirus type 1.",
+   "clinicalSigns": [
+    "Fever",
+    "Abdominal pain",
+    "Vomiting",
+    "Bleeding tendency",
+    "Temporary blue cloudiness of the cornea ('blue eye') during recovery"
+   ],
+   "diagnosis": [
+    "Clinical signs",
+    "PCR",
+    "Liver enzymes and clotting tests"
+   ],
+   "treatmentOverview": "Supportive care in hospital.",
+   "prevention": [
+    "Core vaccination (CAV-2 vaccine)"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "liver",
+    "eyes"
+   ]
+  },
+  {
+   "id": "kennel-cough",
+   "name": "Canine infectious respiratory disease (kennel cough)",
+   "cause": "Bordetella bronchiseptica, parainfluenza virus, CAV-2, Mycoplasma and others. Spread where dogs mix.",
+   "clinicalSigns": [
+    "Harsh honking cough, often ending in a retch",
+    "Mild nasal discharge",
+    "Usually bright and eating"
+   ],
+   "diagnosis": [
+    "Clinical signs and history of contact",
+    "PCR panel or chest X-ray if severe"
+   ],
+   "treatmentOverview": "Mild cases often resolve with rest. A vet may prescribe treatment. Pneumonia (fever, lethargy, fast breathing) needs prompt care.",
+   "prevention": [
+    "Non-core vaccination for at-risk dogs",
+    "Good ventilation in kennels"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "trachea",
+    "lungs"
+   ]
+  },
+  {
+   "id": "babesiosis",
+   "name": "Babesiosis (canine tick fever)",
+   "cause": "Babesia rossi, Babesia vogeli and Babesia gibsoni, red-cell parasites transmitted by ticks. B. rossi, common in sub-Saharan Africa, is the most virulent.",
+   "clinicalSigns": [
+    "Fever",
+    "Pale or yellow gums",
+    "Red-brown urine",
+    "Weakness and not eating",
+    "Enlarged spleen"
+   ],
+   "diagnosis": [
+    "Blood smear",
+    "PCR",
+    "Anaemia and low platelets on CBC"
+   ],
+   "treatmentOverview": "Specific antiprotozoal treatment by a vet, plus supportive care and sometimes blood transfusion. Severe B. rossi infection can cause organ failure.",
+   "prevention": [
+    "Year-round tick control",
+    "Daily tick checks",
+    "Kennel tick treatment"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "spleen",
+    "liver",
+    "kidneys",
+    "heart"
+   ]
+  },
+  {
+   "id": "ehrlichiosis",
+   "name": "Canine monocytic ehrlichiosis",
+   "cause": "Ehrlichia canis, transmitted by the brown dog tick (Rhipicephalus sanguineus).",
+   "clinicalSigns": [
+    "Fever and lethargy",
+    "Weight loss",
+    "Nosebleeds and bruising",
+    "Enlarged lymph nodes",
+    "Eye inflammation",
+    "Chronic cases: pancytopenia (low counts of all blood cells)"
+   ],
+   "diagnosis": [
+    "Antibody snap test",
+    "PCR",
+    "Low platelets",
+    "Blood smear (morulae, rarely seen)"
+   ],
+   "treatmentOverview": "Vet-prescribed antibiotic course and supportive care. The chronic form has a guarded outlook. German Shepherds are prone to severe disease.",
+   "prevention": [
+    "Year-round tick control",
+    "Screen blood donors"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "spleen",
+    "eyes"
+   ]
+  },
+  {
+   "id": "trypanosomiasis",
+   "name": "Canine trypanosomiasis",
+   "cause": "Trypanosoma brucei and T. congolense, transmitted by tsetse flies, and possibly by eating infected meat. Important in hunting and rural dogs in Nigeria.",
+   "clinicalSigns": [
+    "Intermittent fever",
+    "Anaemia and weight loss",
+    "Swelling of the head, throat and limbs",
+    "Cloudy cornea (keratitis)",
+    "Enlarged lymph nodes",
+    "Heart failure and death"
+   ],
+   "diagnosis": [
+    "Blood smear or buffy-coat examination",
+    "PCR"
+   ],
+   "treatmentOverview": "Trypanocidal drugs are given only by a vet. Some livestock drugs are very toxic to dogs, so never use farm products at home. Relapse is common.",
+   "prevention": [
+    "Reduce exposure to tsetse areas",
+    "Do not feed raw bushmeat or offal"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "eyes",
+    "spleen",
+    "heart"
+   ]
+  },
+  {
+   "id": "heartworm",
+   "name": "Heartworm disease",
+   "cause": "Dirofilaria immitis, transmitted by mosquitoes.",
+   "clinicalSigns": [
+    "Often none early",
+    "Cough and exercise intolerance",
+    "Weight loss",
+    "Fluid-swollen belly and collapse in advanced disease"
+   ],
+   "diagnosis": [
+    "Antigen test (from about 7 months of age)",
+    "Microfilaria test",
+    "Chest X-ray and echocardiography"
+   ],
+   "treatmentOverview": "Staged adulticide protocol under strict vet supervision with exercise restriction. Risk of fatal clots if mismanaged.",
+   "prevention": [
+    "Monthly preventive all year round",
+    "Mosquito control"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "heart",
+    "pulmonary-vessels",
+    "lungs"
+   ]
+  },
+  {
+   "id": "hookworm",
+   "name": "Hookworm infection",
+   "cause": "Ancylostoma caninum (and A. braziliense). Infection through the mouth, skin and milk.",
+   "clinicalSigns": [
+    "Pale gums (anaemia)",
+    "Dark or bloody diarrhoea",
+    "Poor growth and weakness in puppies",
+    "Itchy feet (larvae penetrating skin)"
+   ],
+   "diagnosis": [
+    "Faecal flotation",
+    "CBC"
+   ],
+   "treatmentOverview": "Vet-recommended dewormer, repeated as advised. Severely anaemic puppies may need transfusion.",
+   "prevention": [
+    "Regular deworming of puppies and bitch",
+    "Daily faeces removal",
+    "Dry, clean kennel floors"
+   ],
+   "zoonotic": true,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "small-intestine"
+   ]
+  },
+  {
+   "id": "toxocariasis",
+   "name": "Roundworm infection (toxocariasis)",
+   "cause": "Toxocara canis. Passed to puppies before birth and through milk.",
+   "clinicalSigns": [
+    "Pot belly",
+    "Dull coat",
+    "Vomiting or passing spaghetti-like worms",
+    "Poor growth",
+    "Cough during larval migration"
+   ],
+   "diagnosis": [
+    "Faecal flotation"
+   ],
+   "treatmentOverview": "Vet-recommended deworming programme.",
+   "prevention": [
+    "Deworm puppies from 2 weeks of age",
+    "Pick up faeces",
+    "Hand-washing, especially for children"
+   ],
+   "zoonotic": true,
+   "notifiable": false,
+   "urgency": "monitor",
+   "focus": [
+    "small-intestine"
+   ]
+  },
+  {
+   "id": "sarcoptic-mange",
+   "name": "Sarcoptic mange (scabies)",
+   "cause": "Sarcoptes scabiei var. canis mites. Very contagious.",
+   "clinicalSigns": [
+    "Intense itching",
+    "Crusts on ear edges, elbows, hocks and belly",
+    "Hair loss",
+    "Thickened skin"
+   ],
+   "diagnosis": [
+    "Skin scrapings (mites often not found)",
+    "Ear-margin scratch reflex",
+    "Response to treatment"
+   ],
+   "treatmentOverview": "Vet-prescribed acaricide for the dog and all in-contact dogs, plus bedding hygiene.",
+   "prevention": [
+    "Avoid contact with stray dogs and foxes",
+    "Some monthly parasiticides prevent it"
+   ],
+   "zoonotic": true,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "skin-coat",
+    "ear-pinna"
+   ]
+  },
+  {
+   "id": "demodicosis",
+   "name": "Demodectic mange (demodicosis)",
+   "cause": "Overgrowth of normal Demodex canis mites, linked to young age, genetics or a weak immune system.",
+   "clinicalSigns": [
+    "Patchy hair loss around eyes, mouth and front legs",
+    "Scaling and redness",
+    "Generalised form with skin infection and foot swelling"
+   ],
+   "diagnosis": [
+    "Deep skin scrapings",
+    "Hair plucks"
+   ],
+   "treatmentOverview": "Vet-prescribed parasiticides, plus treatment of secondary infection and any underlying disease in adults.",
+   "prevention": [
+    "Do not breed dogs with generalised juvenile demodicosis",
+    "Good nutrition"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "skin-coat"
+   ]
+  },
+  {
+   "id": "tumbu-fly-myiasis",
+   "name": "Tumbu fly myiasis (furuncular myiasis)",
+   "cause": "Larvae of Cordylobia anthropophaga, from eggs laid on soil, sand or urine-soaked bedding. Common in West Africa in the rainy season.",
+   "clinicalSigns": [
+    "Boil-like swellings with a small central hole",
+    "Swellings that move or leak serous fluid",
+    "Pain and itching",
+    "Puppies often have many lesions"
+   ],
+   "diagnosis": [
+    "Clinical appearance",
+    "Larva extracted by the vet"
+   ],
+   "treatmentOverview": "Vet removes larvae (occluding the breathing hole, then gentle expression or surgical removal) and treats wounds and secondary infection.",
+   "prevention": [
+    "Keep bedding dry and off the ground",
+    "Clean kennels",
+    "Daily skin checks of puppies"
+   ],
+   "zoonotic": true,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "skin-coat"
+   ]
+  },
+  {
+   "id": "otitis-externa",
+   "name": "Otitis externa",
+   "cause": "Allergy, ear mites, foreign bodies (grass seeds), yeast and bacteria. Long-eared and hairy-eared breeds are prone.",
+   "clinicalSigns": [
+    "Head shaking and ear scratching",
+    "Smelly discharge",
+    "Red, swollen ear canal",
+    "Pain when touched",
+    "Head tilt (deeper infection)"
+   ],
+   "diagnosis": [
+    "Otoscopic examination",
+    "Ear cytology",
+    "Culture in chronic cases"
+   ],
+   "treatmentOverview": "Vet cleaning and prescribed ear medication after checking the eardrum. Manage the underlying allergy.",
+   "prevention": [
+    "Routine ear checks",
+    "Dry ears after bathing or swimming"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "ear-canal",
+    "ear-pinna"
+   ]
+  },
+  {
+   "id": "periodontal-disease",
+   "name": "Periodontal disease",
+   "cause": "Plaque bacteria cause gingivitis and loss of tooth support. Most dogs are affected by 3 years of age, and toy breeds are worst.",
+   "clinicalSigns": [
+    "Bad breath",
+    "Tartar and red gums",
+    "Drooling and dropping food",
+    "Loose teeth",
+    "Facial swelling (tooth-root abscess)"
+   ],
+   "diagnosis": [
+    "Oral examination under anaesthesia with probing",
+    "Dental X-rays"
+   ],
+   "treatmentOverview": "Professional scale and polish under general anaesthesia, with extractions as needed.",
+   "prevention": [
+    "Daily tooth brushing with dog toothpaste",
+    "VOHC-accepted dental chews and diets",
+    "Regular dental checks"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "monitor",
+   "focus": [
+    "teeth",
+    "mandible"
+   ]
+  },
+  {
+   "id": "gdv",
+   "name": "Gastric dilatation-volvulus (bloat)",
+   "cause": "The stomach fills with gas and twists. Large, deep-chested breeds (GSD, Boerboel, Great Dane, Caucasian shepherd) are at risk, especially with one large meal a day, fast eating or stress.",
+   "clinicalSigns": [
+    "Swollen, tight belly",
+    "Retching without bringing anything up",
+    "Drooling and restlessness",
+    "Pale gums and collapse"
+   ],
+   "diagnosis": [
+    "Clinical signs",
+    "X-ray"
+   ],
+   "treatmentOverview": "Surgical emergency: decompression, shock treatment and surgery to untwist and fix the stomach (gastropexy). Fatal within hours without treatment.",
+   "prevention": [
+    "Split daily food into 2 or more meals",
+    "Avoid vigorous exercise around meals",
+    "Discuss preventive gastropexy for high-risk breeds"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "stomach",
+    "spleen"
+   ]
+  },
+  {
+   "id": "hip-dysplasia",
+   "name": "Hip dysplasia",
+   "cause": "Inherited malformation of the hip joint, made worse by rapid growth and obesity. Common in GSD, Rottweiler, Boerboel and Labrador.",
+   "clinicalSigns": [
+    "Bunny-hopping gait",
+    "Difficulty rising",
+    "Reluctance to climb or jump",
+    "Thigh muscle wasting",
+    "Arthritis in older dogs"
+   ],
+   "diagnosis": [
+    "Orthopaedic exam",
+    "Hip X-rays (FCI/BVA/OFA or PennHIP schemes)"
+   ],
+   "treatmentOverview": "Weight control, controlled exercise, physiotherapy and vet pain management, with surgery in selected cases.",
+   "prevention": [
+    "Breed from screened parents",
+    "Large-breed puppy diet and lean growth",
+    "Avoid over-exercise of young large-breed puppies"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "monitor",
+   "focus": [
+    "pelvis",
+    "femur",
+    "gluteals"
+   ]
+  },
+  {
+   "id": "cruciate-rupture",
+   "name": "Cranial cruciate ligament disease",
+   "cause": "Degeneration and tear of the stifle (knee) ligament. Common in Rottweilers, Boerboels, Labradors and overweight dogs.",
+   "clinicalSigns": [
+    "Sudden or gradual hind-leg lameness",
+    "Sitting with leg stuck out",
+    "Swollen knee",
+    "Toe-touching lameness"
+   ],
+   "diagnosis": [
+    "Drawer and tibial thrust tests",
+    "X-rays"
+   ],
+   "treatmentOverview": "Surgical stabilisation is often recommended for medium and large dogs, with rest, weight control and rehabilitation.",
+   "prevention": [
+    "Keep lean",
+    "Regular, moderate exercise rather than weekend bursts"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "femur",
+    "tibia-fibula",
+    "quadriceps"
+   ]
+  },
+  {
+   "id": "pyometra",
+   "name": "Pyometra",
+   "cause": "Bacterial infection of the hormone-primed uterus, usually 4–8 weeks after a heat in intact bitches.",
+   "clinicalSigns": [
+    "Drinking and urinating more",
+    "Vaginal discharge (open pyometra), or none (closed, more dangerous)",
+    "Lethargy and not eating",
+    "Vomiting",
+    "Swollen belly"
+   ],
+   "diagnosis": [
+    "Ultrasound or X-ray",
+    "Blood tests"
+   ],
+   "treatmentOverview": "Emergency surgical removal of the uterus (spay) with fluids and antibiotics. Medical management only in selected cases under a specialist.",
+   "prevention": [
+    "Spaying bitches not intended for breeding"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "emergency",
+   "focus": [
+    "abdominal-wall",
+    "kidneys"
+   ],
+   "notes": "This model has no reproductive organs, so the highlight shows the abdomen and kidneys (pyometra often impairs kidney function)."
+  },
+  {
+   "id": "chronic-kidney-disease",
+   "name": "Chronic kidney disease",
+   "cause": "Gradual loss of kidney function from ageing, past infection (leptospirosis, ehrlichiosis, babesiosis), toxins, or congenital and breed-related disease.",
+   "clinicalSigns": [
+    "Increased thirst and urination",
+    "Weight loss and poor appetite",
+    "Vomiting and bad breath",
+    "Pale gums"
+   ],
+   "diagnosis": [
+    "Blood creatinine, SDMA and urea",
+    "Urine specific gravity and protein",
+    "Blood pressure",
+    "IRIS staging"
+   ],
+   "treatmentOverview": "Kidney diet, hydration support and vet management of blood pressure, protein loss, phosphate and anaemia, staged by IRIS.",
+   "prevention": [
+    "Yearly senior blood and urine screening",
+    "Avoid nephrotoxins (NSAIDs without vet advice, grapes and raisins)",
+    "Leptospirosis and tick control"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "kidneys",
+    "bladder"
+   ]
+  },
+  {
+   "id": "diabetes-mellitus",
+   "name": "Diabetes mellitus",
+   "cause": "Insulin deficiency, often after immune destruction or pancreatitis. Usually in middle-aged and older dogs and unspayed females.",
+   "clinicalSigns": [
+    "Drinking and urinating a lot",
+    "Weight loss despite good appetite",
+    "Sudden cataracts",
+    "Vomiting and lethargy (ketoacidosis, an emergency)"
+   ],
+   "diagnosis": [
+    "Persistent high blood glucose",
+    "Glucose in urine",
+    "Fructosamine"
+   ],
+   "treatmentOverview": "Lifelong insulin therapy prescribed and adjusted by a vet, with a consistent diet and exercise routine and monitoring.",
+   "prevention": [
+    "Keep a lean body condition",
+    "Discuss spaying"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "pancreas",
+    "eyes"
+   ]
+  },
+  {
+   "id": "hypothyroidism",
+   "name": "Hypothyroidism",
+   "cause": "Usually immune-mediated destruction of the thyroid gland.",
+   "clinicalSigns": [
+    "Weight gain without eating more",
+    "Lethargy",
+    "Symmetrical hair loss and thin coat",
+    "Recurrent skin infections",
+    "Seeking warmth"
+   ],
+   "diagnosis": [
+    "Total T4, free T4 and TSH blood tests interpreted by a vet"
+   ],
+   "treatmentOverview": "Lifelong thyroid hormone supplementation prescribed and monitored by a vet.",
+   "prevention": [
+    "No known prevention. Early detection through check-ups."
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "monitor",
+   "focus": [
+    "thyroid",
+    "skin-coat"
+   ]
+  },
+  {
+   "id": "heart-valve-disease",
+   "name": "Myxomatous mitral valve disease and other heart disease",
+   "cause": "Degeneration of the mitral valve, common in small breeds such as Lhasa Apso and Cavalier. Dilated cardiomyopathy occurs in large breeds.",
+   "clinicalSigns": [
+    "Heart murmur found at check-up",
+    "Cough",
+    "Faster sleeping breathing rate",
+    "Tiring easily",
+    "Fainting"
+   ],
+   "diagnosis": [
+    "Auscultation",
+    "Chest X-ray",
+    "Echocardiography",
+    "NT-proBNP"
+   ],
+   "treatmentOverview": "Staged vet treatment (ACVIM stages B2–D) with home monitoring of the sleeping respiratory rate.",
+   "prevention": [
+    "Regular check-ups for early detection",
+    "Lean body condition"
+   ],
+   "zoonotic": false,
+   "notifiable": false,
+   "urgency": "soon",
+   "focus": [
+    "heart",
+    "lungs",
+    "pulmonary-vessels"
+   ]
+  }
+ ],
+ "toxins": [
+  {
+   "name": "Organophosphate and carbamate pesticides (e.g. dichlorvos 'Sniper', carbofuran)",
+   "source": "Household insecticides, agricultural chemicals, locally mixed rat poisons ('Otapiapia'), and malicious baits",
+   "signs": "Drooling, pin-point pupils, vomiting, diarrhoea, muscle twitching, breathing difficulty, seizures and death",
+   "notes": "A very common cause of fatal dog poisoning in Nigeria. Emergency: take the container label to the vet. Never use these products on dogs to kill ticks or fleas."
+  },
+  {
+   "name": "Anticoagulant rodenticides",
+   "source": "Rat baits",
+   "signs": "Delayed (3–7 days): bleeding, bruising, pale gums, breathing difficulty, weakness",
+   "notes": "Treatable with vet-given vitamin K1 if caught early. Bring the packaging."
+  },
+  {
+   "name": "Chocolate, cocoa and kola nut (theobromine and caffeine)",
+   "source": "Chocolate, cocoa powder, beverages, energy drinks, kola nut",
+   "signs": "Vomiting, restlessness, fast heart rate, tremors, seizures",
+   "notes": "Dark and baking chocolate and cocoa powder are the most dangerous."
+  },
+  {
+   "name": "Xylitol",
+   "source": "Sugar-free gum and sweets, some peanut butters and medicines",
+   "signs": "Sudden low blood sugar (weakness, collapse, seizures) and later liver failure",
+   "notes": "An emergency even in small amounts."
+  },
+  {
+   "name": "Grapes, raisins and sultanas",
+   "source": "Fruit, baked goods",
+   "signs": "Vomiting, then acute kidney failure",
+   "notes": "Toxic amount unpredictable. Contact a vet immediately."
+  },
+  {
+   "name": "Onions, garlic, leeks and chives",
+   "source": "Stews, soups, seasoning powders, leftovers",
+   "signs": "Delayed anaemia (weakness, pale gums, dark urine)",
+   "notes": "Common in Nigerian home cooking. Do not feed stew or pepper-soup leftovers."
+  },
+  {
+   "name": "Raw or poorly processed cassava (cyanogenic glycosides)",
+   "source": "Raw cassava tubers, leaves and peels, poorly fermented products",
+   "signs": "Rapid breathing, red gums, trembling, collapse",
+   "notes": "Properly processed garri and fufu are not a cyanide risk but are not balanced dog food."
+  },
+  {
+   "name": "Yellow oleander (Thevetia peruviana / Cascabela thevetia) and oleander (Nerium oleander)",
+   "source": "Ornamental hedges and gardens, very common in Nigeria",
+   "signs": "Vomiting, drooling, abnormal heart rhythm, collapse",
+   "notes": "Cardiac glycosides: all parts are toxic. Emergency."
+  },
+  {
+   "name": "Physic nut (Jatropha curcas) and castor bean (Ricinus communis)",
+   "source": "Hedges, fences and farm boundaries",
+   "signs": "Severe vomiting, bloody diarrhoea, dehydration, collapse",
+   "notes": "Seeds are the most toxic part. Emergency."
+  },
+  {
+   "name": "Dumb cane (Dieffenbachia) and other aroids",
+   "source": "Ornamental pot plants",
+   "signs": "Mouth pain, drooling, pawing at the mouth, swelling",
+   "notes": "Usually mild but can swell the airway."
+  },
+  {
+   "name": "Sago palm (Cycas revoluta)",
+   "source": "Ornamental gardens",
+   "signs": "Vomiting, liver failure, seizures",
+   "notes": "Seeds are especially toxic and often fatal."
+  },
+  {
+   "name": "Lantana camara",
+   "source": "Common weed and hedge plant",
+   "signs": "Vomiting, weakness, liver damage (more often in livestock)",
+   "notes": ""
+  },
+  {
+   "name": "Cane toads and African toads (Sclerophrys spp.)",
+   "source": "Mouthing toads, especially at night in the rainy season",
+   "signs": "Profuse drooling, red gums, pawing at mouth, abnormal heart rhythm, seizures",
+   "notes": "Wipe the gums with a damp cloth from back to front (do not hose into the throat) and go to a vet."
+  },
+  {
+   "name": "Snake envenomation (carpet viper Echis ocellatus, cobras, puff adder)",
+   "source": "Bush, farms and compounds, especially in northern Nigeria",
+   "signs": "Viper: swelling, bleeding from the bite and gums, bruising. Cobra: drooling, weakness, paralysis, breathing failure",
+   "notes": "Keep the dog calm and carry it. Do not cut, suck or apply a tourniquet. Go to a vet urgently."
+  },
+  {
+   "name": "Human painkillers (paracetamol, ibuprofen, diclofenac, aspirin)",
+   "source": "Household medicines given by owners",
+   "signs": "Vomiting, stomach ulcers (black stool), kidney failure; paracetamol can damage the liver and blood",
+   "notes": "Never give human painkillers to dogs without veterinary instruction."
+  },
+  {
+   "name": "Ivermectin and related drugs in sensitive breeds",
+   "source": "Livestock dewormer formulations used on dogs",
+   "signs": "Incoordination, blindness, tremors, coma",
+   "notes": "Herding breeds with the MDR1 (ABCB1) mutation, e.g. Collies and Australian Shepherds, and some German Shepherds, are highly sensitive. Livestock products must never be used on dogs."
+  },
+  {
+   "name": "Petroleum products and used engine oil",
+   "source": "Kerosene, petrol, diesel and used engine oil (sometimes applied for mange)",
+   "signs": "Skin burns, vomiting, aspiration pneumonia, depression",
+   "notes": "Harmful and never appropriate for treating mange. Wash off with mild dish soap and water and see a vet."
+  },
+  {
+   "name": "Ethylene glycol (antifreeze, brake fluid)",
+   "source": "Garages, car workshops",
+   "signs": "'Drunk' appearance, then vomiting and acute kidney failure",
+   "notes": "Emergency: treatment must start within hours."
+  },
+  {
+   "name": "Alcohol (palm wine, beer, spirits)",
+   "source": "Drinks and fermented food",
+   "signs": "Incoordination, vomiting, low blood sugar, depressed breathing",
+   "notes": ""
+  },
+  {
+   "name": "Mouldy food (aflatoxins and tremorgenic mycotoxins)",
+   "source": "Mouldy maize, groundnuts, bread, poorly stored dog food, waste bins",
+   "signs": "Tremors and seizures (tremorgens), or liver failure with jaundice (aflatoxin)",
+   "notes": "Store food dry and discard any mouldy food."
+  },
+  {
+   "name": "Macadamia nuts",
+   "source": "Snacks",
+   "signs": "Weakness in hind legs, tremors, fever",
+   "notes": "Usually self-limiting but needs vet advice."
+  },
+  {
+   "name": "Cooked bones and fish bones",
+   "source": "Leftover chicken, goat and fish bones",
+   "signs": "Choking, mouth injury, vomiting, constipation, gut perforation",
+   "notes": "A physical hazard, not a poison. Very common in Nigerian households. Never feed cooked bones."
+  }
+ ],
+ "toxinsNotes": "In any suspected poisoning, contact a vet immediately and take the packaging or plant sample. Do not make the dog vomit unless a vet tells you to, especially with corrosives, petroleum products or a drowsy dog. Toxicity information: ASPCA Animal Poison Control and the MSD Veterinary Manual toxicology section.",
+ "monitoring": {
+  "metrics": [
+   {
+    "id": "weight",
+    "label": "Body weight",
+    "unit": "kg",
+    "frequency": "weekly",
+    "help": "Weigh puppies weekly and adults monthly on the same scale. For a small dog, weigh yourself holding the dog, then subtract your own weight."
+   },
+   {
+    "id": "bcs",
+    "label": "Body condition score",
+    "unit": "1–9",
+    "frequency": "monthly",
+    "help": "Feel the ribs, waist and tuck. 4–5 is ideal (see the body condition chart)."
+   },
+   {
+    "id": "temperature",
+    "label": "Rectal temperature",
+    "unit": "°C",
+    "frequency": "when unwell",
+    "help": "Normal is about 37.5–39.2 °C. Measure when the dog seems unwell, and daily around whelping."
+   },
+   {
+    "id": "heartRate",
+    "label": "Resting heart rate",
+    "unit": "beats/min",
+    "frequency": "when unwell",
+    "help": "Count for 15 s while calm and multiply by 4."
+   },
+   {
+    "id": "respRate",
+    "label": "Sleeping respiratory rate",
+    "unit": "breaths/min",
+    "frequency": "daily for dogs with heart disease, otherwise when unwell",
+    "help": "Count breaths for 30 s while asleep and multiply by 2. Persistently above 30–35 needs a vet check."
+   },
+   {
+    "id": "appetite",
+    "label": "Appetite",
+    "unit": "0–3",
+    "frequency": "daily",
+    "help": "0 = ate nothing, 1 = ate a little, 2 = ate most, 3 = ate all normally."
+   },
+   {
+    "id": "waterIntake",
+    "label": "Water intake",
+    "unit": "mL/kg/day",
+    "frequency": "when concerned",
+    "help": "Measure what you put in the bowl and what is left over 24 h, then divide by body weight. Normal is about 50–60. Over 100 is abnormal."
+   },
+   {
+    "id": "faeces",
+    "label": "Faeces",
+    "unit": "0–3",
+    "frequency": "daily",
+    "help": "0 = none passed, 1 = hard or dry, 2 = normal and formed, 3 = loose or watery. Note any blood or worms."
+   },
+   {
+    "id": "activity",
+    "label": "Activity and energy",
+    "unit": "0–3",
+    "frequency": "daily",
+    "help": "0 = will not get up, 1 = dull or reluctant, 2 = normal, 3 = very active."
+   }
+  ],
+  "alerts": [
+   {
+    "id": "weight-loss",
+    "metric": "weight",
+    "rule": {
+     "type": "pctChange",
+     "windowDays": 30,
+     "threshold": -10
+    },
+    "urgency": "soon",
+    "message": "Your dog has lost 10% or more of its body weight in 30 days. Unplanned weight loss can signal parasites, dental pain, kidney disease, diabetes or tick-borne infection. Book a vet check."
+   },
+   {
+    "id": "weight-gain",
+    "metric": "weight",
+    "rule": {
+     "type": "pctChange",
+     "windowDays": 60,
+     "threshold": 10
+    },
+    "urgency": "monitor",
+    "message": "Weight has gone up 10% or more in 2 months. Check body condition and portion sizes. If the dog is not eating more, ask your vet about hypothyroidism or other causes."
+   },
+   {
+    "id": "fever-or-low-temp",
+    "metric": "temperature",
+    "rule": {
+     "type": "outOfRange",
+     "range": [
+      37.5,
+      39.4
+     ]
+    },
+    "urgency": "soon",
+    "message": "Temperature is outside the normal range. Above 39.5 °C suggests fever (infection, tick fever, heatstroke), and below 37.5 °C can mean shock or imminent whelping. Contact your vet today, or immediately if above 40.5 °C, below 37 °C or the dog is weak."
+   },
+   {
+    "id": "heart-rate",
+    "metric": "heartRate",
+    "rule": {
+     "type": "outOfRange",
+     "range": [
+      60,
+      160
+     ]
+    },
+    "urgency": "soon",
+    "message": "Resting heart rate is outside the usual range for an adult dog. Recheck when the dog is calm. If it stays abnormal, or with weakness, pale gums or collapse, see a vet. Normal values for puppies and toy breeds are higher."
+   },
+   {
+    "id": "resp-rate",
+    "metric": "respRate",
+    "rule": {
+     "type": "outOfRange",
+     "range": [
+      10,
+      35
+     ]
+    },
+    "urgency": "soon",
+    "message": "The resting or sleeping breathing rate is high or unusually low. In dogs with heart disease, a sleeping rate persistently above 30–35 can mean fluid on the lungs. Call your vet, and go immediately if breathing is laboured or the gums are blue."
+   },
+   {
+    "id": "poor-appetite",
+    "metric": "appetite",
+    "rule": {
+     "type": "outOfRange",
+     "range": [
+      2,
+      3
+     ]
+    },
+    "urgency": "soon",
+    "message": "Your dog is eating less than usual. A dog that refuses food for more than 24 hours (12 hours for puppies), or is also vomiting or lethargic, should see a vet."
+   },
+   {
+    "id": "drinking-a-lot",
+    "metric": "waterIntake",
+    "rule": {
+     "type": "outOfRange",
+     "range": [
+      20,
+      100
+     ]
+    },
+    "urgency": "soon",
+    "message": "Water intake is outside the expected range. Drinking more than about 100 mL/kg/day can signal kidney disease, diabetes, pyometra or Cushing's disease, and very low intake risks dehydration. Book a vet check with a urine sample."
+   },
+   {
+    "id": "abnormal-faeces",
+    "metric": "faeces",
+    "rule": {
+     "type": "outOfRange",
+     "range": [
+      1,
+      2
+     ]
+    },
+    "urgency": "monitor",
+    "message": "Faeces are loose, watery or absent. Diarrhoea for more than 48 h, any blood, vomiting, or any diarrhoea in an unvaccinated puppy (parvovirus risk) needs a vet promptly."
+   },
+   {
+    "id": "low-activity",
+    "metric": "activity",
+    "rule": {
+     "type": "outOfRange",
+     "range": [
+      2,
+      3
+     ]
+    },
+    "urgency": "soon",
+    "message": "Your dog is duller or less active than usual. Check gums, temperature and appetite. Lethargy with pale or yellow gums, fever or dark urine may be tick fever and needs a vet the same day."
+   },
+   {
+    "id": "bcs-out-of-ideal",
+    "metric": "bcs",
+    "rule": {
+     "type": "outOfRange",
+     "range": [
+      4,
+      6
+     ]
+    },
+    "urgency": "monitor",
+    "message": "Body condition is outside the healthy range. Ask your vet for a feeding plan. Thin dogs need checking for parasites and disease, and overweight dogs face joint, heart and diabetes risks."
+   },
+   {
+    "id": "growth",
+    "metric": "weight",
+    "rule": {
+     "type": "belowGrowthCurve"
+    },
+    "urgency": "monitor",
+    "message": "This puppy is below the typical growth band for its breed or size. Worms, poor diet and chronic infection are common causes. Bring the puppy and a faecal sample to your vet."
+   },
+   {
+    "id": "no-logs",
+    "metric": "weight",
+    "rule": {
+     "type": "missingLog",
+     "days": 30
+    },
+    "urgency": "monitor",
+    "message": "No weight logged for 30 days. Regular weighing helps catch problems early."
+   }
+  ]
+ },
+ "sources": [
+  {
+   "id": "msd-vet-manual",
+   "citation": "MSD Veterinary Manual (Merck Veterinary Manual), Merck & Co., Inc., Rahway, NJ, USA. Online edition.",
+   "url": "https://www.msdvetmanual.com/"
+  },
+  {
+   "id": "msd-vitals",
+   "citation": "MSD Veterinary Manual, Reference Guides: Normal Rectal Temperature Ranges; Resting Heart Rates; Resting Respiratory Rates (heart rates adapted from Detweiler & Erickson in Dukes' Physiology of Domestic Animals, 12th ed., 2004).",
+   "url": "https://www.msdvetmanual.com/special-subjects/reference-guides"
+  },
+  {
+   "id": "msd-haem-ranges",
+   "citation": "MSD Veterinary Manual, Reference Guides: Hematologic Reference Ranges.",
+   "url": "https://www.msdvetmanual.com/special-subjects/reference-guides/hematologic-reference-ranges"
+  },
+  {
+   "id": "msd-biochem-ranges",
+   "citation": "MSD Veterinary Manual, Reference Guides: Serum Biochemical Reference Ranges.",
+   "url": "https://www.msdvetmanual.com/special-subjects/reference-guides/serum-biochemical-reference-ranges"
+  },
+  {
+   "id": "wsava-vacc-2024",
+   "citation": "Squires RA, Crawford C, Marcondes M, Whitley N. 2024 guidelines for the vaccination of dogs and cats – compiled by the Vaccination Guidelines Group (VGG) of the World Small Animal Veterinary Association (WSAVA). J Small Anim Pract 2024;65(5):277–316. doi:10.1111/jsap.13718",
+   "url": "https://wsava.org/global-guidelines/vaccination-guidelines/"
+  },
+  {
+   "id": "wsava-nutrition-2011",
+   "citation": "Freeman L, Becvarova I, Cave N, et al. WSAVA Nutritional Assessment Guidelines. J Small Anim Pract 2011;52(7):385–396.",
+   "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/"
+  },
+  {
+   "id": "laflamme-bcs-1997",
+   "citation": "Laflamme DP. Development and validation of a body condition score system for dogs. Canine Practice 1997;22(4):10–15.",
+   "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/"
+  },
+  {
+   "id": "aafco",
+   "citation": "Association of American Feed Control Officials (AAFCO). Dog Food Nutrient Profiles, AAFCO Official Publication.",
+   "url": "https://www.aafco.org/"
+  },
+  {
+   "id": "nrc-2006",
+   "citation": "National Research Council. Nutrient Requirements of Dogs and Cats. Washington DC: National Academies Press; 2006.",
+   "url": "https://doi.org/10.17226/10668"
+  },
+  {
+   "id": "aaha-life-stage-2019",
+   "citation": "Creevy KE, Grady J, Little SE, et al. 2019 AAHA Canine Life Stage Guidelines. J Am Anim Hosp Assoc 2019;55(6):267–290.",
+   "url": "https://www.aaha.org/resources/2019-aaha-canine-life-stage-guidelines/"
+  },
+  {
+   "id": "wsava-dental-2020",
+   "citation": "Niemiec B, Gawor J, Nemec A, et al. World Small Animal Veterinary Association Global Dental Guidelines. J Small Anim Pract 2020;61(7):E36–E161.",
+   "url": "https://wsava.org/global-guidelines/global-dental-guidelines/"
+  },
+  {
+   "id": "acvim-ht-2018",
+   "citation": "Acierno MJ, Brown S, Coleman AE, et al. ACVIM consensus statement: Guidelines for the identification, evaluation, and management of systemic hypertension in dogs and cats. J Vet Intern Med 2018;32(6):1803–1822.",
+   "url": "https://doi.org/10.1111/jvim.15331"
+  },
+  {
+   "id": "acvim-mmvd-2019",
+   "citation": "Keene BW, Atkins CE, Bonagura JD, et al. ACVIM consensus guidelines for the diagnosis and treatment of myxomatous mitral valve disease in dogs. J Vet Intern Med 2019;33(3):1127–1140.",
+   "url": "https://doi.org/10.1111/jvim.15488"
+  },
+  {
+   "id": "iris-ckd",
+   "citation": "International Renal Interest Society (IRIS). IRIS Staging of CKD (modified 2023).",
+   "url": "http://www.iris-kidney.com/guidelines/staging.html"
+  },
+  {
+   "id": "troccap-endo",
+   "citation": "Tropical Council for Companion Animal Parasites (TroCCAP). Guidelines for the diagnosis, treatment and control of canine endoparasites in the tropics.",
+   "url": "https://www.troccap.com/canine-guidelines/"
+  },
+  {
+   "id": "troccap-ecto",
+   "citation": "Tropical Council for Companion Animal Parasites (TroCCAP). Guidelines for the diagnosis, treatment and control of canine ectoparasites in the tropics.",
+   "url": "https://www.troccap.com/canine-guidelines/"
+  },
+  {
+   "id": "esccap-gl1",
+   "citation": "ESCCAP Guideline 01: Worm Control in Dogs and Cats. European Scientific Counsel Companion Animal Parasites.",
+   "url": "https://www.esccap.org/guidelines/gl1/"
+  },
+  {
+   "id": "who-rabies-trs1012",
+   "citation": "World Health Organization. WHO Expert Consultation on Rabies, third report. WHO Technical Report Series No. 1012. Geneva: WHO; 2018.",
+   "url": "https://www.who.int/publications/i/item/WHO-TRS-1012"
+  },
+  {
+   "id": "woah-rabies",
+   "citation": "World Organisation for Animal Health (WOAH). Rabies (infection with rabies virus and other lyssaviruses): disease portal and Terrestrial Manual chapter 3.1.18.",
+   "url": "https://www.woah.org/en/disease/rabies/"
+  },
+  {
+   "id": "ng-animal-diseases-act",
+   "citation": "Animal Diseases (Control) Act, Cap. A17, Laws of the Federation of Nigeria 2004 (rabies among scheduled/notifiable diseases; reporting to veterinary authorities). Wording and current schedule to be confirmed by the reviewing vet.",
+   "url": ""
+  },
+  {
+   "id": "aspca-apcc",
+   "citation": "ASPCA Animal Poison Control Center. Toxic and Non-Toxic Plants list; People Foods to Avoid Feeding Your Pets.",
+   "url": "https://www.aspca.org/pet-care/animal-poison-control"
+  },
+  {
+   "id": "fci-nomenclature",
+   "citation": "Fédération Cynologique Internationale (FCI). FCI Breeds Nomenclature and breed standards.",
+   "url": "https://www.fci.be/en/Nomenclature/"
+  },
+  {
+   "id": "akc-breeds",
+   "citation": "American Kennel Club. Dog breed information pages and breed standards.",
+   "url": "https://www.akc.org/dog-breeds/"
+  },
+  {
+   "id": "salt-growth-2017",
+   "citation": "Salt C, Morris PJ, German AJ, et al. Growth standard charts for monitoring bodyweight in dogs of different sizes. PLoS One 2017;12(9):e0182064.",
+   "url": "https://doi.org/10.1371/journal.pone.0182064"
+  },
+  {
+   "id": "hawthorne-growth-2004",
+   "citation": "Hawthorne AJ, Booles D, Nugent PA, Gettinby G, Wilkinson J. Body-weight changes during growth in puppies of different breeds. J Nutr 2004;134(8 Suppl):2027S–2030S.",
+   "url": "https://doi.org/10.1093/jn/134.8.2027S"
+  },
+  {
+   "id": "nwude-ibrahim-1980",
+   "citation": "Nwude N, Ibrahim MA (also cited as Ibraheem). Plants used in traditional veterinary medical practice in Nigeria. J Vet Pharmacol Ther 1980;3:261–273.",
+   "url": ""
+  },
+  {
+   "id": "lans-dogs-2001",
+   "citation": "Lans C, Harper T, Georges K, Bridgewater E. Medicinal and ethnoveterinary remedies of hunters in Trinidad. BMC Complement Altern Med 2001;1:10.",
+   "url": "https://doi.org/10.1186/1472-6882-1-10"
+  },
+  {
+   "id": "uwagie-ero-2017",
+   "citation": "Uwagie-Ero EA, et al. An overview of ethnoveterinary medicine in Nigeria. Trop J Nat Prod Res 2017;1(4). doi:10.26538/tjnpr/v1i4.6",
+   "url": "https://doi.org/10.26538/tjnpr/v1i4.6"
+  },
+  {
+   "id": "rabies-ik-ncnigeria-2017",
+   "citation": "Indigenous knowledge and practices in the control of rabies in North Central Nigeria. WSAVA World Congress 2017 proceedings (VIN).",
+   "url": "https://www.vin.com/doc/?id=8506022"
+  },
+  {
+   "id": "ukc-breeds",
+   "citation": "United Kennel Club (UKC). Breed standards.",
+   "url": "https://www.ukcdogs.com/breed-standards"
+  },
+  {
+   "id": "africanis-society",
+   "citation": "Africanis Society of Southern Africa. The Africanis: indigenous dog of southern Africa (breed description). Existence and current URL to be confirmed.",
+   "url": "http://www.africanis.co.za/"
+  }
+ ],
+ "review": {
+  "status": "draft",
+  "reviewer": null,
+  "reviewedAt": null,
+  "note": "Draft clinical reference compiled from cited sources. Reference ranges and schedules must be checked and signed off by a licensed veterinarian (VCN) before public release."
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "packs": [
+  {
+   "id": "dog",
+   "path": "dog/manifest.json"
+  },
+  {
+   "id": "cat",
+   "path": "cat/manifest.json"
+  },
+  {
+   "id": "horse",
+   "path": "horse/manifest.json"
+  },
+  {
+   "id": "cow",
+   "path": "cow/manifest.json"
+  },
+  {
+   "id": "goat",
+   "path": "goat/manifest.json"
+  },
+  {
+   "id": "sheep",
+   "path": "sheep/manifest.json"
+  },
+  {
+   "id": "pig",
+   "path": "pig/manifest.json"
+  },
+  {
+   "id": "rabbit",
+   "path": "rabbit/manifest.json"
+  },
+  {
+   "id": "chicken",
+   "path": "chicken/manifest.json"
+  },
+  {
+   "id": "parrot",
+   "path": "parrot/manifest.json"
+  }
+ ]
+}

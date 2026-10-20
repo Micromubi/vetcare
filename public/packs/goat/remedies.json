@@ -1,0 +1,1353 @@
+[
+ {
+  "id": "ppr",
+  "condition": "PPR (peste des petits ruminants, \"goat plague\")",
+  "modern": {
+   "approach": "Prevention by PPR vaccination of the whole herd (approved live attenuated vaccine; long-lasting immunity). In outbreaks: report to the state veterinary service, isolate sick goats, stop movement and trade, and vet-supervised supportive care (fluids, antibiotics only against secondary pneumonia, cleaning discharges).",
+   "notes": "There is no antiviral cure. PPR is notifiable to national authorities and WOAH and is targeted for global eradication by 2030. Follow milk and meat withdrawal periods for any antibiotics used."
+  },
+  "traditional": {
+   "approach": "Cleaning eye and nose discharges, offering soft palatable feed and clean water, and herbal drenches such as bitter leaf (Vernonia amygdalina) or neem leaf infusions; isolating sick goats.",
+   "notes": "Isolation, nursing and fluids are sensible and genuinely help survival. No herbal remedy cures PPR or replaces vaccination and reporting.",
+   "practices": [
+    {
+     "name": "Bitter leaf (Vernonia amygdalina) infusion drench",
+     "region": "Nigeria (widespread)",
+     "description": "Leaves are pounded or soaked in water and the liquid is given by mouth to sick goats.",
+     "evidence": "none",
+     "risks": "No effect on PPR virus shown; drenching weak goats with pneumonia risks inhaling liquid."
+    },
+    {
+     "name": "Neem leaf infusion",
+     "region": "West Africa",
+     "description": "Neem (Azadirachta indica) leaves are boiled and the cooled liquid is drenched or used to wash discharges.",
+     "evidence": "none",
+     "risks": "No proven benefit against PPR; concentrated neem can be toxic."
+    },
+    {
+     "name": "Isolation of sick animals and burning of bedding",
+     "region": "Pastoral communities, northern Nigeria",
+     "description": "Sick animals are kept apart from the herd and bedding/litter burned.",
+     "evidence": "moderate",
+     "risks": "Sensible and helpful; does not replace vaccination and official reporting."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "PPR is notifiable — report suspected cases to a vet or the state veterinary service.",
+   "Do not sell, move or buy goats from an affected herd; markets spread PPR.",
+   "Do not drench weak goats with breathing difficulty — they easily inhale liquids.",
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed."
+  ],
+  "seeVetIf": [
+   "Fever with eye and nose discharge",
+   "Mouth sores, diarrhoea or pneumonia in several goats",
+   "Sudden deaths in the herd"
+  ],
+  "focus": [
+   "lungs",
+   "small-intestine",
+   "eyes-conjunctiva",
+   "dental-pad-incisors"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Isolate sick goats in a shaded, dry pen away from the herd; give clean water and soft palatable feed (fresh browse, soaked bran); gently clean eye, nose and mouth discharges with clean cloth and boiled cooled water; keep kids warm; report to a vet or the state veterinary service at once.",
+   "notes": "Good nursing improves survival but does not stop the outbreak. Use separate clothes and buckets for sick goats; burn or bury carcasses deeply."
+  },
+  "references": [
+   "fao-ppr",
+   "woah-diseases",
+   "msd-vet-manual",
+   "nvri-vom"
+  ]
+ },
+ {
+  "id": "haemonchosis",
+  "condition": "Worms & haemonchosis (barber's pole worm)",
+  "modern": {
+   "approach": "Targeted selective treatment using FAMACHA, the Five Point Check and faecal egg counts; correct, weight-based dosing of an effective dewormer chosen with a vet; faecal egg count reduction testing; grazing management and breeding resilient goats. Copper oxide wire particles may be used under vet advice.",
+   "notes": "Resistance to common dewormer groups is widespread in goats; goats often need different doses than sheep labels. Follow milk and meat withdrawal periods; albendazole should not be used in early pregnancy."
+  },
+  "traditional": {
+   "approach": "Pawpaw (papaya) seeds, neem leaves, bitter leaf, and browsing tannin-rich plants (e.g. Leucaena, Gliricidia, cassava foliage); allowing goats to browse high rather than graze low.",
+   "notes": "Tannin-rich forages and browsing have reasonable evidence for reducing worm burdens; papaya seed shows some effect in small trials; neem and bitter leaf evidence is weak. None reliably treats a severely anaemic goat.",
+   "practices": [
+    {
+     "name": "Browsing tannin-rich plants",
+     "region": "West Africa and worldwide",
+     "description": "Goats are allowed to browse Leucaena, Gliricidia, cassava foliage and other tannin-rich shrubs rather than grazing short wet grass.",
+     "evidence": "moderate",
+     "risks": "Large amounts of Leucaena (mimosine) or fresh cassava leaves (cyanide) can be toxic; introduce gradually."
+    },
+    {
+     "name": "Pawpaw (papaya) seed feeding",
+     "region": "Nigeria, West Africa",
+     "description": "Dried, ground pawpaw seeds are mixed into feed or water.",
+     "evidence": "limited",
+     "risks": "Effect in small trials only; does not cure severe anaemia."
+    },
+    {
+     "name": "Neem and bitter leaf drenches",
+     "region": "Nigeria",
+     "description": "Leaf infusions are drenched as \"dewormers\".",
+     "evidence": "limited",
+     "risks": "Weak evidence; drenching risks aspiration."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "A goat with FAMACHA 4–5 or bottle jaw can die within days — get effective treatment, not only herbs.",
+   "Do not use tobacco infusions as a dewormer — nicotine poisoning can kill goats.",
+   "Under-dosing and treating every goat often both cause dewormer resistance.",
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed."
+  ],
+  "seeVetIf": [
+   "Pale or white eyelids (FAMACHA 4–5)",
+   "Bottle jaw",
+   "Goats still pale or thin after deworming"
+  ],
+  "focus": [
+   "abomasum",
+   "eyes-conjunctiva",
+   "caecum-colon"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Check the eyelid colour (FAMACHA) of every goat; move anaemic goats to clean, dry browse; provide good feed, clean water and mineral lick; keep severely pale or weak goats quiet and shaded and contact a vet the same day.",
+   "notes": "Avoid stressing or forcing severely anaemic goats to walk — they can collapse. Do not deworm the whole herd blindly; resistance builds fast."
+  },
+  "references": [
+   "famacha",
+   "wormx",
+   "hoste-2006",
+   "githiori-2006",
+   "nwude-ibrahim-1980"
+  ]
+ },
+ {
+  "id": "mange",
+  "condition": "Mange (mites)",
+  "modern": {
+   "approach": "Vet diagnosis by skin scraping, then an effective acaricide or macrocyclic lactone (injectable, pour-on or spray) treating all in-contact goats, repeated as directed; clean housing.",
+   "notes": "Sarcoptic mange can be severe and spreads to people and dogs. Many ivermectin-type products have long withdrawal periods and are not allowed in lactating dairy goats — follow milk and meat withdrawal advice."
+  },
+  "traditional": {
+   "approach": "Neem oil or neem leaf wash; sulphur powder mixed with palm oil; used engine oil; kerosene; tobacco leaf infusions.",
+   "notes": "Neem and sulphur-in-oil may give some relief (limited evidence). Used engine oil, kerosene and tobacco are toxic and should not be used.",
+   "practices": [
+    {
+     "name": "Neem oil or neem leaf wash",
+     "region": "West Africa",
+     "description": "Neem oil is mixed with a carrier oil and rubbed on lesions, or leaves boiled and the liquid used as a wash.",
+     "evidence": "limited",
+     "risks": "Can irritate skin if concentrated."
+    },
+    {
+     "name": "Sulphur powder in palm oil",
+     "region": "Northern Nigeria",
+     "description": "Sulphur powder is mixed with palm oil and applied to crusted skin.",
+     "evidence": "limited",
+     "risks": "Large areas can cause skin irritation; avoid licking."
+    },
+    {
+     "name": "Used engine oil or kerosene on skin (HARMFUL)",
+     "region": "Widespread",
+     "description": "Used engine oil or kerosene is rubbed on the skin.",
+     "evidence": "none",
+     "risks": "HARMFUL: toxic, burns skin, contaminates meat and milk with heavy metals. Do not use."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Never use used engine oil, kerosene or petrol on goats — skin burns and poisoning.",
+   "Tobacco infusions on the skin can cause nicotine poisoning.",
+   "Wear gloves; sarcoptic mange can spread to people.",
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed."
+  ],
+  "seeVetIf": [
+   "Spreading hair loss, thick crusted skin or intense itching",
+   "Several goats affected",
+   "Goat losing weight with skin disease"
+  ],
+  "focus": [
+   "skin-coat",
+   "ear-pinna"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Separate itchy goats, clean and disinfect housing and rubbing posts, improve feeding, and arrange a vet skin scraping. Wear gloves — sarcoptic mange can spread to people.",
+   "notes": "Treat all in-contact goats as the vet directs; mites spread through the herd."
+  },
+  "references": [
+   "msd-vet-manual",
+   "alawa-2002"
+  ]
+ },
+ {
+  "id": "ticks",
+  "condition": "Ticks (and tick-borne disease)",
+  "modern": {
+   "approach": "Regular inspection; acaricide spray, dip or pour-on chosen with a vet (e.g. amitraz or pyrethroid products labelled for goats), rotated sensibly; pasture and housing management. Treat heartwater and other tick-borne diseases early with vet-prescribed antibiotics.",
+   "notes": "Bont ticks (Amblyomma) spread heartwater and worsen dermatophilosis. Follow milk and meat withdrawal periods for acaricides and antibiotics."
+  },
+  "traditional": {
+   "approach": "Hand-picking ticks; neem leaf extracts; wood ash rubbed on the coat; tobacco leaf infusions; burning grass around pens.",
+   "notes": "Hand-picking is useful and safe. Neem has limited evidence. Tobacco is toxic; ash can irritate skin.",
+   "practices": [
+    {
+     "name": "Hand-picking ticks",
+     "region": "Nigeria (widespread)",
+     "description": "Herders remove ticks by hand during routine handling.",
+     "evidence": "moderate",
+     "risks": "Useful and safe; wear gloves (Crimean-Congo haemorrhagic fever risk in some regions from Hyalomma ticks)."
+    },
+    {
+     "name": "Neem leaf extract spray",
+     "region": "West Africa",
+     "description": "Leaf extracts sprayed or rubbed on the coat.",
+     "evidence": "limited",
+     "risks": "Limited effect; can irritate skin."
+    },
+    {
+     "name": "Tobacco leaf infusion (HARMFUL)",
+     "region": "West Africa",
+     "description": "Tobacco leaves are soaked and the liquid rubbed on the coat.",
+     "evidence": "none",
+     "risks": "HARMFUL: nicotine is absorbed through skin and can poison goats."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Tobacco infusions can poison goats (nicotine) — avoid.",
+   "Do not crush ticks with bare fingers; wear gloves (tick-borne infections such as Crimean-Congo haemorrhagic fever can affect people).",
+   "Acaricides are poisonous — mix and apply exactly as the label says.",
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed."
+  ],
+  "seeVetIf": [
+   "Fever, nervous signs or sudden deaths (possible heartwater)",
+   "Heavy tick burden or crusty skin lesions",
+   "Pale or yellow gums"
+  ],
+  "focus": [
+   "skin-coat",
+   "ear-pinna",
+   "heart"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Inspect goats weekly (ears, udder, groin, under the tail, between the claws) and hand-pick ticks with gloves, pulling slowly and steadily; burn or crush ticks away from the herd; keep grass around pens short.",
+   "notes": "Watch for fever, nervous signs (heartwater) or anaemia after heavy tick loads."
+  },
+  "references": [
+   "msd-vet-manual",
+   "alawa-2002"
+  ]
+ },
+ {
+  "id": "bloat",
+  "condition": "Bloat",
+  "modern": {
+   "approach": "Emergency vet care: stomach tube to release gas, anti-foaming agent (e.g. poloxalene or vegetable oil) for frothy bloat, trocar only in life-threatening cases; prevention through gradual diet change and roughage first.",
+   "notes": "Free-gas bloat often means choke — the obstruction must be relieved."
+  },
+  "traditional": {
+   "approach": "Small amount of vegetable oil (groundnut or palm oil) given slowly by mouth; walking the goat; standing it with front feet uphill; a stick held in the mouth like a bit to encourage belching; massaging the left flank.",
+   "notes": "Oil is a real anti-foaming agent and keeping the goat moving and front-up can help mild cases. These are first aid while waiting for help.",
+   "practices": [
+    {
+     "name": "Vegetable oil by mouth",
+     "region": "Nigeria (widespread)",
+     "description": "Groundnut or palm oil is given slowly by bottle as first aid.",
+     "evidence": "moderate",
+     "risks": "Aspiration if given quickly or to a collapsed goat; does not help free-gas bloat."
+    },
+    {
+     "name": "Stick in the mouth (bit) to encourage belching",
+     "region": "West Africa",
+     "description": "A stick is tied across the mouth like a bit so the goat chews and belches.",
+     "evidence": "limited",
+     "risks": "Low risk if loose; do not tie tightly."
+    },
+    {
+     "name": "Standing on a slope, front-up",
+     "region": "Widespread",
+     "description": "Goat walked and stood with front feet uphill.",
+     "evidence": "limited",
+     "risks": "Safe first aid only."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "safetyFlags": [
+   "Never give kerosene, petrol or detergent — toxic and can be inhaled.",
+   "Drench slowly with the head level; a struggling goat can inhale oil into the lungs.",
+   "Do not stab the flank with a knife — fatal peritonitis risk; only a vet or trained person should use a trocar.",
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed."
+  ],
+  "seeVetIf": [
+   "Left side tight like a drum",
+   "Breathing difficulty, staggering or lying down",
+   "Bloat that does not improve within 30 minutes"
+  ],
+  "focus": [
+   "rumen",
+   "abdominal-wall",
+   "oesophagus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "This is an emergency — call a vet. While waiting: stop feeding, keep the goat standing with front feet higher than back, walk it gently, massage the left flank. For suspected frothy bloat a vet may advise vegetable oil by mouth.",
+   "notes": "Do not attempt to stab the rumen unless trained and the goat is about to die. Do not drench a goat that is struggling to breathe."
+  },
+  "references": [
+   "msd-vet-manual",
+   "smith-sherman"
+  ]
+ },
+ {
+  "id": "kid-diarrhoea",
+  "condition": "Diarrhoea in kids",
+  "modern": {
+   "approach": "Oral rehydration solution (electrolytes) between milk feeds, keep the kid warm, and vet diagnosis (faecal test for coccidia, Cryptosporidium, worms, bacteria). Specific treatment (e.g. anticoccidials) as prescribed; clean, dry pens and colostrum for prevention.",
+   "notes": "Dehydration kills kids faster than the infection. Follow withdrawal periods for any drugs."
+  },
+  "traditional": {
+   "approach": "Rice water, guava leaf infusion, charcoal or wood ash, pap (ogi/akamu) water.",
+   "notes": "Rice water and pap water supply fluid and some energy but not enough salts; guava leaf has some laboratory evidence. Charcoal may help toxins but does not treat infection.",
+   "practices": [
+    {
+     "name": "Rice water",
+     "region": "Nigeria",
+     "description": "Water from boiled rice is given by bottle.",
+     "evidence": "limited",
+     "risks": "Supplies fluid but too few salts; must not replace ORS."
+    },
+    {
+     "name": "Pap (ogi/akamu) water",
+     "region": "South-west Nigeria",
+     "description": "Thin fermented maize water is offered.",
+     "evidence": "limited",
+     "risks": "Low in electrolytes."
+    },
+    {
+     "name": "Guava leaf infusion",
+     "region": "West Africa",
+     "description": "Guava (Psidium guajava) leaves boiled and cooled liquid given.",
+     "evidence": "limited",
+     "risks": "Only laboratory evidence; dirty water spreads infection."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Do not stop milk for more than a feed or two — kids need energy.",
+   "Wash hands after handling — Cryptosporidium and Salmonella infect people.",
+   "Never give human anti-diarrhoea tablets.",
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed."
+  ],
+  "seeVetIf": [
+   "Kid weak, cold mouth, not suckling or sunken eyes",
+   "Blood or mucus in diarrhoea",
+   "Several kids affected"
+  ],
+  "focus": [
+   "small-intestine",
+   "caecum-colon",
+   "abomasum"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Keep the kid warm and dry; give oral rehydration solution between milk feeds (do not stop milk completely unless a vet advises); keep the pen clean and separate sick kids.",
+   "notes": "Kids dehydrate fast — if a kid is weak, cold, or not suckling, call a vet the same day."
+  },
+  "references": [
+   "msd-vet-manual",
+   "smith-sherman",
+   "nwude-ibrahim-1980"
+  ]
+ },
+ {
+  "id": "pneumonia",
+  "condition": "Pneumonia",
+  "modern": {
+   "approach": "Vet examination and prescribed antibiotics and anti-inflammatories; nursing in a shaded, airy, draught-free pen; investigate the herd for PPR, CCPP and pasteurellosis; vaccination where appropriate.",
+   "notes": "Early treatment matters. PPR and CCPP are notifiable. Follow milk and meat withdrawal periods for antibiotics."
+  },
+  "traditional": {
+   "approach": "Steam inhalation with eucalyptus or scent leaf (Ocimum gratissimum); ginger, garlic or scent leaf drenches; keeping the goat warm and sheltered.",
+   "notes": "Shelter and nursing help; steam may ease breathing. Herbal drenches have no good evidence against bacterial pneumonia.",
+   "practices": [
+    {
+     "name": "Steam inhalation with eucalyptus or scent leaf",
+     "region": "Nigeria",
+     "description": "Leaves are boiled and the goat kept near the steam.",
+     "evidence": "limited",
+     "risks": "Burns if too close; enclosed steam can stress the goat."
+    },
+    {
+     "name": "Scent leaf (Ocimum gratissimum) and garlic drenches",
+     "region": "Nigeria",
+     "description": "Leaf/garlic preparations drenched.",
+     "evidence": "none",
+     "risks": "Aspiration risk in breathless goats."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Do not drench a goat that is breathing hard — inhalation risk.",
+   "Several coughing goats with fever may be PPR or CCPP — report.",
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed."
+  ],
+  "seeVetIf": [
+   "Fast or open-mouth breathing",
+   "Fever with cough or nasal discharge",
+   "Goat off feed for a day"
+  ],
+  "focus": [
+   "lungs",
+   "trachea"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Move the goat to a dry, shaded, well-ventilated pen without draughts; offer water and fresh browse; avoid dusty feed; call a vet — and check the whole herd for PPR or CCPP.",
+   "notes": "Never drench a goat with breathing difficulty."
+  },
+  "references": [
+   "msd-vet-manual",
+   "nwude-ibrahim-1980"
+  ]
+ },
+ {
+  "id": "foot-rot",
+  "condition": "Foot rot & scald",
+  "modern": {
+   "approach": "Careful trimming, footbaths (e.g. zinc sulphate), vet-prescribed antibiotics for severe cases, isolation, culling chronic carriers and keeping ground dry.",
+   "notes": "Contagious within the herd. Follow milk and meat withdrawal periods for antibiotics."
+  },
+  "traditional": {
+   "approach": "Packing wood ash, salt or palm oil onto the sore foot; kerosene on the foot; keeping goats on dry ground.",
+   "notes": "Dry ground and cleanliness help. Ash and salt are irritant; kerosene is toxic.",
+   "practices": [
+    {
+     "name": "Wood ash or salt packed onto the foot",
+     "region": "Nigeria",
+     "description": "Ash or salt is pressed into the sore foot.",
+     "evidence": "none",
+     "risks": "Irritant and painful."
+    },
+    {
+     "name": "Kerosene on the foot (HARMFUL)",
+     "region": "Widespread",
+     "description": "Kerosene poured onto lesions.",
+     "evidence": "none",
+     "risks": "HARMFUL: burns tissue and is toxic."
+    },
+    {
+     "name": "Keeping goats on dry, raised ground",
+     "region": "Widespread",
+     "description": "Goats are housed on raised slatted floors.",
+     "evidence": "moderate",
+     "risks": "Beneficial."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "Do not pour kerosene or engine oil on feet.",
+   "Disinfect trimming shears between goats.",
+   "Formalin and copper sulphate footbaths are hazardous — use only with vet advice and protective gear.",
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed."
+  ],
+  "seeVetIf": [
+   "Lameness lasting over 2 days",
+   "Foul-smelling foot or many lame goats",
+   "Swelling above the hoof"
+  ],
+  "focus": [
+   "hooves",
+   "digits"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Keep the goat on dry, clean ground; clean the foot with clean water and gently remove mud; isolate lame goats; ask a vet or trained person for careful trimming.",
+   "notes": "Over-trimming until it bleeds makes lameness worse."
+  },
+  "references": [
+   "msd-vet-manual"
+  ]
+ },
+ {
+  "id": "orf",
+  "condition": "Orf (contagious ecthyma, \"scabby mouth\")",
+  "modern": {
+   "approach": "Usually heals in 3–4 weeks; supportive care — soft feed, help kids that cannot suckle, antiseptic on lesions, antibiotics only for secondary infection; a live vaccine only on farms that already have orf.",
+   "notes": "Orf is zoonotic — it causes painful sores on people's hands. Follow withdrawal periods for any drugs used."
+  },
+  "traditional": {
+   "approach": "Palm oil or shea butter on scabs; salt water washing; potash (kaun) rubbed on lesions.",
+   "notes": "Oils may soften scabs and are low risk if clean. Rubbing harsh substances on sores is painful and can delay healing.",
+   "practices": [
+    {
+     "name": "Palm oil or shea butter on scabs",
+     "region": "Nigeria",
+     "description": "Oil is smeared on lip scabs.",
+     "evidence": "limited",
+     "risks": "Low risk if clean."
+    },
+    {
+     "name": "Potash (kaun) rubbed on lesions",
+     "region": "Northern Nigeria",
+     "description": "Potash is rubbed into sores.",
+     "evidence": "none",
+     "risks": "Painful and caustic."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Wear gloves — orf infects people.",
+   "Do not remove scabs by force.",
+   "Check does' teats — kids with orf can spread it and cause mastitis.",
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed."
+  ],
+  "seeVetIf": [
+   "Kids unable to suckle or eat",
+   "Lesions on teats, feet or spreading widely",
+   "Mouth sores with fever and diarrhoea (rule out PPR)"
+  ],
+  "focus": [
+   "dental-pad-incisors",
+   "udder-teats",
+   "masticatory-muscles"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Wear gloves; isolate affected goats; offer soft feed; help kids to suckle or bottle-feed; keep lesions clean.",
+   "notes": "Do not pick off scabs — virus survives in them."
+  },
+  "references": [
+   "msd-vet-manual"
+  ]
+ },
+ {
+  "id": "wounds-abscess",
+  "condition": "Wounds & abscesses",
+  "modern": {
+   "approach": "Clean wounds with clean water or dilute antiseptic, fly repellent, tetanus protection and vet assessment for deep wounds or bites. Abscesses at lymph node sites should be diagnosed (CLA) and drained by a vet with the goat isolated.",
+   "notes": "Screwworm/myiasis needs prompt larvae removal and treatment. Follow milk and meat withdrawal periods for any antibiotics or sprays."
+  },
+  "traditional": {
+   "approach": "Honey on wounds; palm kernel oil; wood ash; used engine oil sprayed or poured on wounds to keep flies off.",
+   "notes": "Honey has good evidence for wound healing. Palm kernel oil may repel flies a little. Ash and engine oil damage tissue and engine oil is toxic.",
+   "practices": [
+    {
+     "name": "Honey on wounds",
+     "region": "Widespread",
+     "description": "Clean honey is applied to cleaned wounds.",
+     "evidence": "moderate",
+     "risks": "Attracts flies if not covered."
+    },
+    {
+     "name": "Used engine oil on wounds (HARMFUL)",
+     "region": "Nigeria",
+     "description": "Engine oil applied to keep flies off.",
+     "evidence": "none",
+     "risks": "HARMFUL: toxic and damages tissue."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Never put used engine oil, kerosene or battery acid on wounds.",
+   "Do not lance lumps yourself — CLA pus contaminates the herd for months.",
+   "Brucellosis, Q fever and anthrax can infect people through wounds and fluids — wear gloves.",
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed."
+  ],
+  "seeVetIf": [
+   "Deep, bleeding or bite wounds",
+   "Maggots in a wound",
+   "Lumps at lymph node sites or pus"
+  ],
+  "focus": [
+   "skin-coat",
+   "superficial-lymph-nodes"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  },
+  "home": {
+   "approach": "Clean the wound with clean water or dilute antiseptic; keep flies off; isolate goats with abscesses; call a vet for deep wounds, bites or lumps.",
+   "notes": "Do not squeeze abscesses — pus spreads CL."
+  },
+  "references": [
+   "msd-vet-manual"
+  ]
+ },
+ {
+  "id": "coccidiosis",
+  "condition": "Coccidiosis (kids)",
+  "modern": {
+   "approach": "Vet-confirmed diagnosis by faecal oocyst count (and ruling out worms, Cryptosporidium and bacteria); anticoccidial treatment of the affected group as prescribed; oral or intravenous fluids for dehydrated kids; prevention through clean, dry pens, raised feeders and water, and anticoccidials in feed only under veterinary direction.",
+   "notes": "Clinical damage to the gut may slow growth for weeks even after treatment. Observe meat withdrawal periods."
+  },
+  "home": {
+   "approach": "Remove wet, soiled bedding daily; raise feed and water off the floor so droppings cannot contaminate them; separate sick kids; give oral rehydration solution between milk feeds; keep kids warm.",
+   "notes": "Overcrowded, damp kid pens in the rainy season are the main trigger."
+  },
+  "traditional": {
+   "approach": "Leaf infusions (neem, bitter leaf, guava) and charcoal are used for \"running stomach\" in kids.",
+   "notes": "No reliable evidence against coccidia; fluids are the useful part.",
+   "practices": [
+    {
+     "name": "Neem or bitter leaf infusion drench",
+     "region": "Nigeria",
+     "description": "Leaves are soaked or boiled and the liquid given to kids with diarrhoea.",
+     "evidence": "none",
+     "risks": "No proven effect on coccidia; dirty water and forced drenching can harm weak kids."
+    },
+    {
+     "name": "Charcoal or wood ash in water",
+     "region": "Widespread",
+     "description": "Powdered charcoal or ash is mixed with water and given by mouth.",
+     "evidence": "none",
+     "risks": "Does not treat infection; ash is alkaline and irritant."
+    },
+    {
+     "name": "Guava leaf infusion",
+     "region": "West Africa",
+     "description": "Guava leaves are boiled and the cooled liquid offered.",
+     "evidence": "limited",
+     "risks": "Only laboratory evidence of antidiarrhoeal effect; not a substitute for ORS and vet care."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed.",
+   "Kids dehydrate and die within 1–2 days of severe diarrhoea.",
+   "Do not use poultry coccidiostats without a vet — some are toxic to ruminants."
+  ],
+  "seeVetIf": [
+   "Bloody or mucous diarrhoea",
+   "Kid weak, cold or not suckling",
+   "Several kids affected"
+  ],
+  "focus": [
+   "small-intestine",
+   "caecum-colon"
+  ],
+  "references": [
+   "msd-vet-manual",
+   "smith-sherman"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "enterotoxaemia",
+  "condition": "Enterotoxaemia (\"overeating disease\")",
+  "modern": {
+   "approach": "Emergency vet treatment (antitoxin where available, anti-inflammatories, fluids); prevention by clostridial vaccination of does before kidding and of kids, and by changing diets slowly.",
+   "notes": "Many cases are found dead. Post-mortem by a vet confirms the cause and protects the rest of the herd. Observe withdrawal periods."
+  },
+  "home": {
+   "approach": "Remove access to grain or lush feed immediately; keep the sick goat quiet and shaded; call a vet at once; review feeding of the rest of the group.",
+   "notes": "Give roughage (hay, browse) first to the rest of the herd while waiting for advice."
+  },
+  "traditional": {
+   "approach": "Purging with salt water or herbal drenches.",
+   "notes": "No benefit; delays effective care.",
+   "practices": [
+    {
+     "name": "Salt-water or potash (kanwa) drench",
+     "region": "Northern Nigeria",
+     "description": "A strong salt or potash solution is drenched to \"clean the stomach\".",
+     "evidence": "none",
+     "risks": "HARMFUL in large amounts: salt poisoning and aspiration."
+    },
+    {
+     "name": "Restricting feed and giving hay",
+     "region": "Pastoral systems",
+     "description": "Grain is stopped and only dry forage offered.",
+     "evidence": "moderate",
+     "risks": "Sensible prevention; not a treatment for a sick goat."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "Sudden death of well-fed kids — call a vet and do not feed the carcass to dogs.",
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed."
+  ],
+  "seeVetIf": [
+   "Any sudden death in the herd",
+   "Kid with colic, convulsions or diarrhoea after a feed change"
+  ],
+  "focus": [
+   "small-intestine",
+   "kidneys",
+   "brain"
+  ],
+  "references": [
+   "msd-vet-manual",
+   "smith-sherman"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "urolithiasis",
+  "condition": "Urinary stones (blocked bladder) in male goats",
+  "modern": {
+   "approach": "Emergency vet care: sedation and removal of the urethral process, catheterisation or surgery (tube cystostomy); pain relief. Prevention: Ca:P about 2:1, limiting grain in wethers and bucks, salt to encourage drinking, clean water always, and urine acidifiers only under vet advice.",
+   "notes": "Without treatment the bladder or urethra can rupture within 1–2 days. Observe withdrawal periods."
+  },
+  "home": {
+   "approach": "Watch male goats for straining, dribbling or crying when urinating; provide fresh water and a salt lick; reduce grain and cassava peels for males; call a vet immediately if a male strains and produces no urine.",
+   "notes": "Straining is often mistaken for constipation — check whether urine is passed."
+  },
+  "traditional": {
+   "approach": "Herbal \"diuretic\" drenches and forcing water.",
+   "notes": "Nothing traditional clears a blocked urethra.",
+   "practices": [
+    {
+     "name": "Corn silk or lemongrass infusion",
+     "region": "Nigeria",
+     "description": "Infusion given to increase urination.",
+     "evidence": "none",
+     "risks": "Forcing fluid into a blocked goat can worsen bladder rupture."
+    },
+    {
+     "name": "Free salt lick and clean water",
+     "region": "Widespread",
+     "description": "Salt licks provided.",
+     "evidence": "moderate",
+     "risks": "Helps prevention by increasing water intake."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "A male goat straining with no urine is an emergency — do not wait.",
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed."
+  ],
+  "seeVetIf": [
+   "Straining or dribbling urine",
+   "Crystals or blood on the prepuce hairs",
+   "Swollen belly in a male goat"
+  ],
+  "focus": [
+   "urethra",
+   "bladder",
+   "kidneys"
+  ],
+  "references": [
+   "msd-vet-manual",
+   "smith-sherman",
+   "nrc-2007"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "mastitis",
+  "condition": "Mastitis",
+  "modern": {
+   "approach": "Vet examination, California mastitis test and milk culture; vet-prescribed treatment (intramammary or systemic), anti-inflammatories; gangrenous mastitis is an emergency. Prevention: clean, dry bedding, hand hygiene, milking infected does last, and culling chronic cases.",
+   "notes": "Observe milk withdrawal periods strictly — do not drink or sell milk from treated does until the period has passed."
+  },
+  "home": {
+   "approach": "Strip the affected half frequently into a container (dispose safely), keep the doe on clean bedding, check kids are not suckling only one side, and call a vet.",
+   "notes": "Wash hands before and after milking."
+  },
+  "traditional": {
+   "approach": "Warm compresses and herbal rubs on the udder.",
+   "notes": "Warm compresses help comfort; rubs do not cure infection.",
+   "practices": [
+    {
+     "name": "Warm water compress",
+     "region": "Widespread",
+     "description": "Warm (not hot) clean cloths applied to the udder.",
+     "evidence": "limited",
+     "risks": "Burns if too hot."
+    },
+    {
+     "name": "Shea butter rubbed on the udder",
+     "region": "Northern Nigeria",
+     "description": "Shea butter is massaged into the udder.",
+     "evidence": "limited",
+     "risks": "Soothing; dirty hands spread infection."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed.",
+   "Cold, blue or black udder is gangrenous mastitis — call a vet now."
+  ],
+  "seeVetIf": [
+   "Hot, hard or swollen udder",
+   "Clots or watery milk",
+   "Doe off feed or with fever"
+  ],
+  "focus": [
+   "udder-teats",
+   "superficial-lymph-nodes"
+  ],
+  "references": [
+   "msd-vet-manual",
+   "smith-sherman"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "pregnancy-toxaemia",
+  "condition": "Pregnancy toxaemia (late-pregnancy ketosis)",
+  "modern": {
+   "approach": "Emergency vet treatment with energy sources (e.g. propylene glycol, glucose), fluids and supportive care; induction of kidding or caesarean if needed. Prevention: increase energy in the last 6 weeks, body condition scoring, ultrasound to identify twin-bearing does.",
+   "notes": "Treatment success falls once the doe is down. Observe withdrawal periods."
+  },
+  "home": {
+   "approach": "Offer palatable energy feed, fresh browse and water; keep the doe in a quiet shaded pen; call a vet when a late-pregnant doe stops eating.",
+   "notes": "Do not force-feed a doe that cannot swallow."
+  },
+  "traditional": {
+   "approach": "Sugar or honey water and pap.",
+   "notes": "Energy may help very early cases only.",
+   "practices": [
+    {
+     "name": "Honey or sugar water drench",
+     "region": "Nigeria",
+     "description": "Honey or sugar dissolved in water is given slowly by mouth to a doe that has stopped eating.",
+     "evidence": "limited",
+     "risks": "Aspiration risk; far too little energy for advanced cases; can upset the rumen."
+    },
+    {
+     "name": "Extra feeding of late-pregnant does with grain, cassava or brewers’ grains",
+     "region": "Nigeria (smallholder and peri-urban)",
+     "description": "Keepers give pregnant does extra energy feed in the final weeks.",
+     "evidence": "moderate",
+     "risks": "Good prevention when introduced gradually; sudden large amounts cause acidosis, and overfat does are also at risk."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "A late-pregnant doe off feed for a day is an emergency.",
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed."
+  ],
+  "seeVetIf": [
+   "Late-pregnant doe not eating",
+   "Star-gazing, blindness or tremors",
+   "Unable to rise"
+  ],
+  "focus": [
+   "liver",
+   "uterus-ovaries",
+   "brain"
+  ],
+  "references": [
+   "msd-vet-manual",
+   "smith-sherman"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "ccpp",
+  "condition": "Contagious caprine pleuropneumonia (CCPP)",
+  "modern": {
+   "approach": "Report to the veterinary authorities; vet-supervised antibiotic treatment early; isolation and movement control; vaccination where approved.",
+   "notes": "CCPP is WOAH-listed. Observe withdrawal periods."
+  },
+  "home": {
+   "approach": "Isolate coughing goats; shade and ventilation; stop sales and purchases; call a vet.",
+   "notes": "Spreads quickly by droplets."
+  },
+  "traditional": {
+   "approach": "Steam inhalation and herbal drenches.",
+   "notes": "No effect on CCPP.",
+   "practices": [
+    {
+     "name": "Steam inhalation with eucalyptus leaves",
+     "region": "Nigeria",
+     "description": "Leaves boiled near the goat.",
+     "evidence": "none",
+     "risks": "Burns and stress."
+    },
+    {
+     "name": "Isolating coughing goats",
+     "region": "Pastoral systems",
+     "description": "Coughing goats are kept apart.",
+     "evidence": "moderate",
+     "risks": "Helpful."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "CCPP is notifiable — report suspected outbreaks.",
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed."
+  ],
+  "seeVetIf": [
+   "Several goats coughing with fever",
+   "Deaths with breathing difficulty"
+  ],
+  "focus": [
+   "lungs",
+   "rib-cage",
+   "trachea"
+  ],
+  "references": [
+   "woah-diseases",
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "goat-pox",
+  "condition": "Sheep and goat pox",
+  "modern": {
+   "approach": "Report suspected cases to the state veterinary service; laboratory confirmation; vet-supervised supportive care and treatment of secondary infections; quarantine and movement control; vaccination of at-risk herds in endemic areas as directed by the authorities.",
+   "notes": "Sheep and goat pox is WOAH-listed and notifiable. There is no antiviral treatment. Observe withdrawal periods for any medicines used."
+  },
+  "home": {
+   "approach": "Isolate goats with skin nodules or fever in a shaded pen; give water and soft feed; control flies; use separate equipment and clothes for sick goats; stop buying, selling and mixing goats until a vet has assessed the herd.",
+   "notes": "Scabs and secretions are infectious for months — clean and disinfect housing after the outbreak."
+  },
+  "traditional": {
+   "approach": "Oils, potash or herbal pastes are applied to skin nodules.",
+   "notes": "No effect on the virus; isolation is the useful part.",
+   "practices": [
+    {
+     "name": "Palm oil or shea butter on nodules",
+     "region": "Nigeria",
+     "description": "Oil or butter is smeared over skin lesions.",
+     "evidence": "none",
+     "risks": "Low direct harm but attracts flies and dirt; delays reporting."
+    },
+    {
+     "name": "Potash (kanwa) paste on lesions",
+     "region": "Northern Nigeria",
+     "description": "Potash is ground with water and rubbed into the nodules.",
+     "evidence": "none",
+     "risks": "Caustic and painful; worsens skin damage."
+    },
+    {
+     "name": "Separating sick animals from the herd",
+     "region": "Pastoral communities",
+     "description": "Affected goats are herded and housed apart.",
+     "evidence": "moderate",
+     "risks": "Helpful; must be combined with official reporting."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "Notifiable — report suspected cases to a vet or the state veterinary service.",
+   "Do not move or sell goats from an affected herd.",
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed."
+  ],
+  "seeVetIf": [
+   "Raised skin nodules with fever",
+   "Several goats with skin lumps or breathing difficulty",
+   "Deaths in kids"
+  ],
+  "focus": [
+   "skin-coat",
+   "superficial-lymph-nodes",
+   "lungs"
+  ],
+  "references": [
+   "woah-diseases",
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "grain-overload",
+  "condition": "Grain overload (rumen acidosis)",
+  "modern": {
+   "approach": "Emergency vet care: assessment of hydration and rumen pH, fluids, oral antacids and rumen fluid transfer as indicated; rumenotomy in severe cases; thiamine and anti-inflammatories. Prevention: introduce grain, cassava peels and brewers’ grains gradually over 10–14 days and store feed where goats cannot break in.",
+   "notes": "Survivors can develop liver abscesses or laminitis later. Observe withdrawal periods."
+  },
+  "home": {
+   "approach": "Remove access to grain at once; offer good hay or browse and clean water; keep the goat walking gently and shaded; call a vet even if the goat still looks normal — signs develop 12–36 hours later.",
+   "notes": "Note what and roughly how much was eaten to tell the vet."
+  },
+  "traditional": {
+   "approach": "Ash water, potash or salt-water drenches are given to \"settle the stomach\".",
+   "notes": "These alkaline or salty drenches are risky and not dosed safely at home.",
+   "practices": [
+    {
+     "name": "Wood ash or potash (kanwa) water drench",
+     "region": "Nigeria",
+     "description": "Ash or potash is mixed with water and drenched.",
+     "evidence": "none",
+     "risks": "HARMFUL if strong: alkali burns of mouth and gullet, aspiration pneumonia."
+    },
+    {
+     "name": "Feeding dry forage and walking",
+     "region": "Widespread",
+     "description": "Goats are given only hay/browse and walked.",
+     "evidence": "limited",
+     "risks": "Sensible first aid; does not treat established acidosis."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "Goats that broke into grain need vet advice even if they look normal.",
+   "Do not drench a bloated or collapsed goat.",
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed."
+  ],
+  "seeVetIf": [
+   "Bloat, diarrhoea, staggering or not eating after a grain feast",
+   "Goat lying down and unable to rise"
+  ],
+  "focus": [
+   "rumen",
+   "abomasum"
+  ],
+  "references": [
+   "msd-vet-manual",
+   "smith-sherman"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "plant-poisoning",
+  "condition": "Plant poisoning (cassava, oleander, lantana and others)",
+  "modern": {
+   "approach": "Emergency vet care: decontamination (activated charcoal where suitable), specific antidotes (e.g. for cyanide poisoning), fluids, liver and heart support. Prevention: identify and remove toxic plants from pens and hedges; wilt or sun-dry cassava leaves and peels; never feed hedge trimmings.",
+   "notes": "Bring a sample or photo of the plant to the vet. Observe withdrawal periods for any medicines."
+  },
+  "home": {
+   "approach": "Move the goat away from the plant; keep it calm, shaded and quiet; remove plant material from the mouth carefully; call a vet immediately. Check the rest of the herd.",
+   "notes": "Cyanide (cassava, sorghum regrowth) and oleander poisonings can kill within hours."
+  },
+  "traditional": {
+   "approach": "Palm oil, milk or charcoal drenches are given to \"neutralise poison\".",
+   "notes": "Charcoal can be useful when a vet directs it; oil and milk have no proven benefit.",
+   "practices": [
+    {
+     "name": "Palm oil drench",
+     "region": "Nigeria (widespread)",
+     "description": "Palm oil is given by mouth after suspected poisoning.",
+     "evidence": "none",
+     "risks": "Aspiration risk; may increase absorption of some fat-soluble toxins."
+    },
+    {
+     "name": "Charcoal from burnt wood in water",
+     "region": "West Africa",
+     "description": "Crushed charcoal is mixed with water and drenched.",
+     "evidence": "limited",
+     "risks": "Home charcoal is less effective than activated charcoal; aspiration risk."
+    },
+    {
+     "name": "Sun-drying cassava leaves and peels before feeding",
+     "region": "Nigeria",
+     "description": "Cassava foliage and peels are wilted or sun-dried for a day or more.",
+     "evidence": "moderate",
+     "risks": "Good prevention; still introduce gradually."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Never feed hedge trimmings (oleander, yellow oleander, lantana).",
+   "Do not induce vomiting — ruminants cannot vomit safely.",
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed."
+  ],
+  "seeVetIf": [
+   "Breathing difficulty, trembling or collapse after eating plants",
+   "Bright red or brown gums",
+   "Yellow eyes or sunburn-like skin sores"
+  ],
+  "focus": [
+   "rumen",
+   "liver",
+   "heart"
+  ],
+  "references": [
+   "msd-vet-manual",
+   "smith-sherman"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "pinkeye",
+  "condition": "Pinkeye (infectious keratoconjunctivitis)",
+  "modern": {
+   "approach": "Vet examination to rule out foreign bodies and PPR; vet-prescribed eye treatment or injections (Mycoplasma and Chlamydia are common causes in goats); fly control; isolation of affected goats.",
+   "notes": "Most cases heal in 2–4 weeks; ulcers can lead to blindness. Observe withdrawal periods."
+  },
+  "home": {
+   "approach": "Keep the goat in shade (sunlight is painful), control flies, gently clean discharge with clean cooled boiled water, isolate it and make sure it can find feed and water.",
+   "notes": "Wash hands after handling — spread by flies, hands and contact."
+  },
+  "traditional": {
+   "approach": "Salt, ash, lime juice, breast milk or herbal juices are put into the eye.",
+   "notes": "Putting irritants into the eye can cause ulcers and blindness.",
+   "practices": [
+    {
+     "name": "Salt, ash or lime (citrus) juice in the eye",
+     "region": "Nigeria",
+     "description": "Substances are rubbed or squeezed into the affected eye.",
+     "evidence": "none",
+     "risks": "HARMFUL: burns the cornea and worsens ulcers."
+    },
+    {
+     "name": "Shading and isolating affected goats",
+     "region": "Widespread",
+     "description": "Goats with sore eyes are kept indoors or shaded.",
+     "evidence": "moderate",
+     "risks": "Helpful and safe."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "safetyFlags": [
+   "Never put salt, ash, lime juice or kerosene into an eye.",
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed."
+  ],
+  "seeVetIf": [
+   "Cloudy, blue-white or ulcerated eye",
+   "Both eyes affected or goat cannot find feed",
+   "Eye discharge with fever (possible PPR)"
+  ],
+  "focus": [
+   "eyes-conjunctiva"
+  ],
+  "references": [
+   "msd-vet-manual",
+   "smith-sherman"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "kidding-difficulty",
+  "condition": "Kidding difficulty (dystocia)",
+  "modern": {
+   "approach": "Vet or trained person correction of kid position, assisted delivery or caesarean; pain relief and treatment of the doe after difficult births; colostrum for the kids.",
+   "notes": "Normal labour: water bag to first kid usually within about 30–60 minutes of strong straining. Observe withdrawal periods for any medicines."
+  },
+  "home": {
+   "approach": "Watch quietly; if a doe strains strongly for 30 minutes without progress, or a kid is stuck, call a vet. If helping: clean hands, short nails, gloves and lubricant; pull gently only with the doe’s straining, and only when the head and both front legs are in the right position.",
+   "notes": "Dry the kids, clear their nostrils, make sure they suckle colostrum within 1–2 hours."
+  },
+  "traditional": {
+   "approach": "Pulling the kid by hand or rope, herbal drinks to \"speed labour\".",
+   "notes": "Forceful pulling can tear the doe and kill the kid.",
+   "practices": [
+    {
+     "name": "Hand assistance by experienced herders",
+     "region": "Nigeria (widespread)",
+     "description": "Experienced keepers check and gently assist the kid.",
+     "evidence": "limited",
+     "risks": "Useful if gentle and hygienic; risky if forceful or with dirty hands."
+    },
+    {
+     "name": "Pulling with ropes or sticks (HARMFUL)",
+     "region": "Widespread",
+     "description": "Ropes tied to the kid and pulled hard.",
+     "evidence": "none",
+     "risks": "HARMFUL: uterine tears, kid deaths."
+    },
+    {
+     "name": "Herbal drinks to speed labour",
+     "region": "West Africa",
+     "description": "Plant infusions given to the doe.",
+     "evidence": "none",
+     "risks": "No evidence; some plants are toxic."
+    }
+   ]
+  },
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "safetyFlags": [
+   "Wear gloves — abortion and birth fluids can carry brucellosis and Q fever (zoonoses).",
+   "Any medicine given to a goat has milk and meat withdrawal periods — do not sell or eat milk or meat until the period on the label (or set by your vet) has passed."
+  ],
+  "seeVetIf": [
+   "30 minutes of strong straining with no progress",
+   "Only a head, one leg or a tail showing",
+   "Foul-smelling discharge or doe weak after kidding"
+  ],
+  "focus": [
+   "uterus-ovaries"
+  ],
+  "references": [
+   "smith-sherman",
+   "msd-vet-manual"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

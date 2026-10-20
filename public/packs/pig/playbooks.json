@@ -1,0 +1,412 @@
+[
+ {
+  "id": "daily-pen-check",
+  "title": "Daily pen check",
+  "category": "monitoring",
+  "minutes": 15,
+  "frequency": "Daily (morning feed is best)",
+  "summary": "Spot sick pigs early by watching behaviour, feeding, breathing, skin and droppings — and take a temperature when in doubt.",
+  "steps": [
+   {
+    "title": "Watch before you enter",
+    "body": "Stand quietly outside the pen for a minute. Healthy pigs are alert, curious and get up when you arrive. Note any pig lying apart, shivering or not getting up.",
+    "focus": [
+     "brain"
+    ],
+    "why": "Pigs hide illness when disturbed; the first minute shows most."
+   },
+   {
+    "title": "Watch feeding",
+    "body": "At feeding time every pig should rush to the trough. A pig that holds back or walks away is often the first sign of disease.",
+    "focus": [
+     "stomach",
+     "teeth"
+    ],
+    "why": "Loss of appetite usually comes before other signs."
+   },
+   {
+    "title": "Count breaths and listen for coughs",
+    "body": "Watch a resting pig's flank for one minute (adult roughly 10–20 breaths). Rouse the group and listen for coughing.",
+    "focus": [
+     "lungs",
+     "trachea"
+    ]
+   },
+   {
+    "title": "Check skin and ears",
+    "body": "Look for redness, purple or blue ears and belly, wounds, crusts, bitten tails and lice.",
+    "focus": [
+     "skin",
+     "ear-pinna",
+     "ear-veins",
+     "tail"
+    ],
+    "warning": "Red/purple skin with fever and deaths can be African swine fever — isolate and report."
+   },
+   {
+    "title": "Take a temperature if a pig seems unwell",
+    "body": "Insert a lubricated digital thermometer gently into the rectum and hold it against the wall. Normal adult temperature is roughly 38.5–39.5 °C (piglets slightly higher). Over about 40 °C is fever.",
+    "focus": [
+     "spiral-colon"
+    ],
+    "warning": "Clean the thermometer with disinfectant between pigs."
+   },
+   {
+    "title": "Check droppings and urine",
+    "body": "Faeces should be formed and firm. Note diarrhoea, blood, black tarry faeces, or a sow not passing faeces.",
+    "focus": [
+     "small-intestine",
+     "spiral-colon",
+     "bladder"
+    ]
+   },
+   {
+    "title": "Check legs and feet",
+    "body": "Watch pigs walk. Note lameness, swollen joints and any blisters on feet or snout.",
+    "focus": [
+     "hooves-dewclaws",
+     "foot-bones",
+     "snout"
+    ],
+    "warning": "Blisters on feet and snout are notifiable — do not move pigs."
+   },
+   {
+    "title": "Check water and record",
+    "body": "Run each drinker to check flow. Write down sick pigs, temperatures, treatments and withdrawal dates; move sick pigs to a sick pen and visit them last.",
+    "focus": [
+     "kidneys",
+     "brain"
+    ],
+    "why": "Lack of water causes salt poisoning and urinary infections; records help your vet."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "asf-biosecurity",
+  "title": "African swine fever biosecurity",
+  "category": "prevention",
+  "minutes": 10,
+  "frequency": "Every day, every visitor",
+  "summary": "African swine fever has no cure and no approved vaccine in Nigeria. Keeping the virus out of the farm is the only protection.",
+  "steps": [
+   {
+    "title": "Never feed swill or pork scraps",
+    "body": "Do not feed kitchen waste, restaurant or market leftovers, or any pork product to pigs.",
+    "focus": [
+     "stomach",
+     "tonsils"
+    ],
+    "why": "ASF virus survives for months in raw, salted, dried and frozen pork."
+   },
+   {
+    "title": "Fence and confine",
+    "body": "Keep pigs in a fenced unit; do not let them roam or mix with village or wild pigs.",
+    "focus": [
+     "snout"
+    ]
+   },
+   {
+    "title": "Footbaths and farm clothing",
+    "body": "Use a footbath with a fresh, approved disinfectant at the farm and pen entrance (scrape mud off boots first). Keep boots and clothes that never leave the farm.",
+    "focus": [
+     "hooves-dewclaws"
+    ],
+    "warning": "Dirty, old footbath solution does not work — change it often."
+   },
+   {
+    "title": "Control visitors and vehicles",
+    "body": "Allow no unnecessary visitors. Traders, buyers and vehicles stay outside the fence; load pigs at a loading point at the edge of the farm.",
+    "focus": [
+     "lymph-nodes"
+    ]
+   },
+   {
+    "title": "Quarantine new pigs",
+    "body": "Buy only from known healthy farms. Keep new pigs separate for at least 30 days (or as your vet advises) and check them daily.",
+    "focus": [
+     "skin",
+     "lymph-nodes"
+    ]
+   },
+   {
+    "title": "Know the signs",
+    "body": "High fever, pigs off feed, red or purple skin on ears, belly and legs, vomiting, bloody diarrhoea, abortion and sudden deaths of many pigs.",
+    "focus": [
+     "skin",
+     "ear-pinna",
+     "spleen"
+    ],
+    "why": "At post-mortem ASF often shows a big dark spleen and blood-red lymph nodes."
+   },
+   {
+    "title": "Report and stop movement",
+    "body": "If you suspect ASF, report immediately to a veterinarian or your state veterinary service. Stop all sales, slaughter and movement of pigs, people and equipment.",
+    "focus": [
+     "spleen",
+     "lymph-nodes"
+    ],
+    "warning": "Selling or butchering sick pigs spreads ASF to other farms. ASF does not infect people but destroys pig herds."
+   },
+   {
+    "title": "Dispose of carcasses safely",
+    "body": "Bury or burn dead pigs as directed by the veterinary service; never throw them in bushes, rivers or dumps.",
+    "focus": [
+     "skin"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "farrowing-piglet-care",
+  "title": "Farrowing & piglet care",
+  "category": "breeding",
+  "minutes": 30,
+  "frequency": "Each farrowing and the first week",
+  "summary": "Prepare the sow, watch the birth, and make sure every piglet is warm, fed with colostrum and given iron.",
+  "steps": [
+   {
+    "title": "Prepare the farrowing pen",
+    "body": "About a week before the due date (about 114 days after mating), wash and disinfect the pen, let it dry, and move in the washed sow. Provide bedding and a protected, warm creep area.",
+    "focus": [
+     "uterus-ovaries"
+    ],
+    "why": "A clean pen protects piglets from scours and navel infection."
+   },
+   {
+    "title": "Watch the signs of farrowing",
+    "body": "Nest building, restlessness and milk that can be squeezed from the teats usually mean farrowing within about a day.",
+    "focus": [
+     "teats-mammary",
+     "uterus-ovaries"
+    ]
+   },
+   {
+    "title": "During farrowing",
+    "body": "Piglets usually arrive every 15–20 minutes. Clear membranes from the nose and mouth and rub weak piglets dry.",
+    "focus": [
+     "uterus-ovaries",
+     "pelvis"
+    ],
+    "warning": "Call a vet if the sow strains for about an hour without a piglet, or is distressed or bleeding."
+   },
+   {
+    "title": "Colostrum in the first hours",
+    "body": "Make sure every piglet suckles within the first hours. Guide small piglets to front teats; split-suckle large litters.",
+    "focus": [
+     "teats-mammary",
+     "small-intestine"
+    ],
+    "why": "Piglets are born without antibodies and with almost no fat — colostrum is both their protection and fuel."
+   },
+   {
+    "title": "Keep piglets warm",
+    "body": "Newborn piglets need about 30–34 °C in the creep area; the sow is comfortable much cooler. Use a heat lamp or bulb, bedding and draught-free walls.",
+    "focus": [
+     "backfat",
+     "brain"
+    ],
+    "warning": "Make sure heat lamps are fixed securely — fire risk."
+   },
+   {
+    "title": "Iron injection by day 3",
+    "body": "Indoor piglets on concrete need iron, usually by injection into the neck muscle in the first 3 days, as advised by your vet.",
+    "focus": [
+     "neck-muscles",
+     "heart"
+    ],
+    "why": "Sow milk is low in iron; without it piglets become anaemic in 2–3 weeks."
+   },
+   {
+    "title": "Navel, teeth and castration",
+    "body": "Keep navels clean. Reduce needle teeth only if wounds occur. Castration should be done early by a trained person with pain relief.",
+    "focus": [
+     "abdominal-wall",
+     "teeth",
+     "testes"
+    ]
+   },
+   {
+    "title": "Watch the sow",
+    "body": "Check the sow's appetite, temperature and udder daily for the first week.",
+    "focus": [
+     "teats-mammary",
+     "uterus-ovaries"
+    ],
+    "warning": "Fever, refusing feed or a hard hot udder after farrowing (PPDS/MMA) needs a vet quickly."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "feeding-water-heat",
+  "title": "Feeding, water & heat stress",
+  "category": "nutrition",
+  "minutes": 10,
+  "frequency": "Daily, more often in hot weather",
+  "summary": "Pigs cannot sweat. Plenty of water, shade, wallows and the right feed keep them growing and alive in hot weather.",
+  "steps": [
+   {
+    "title": "Water always available",
+    "body": "Check every drinker daily. A lactating sow may drink 20–40 litres a day; growing pigs several litres. Water should be clean and cool.",
+    "focus": [
+     "kidneys",
+     "bladder",
+     "brain"
+    ],
+    "warning": "Lack of water causes salt poisoning — fits and blindness."
+   },
+   {
+    "title": "Feed a balanced ration",
+    "body": "Use a ration formulated for the stage (piglet, grower, finisher, pregnant or lactating sow), with correct protein, minerals and vitamins.",
+    "focus": [
+     "stomach",
+     "small-intestine"
+    ]
+   },
+   {
+    "title": "Check feed quality and grind",
+    "body": "Reject mouldy or caked feed. Avoid very finely ground feed.",
+    "focus": [
+     "liver",
+     "stomach"
+    ],
+    "why": "Aflatoxins damage the liver; fine grinding causes stomach ulcers."
+   },
+   {
+    "title": "Condition score",
+    "body": "Press on the spine, hips and ribs to judge fat cover; adjust sow feed over weeks, not days.",
+    "focus": [
+     "backfat",
+     "loin-muscle",
+     "rib-cage"
+    ]
+   },
+   {
+    "title": "Shade and wallows",
+    "body": "Provide shade, a wallow, sprinklers or wet floors. Pale pigs need shade from sunburn.",
+    "focus": [
+     "skin"
+    ],
+    "why": "With few working sweat glands, pigs lose heat mainly by wetting their skin and panting."
+   },
+   {
+    "title": "Recognise heat stress",
+    "body": "Fast or open-mouthed breathing, pigs lying flat and spread out, reluctance to move, and red skin.",
+    "focus": [
+     "lungs",
+     "heart",
+     "skin"
+    ],
+    "warning": "Cool gradually with water on the neck, back and legs and air movement; do not plunge an overheated pig into very cold water."
+   },
+   {
+    "title": "Adjust routines in hot weather",
+    "body": "Feed in the cool early morning and evening; move and transport pigs only in cool hours; avoid overcrowding.",
+    "focus": [
+     "stomach",
+     "testes"
+    ],
+    "why": "Heat lowers appetite, growth and boar fertility."
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "vaccination-parasites",
+  "title": "Vaccination, deworming & external parasites",
+  "category": "prevention",
+  "minutes": 10,
+  "frequency": "Follow your vet's herd health plan",
+  "summary": "A written herd plan from your vet covers vaccines, deworming, mange and lice control — and records the meat withdrawal date for every treatment.",
+  "steps": [
+   {
+    "title": "Make a herd health plan with your vet",
+    "body": "Ask your vet which vaccines are available and useful locally (for example erysipelas and parvovirus for breeding stock).",
+    "focus": [
+     "lymph-nodes",
+     "uterus-ovaries"
+    ]
+   },
+   {
+    "title": "Inject in the right place",
+    "body": "Give intramuscular injections in the neck just behind the ear with a clean needle of the right length.",
+    "focus": [
+     "neck-muscles"
+    ],
+    "warning": "Do not inject into the ham. Change needles often and never reuse needles between pigs in an outbreak."
+   },
+   {
+    "title": "Deworm on a schedule",
+    "body": "Deworm sows before farrowing and boars regularly; deworm growers as advised. Clean pens and remove dung to break the cycle.",
+    "focus": [
+     "small-intestine",
+     "liver",
+     "caecum"
+    ],
+    "why": "Roundworm larvae scar the liver (\"milk spots\") and lungs and slow growth."
+   },
+   {
+    "title": "Treat mange and lice",
+    "body": "Check inner ears and skin for crusts and lice. Treat sows before they enter the farrowing pen so piglets are not infected.",
+    "focus": [
+     "ear-pinna",
+     "skin",
+     "bristles"
+    ]
+   },
+   {
+    "title": "Wash sows before farrowing",
+    "body": "Wash sows with soap and water before moving into the clean farrowing pen.",
+    "focus": [
+     "skin",
+     "teats-mammary"
+    ]
+   },
+   {
+    "title": "Prevent pork tapeworm",
+    "body": "Keep pigs confined away from human faeces and use latrines. Have pigs slaughtered where meat is inspected; cook pork thoroughly.",
+    "focus": [
+     "masticatory-muscles",
+     "diaphragm"
+    ],
+    "warning": "Taenia solium can cause cysticercosis, including epilepsy, in people."
+   },
+   {
+    "title": "Record withdrawal periods",
+    "body": "Write the product, date, pig and the date when meat is safe. Do not sell or slaughter before that date.",
+    "focus": [
+     "ham-muscles",
+     "loin-muscle"
+    ]
+   }
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

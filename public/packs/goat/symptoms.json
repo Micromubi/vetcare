@@ -1,0 +1,195 @@
+[
+ {
+  "id": "bloat",
+  "label": "Swollen, tight left side; distress",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "rumen",
+   "abdominal-wall"
+  ],
+  "advice": "Call a vet now. Keep the goat standing and walking with front end uphill. Do not give kerosene or stab the flank.",
+  "possibleCauses": [
+   "Frothy bloat (lush legumes)",
+   "Free-gas bloat from choke",
+   "Grain overload"
+  ]
+ },
+ {
+  "id": "straining-urine",
+  "label": "Male straining to urinate, dribbling or crying",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "urethra",
+   "bladder"
+  ],
+  "advice": "Same-day vet. Urinary blockage can rupture the bladder within 1–3 days.",
+  "possibleCauses": [
+   "Urinary calculi (stones)",
+   "Urethral process blockage"
+  ]
+ },
+ {
+  "id": "ppr-signs",
+  "label": "Fever, eye/nose discharge, mouth sores and diarrhoea",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "eyes-conjunctiva",
+   "lungs",
+   "small-intestine",
+   "dental-pad-incisors"
+  ],
+  "advice": "Isolate the goat, stop all movement of goats, and call a vet or the state veterinary service — PPR is notifiable.",
+  "possibleCauses": [
+   "PPR (peste des petits ruminants)",
+   "Pneumonia",
+   "Orf with secondary infection"
+  ]
+ },
+ {
+  "id": "sudden-death",
+  "label": "Goat found dead without warning",
+  "urgency": "emergency",
+  "systems": [
+   "organs",
+   "circulatory"
+  ],
+  "focus": [
+   "small-intestine",
+   "spleen",
+   "heart"
+  ],
+  "advice": "Do not open or butcher the carcass. Keep people and dogs away and call a vet for diagnosis (anthrax risk).",
+  "possibleCauses": [
+   "Enterotoxaemia",
+   "Anthrax",
+   "Heartwater",
+   "Poisoning",
+   "Severe haemonchosis"
+  ]
+ },
+ {
+  "id": "nervous-signs",
+  "label": "Star-gazing, circling, blindness or seizures",
+  "urgency": "emergency",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "brain"
+  ],
+  "advice": "Urgent vet — some causes (polio, listeriosis) respond only to early treatment. Avoid contact with saliva (rabies).",
+  "possibleCauses": [
+   "Polioencephalomalacia",
+   "Listeriosis",
+   "Pregnancy toxaemia",
+   "Heartwater",
+   "Rabies"
+  ]
+ },
+ {
+  "id": "pale-eyelids",
+  "label": "Pale eyelids, weakness or swelling under the jaw",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "eyes-conjunctiva",
+   "abomasum",
+   "skull"
+  ],
+  "advice": "See a vet within 24 hours for effective deworming and advice; move the goat to clean feed.",
+  "possibleCauses": [
+   "Barber's pole worm (haemonchosis)",
+   "Liver fluke",
+   "Blood parasites"
+  ]
+ },
+ {
+  "id": "kid-diarrhoea",
+  "label": "Kid with diarrhoea",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "small-intestine",
+   "caecum-colon"
+  ],
+  "advice": "Give oral rehydration fluid, keep warm, and call a vet — today if the kid is weak or not suckling.",
+  "possibleCauses": [
+   "Coccidiosis",
+   "E. coli",
+   "Cryptosporidium",
+   "Worms",
+   "Overfeeding milk"
+  ]
+ },
+ {
+  "id": "cough-breathing",
+  "label": "Cough, fast breathing or nasal discharge",
+  "urgency": "soon",
+  "systems": [
+   "organs"
+  ],
+  "focus": [
+   "lungs",
+   "trachea"
+  ],
+  "advice": "Vet within 24 hours; sooner if the goat has fever, is off feed or several goats are affected.",
+  "possibleCauses": [
+   "Pneumonia",
+   "PPR",
+   "CCPP",
+   "Lungworm",
+   "Inhaled drench"
+  ]
+ },
+ {
+  "id": "lameness",
+  "label": "Limping or foul-smelling foot",
+  "urgency": "soon",
+  "systems": [
+   "integumentary",
+   "skeletal"
+  ],
+  "focus": [
+   "hooves",
+   "digits"
+  ],
+  "advice": "Inspect and trim the foot; isolate if it smells; call a vet if not improving in 2 days or many goats limp.",
+  "possibleCauses": [
+   "Foot rot",
+   "Foot scald",
+   "Hoof abscess",
+   "Overgrown hooves",
+   "Joint infection"
+  ]
+ },
+ {
+  "id": "lump-lymph-node",
+  "label": "Lump under jaw, in front of shoulder or in the flank",
+  "urgency": "monitor",
+  "systems": [
+   "circulatory"
+  ],
+  "focus": [
+   "superficial-lymph-nodes"
+  ],
+  "advice": "Isolate the goat and book a vet check; do not lance it yourself. Urgent if it bursts.",
+  "possibleCauses": [
+   "Caseous lymphadenitis (CLA)",
+   "Injection abscess",
+   "Wattle cyst"
+  ]
+ }
+]

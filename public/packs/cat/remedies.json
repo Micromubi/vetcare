@@ -1,0 +1,357 @@
+[
+ {
+  "id": "hairballs",
+  "condition": "Hairballs",
+  "modern": {
+   "approach": "Regular brushing; vet-formulated hairball diets or lubricant gels; investigation if frequent.",
+   "notes": "Frequent hairballs can signal skin disease (over-grooming) or a gut motility problem."
+  },
+  "traditional": {
+   "approach": "A teaspoon of plain cooked pumpkin to add fibre; growing cat grass.",
+   "notes": "Fibre may help hair pass; evidence is limited."
+  },
+  "safetyFlags": [
+   "Do not give butter or oils — excess fat can cause pancreatitis or diarrhoea.",
+   "Retching without producing a hairball may be asthma or an obstruction."
+  ],
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Vomiting more than once a week",
+   "Retching with nothing produced",
+   "Not eating or constipation"
+  ],
+  "focus": [
+   "stomach",
+   "esophagus",
+   "skin-coat"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "fleas",
+  "condition": "Fleas",
+  "modern": {
+   "approach": "Monthly CAT-specific vet-recommended spot-ons or tablets; treat all pets and the home.",
+   "notes": "Fleas also spread tapeworm."
+  },
+  "traditional": {
+   "approach": "Daily flea combing, hot washing bedding, vacuuming.",
+   "notes": "Combing removes fleas but won't control an infestation on its own."
+  },
+  "safetyFlags": [
+   "NEVER use dog flea products on cats — permethrin causes seizures and death.",
+   "Essential oils (tea tree, citrus, eucalyptus) and neem are toxic or irritant to cats."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Twitching or seizures after any flea product — emergency",
+   "Pale gums in kittens (anaemia)"
+  ],
+  "focus": [
+   "skin-coat",
+   "small-intestine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "diarrhoea",
+  "condition": "Mild diarrhoea",
+  "modern": {
+   "approach": "Vet-recommended gastrointestinal diet, hydration support, faecal tests, deworming.",
+   "notes": "Chronic diarrhoea in older cats may be inflammatory bowel disease or lymphoma."
+  },
+  "traditional": {
+   "approach": "Plain cooked pumpkin mixed into food; plain boiled chicken short-term.",
+   "notes": "Supportive only."
+  },
+  "safetyFlags": [
+   "Kittens can dehydrate within hours.",
+   "Never give human anti-diarrhoea drugs — some contain salicylates toxic to cats."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Blood, vomiting or lethargy",
+   "Not eating for 24 hours",
+   "Kitten with diarrhoea"
+  ],
+  "focus": [
+   "small-intestine",
+   "colon"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "urinary-problems",
+  "condition": "Peeing outside the tray / straining",
+  "modern": {
+   "approach": "Urgent vet check (rule out blockage, stones, infection); prescription urinary diets, stress reduction, more water.",
+   "notes": "Feline idiopathic cystitis is often stress-related and recurs."
+  },
+  "traditional": {
+   "approach": "Cranberry supplements; more wet food and water fountains.",
+   "notes": "Cranberry evidence in cats is weak and it does nothing for a blockage. Increasing water intake is well supported."
+  },
+  "safetyFlags": [
+   "A straining MALE cat may be blocked — this is fatal within 24–48 hours. Go to a vet NOW.",
+   "Do not wait to see if it passes."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Straining with little or no urine (emergency)",
+   "Blood in urine",
+   "Crying in the tray, licking genitals"
+  ],
+  "focus": [
+   "bladder",
+   "urethra",
+   "kidneys"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "stress-anxiety",
+  "condition": "Stress & anxiety",
+  "modern": {
+   "approach": "Environmental enrichment, hiding places, high perches, routine; synthetic feline facial pheromone diffusers; vet-prescribed medication for severe cases.",
+   "notes": "Stress drives cystitis, over-grooming and spraying."
+  },
+  "traditional": {
+   "approach": "Catnip, silvervine or valerian toys for play; calm music; gentle routines.",
+   "notes": "Catnip affects about two-thirds of cats; generally safe as a play aid."
+  },
+  "safetyFlags": [
+   "Essential oil diffusers are harmful to cats.",
+   "Never give human sedatives."
+  ],
+  "evidence": {
+   "modern": "moderate",
+   "traditional": "limited"
+  },
+  "seeVetIf": [
+   "Not eating, hiding for days",
+   "Urinating outside the tray",
+   "Bald patches from over-grooming"
+  ],
+  "focus": [
+   "brain",
+   "bladder",
+   "skin-coat"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "joint-pain",
+  "condition": "Arthritis & joint pain",
+  "modern": {
+   "approach": "Vet-prescribed cat-safe pain relief (e.g. anti-NGF injections or carefully dosed cat-licensed NSAIDs), weight management, ramps and low-sided trays.",
+   "notes": "Most senior cats have arthritis; signs are subtle (less jumping, poor grooming)."
+  },
+  "traditional": {
+   "approach": "Omega-3 fish oil, warm padded beds, gentle play.",
+   "notes": "Omega-3 has some supporting evidence."
+  },
+  "safetyFlags": [
+   "Paracetamol (acetaminophen) is LETHAL to cats — even one tablet.",
+   "Aspirin and ibuprofen are toxic; never give dog medicines to cats."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "seeVetIf": [
+   "Not jumping up anymore",
+   "Sudden lameness",
+   "Hind-leg paralysis (emergency)"
+  ],
+  "focus": [
+   "pelvis",
+   "femur",
+   "lumbar-spine",
+   "humerus"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "cat-flu-eyes",
+  "condition": "Runny eyes & sneezing (cat flu)",
+  "modern": {
+   "approach": "Vet exam, supportive care, antivirals/antibiotics where indicated; vaccination prevents severe disease.",
+   "notes": "Cats with blocked noses can't smell food and may stop eating."
+  },
+  "traditional": {
+   "approach": "Wipe eyes and nose with cotton wool and cooled boiled water or saline; steam from a hot shower; warmed strong-smelling food.",
+   "notes": "Good supportive nursing."
+  },
+  "safetyFlags": [
+   "Do not use tea bags or herbal infusions on eyes.",
+   "Never use human decongestants or eye drops."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "seeVetIf": [
+   "Not eating for 24 hours",
+   "Squinting or cloudy eye",
+   "Breathing through the mouth"
+  ],
+  "focus": [
+   "eyes",
+   "trachea",
+   "liver"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "dental",
+  "condition": "Dental pain & bad breath",
+  "modern": {
+   "approach": "Vet dental exam with X-rays; cleaning and extractions under anaesthesia; daily brushing.",
+   "notes": "Tooth resorption is common and painful."
+  },
+  "traditional": {
+   "approach": "Dental treats and diets for mechanical cleaning.",
+   "notes": "Products with veterinary oral health approval have evidence for reducing plaque."
+  },
+  "safetyFlags": [
+   "No human toothpaste.",
+   "Cats still eat with painful mouths — don't assume no pain."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "seeVetIf": [
+   "Drooling, dropping food",
+   "Facial swelling",
+   "Bleeding gums"
+  ],
+  "focus": [
+   "teeth",
+   "mandible"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "bite-abscess",
+  "condition": "Bite wounds & abscesses",
+  "modern": {
+   "approach": "Vet drainage, cleaning and antibiotics; FIV/FeLV testing after fights.",
+   "notes": "Cat bites inject bacteria deep; abscesses form 2–5 days later."
+  },
+  "traditional": {
+   "approach": "Warm compresses on a swelling; medical-grade honey on cleaned, open wounds (under vet guidance).",
+   "notes": "Warm compresses help an abscess come to a head."
+  },
+  "safetyFlags": [
+   "Don't lance an abscess at home.",
+   "Essential oils and herbal pastes are toxic or contaminating."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "moderate"
+  },
+  "seeVetIf": [
+   "Fever, lethargy, swelling",
+   "Limping after a fight",
+   "Wound near the eye or chest"
+  ],
+  "focus": [
+   "skin-coat",
+   "triceps",
+   "hamstrings"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "id": "worms",
+  "condition": "Intestinal worms",
+  "modern": {
+   "approach": "Regular vet-recommended cat dewormers; treat fleas to prevent tapeworm.",
+   "notes": "Hunters need more frequent worming."
+  },
+  "traditional": {
+   "approach": "Pumpkin seeds and diatomaceous earth are sometimes suggested.",
+   "notes": "No reliable evidence these clear worms in cats."
+  },
+  "safetyFlags": [
+   "Garlic and onion are toxic to cats (destroy red blood cells).",
+   "Do not substitute untested remedies for dewormers in kittens."
+  ],
+  "evidence": {
+   "modern": "strong",
+   "traditional": "none"
+  },
+  "seeVetIf": [
+   "Pot-bellied kitten",
+   "Worms seen in stool or vomit",
+   "Weight loss"
+  ],
+  "focus": [
+   "small-intestine"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]

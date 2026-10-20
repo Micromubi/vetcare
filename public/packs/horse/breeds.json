@@ -1,0 +1,2817 @@
+[
+ {
+  "altNames": [
+   "Djerma",
+   "Zarma horse",
+   "Northern Nigerian horse"
+  ],
+  "localRelevance": "Common riding and ceremonial (durbar/Sallah) horse of northern Nigeria and Niger.",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "Trypanosomiasis and piroplasmosis where vectors are common",
+   "African horse sickness in the rains",
+   "Wounds and sores from poorly fitting traditional tack and bits"
+  ],
+  "careNotes": [
+   "Check mouth, lips and girth area after durbars for injuries from bits and decorated harness.",
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds",
+   "law-1980",
+   "blench-1993"
+  ],
+  "id": "arewa",
+  "name": "Arewa (Djerma)",
+  "origin": "Niger / northern Nigeria",
+  "purpose": [
+   "work",
+   "show",
+   "sport"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    300,
+    400
+   ],
+   "female": [
+    280,
+    370
+   ]
+  },
+  "heightCm": {
+   "male": [
+    140,
+    152
+   ],
+   "female": [
+    136,
+    148
+   ]
+  },
+  "appearance": "Light, wiry Barb–Dongola type with a convex or straight profile, sloping croup and hard feet; bay, chestnut, grey and white common, often with white markings.",
+  "temperament": "Hardy, spirited and responsive; used to crowds at durbars when well schooled.",
+  "productionTraits": "Heat-tolerant riding horse that works on poor grazing.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 25,
+     "max": 44
+    },
+    {
+     "age": 3,
+     "min": 76,
+     "max": 128
+    },
+    {
+     "age": 6,
+     "min": 120,
+     "max": 192
+    },
+    {
+     "age": 12,
+     "min": 174,
+     "max": 272
+    },
+    {
+     "age": 18,
+     "min": 213,
+     "max": 328
+    },
+    {
+     "age": 24,
+     "min": 241,
+     "max": 368
+    },
+    {
+     "age": 36,
+     "min": 263,
+     "max": 392
+    },
+    {
+     "age": 60,
+     "min": 274,
+     "max": 400
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Dongolawi"
+  ],
+  "localRelevance": "Ancestral to many northern Nigerian horse populations (Bornu, Hausa types).",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "Trypanosomiasis",
+   "African horse sickness"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds",
+   "law-1980"
+  ],
+  "id": "dongola",
+  "name": "Dongola",
+  "origin": "Northern Sudan, spread across the Sahel to West Africa",
+  "purpose": [
+   "work",
+   "show",
+   "sport"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    350,
+    450
+   ],
+   "female": [
+    320,
+    420
+   ]
+  },
+  "heightCm": {
+   "male": [
+    148,
+    158
+   ],
+   "female": [
+    144,
+    154
+   ]
+  },
+  "appearance": "Tall, long-legged with a long back, sloping croup and convex (Roman-nosed) head; often bay or dark brown with white blaze and stockings.",
+  "temperament": "Bold and willing.",
+  "productionTraits": "Prized historically as a cavalry and prestige horse.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 29,
+     "max": 50
+    },
+    {
+     "age": 3,
+     "min": 86,
+     "max": 144
+    },
+    {
+     "age": 6,
+     "min": 138,
+     "max": 216
+    },
+    {
+     "age": 12,
+     "min": 198,
+     "max": 306
+    },
+    {
+     "age": 18,
+     "min": 243,
+     "max": 369
+    },
+    {
+     "age": 24,
+     "min": 275,
+     "max": 414
+    },
+    {
+     "age": 36,
+     "min": 301,
+     "max": 441
+    },
+    {
+     "age": 60,
+     "min": 314,
+     "max": 450
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Kanuri horse",
+   "Borno"
+  ],
+  "localRelevance": "Traditional horse of the Kanuri and Shuwa Arab peoples of Borno; used in durbars and ceremonies.",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "Trypanosomiasis",
+   "Piroplasmosis",
+   "African horse sickness"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds",
+   "law-1980"
+  ],
+  "id": "bornu",
+  "name": "Bornu horse",
+  "origin": "North-east Nigeria (Borno), Lake Chad basin",
+  "purpose": [
+   "work",
+   "show",
+   "sport"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    320,
+    420
+   ],
+   "female": [
+    300,
+    390
+   ]
+  },
+  "heightCm": {
+   "male": [
+    142,
+    152
+   ],
+   "female": [
+    138,
+    148
+   ]
+  },
+  "appearance": "Dongola-type horse, often with a convex profile and white markings; colours bay, chestnut and grey.",
+  "temperament": "Spirited but manageable; hardy.",
+  "productionTraits": "Tolerant of heat and long distances on sparse grazing.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 27,
+     "max": 46
+    },
+    {
+     "age": 3,
+     "min": 81,
+     "max": 134
+    },
+    {
+     "age": 6,
+     "min": 129,
+     "max": 202
+    },
+    {
+     "age": 12,
+     "min": 186,
+     "max": 286
+    },
+    {
+     "age": 18,
+     "min": 228,
+     "max": 344
+    },
+    {
+     "age": 24,
+     "min": 258,
+     "max": 386
+    },
+    {
+     "age": 36,
+     "min": 282,
+     "max": 412
+    },
+    {
+     "age": 60,
+     "min": 294,
+     "max": 420
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Hausa"
+  ],
+  "localRelevance": "Widespread riding horse in Hausa-speaking areas; seen at Sallah durbars in Kano, Katsina, Zaria and Sokoto.",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "Trypanosomiasis",
+   "Tetanus after wounds",
+   "Dental problems in older horses"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds",
+   "law-1980"
+  ],
+  "id": "hausa-horse",
+  "name": "Hausa horse",
+  "origin": "Northern Nigeria and Niger",
+  "purpose": [
+   "work",
+   "show",
+   "sport"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    280,
+    380
+   ],
+   "female": [
+    260,
+    350
+   ]
+  },
+  "heightCm": {
+   "male": [
+    135,
+    148
+   ],
+   "female": [
+    132,
+    145
+   ]
+  },
+  "appearance": "Variable Dongola/Barb-derived type, light-boned with hard hooves.",
+  "temperament": "Hardy and willing.",
+  "productionTraits": "Riding, light transport and ceremonial use.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 23,
+     "max": 42
+    },
+    {
+     "age": 3,
+     "min": 70,
+     "max": 122
+    },
+    {
+     "age": 6,
+     "min": 112,
+     "max": 182
+    },
+    {
+     "age": 12,
+     "min": 161,
+     "max": 258
+    },
+    {
+     "age": 18,
+     "min": 198,
+     "max": 312
+    },
+    {
+     "age": 24,
+     "min": 224,
+     "max": 350
+    },
+    {
+     "age": 36,
+     "min": 244,
+     "max": 372
+    },
+    {
+     "age": 60,
+     "min": 255,
+     "max": 380
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Sahelian Barb",
+   "Barbe ouest-africain"
+  ],
+  "localRelevance": "Barb-type horses are the base of many Nigerian riding and polo-cross horses.",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "Trypanosomiasis",
+   "African horse sickness"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds",
+   "fao-dad-is"
+  ],
+  "id": "west-african-barb",
+  "name": "West African Barb",
+  "origin": "Sahel (Senegal, Mali, Niger, Chad, northern Nigeria)",
+  "purpose": [
+   "work",
+   "sport",
+   "show"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    300,
+    400
+   ],
+   "female": [
+    280,
+    380
+   ]
+  },
+  "heightCm": {
+   "male": [
+    140,
+    152
+   ],
+   "female": [
+    138,
+    148
+   ]
+  },
+  "appearance": "Compact, sloping croup, low-set tail, slightly convex head; grey, bay and chestnut common.",
+  "temperament": "Tough, enduring and spirited.",
+  "productionTraits": "Excellent endurance and heat tolerance.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 25,
+     "max": 44
+    },
+    {
+     "age": 3,
+     "min": 76,
+     "max": 128
+    },
+    {
+     "age": 6,
+     "min": 120,
+     "max": 192
+    },
+    {
+     "age": 12,
+     "min": 174,
+     "max": 272
+    },
+    {
+     "age": 18,
+     "min": 213,
+     "max": 328
+    },
+    {
+     "age": 24,
+     "min": 241,
+     "max": 368
+    },
+    {
+     "age": 36,
+     "min": 263,
+     "max": 392
+    },
+    {
+     "age": 60,
+     "min": 274,
+     "max": 400
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Nigerian",
+   "Doki (Hausa: horse)"
+  ],
+  "localRelevance": "General local horse population, often crossbred from Barb, Dongola and Arab stock; used for riding, polo, durbar and work.",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "Trypanosomiasis",
+   "Internal parasites",
+   "Dental wear from sandy grazing"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "fao-dad-is",
+   "blench-1993"
+  ],
+  "id": "nigerian-horse",
+  "name": "Nigerian horse (local type)",
+  "origin": "Nigeria",
+  "purpose": [
+   "work",
+   "sport",
+   "show"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    280,
+    400
+   ],
+   "female": [
+    260,
+    370
+   ]
+  },
+  "heightCm": {
+   "male": [
+    135,
+    150
+   ],
+   "female": [
+    132,
+    147
+   ]
+  },
+  "appearance": "Variable; light to medium build, powerful shoulders and lighter hindquarters.",
+  "temperament": "Hardy and adaptable.",
+  "productionTraits": "Low-input riding and draught.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 23,
+     "max": 44
+    },
+    {
+     "age": 3,
+     "min": 70,
+     "max": 128
+    },
+    {
+     "age": 6,
+     "min": 112,
+     "max": 192
+    },
+    {
+     "age": 12,
+     "min": 161,
+     "max": 272
+    },
+    {
+     "age": 18,
+     "min": 198,
+     "max": 328
+    },
+    {
+     "age": 24,
+     "min": 224,
+     "max": 368
+    },
+    {
+     "age": 36,
+     "min": 244,
+     "max": 392
+    },
+    {
+     "age": 60,
+     "min": 255,
+     "max": 400
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Lakka pony",
+   "Mbum pony",
+   "Musey pony (related)"
+  ],
+  "localRelevance": "Small indigenous ponies of the borderlands near Adamawa and Borno.",
+  "lifespanYears": [
+   25,
+   35
+  ],
+  "healthPredispositions": [
+   "Trypanosomiasis (some tolerance reported but not immunity)",
+   "Internal parasites"
+  ],
+  "careNotes": [
+   "Ponies gain weight easily on good grass — watch for laminitis.",
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "blench-1993",
+   "fao-dad-is"
+  ],
+  "id": "kirdi-pony",
+  "name": "Kirdi pony",
+  "origin": "Northern Cameroon, south-west Chad and the Nigeria–Cameroon border",
+  "purpose": [
+   "work",
+   "show"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    150,
+    250
+   ],
+   "female": [
+    140,
+    230
+   ]
+  },
+  "heightCm": {
+   "male": [
+    110,
+    130
+   ],
+   "female": [
+    105,
+    125
+   ]
+  },
+  "appearance": "Small, stocky pony with a large head, short neck and hard feet; often bay or dun.",
+  "temperament": "Tough and surefooted.",
+  "productionTraits": "Riding and pack work; considered relatively tolerant of local disease challenge.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 13,
+     "max": 28
+    },
+    {
+     "age": 3,
+     "min": 38,
+     "max": 80
+    },
+    {
+     "age": 6,
+     "min": 60,
+     "max": 120
+    },
+    {
+     "age": 12,
+     "min": 87,
+     "max": 170
+    },
+    {
+     "age": 18,
+     "min": 106,
+     "max": 205
+    },
+    {
+     "age": 24,
+     "min": 120,
+     "max": 230
+    },
+    {
+     "age": 36,
+     "min": 132,
+     "max": 245
+    },
+    {
+     "age": 60,
+     "min": 137,
+     "max": 250
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Kotokoli",
+   "Togo pony"
+  ],
+  "localRelevance": "One of the West African pony types historically kept in the forest–savanna zone.",
+  "lifespanYears": [
+   25,
+   35
+  ],
+  "healthPredispositions": [
+   "Trypanosomiasis",
+   "Internal parasites"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "blench-1993",
+   "okstate-breeds"
+  ],
+  "id": "koto-koli-pony",
+  "name": "Koto-koli pony",
+  "origin": "Togo and Benin; related ponies in south-west Nigeria",
+  "purpose": [
+   "work",
+   "show"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    150,
+    220
+   ],
+   "female": [
+    140,
+    210
+   ]
+  },
+  "heightCm": {
+   "male": [
+    110,
+    125
+   ],
+   "female": [
+    105,
+    122
+   ]
+  },
+  "appearance": "Small, light pony with fine limbs; bay and chestnut common.",
+  "temperament": "Docile and hardy.",
+  "productionTraits": "Light riding and ceremonial use.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 13,
+     "max": 24
+    },
+    {
+     "age": 3,
+     "min": 38,
+     "max": 70
+    },
+    {
+     "age": 6,
+     "min": 60,
+     "max": 106
+    },
+    {
+     "age": 12,
+     "min": 87,
+     "max": 150
+    },
+    {
+     "age": 18,
+     "min": 106,
+     "max": 180
+    },
+    {
+     "age": 24,
+     "min": 120,
+     "max": 202
+    },
+    {
+     "age": 36,
+     "min": 132,
+     "max": 216
+    },
+    {
+     "age": 60,
+     "min": 137,
+     "max": 220
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Berber",
+   "Barbe"
+  ],
+  "localRelevance": "Introduced across the Sahara for centuries; foundation of Sahelian horses.",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "Generally hardy"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds"
+  ],
+  "id": "barb",
+  "name": "Barb (North African)",
+  "origin": "Morocco, Algeria, Tunisia",
+  "purpose": [
+   "sport",
+   "work",
+   "show"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    350,
+    450
+   ],
+   "female": [
+    330,
+    420
+   ]
+  },
+  "heightCm": {
+   "male": [
+    145,
+    155
+   ],
+   "female": [
+    142,
+    152
+   ]
+  },
+  "appearance": "Compact, sloping croup, low-set tail, convex profile; often grey, bay or black.",
+  "temperament": "Hardy, brave and enduring.",
+  "productionTraits": "Endurance and fantasia riding.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 30,
+     "max": 50
+    },
+    {
+     "age": 3,
+     "min": 89,
+     "max": 144
+    },
+    {
+     "age": 6,
+     "min": 142,
+     "max": 216
+    },
+    {
+     "age": 12,
+     "min": 205,
+     "max": 306
+    },
+    {
+     "age": 18,
+     "min": 251,
+     "max": 369
+    },
+    {
+     "age": 24,
+     "min": 284,
+     "max": 414
+    },
+    {
+     "age": 36,
+     "min": 310,
+     "max": 441
+    },
+    {
+     "age": 60,
+     "min": 323,
+     "max": 450
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Arab"
+  ],
+  "localRelevance": "Imported and crossed with local horses in northern Nigeria; popular for endurance and as a prestige horse.",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "Severe combined immunodeficiency (SCID; DNA test)",
+   "Cerebellar abiotrophy (DNA test)",
+   "Lavender foal syndrome (DNA test)",
+   "Melanoma in greys"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds",
+   "msd-vet-manual"
+  ],
+  "id": "arabian",
+  "name": "Arabian",
+  "origin": "Arabian Peninsula",
+  "purpose": [
+   "sport",
+   "show",
+   "companion"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    380,
+    450
+   ],
+   "female": [
+    360,
+    430
+   ]
+  },
+  "heightCm": {
+   "male": [
+    145,
+    155
+   ],
+   "female": [
+    142,
+    152
+   ]
+  },
+  "appearance": "Dished face, large eyes, high tail carriage, short back; grey, bay and chestnut.",
+  "temperament": "Intelligent, sensitive and spirited.",
+  "productionTraits": "Outstanding endurance.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 32,
+     "max": 50
+    },
+    {
+     "age": 3,
+     "min": 97,
+     "max": 144
+    },
+    {
+     "age": 6,
+     "min": 155,
+     "max": 216
+    },
+    {
+     "age": 12,
+     "min": 223,
+     "max": 306
+    },
+    {
+     "age": 18,
+     "min": 274,
+     "max": 369
+    },
+    {
+     "age": 24,
+     "min": 310,
+     "max": 414
+    },
+    {
+     "age": 36,
+     "min": 338,
+     "max": 441
+    },
+    {
+     "age": 60,
+     "min": 353,
+     "max": 450
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "TB"
+  ],
+  "localRelevance": "Used in racing (Lagos, Kaduna, Kano) and crossed into polo stock in Nigeria.",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "Exercise-induced pulmonary haemorrhage",
+   "Gastric ulcers",
+   "Tendon injuries",
+   "Thin soles and low heels",
+   "Anhidrosis when imported to hot climates"
+  ],
+  "careNotes": [
+   "Imported horses need gradual acclimatisation to heat and local disease.",
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds",
+   "msd-vet-manual"
+  ],
+  "id": "thoroughbred",
+  "name": "Thoroughbred",
+  "origin": "England",
+  "purpose": [
+   "sport",
+   "show"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    480,
+    570
+   ],
+   "female": [
+    430,
+    520
+   ]
+  },
+  "heightCm": {
+   "male": [
+    160,
+    173
+   ],
+   "female": [
+    157,
+    168
+   ]
+  },
+  "appearance": "Tall, lean and deep-chested with long legs and a refined head; bay, brown, chestnut, grey.",
+  "temperament": "Bold, energetic and sensitive.",
+  "productionTraits": "Speed over middle distances.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 39,
+     "max": 63
+    },
+    {
+     "age": 3,
+     "min": 116,
+     "max": 182
+    },
+    {
+     "age": 6,
+     "min": 185,
+     "max": 274
+    },
+    {
+     "age": 12,
+     "min": 267,
+     "max": 388
+    },
+    {
+     "age": 18,
+     "min": 327,
+     "max": 467
+    },
+    {
+     "age": 24,
+     "min": 370,
+     "max": 524
+    },
+    {
+     "age": 36,
+     "min": 404,
+     "max": 559
+    },
+    {
+     "age": 60,
+     "min": 421,
+     "max": 570
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Anglo-Arabian"
+  ],
+  "localRelevance": "Arabian × Thoroughbred crosses are used for polo and riding in Nigeria.",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "Tendon injuries",
+   "Gastric ulcers"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds"
+  ],
+  "id": "anglo-arab",
+  "name": "Anglo-Arab",
+  "origin": "France / England",
+  "purpose": [
+   "sport",
+   "show"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    450,
+    520
+   ],
+   "female": [
+    420,
+    500
+   ]
+  },
+  "heightCm": {
+   "male": [
+    155,
+    165
+   ],
+   "female": [
+    152,
+    162
+   ]
+  },
+  "appearance": "Athletic with a refined head, good shoulder and strong legs.",
+  "temperament": "Willing, intelligent and lively.",
+  "productionTraits": "Endurance, eventing and polo.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 38,
+     "max": 57
+    },
+    {
+     "age": 3,
+     "min": 113,
+     "max": 166
+    },
+    {
+     "age": 6,
+     "min": 181,
+     "max": 250
+    },
+    {
+     "age": 12,
+     "min": 260,
+     "max": 354
+    },
+    {
+     "age": 18,
+     "min": 319,
+     "max": 426
+    },
+    {
+     "age": 24,
+     "min": 361,
+     "max": 478
+    },
+    {
+     "age": 36,
+     "min": 395,
+     "max": 510
+    },
+    {
+     "age": 60,
+     "min": 412,
+     "max": 520
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Argentine polo pony",
+   "Polo pony"
+  ],
+  "localRelevance": "Imported and bred for the Nigerian polo circuit (Kaduna, Kano, Lagos, Abuja, Jos).",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "Tendon and suspensory injuries",
+   "Heat stress",
+   "Wounds from mallet and ball",
+   "Equine influenza at tournaments"
+  ],
+  "careNotes": [
+   "Check legs and cool thoroughly after every chukka.",
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds"
+  ],
+  "id": "polo-argentino",
+  "name": "Polo Argentino (Argentine polo pony)",
+  "origin": "Argentina",
+  "purpose": [
+   "sport"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    400,
+    500
+   ],
+   "female": [
+    380,
+    470
+   ]
+  },
+  "heightCm": {
+   "male": [
+    150,
+    160
+   ],
+   "female": [
+    148,
+    158
+   ]
+  },
+  "appearance": "Compact, agile Thoroughbred–Criollo type with strong hindquarters; mane usually hogged.",
+  "temperament": "Quick, brave and responsive.",
+  "productionTraits": "Speed, quick turns and stamina in short chukkas.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 34,
+     "max": 55
+    },
+    {
+     "age": 3,
+     "min": 103,
+     "max": 160
+    },
+    {
+     "age": 6,
+     "min": 163,
+     "max": 240
+    },
+    {
+     "age": 12,
+     "min": 236,
+     "max": 340
+    },
+    {
+     "age": 18,
+     "min": 289,
+     "max": 410
+    },
+    {
+     "age": 24,
+     "min": 327,
+     "max": 460
+    },
+    {
+     "age": 36,
+     "min": 357,
+     "max": 490
+    },
+    {
+     "age": 60,
+     "min": 372,
+     "max": 500
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Quarter Horse",
+   "AQHA"
+  ],
+  "localRelevance": "",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "HYPP (DNA test)",
+   "PSSM type 1 (tying-up; DNA test)",
+   "HERDA (DNA test)",
+   "Navicular syndrome"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds",
+   "msd-vet-manual"
+  ],
+  "id": "quarter-horse",
+  "name": "American Quarter Horse",
+  "origin": "United States",
+  "purpose": [
+   "sport",
+   "work",
+   "companion"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    450,
+    550
+   ],
+   "female": [
+    430,
+    520
+   ]
+  },
+  "heightCm": {
+   "male": [
+    145,
+    163
+   ],
+   "female": [
+    142,
+    160
+   ]
+  },
+  "appearance": "Muscular, broad chest and powerful hindquarters; short head.",
+  "temperament": "Calm, willing and versatile.",
+  "productionTraits": "Sprinting and cattle work.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 39,
+     "max": 61
+    },
+    {
+     "age": 3,
+     "min": 116,
+     "max": 176
+    },
+    {
+     "age": 6,
+     "min": 185,
+     "max": 264
+    },
+    {
+     "age": 12,
+     "min": 267,
+     "max": 374
+    },
+    {
+     "age": 18,
+     "min": 327,
+     "max": 451
+    },
+    {
+     "age": 24,
+     "min": 370,
+     "max": 506
+    },
+    {
+     "age": 36,
+     "min": 404,
+     "max": 539
+    },
+    {
+     "age": 60,
+     "min": 421,
+     "max": 550
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Hannoveraner"
+  ],
+  "localRelevance": "Some imported warmbloods for show jumping in Lagos and Abuja.",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "Osteochondrosis",
+   "Heat stress in tropical climates"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds"
+  ],
+  "id": "hanoverian",
+  "name": "Hanoverian",
+  "origin": "Germany",
+  "purpose": [
+   "sport",
+   "show"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    550,
+    650
+   ],
+   "female": [
+    520,
+    620
+   ]
+  },
+  "heightCm": {
+   "male": [
+    163,
+    175
+   ],
+   "female": [
+    160,
+    170
+   ]
+  },
+  "appearance": "Large, powerful warmblood with strong back and good movement.",
+  "temperament": "Calm, trainable and athletic.",
+  "productionTraits": "Dressage and show jumping.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 47,
+     "max": 72
+    },
+    {
+     "age": 3,
+     "min": 140,
+     "max": 208
+    },
+    {
+     "age": 6,
+     "min": 224,
+     "max": 312
+    },
+    {
+     "age": 12,
+     "min": 322,
+     "max": 442
+    },
+    {
+     "age": 18,
+     "min": 395,
+     "max": 533
+    },
+    {
+     "age": 24,
+     "min": 447,
+     "max": 598
+    },
+    {
+     "age": 36,
+     "min": 489,
+     "max": 637
+    },
+    {
+     "age": 60,
+     "min": 510,
+     "max": 650
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "KWPN",
+   "Dutch Warmblood"
+  ],
+  "localRelevance": "",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "Osteochondrosis",
+   "Insect bite hypersensitivity"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds"
+  ],
+  "id": "kwpn",
+  "name": "Dutch Warmblood (KWPN)",
+  "origin": "Netherlands",
+  "purpose": [
+   "sport",
+   "show"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    550,
+    650
+   ],
+   "female": [
+    520,
+    620
+   ]
+  },
+  "heightCm": {
+   "male": [
+    163,
+    175
+   ],
+   "female": [
+    160,
+    170
+   ]
+  },
+  "appearance": "Tall, athletic warmblood with long legs and strong hindquarters.",
+  "temperament": "Willing and energetic.",
+  "productionTraits": "Show jumping and dressage.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 47,
+     "max": 72
+    },
+    {
+     "age": 3,
+     "min": 140,
+     "max": 208
+    },
+    {
+     "age": 6,
+     "min": 224,
+     "max": 312
+    },
+    {
+     "age": 12,
+     "min": 322,
+     "max": 442
+    },
+    {
+     "age": 18,
+     "min": 395,
+     "max": 533
+    },
+    {
+     "age": 24,
+     "min": 447,
+     "max": 598
+    },
+    {
+     "age": 36,
+     "min": 489,
+     "max": 637
+    },
+    {
+     "age": 60,
+     "min": 510,
+     "max": 650
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Pura Raza Española",
+   "PRE"
+  ],
+  "localRelevance": "",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "Melanoma in greys",
+   "Insulin dysregulation and laminitis",
+   "Inguinal hernia in stallions"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds"
+  ],
+  "id": "andalusian",
+  "name": "Andalusian (PRE)",
+  "origin": "Spain",
+  "purpose": [
+   "show",
+   "sport",
+   "companion"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    450,
+    550
+   ],
+   "female": [
+    420,
+    500
+   ]
+  },
+  "heightCm": {
+   "male": [
+    152,
+    163
+   ],
+   "female": [
+    150,
+    158
+   ]
+  },
+  "appearance": "Compact, arched neck, thick mane; mostly grey.",
+  "temperament": "Intelligent and docile.",
+  "productionTraits": "Dressage and classical riding.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 38,
+     "max": 61
+    },
+    {
+     "age": 3,
+     "min": 113,
+     "max": 176
+    },
+    {
+     "age": 6,
+     "min": 181,
+     "max": 264
+    },
+    {
+     "age": 12,
+     "min": 260,
+     "max": 374
+    },
+    {
+     "age": 18,
+     "min": 319,
+     "max": 451
+    },
+    {
+     "age": 24,
+     "min": 361,
+     "max": 506
+    },
+    {
+     "age": 36,
+     "min": 395,
+     "max": 539
+    },
+    {
+     "age": 60,
+     "min": 412,
+     "max": 550
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Frisian"
+  ],
+  "localRelevance": "",
+  "lifespanYears": [
+   16,
+   25
+  ],
+  "healthPredispositions": [
+   "Dwarfism and hydrocephalus (DNA tests)",
+   "Megaoesophagus",
+   "Aortic rupture",
+   "Pastern dermatitis under the feathers",
+   "Poor heat tolerance"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds"
+  ],
+  "id": "friesian",
+  "name": "Friesian",
+  "origin": "Netherlands",
+  "purpose": [
+   "show",
+   "work",
+   "companion"
+  ],
+  "sizeClass": "large",
+  "adultWeightKg": {
+   "male": [
+    600,
+    700
+   ],
+   "female": [
+    550,
+    650
+   ]
+  },
+  "heightCm": {
+   "male": [
+    158,
+    170
+   ],
+   "female": [
+    155,
+    165
+   ]
+  },
+  "appearance": "Black with long mane, tail and leg feathering; high knee action.",
+  "temperament": "Gentle and willing.",
+  "productionTraits": "Driving and dressage.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 50,
+     "max": 77
+    },
+    {
+     "age": 3,
+     "min": 149,
+     "max": 224
+    },
+    {
+     "age": 6,
+     "min": 237,
+     "max": 336
+    },
+    {
+     "age": 12,
+     "min": 341,
+     "max": 476
+    },
+    {
+     "age": 18,
+     "min": 418,
+     "max": 574
+    },
+    {
+     "age": 24,
+     "min": 473,
+     "max": 644
+    },
+    {
+     "age": 36,
+     "min": 517,
+     "max": 686
+    },
+    {
+     "age": 60,
+     "min": 539,
+     "max": 700
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [],
+  "localRelevance": "",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "Equine recurrent uveitis",
+   "Congenital stationary night blindness (leopard complex homozygotes)",
+   "Sunburn on pink skin"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds",
+   "msd-vet-manual"
+  ],
+  "id": "appaloosa",
+  "name": "Appaloosa",
+  "origin": "United States",
+  "purpose": [
+   "sport",
+   "companion",
+   "work"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    430,
+    550
+   ],
+   "female": [
+    400,
+    520
+   ]
+  },
+  "heightCm": {
+   "male": [
+    145,
+    163
+   ],
+   "female": [
+    142,
+    160
+   ]
+  },
+  "appearance": "Spotted (leopard complex) coat, mottled skin, striped hooves, white sclera.",
+  "temperament": "Steady and versatile.",
+  "productionTraits": "Western and trail riding.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 36,
+     "max": 61
+    },
+    {
+     "age": 3,
+     "min": 108,
+     "max": 176
+    },
+    {
+     "age": 6,
+     "min": 172,
+     "max": 264
+    },
+    {
+     "age": 12,
+     "min": 248,
+     "max": 374
+    },
+    {
+     "age": 18,
+     "min": 304,
+     "max": 451
+    },
+    {
+     "age": 24,
+     "min": 344,
+     "max": 506
+    },
+    {
+     "age": 36,
+     "min": 376,
+     "max": 539
+    },
+    {
+     "age": 60,
+     "min": 392,
+     "max": 550
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Paint"
+  ],
+  "localRelevance": "",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "Overo lethal white syndrome (DNA test before breeding)",
+   "Sunburn and squamous cell carcinoma on white areas"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds"
+  ],
+  "id": "american-paint",
+  "name": "American Paint Horse",
+  "origin": "United States",
+  "purpose": [
+   "sport",
+   "companion",
+   "work"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    450,
+    550
+   ],
+   "female": [
+    420,
+    520
+   ]
+  },
+  "heightCm": {
+   "male": [
+    145,
+    163
+   ],
+   "female": [
+    142,
+    160
+   ]
+  },
+  "appearance": "Quarter Horse type with white-patterned coat (tobiano, overo).",
+  "temperament": "Calm and willing.",
+  "productionTraits": "Western riding.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 38,
+     "max": 61
+    },
+    {
+     "age": 3,
+     "min": 113,
+     "max": 176
+    },
+    {
+     "age": 6,
+     "min": 181,
+     "max": 264
+    },
+    {
+     "age": 12,
+     "min": 260,
+     "max": 374
+    },
+    {
+     "age": 18,
+     "min": 319,
+     "max": 451
+    },
+    {
+     "age": 24,
+     "min": 361,
+     "max": 506
+    },
+    {
+     "age": 36,
+     "min": 395,
+     "max": 539
+    },
+    {
+     "age": 60,
+     "min": 412,
+     "max": 550
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Trotter",
+   "Pacer"
+  ],
+  "localRelevance": "",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "Lameness from racing",
+   "Exercise-induced pulmonary haemorrhage"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds"
+  ],
+  "id": "standardbred",
+  "name": "Standardbred",
+  "origin": "United States",
+  "purpose": [
+   "sport",
+   "work"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    400,
+    500
+   ],
+   "female": [
+    380,
+    470
+   ]
+  },
+  "heightCm": {
+   "male": [
+    147,
+    163
+   ],
+   "female": [
+    145,
+    160
+   ]
+  },
+  "appearance": "Longer body and shorter legs than Thoroughbreds; usually bay or brown.",
+  "temperament": "Calm and easy-going.",
+  "productionTraits": "Harness racing at trot or pace.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 34,
+     "max": 55
+    },
+    {
+     "age": 3,
+     "min": 103,
+     "max": 160
+    },
+    {
+     "age": 6,
+     "min": 163,
+     "max": 240
+    },
+    {
+     "age": 12,
+     "min": 236,
+     "max": 340
+    },
+    {
+     "age": 18,
+     "min": 289,
+     "max": 410
+    },
+    {
+     "age": 24,
+     "min": 327,
+     "max": 460
+    },
+    {
+     "age": 36,
+     "min": 357,
+     "max": 490
+    },
+    {
+     "age": 60,
+     "min": 372,
+     "max": 500
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [],
+  "localRelevance": "",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "Naked foal syndrome (DNA test)",
+   "Wobbler syndrome"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds"
+  ],
+  "id": "akhal-teke",
+  "name": "Akhal-Teke",
+  "origin": "Turkmenistan",
+  "purpose": [
+   "sport",
+   "show"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    400,
+    480
+   ],
+   "female": [
+    380,
+    450
+   ]
+  },
+  "heightCm": {
+   "male": [
+    147,
+    163
+   ],
+   "female": [
+    145,
+    158
+   ]
+  },
+  "appearance": "Slim, long-backed with a metallic sheen to the coat.",
+  "temperament": "Bold and loyal to its handler.",
+  "productionTraits": "Endurance and heat tolerance.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 34,
+     "max": 53
+    },
+    {
+     "age": 3,
+     "min": 103,
+     "max": 154
+    },
+    {
+     "age": 6,
+     "min": 163,
+     "max": 230
+    },
+    {
+     "age": 12,
+     "min": 236,
+     "max": 326
+    },
+    {
+     "age": 18,
+     "min": 289,
+     "max": 394
+    },
+    {
+     "age": 24,
+     "min": 327,
+     "max": 442
+    },
+    {
+     "age": 36,
+     "min": 357,
+     "max": 470
+    },
+    {
+     "age": 60,
+     "min": 372,
+     "max": 480
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Shetland"
+  ],
+  "localRelevance": "Kept as children's ponies in some Nigerian riding clubs.",
+  "lifespanYears": [
+   25,
+   35
+  ],
+  "healthPredispositions": [
+   "Obesity, insulin dysregulation and laminitis",
+   "Hyperlipaemia when they stop eating",
+   "PPID (Cushing's) in older ponies",
+   "Heat stress with thick coats"
+  ],
+  "careNotes": [
+   "Restrict rich grazing and concentrates; a pony that stops eating is an emergency (hyperlipaemia).",
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds",
+   "msd-vet-manual"
+  ],
+  "id": "shetland-pony",
+  "name": "Shetland pony",
+  "origin": "Shetland Islands, Scotland",
+  "purpose": [
+   "companion",
+   "work"
+  ],
+  "sizeClass": "toy",
+  "adultWeightKg": {
+   "male": [
+    150,
+    200
+   ],
+   "female": [
+    140,
+    190
+   ]
+  },
+  "heightCm": {
+   "male": [
+    71,
+    107
+   ],
+   "female": [
+    71,
+    107
+   ]
+  },
+  "appearance": "Very small, thick coat, short legs, heavy mane and tail.",
+  "temperament": "Clever, strong-willed and hardy.",
+  "productionTraits": "Children's riding and driving.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 13,
+     "max": 22
+    },
+    {
+     "age": 3,
+     "min": 38,
+     "max": 64
+    },
+    {
+     "age": 6,
+     "min": 60,
+     "max": 96
+    },
+    {
+     "age": 12,
+     "min": 87,
+     "max": 136
+    },
+    {
+     "age": 18,
+     "min": 106,
+     "max": 164
+    },
+    {
+     "age": 24,
+     "min": 120,
+     "max": 184
+    },
+    {
+     "age": 36,
+     "min": 132,
+     "max": 196
+    },
+    {
+     "age": 60,
+     "min": 137,
+     "max": 200
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Welsh Mountain Pony",
+   "Welsh Cob"
+  ],
+  "localRelevance": "",
+  "lifespanYears": [
+   25,
+   35
+  ],
+  "healthPredispositions": [
+   "Laminitis and insulin dysregulation",
+   "Obesity"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds"
+  ],
+  "id": "welsh-pony",
+  "name": "Welsh pony and cob",
+  "origin": "Wales",
+  "purpose": [
+   "companion",
+   "sport",
+   "show"
+  ],
+  "sizeClass": "small",
+  "adultWeightKg": {
+   "male": [
+    200,
+    400
+   ],
+   "female": [
+    190,
+    380
+   ]
+  },
+  "heightCm": {
+   "male": [
+    110,
+    150
+   ],
+   "female": [
+    110,
+    148
+   ]
+  },
+  "appearance": "Dished face, large eyes, strong body; sections A–D range from small pony to cob.",
+  "temperament": "Friendly, intelligent and spirited.",
+  "productionTraits": "Children's riding, showing and driving.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 17,
+     "max": 44
+    },
+    {
+     "age": 3,
+     "min": 51,
+     "max": 128
+    },
+    {
+     "age": 6,
+     "min": 82,
+     "max": 192
+    },
+    {
+     "age": 12,
+     "min": 118,
+     "max": 272
+    },
+    {
+     "age": 18,
+     "min": 144,
+     "max": 328
+    },
+    {
+     "age": 24,
+     "min": 163,
+     "max": 368
+    },
+    {
+     "age": 36,
+     "min": 179,
+     "max": 392
+    },
+    {
+     "age": 60,
+     "min": 186,
+     "max": 400
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [
+   "Avelignese"
+  ],
+  "localRelevance": "",
+  "lifespanYears": [
+   25,
+   30
+  ],
+  "healthPredispositions": [
+   "Insulin dysregulation and laminitis",
+   "Insect bite hypersensitivity"
+  ],
+  "careNotes": [
+   "Approximate growth band derived from adult weight and NRC (2007) growth proportions for light horses; local horses fed on poor dry-season grazing may grow more slowly."
+  ],
+  "sources": [
+   "okstate-breeds"
+  ],
+  "id": "haflinger",
+  "name": "Haflinger",
+  "origin": "Austria / northern Italy",
+  "purpose": [
+   "work",
+   "companion",
+   "sport"
+  ],
+  "sizeClass": "medium",
+  "adultWeightKg": {
+   "male": [
+    400,
+    500
+   ],
+   "female": [
+    380,
+    480
+   ]
+  },
+  "heightCm": {
+   "male": [
+    138,
+    152
+   ],
+   "female": [
+    137,
+    150
+   ]
+  },
+  "appearance": "Chestnut with flaxen mane and tail, stocky build.",
+  "temperament": "Gentle, calm and strong.",
+  "productionTraits": "Riding, light draught and therapy work.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 34,
+     "max": 55
+    },
+    {
+     "age": 3,
+     "min": 103,
+     "max": 160
+    },
+    {
+     "age": 6,
+     "min": 163,
+     "max": 240
+    },
+    {
+     "age": 12,
+     "min": 236,
+     "max": 340
+    },
+    {
+     "age": 18,
+     "min": 289,
+     "max": 410
+    },
+    {
+     "age": 24,
+     "min": 327,
+     "max": 460
+    },
+    {
+     "age": 36,
+     "min": 357,
+     "max": 490
+    },
+    {
+     "age": 60,
+     "min": 372,
+     "max": 500
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [],
+  "localRelevance": "",
+  "lifespanYears": [
+   20,
+   25
+  ],
+  "healthPredispositions": [
+   "Chronic progressive lymphoedema of the legs",
+   "Pastern dermatitis",
+   "Heat stress"
+  ],
+  "careNotes": [
+   "Approximate growth band; heavy breeds mature later than light horses."
+  ],
+  "sources": [
+   "okstate-breeds"
+  ],
+  "id": "clydesdale",
+  "name": "Clydesdale",
+  "origin": "Scotland",
+  "purpose": [
+   "work",
+   "show"
+  ],
+  "sizeClass": "giant",
+  "adultWeightKg": {
+   "male": [
+    800,
+    900
+   ],
+   "female": [
+    700,
+    850
+   ]
+  },
+  "heightCm": {
+   "male": [
+    168,
+    183
+   ],
+   "female": [
+    163,
+    178
+   ]
+  },
+  "appearance": "Tall draught horse with heavy leg feathering and white markings.",
+  "temperament": "Gentle and calm.",
+  "productionTraits": "Heavy draught.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 49,
+     "max": 81
+    },
+    {
+     "age": 3,
+     "min": 168,
+     "max": 261
+    },
+    {
+     "age": 6,
+     "min": 266,
+     "max": 396
+    },
+    {
+     "age": 12,
+     "min": 385,
+     "max": 558
+    },
+    {
+     "age": 18,
+     "min": 476,
+     "max": 675
+    },
+    {
+     "age": 24,
+     "min": 546,
+     "max": 774
+    },
+    {
+     "age": 36,
+     "min": 630,
+     "max": 855
+    },
+    {
+     "age": 60,
+     "min": 686,
+     "max": 900
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ },
+ {
+  "altNames": [],
+  "localRelevance": "",
+  "lifespanYears": [
+   20,
+   25
+  ],
+  "healthPredispositions": [
+   "Polysaccharide storage myopathy (PSSM)",
+   "Obesity",
+   "Heat stress"
+  ],
+  "careNotes": [
+   "Approximate growth band; heavy breeds mature later than light horses."
+  ],
+  "sources": [
+   "okstate-breeds"
+  ],
+  "id": "percheron",
+  "name": "Percheron",
+  "origin": "France",
+  "purpose": [
+   "work",
+   "show"
+  ],
+  "sizeClass": "giant",
+  "adultWeightKg": {
+   "male": [
+    800,
+    1000
+   ],
+   "female": [
+    700,
+    900
+   ]
+  },
+  "heightCm": {
+   "male": [
+    160,
+    180
+   ],
+   "female": [
+    157,
+    173
+   ]
+  },
+  "appearance": "Heavy grey or black draught horse with little feathering.",
+  "temperament": "Willing and docile.",
+  "productionTraits": "Heavy draught and logging.",
+  "growth": {
+   "ageUnit": "months",
+   "points": [
+    {
+     "age": 0,
+     "min": 49,
+     "max": 90
+    },
+    {
+     "age": 3,
+     "min": 168,
+     "max": 290
+    },
+    {
+     "age": 6,
+     "min": 266,
+     "max": 440
+    },
+    {
+     "age": 12,
+     "min": 385,
+     "max": 620
+    },
+    {
+     "age": 18,
+     "min": 476,
+     "max": 750
+    },
+    {
+     "age": 24,
+     "min": 546,
+     "max": 860
+    },
+    {
+     "age": 36,
+     "min": 630,
+     "max": 950
+    },
+    {
+     "age": 60,
+     "min": 686,
+     "max": 1000
+    }
+   ]
+  },
+  "review": {
+   "status": "draft",
+   "reviewer": null,
+   "reviewedAt": null,
+   "note": "Draft content written for the MVP. Must be reviewed and signed off by a licensed veterinarian before public release."
+  }
+ }
+]
