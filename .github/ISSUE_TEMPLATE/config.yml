@@ -1,8 +1,8 @@
 blank_issues_enabled: true
 contact_links:
-  - name: 3D contributions and questions about paid tasks
+  - name: Volunteer contributions and 3D model review
     url: https://github.com/Micromubi/vetcare/issues/1
-    about: Ask about scope and funding before starting. Keep payment details private.
+    about: Ask about scope before starting. VetCare has no budget for fees or expenses.
   - name: Nodestech
     url: https://www.nodestech.com.ng
     about: Learn about the company behind VetCare 3D.
