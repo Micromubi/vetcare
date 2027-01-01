@@ -1,61 +1,62 @@
 import React from 'react';
-import { useApp } from '../App.jsx';
+import { useApp, go } from '../App.jsx';
 
-const PRESETS = {
-  outside: { integumentary: [true, 1], muscular: [false, 0.85], skeletal: [false, 1], organs: [false, 1], circulatory: [false, 1] },
-  muscles: { integumentary: [false, 0.25], muscular: [true, 1], skeletal: [true, 1], organs: [false, 1], circulatory: [false, 1] },
-  skeleton: { integumentary: [true, 0.12], muscular: [false, 0.85], skeletal: [true, 1], organs: [false, 1], circulatory: [false, 1] },
-  inside: { integumentary: [true, 0.12], muscular: [false, 0.85], skeletal: [true, 0.35], organs: [true, 1], circulatory: [true, 1] },
-};
-
-export default function LayerPanel({ systems, layers, setLayers, structures }) {
+export default function LayerPanel({ systems, layers, setLayers, onBrowse }) {
   const { t, pack } = useApp();
-  const modelled = new Set((pack.manifest.model?.layers || []).map((l) => l.system));
-  const counts = structures.reduce((m, s) => ((m[s.system] = (m[s.system] || 0) + 1), m), {});
-  const apply = (p) =>
-    setLayers((prev) => {
-      const next = { ...prev };
-      Object.entries(PRESETS[p]).forEach(([k, [v, o]]) => next[k] && (next[k] = { visible: v, opacity: o }));
-      return next;
-    });
+  const models = pack.manifest.model?.layers || [];
+  const sorted = [...systems].sort((a, b) => a.order - b.order);
+  const available = sorted.filter(s => models.some(l => l.system === s.id));
+  const reference = sorted.filter(s => !available.includes(s));
+  const count = id => pack.structures.filter(s => s.system === id).length;
+
+  function change(id, patch) {
+    setLayers(prev => ({ ...prev, [id]: { ...prev[id], ...patch } }));
+  }
+  function solo(id) {
+    setLayers(Object.fromEntries(systems.map(s => [s.id, { visible: s.id === id, opacity: 1 }])));
+  }
+
   return (
     <div className="panel">
-      <p className="muted small">Peel from the outside in:</p>
-      <div className="preset-row">
-        {Object.keys(PRESETS).map((p) => (
-          <button key={p} className="chip" onClick={() => apply(p)}>{p[0].toUpperCase() + p.slice(1)}</button>
-        ))}
-      </div>
       <ul className="layer-list">
-        {[...systems].sort((a, b) => a.order - b.order).map((sys) => {
+        {available.map(sys => {
           const l = layers[sys.id];
-          if (!modelled.has(sys.id))
-            return (
-              <li key={sys.id} className="off">
-                <div className="layer-toggle">
-                  <span className="swatch" style={{ background: sys.color }} aria-hidden />
-                  <span>{sys.name}</span>
-                  <span className="muted small">3D model not available yet</span>
-                </div>
-              </li>
-            );
+          const exact = models.find(m => m.system === sys.id).segmented;
+          const hasTargets = pack.structures.some(s => s.system === sys.id && s.geometry?.length);
+          const alone = l.visible && l.opacity === 1 && !available.some(s => s !== sys && layers[s.id].visible);
           return (
-            <li key={sys.id} className={l.visible ? '' : 'off'}>
-              <label className="layer-toggle">
-                <input type="checkbox" checked={l.visible} onChange={(e) => setLayers((p) => ({ ...p, [sys.id]: { ...p[sys.id], visible: e.target.checked } }))} />
-                <span className="swatch" style={{ background: sys.color }} aria-hidden />
-                <span>{sys.name}</span>
-                <span className="muted small">{counts[sys.id] || 0}</span>
-              </label>
-              <input
-                type="range" min="0.05" max="1" step="0.05" value={l.opacity} disabled={!l.visible}
-                aria-label={`${sys.name} ${t('layers.opacity')}`}
-                onChange={(e) => setLayers((p) => ({ ...p, [sys.id]: { ...p[sys.id], opacity: parseFloat(e.target.value) } }))}
-              />
+            <li key={sys.id} className={l.visible ? 'enabled' : ''}>
+              <div className="row between">
+                <button className="layer-name" aria-pressed={alone} onClick={() => solo(sys.id)}>
+                  <span className="swatch" style={{ background: sys.color }} aria-hidden />{sys.name}
+                </button>
+                <label className="layer-check">
+                  <input type="checkbox" checked={l.visible} aria-label={t('layers.toggle', {name:sys.name})}
+                    onChange={e => change(sys.id, { visible: e.target.checked })} />
+                </label>
+              </div>
+              {l.visible && <label className="opacity-row">
+                <input type="range" min="0.05" max="1" step="0.05" value={l.opacity} aria-label={sys.name + ' ' + t('layers.opacity')}
+                  onChange={e => change(sys.id, { opacity: +e.target.value })} />
+                <span>{Math.round(l.opacity * 100)}%</span>
+              </label>}
+              <div className="row between">
+                <small className="muted">{t(exact ? 'layers.mapped' : hasTargets ? 'layers.estimate' : 'layers.viewOnly')}</small>
+                <button className="link-btn" onClick={() => onBrowse(sys.id)}>{t('layers.cards', {n:count(sys.id)})} →</button>
+              </div>
             </li>
           );
         })}
       </ul>
+      {available.length > 1 && <p className="small muted">{t('layers.help')}</p>}
+      {reference.length > 0 && <div className="reference">
+        <h4>{t('layers.reference')}</h4>
+        {reference.map(sys => <button key={sys.id} onClick={() => onBrowse(sys.id)}>
+          <span>{sys.name}</span><span>{count(sys.id)} →</span>
+        </button>)}
+      </div>}
+      {pack.manifest.regions?.map(r => <button className="link-btn region-link" key={r.id}
+        onClick={() => go(pack.manifest.id, 'joints', { sub:r.id })}>{r.name} · {t('nav.joints')} →</button>)}
     </div>
   );
 }

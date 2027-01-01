@@ -3,6 +3,7 @@ import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { OrbitControls, Html, useGLTF, useProgress } from '@react-three/drei';
 import * as THREE from 'three';
 import { useApp, go } from '../App.jsx';
+import { ViewerBoundary } from '../viewer/AnatomyViewer.jsx';
 import ReviewBadge from '../components/ReviewBadge.jsx';
 
 // Clinical region viewer (atlas style): one GLB per region with one named mesh per structure,
@@ -22,12 +23,20 @@ const HL = new THREE.Color('#ffc928');
 
 function useRegion(pack, regionId) {
   const [data, setData] = useState(null);
+  const [failed, setFailed] = useState(false);
+  const [attempt, setAttempt] = useState(0);
   const entry = (pack.manifest.regions || []).find((r) => r.id === regionId) || (pack.manifest.regions || [])[0];
   useEffect(() => {
     if (!entry) return;
-    fetch(pack.manifest._base + entry.file).then((r) => r.json()).then(setData).catch(() => setData(null));
-  }, [entry?.file]); // eslint-disable-line react-hooks/exhaustive-deps
-  return { entry, data };
+    const abort = new AbortController();
+    setFailed(false);
+    fetch(pack.manifest._base + entry.file, {signal:abort.signal}).then(r => {
+      if (!r.ok) throw new Error('Region unavailable');
+      return r.json();
+    }).then(setData).catch(() => { if (!abort.signal.aborted) setFailed(true); });
+    return () => abort.abort();
+  }, [entry, pack, attempt]);
+  return { entry, data, failed, retry: () => setAttempt(n => n + 1) };
 }
 
 function Loader() {
@@ -48,6 +57,10 @@ function RegionModel({ onCentre, url, data, groupsOn, selected, hovered, setHove
       if (!s) return;
       const t = TISSUE[s.group] || TISSUE.bone;
       o.material = new THREE.MeshStandardMaterial({ color: t.color, roughness: t.roughness, metalness: t.metalness, side: THREE.DoubleSide });
+      const cast = o.raycast;
+      o.raycast = function(ray, hits) {
+        if (this.visible && this.material.opacity >= .3) cast.call(this, ray, hits);
+      };
       o.userData.sid = s.id;
       o.userData.home = o.position.clone();
       o.userData.homeRot = o.rotation.clone();
@@ -56,6 +69,11 @@ function RegionModel({ onCentre, url, data, groupsOn, selected, hovered, setHove
     });
     return m;
   }, [root, byId]);
+
+  useEffect(() => () => {
+    Object.values(meshes).forEach(o => o.material.dispose());
+    document.body.style.cursor = '';
+  }, [meshes]);
 
   // Frame on the joint line (menisci) once loaded.
   useEffect(() => {
@@ -109,13 +127,18 @@ function RegionModel({ onCentre, url, data, groupsOn, selected, hovered, setHove
   useEffect(() => {
     if (!stumps) return undefined;
     stumps.parent.add(stumps.upper, stumps.lower);
-    return () => stumps.parent.remove(stumps.upper, stumps.lower);
+    return () => {
+      stumps.parent.remove(stumps.upper, stumps.lower);
+      stumps.upper.material.dispose();
+      stumps.lower.material.dispose();
+    };
   }, [stumps]);
 
   const t0 = useRef(0);
+  useEffect(() => { t0.current = 0; }, [condition]);
   useFrame((_, dt) => {
     t0.current += playing ? dt : 0;
-    const k = playing ? 0.5 - 0.5 * Math.cos(t0.current * 2.2) : 0;
+    const k = 0.5 - 0.5 * Math.cos(t0.current * 2.2);
     for (const o of Object.values(meshes)) { o.position.copy(o.userData.home); o.rotation.copy(o.userData.homeRot); }
     const eff = condition?.effect;
     const move = eff?.type === 'rupture' ? eff.drawer : eff?.type === 'luxate' ? eff : null;
@@ -133,19 +156,21 @@ function RegionModel({ onCentre, url, data, groupsOn, selected, hovered, setHove
       const s = byId[id];
       const on = groupsOn[s.group] !== false;
       const ruptured = eff?.type === 'rupture' && eff.target === id;
-      o.visible = on && !ruptured;
+      o.visible = on && !ruptured && (!isoSet || isoSet.has(id));
       const m = o.material;
       const hot = id === selected || id === hovered || (condition?.focus || []).includes(id) && !selected;
       m.emissive.copy(hot ? HL : new THREE.Color(0));
       m.emissiveIntensity = id === selected ? 0.55 : id === hovered ? 0.3 : hot ? 0.18 : 0;
       const moving = eff ? (eff.drawer?.move || eff.move || []) : [];
       const condGhost = eff && !selected && !(condition.focus || []).includes(id) && !moving.includes(id) && id !== 'femur';
-      const ghost = (isoSet && !isoSet.has(id)) || condGhost;
+      const ghost = condGhost;
       const fem = eff && !selected && id === 'femur';
       m.transparent = !!(ghost || fem); m.opacity = ghost ? 0.1 : fem ? 0.32 : 1; m.depthWrite = !(ghost || fem);
     }
     if (stumps) {
-      const pos = meshes[condition.effect.target].position;
+      const target = condition.effect.target;
+      stumps.upper.visible = stumps.lower.visible = groupsOn[byId[target].group] !== false && (!isoSet || isoSet.has(target));
+      const pos = meshes[target].position;
       // stumps follow their bone: upper stays with femur, lower moves with the tibia during the drawer test
       stumps.upper.position.copy(meshes[condition.effect.target].userData.home);
       stumps.lower.position.copy(pos).add(move ? new THREE.Vector3(...move.axis).normalize().multiplyScalar(move.amount * k) : new THREE.Vector3());
@@ -160,7 +185,7 @@ function RegionModel({ onCentre, url, data, groupsOn, selected, hovered, setHove
         onPointerMove={(e) => { e.stopPropagation(); setHovered(e.object.userData.sid || null); document.body.style.cursor = 'pointer'; }}
         onPointerOut={() => { setHovered(null); document.body.style.cursor = ''; }}
       />
-      {showLabels && data.structures.map((s) => (groupsOn[s.group] !== false && anchors[s.id] && (!condition || (condition.focus || []).includes(s.id)) ? (
+      {showLabels && data.structures.map((s) => ((!isolate || !selected || selected === s.id) && groupsOn[s.group] !== false && anchors[s.id] && (!condition || (condition.focus || []).includes(s.id)) ? (
         <Html key={s.id} position={anchors[s.id]} zIndexRange={[20, 0]} style={{ pointerEvents: 'none' }}>
           <span className={`num-badge ${s.id === selected ? 'sel' : ''} ${s.id === hovered ? 'hov' : ''}`}>{numbers[s.id]}</span>
         </Html>
@@ -191,35 +216,38 @@ function CameraTo({ target, viewDir, dist, nonce }) {
 }
 
 export default function Joints() {
-  const { pack, route } = useApp();
-  const { entry, data } = useRegion(pack, route.sub);
+  const { pack, route, t, settings } = useApp();
+  const { entry, data, failed, retry } = useRegion(pack, route.sub);
   const [selected, setSelected] = useState(null);
   const [hovered, setHovered] = useState(null);
   const [groupsOn, setGroupsOn] = useState({});
   const [view, setView] = useState('lateral');
   const [nonce, setNonce] = useState(0);
   const [isolate, setIsolate] = useState(false);
-  const [labels, setLabels] = useState(true);
+  const [labels, setLabels] = useState(false);
   const [condId, setCondId] = useState(null);
   const [playing, setPlaying] = useState(false);
   const [tab, setTab] = useState('parts');
   const [centre, setCentre] = useState(() => new THREE.Vector3(0, 0, 0));
 
   if (!entry) return <div className="page narrow"><h1>Joints & regions</h1><p className="muted">No detailed regions for this animal yet. The dog stifle is the first pilot.</p></div>;
-  if (!data) return <div className="center-msg">Loading…</div>;
+  if (failed) return <div className="center-msg" role="alert"><p>{t('load.failed')}</p><button className="btn" onClick={retry}>{t('retry')}</button></div>;
+  if (!data) return <div className="center-msg">{t('loading')}</div>;
 
   const byId = Object.fromEntries(data.structures.map((s) => [s.id, s]));
   const numbers = Object.fromEntries(data.structures.map((s, i) => [s.id, i + 1]));
   const sel = selected ? byId[selected] : null;
   const cond = data.conditions.find((c) => c.id === condId) || null;
   const viewDir = data.views[view].dir;
-  const pickCond = (id) => { setCondId(id === condId ? null : id); setPlaying(false); setSelected(null); };
+  const pickCond = (id) => { setCondId(id === condId ? null : id); setPlaying(false); setSelected(null); setIsolate(false); setGroupsOn({}); };
 
   return (
     <div className="joints">
       <section className="joint-stage" aria-label="3D region viewer">
-        <Canvas camera={{ position: [0, 0, 0.48], fov: 30, near: 0.005, far: 10 }} gl={{ localClippingEnabled: true, antialias: true }} onPointerMissed={() => setSelected(null)} dpr={[1, 2]}>
-          <color attach="background" args={['#0d1013']} />
+        <div className="joint-viewport">
+        <ViewerBoundary fallback={<div className="viewer-error">{t('viewer.failed')} <button className="chip" onClick={() => window.location.reload()}>{t('retry')}</button></div>}>
+        <Canvas camera={{ position: [0, 0, 0.48], fov: 30, near: 0.005, far: 10 }} gl={{ localClippingEnabled: true, antialias: true }} onPointerMissed={() => { setSelected(null); setIsolate(false); }} dpr={settings.quality === 'low' ? 1 : [1, 1.7]}>
+          <color attach="background" args={['#123039']} />
           <hemisphereLight args={['#fdf8f0', '#20262c', 0.9]} />
           <directionalLight position={[0.4, 0.6, 0.5]} intensity={2.2} color="#fff4e6" />
           <directionalLight position={[-0.5, 0.2, -0.4]} intensity={0.9} color="#cfe3ff" />
@@ -228,14 +256,16 @@ export default function Joints() {
             <RegionModel onCentre={(c) => { setCentre(c); setNonce((n) => n + 1); }} url={pack.manifest._base + data.model} data={data} groupsOn={groupsOn} selected={selected} hovered={hovered} setHovered={setHovered}
               onSelect={(id) => { setSelected(id); setTab('parts'); }} isolate={isolate} condition={cond} playing={playing} numbers={numbers} showLabels={labels} viewDir={viewDir} />
           </Suspense>
-          <OrbitControls makeDefault enableDamping dampingFactor={0.1} minDistance={0.08} maxDistance={0.8} />
-          <CameraTo target={centre} viewDir={viewDir} dist={0.48} nonce={`${view}-${nonce}`} />
+          <OrbitControls makeDefault enableDamping dampingFactor={0.1} minDistance={0.08} maxDistance={1.25} />
+          <CameraTo target={centre} viewDir={viewDir} dist={0.64} nonce={`${view}-${nonce}`} />
         </Canvas>
+        </ViewerBoundary>
+        </div>
         <div className="joint-title">
           <h1>{data.name}</h1>
           <p><i>{data.latin}</i> · {data.side}</p>
         </div>
-        <div className="view-bar" role="toolbar" aria-label="Standard views">
+        <div className="view-bar" role="group" aria-label="Standard views">
           {Object.entries(data.views).map(([k, v]) => (
             <button key={k} aria-pressed={view === k} onClick={() => { setView(k); setNonce((n) => n + 1); }}>{v.label}</button>
           ))}
@@ -251,13 +281,12 @@ export default function Joints() {
             <button className="btn-ghost sm" onClick={() => pickCond(cond.id)}>Normal joint</button>
           </div>
         )}
-        <p className="joint-credit">{data.credits}</p>
       </section>
 
       <aside className="joint-side">
         <div className="seg">
           <button aria-selected={tab === 'parts'} onClick={() => setTab('parts')}>Structures</button>
-          <button aria-selected={tab === 'conditions'} onClick={() => setTab('conditions')}>Conditions</button>
+          <button aria-selected={tab === 'conditions'} onClick={() => { setTab('conditions'); setIsolate(false); }}>Conditions</button>
         </div>
 
         {tab === 'parts' && sel && (
@@ -268,7 +297,7 @@ export default function Joints() {
                 <h2>{numbers[sel.id]}. {sel.name}</h2>
                 <p className="latin">{sel.latin}</p>
               </div>
-              <button className="icon-btn" onClick={() => setSelected(null)} aria-label="Close">✕</button>
+              <button className="icon-btn" onClick={() => { setSelected(null); setIsolate(false); }} aria-label="Close">✕</button>
             </header>
             <section className="info-sec"><h4>What it does</h4><p>{sel.function}</p></section>
             {sel.clinical?.length > 0 && <section className="info-sec care"><h4>Clinical relevance</h4><ul>{sel.clinical.map((c, i) => <li key={i}>{c}</li>)}</ul></section>}
@@ -293,7 +322,7 @@ export default function Joints() {
                   <ol className="legend-list">
                     {items.map((s) => (
                       <li key={s.id}>
-                        <button className={`legend-item ${hovered === s.id ? 'hov' : ''}`} onMouseEnter={() => setHovered(s.id)} onMouseLeave={() => setHovered(null)} onClick={() => setSelected(s.id)}>
+                        <button className={`legend-item ${hovered === s.id ? 'hov' : ''}`} onMouseEnter={() => setHovered(s.id)} onMouseLeave={() => setHovered(null)} onClick={() => { setGroupsOn(prev => ({ ...prev, [s.group]:true })); setSelected(s.id); }}>
                           <span className="num">{numbers[s.id]}</span>{s.name}
                         </button>
                       </li>
@@ -327,6 +356,7 @@ export default function Joints() {
             <p className="small muted">Educational illustration — not a diagnosis. <button className="link-btn" onClick={() => go(pack.manifest.id, 'clinical')}>Clinical reference →</button></p>
           </div>
         )}
+        <p className="joint-credit">{data.credits}</p>
       </aside>
     </div>
   );

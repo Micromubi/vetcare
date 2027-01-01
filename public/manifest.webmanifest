@@ -1,7 +1,7 @@
 {
   "name": "VetCare 3D",
   "short_name": "VetCare 3D",
-  "description": "Interactive veterinary anatomy & care for dogs and cats.",
+  "description": "Interactive veterinary anatomy & care for pets and farm animals.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f6f1e8",

@@ -2,6 +2,7 @@
 // Run: npm run validate   (also runs automatically before `npm run build`)
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { checkLayer } from './model-check.mjs';
 
 const ROOT = join(process.cwd(), 'public', 'packs');
 const errors = [];
@@ -26,6 +27,14 @@ for (const entry of index.packs) {
   if (m.model?.layers?.length && !m.credits?.length) err(entry.id, 'model layers need a credits list (CC BY attribution)');
 
   const structures = read(join(dir, m.files.structures));
+  for (const layer of m.model?.layers || []) {
+    try { checkLayer(dir, layer, structures); }
+    catch (e) { err(entry.id, layer.system + ' — ' + e.message); }
+  }
+  for (const region of m.regions || []) {
+    const data = read(join(dir, region.file));
+    if (data.id !== region.id || !existsSync(join(dir, data.model))) err(entry.id, 'invalid region ' + region.id);
+  }
   const ids = new Set();
   for (const s of structures) {
     REQ_S.forEach((k) => s[k] === undefined && err(entry.id, `structure ${s.id} missing ${k}`));
@@ -64,9 +73,9 @@ for (const entry of index.packs) {
     });
   });
   // Structures used as tap targets on realistic layers need proxy geometry.
-  const layerSystems = new Set((m.model?.layers || []).map((l) => l.system));
+  const layerSystems = new Set((m.model?.layers || []).filter(l => !l.segmented).map((l) => l.system));
   const noGeo = structures.filter((s) => layerSystems.has(s.system) && !s.geometry?.length).length;
-  if (noGeo) console.warn(`  ⚠ ${entry.id}: ${noGeo} structures on realistic layers have no proxy geometry (cannot be tapped/highlighted)`);
+  if (noGeo) console.log(`  ℹ ${entry.id}: ${noGeo} cards on view-only layers have no location markers`);
 
   let extra = '';
   if (m.files.breeds) {

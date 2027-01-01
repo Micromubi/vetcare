@@ -1,14 +1,15 @@
 {
   "name": "vetcare-3d",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "private": true,
-  "description": "VetCare 3D — interactive veterinary anatomy & care (web MVP). Dog + Cat packs.",
+  "description": "VetCare 3D — animal anatomy atlas and device-local care records",
   "type": "module",
   "scripts": {
     "dev": "vite --host",
     "build": "npm run validate && vite build",
     "preview": "vite preview --host",
-    "validate": "node scripts/validate-packs.mjs"
+    "validate": "node scripts/validate-packs.mjs",
+    "test": "node --test"
   },
   "dependencies": {
     "@react-three/drei": "^9.117.0",

@@ -22,9 +22,14 @@ const index = { packs: [] };
 for (const [id, a] of Object.entries(A)) {
   const f = P + id + '/manifest.json';
   const m = JSON.parse(fs.readFileSync(f, 'utf8'));
+  index.packs.push({ id, path: `${id}/manifest.json` });
+  if (m.model?.layers?.some(l => l.segmented)) {
+    console.log('Preserving custom manifest for segmented pack', id);
+    continue;
+  }
   m.model = {
     type: 'layers',
-    note: 'Free CC-licensed models for demo use. Each layer is one unsegmented mesh; taps map to the nearest structure. Replace with segmented, vet-verified models before release (docs/ASSET_SOURCING.md).',
+    note: 'Free CC-licensed models for demo use. Unsegmented layers use approximate locations or open a list of structures. Replace with segmented, vet-verified models before release (docs/ASSET_SOURCING.md).',
     layers: Object.entries(a.layers).map(([system, [file]]) => ({
       system,
       lods: [{ quality: 'high', url: `models/${file}_high.glb` }, { quality: 'low', url: `models/${file}_low.glb` }],
@@ -45,7 +50,6 @@ for (const [id, a] of Object.entries(A)) {
   m.camera = { position: d.map((v, i) => +(t[i] + (v / n) * dist).toFixed(3)), target: t, height: a.h };
   m.version = '0.2.0';
   fs.writeFileSync(f, JSON.stringify(m, null, 1));
-  index.packs.push({ id, path: `${id}/manifest.json` });
   console.log(id, m.model.layers.map((l) => l.system).join('+'), 'camera', JSON.stringify(m.camera));
 }
 fs.writeFileSync(P + 'index.json', JSON.stringify(index, null, 1));

@@ -1,6 +1,6 @@
 # 3D asset sourcing plan — the biggest risk
 
-> **Status (Oct 2026):** the demo now uses free CC BY / CC BY-SA models for all 10 animals (details and processing in `3D_PIPELINE.md`). They look realistic but are **not segmented** (taps map to the nearest proxy structure) and **not anatomist-verified**, and several layers have no free model at all (most organs and vessels, dog muscles, goat/sheep/parrot skeletons). The plan below, to buy or license segmented and verified models, still applies before release.
+> **Demo v0.3** uses Creative Commons models for all ten animals. The [dog skeleton pilot](../pilot/dog-skeleton/README.md) splits a scaled wolf into named parts and groups. Species fit and labels still need review. The other full-body models are unsegmented. Several layers remain unavailable.
 
 High-quality, **accurate, segmented** dog and cat anatomy models are scarce. Getting and licensing them will drive cost and schedule more than any code. Start this first, in parallel with everything else.
 

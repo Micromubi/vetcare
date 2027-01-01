@@ -1,5 +1,6 @@
 import { processModel } from './process.mjs';
 import path from 'node:path';
+import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const P = path.join(HERE, '..', '..', 'public', 'packs') + path.sep;
@@ -25,4 +26,21 @@ const jobs = [
   { name: 'chicken_skeleton', crop: { min: [0.36, 0.17, 0.36], max: [0.64, 1, 0.64] }, src: D + 'chicken_skeleton.glb', rot: [0, 180, 0], keep: () => true, rebuildNormals: true, color: [0.93, 0.9, 0.82, 1], roughness: 0.7, height: 1.12, offset: [0.08, 0.02, 0], tris: 120000, simplifyError: 0.05, out: P + 'chicken/models/skeleton' },
 ];
 const only = process.argv[2];
-for (const j of jobs) if (!only || j.name.includes(only)) { try { await processModel(j); } catch (e) { console.log('FAILED', j.name, e.stack); } }
+for (const job of jobs) {
+  if (only && !job.name.includes(only)) continue;
+  // The general-purpose processor joins geometry by material. Never run it
+  // over a hand-mapped layer, even when regenerating all models at once.
+  const dir = path.dirname(path.dirname(job.out));
+  const manifest = path.join(dir, 'manifest.json');
+  const layers = fs.existsSync(manifest) ? JSON.parse(fs.readFileSync(manifest, 'utf8')).model?.layers : [];
+  if (layers?.some(l => l.segmented && l.lods.some(lod => path.join(dir, lod.url).startsWith(job.out + '_')))) {
+    console.log('Preserving segmented layer', job.name);
+    continue;
+  }
+  try {
+    await processModel(job);
+  } catch (e) {
+    console.error('FAILED', job.name, e.stack);
+    process.exitCode = 1;
+  }
+}

@@ -21,7 +21,7 @@ Downloaded but not yet wired: CT-segmented dog heart, dog liver, cow/sheep/rabbi
 
 **Search method.** Sketchfab public search API (`/v3/search?type=models&downloadable=true&q=…`), filtered to CC BY / CC BY-SA / CC0, excluding NonCommercial and NoDerivs. Candidates were judged from thumbnails and then from multi-view renders. Listings whose description did not match the model (likely spam) were rejected.
 
-**Gaps (no free model found):** dog muscles, organ and vessel layers for most species, goat/sheep/parrot skeletons, a standing realistic cat body. These remain proxy geometry. See `docs/ASSET_SOURCING.md` for the paid/licensed plan.
+The dog still lacks a muscle model, and most species lack organ and vessel layers. Goat, sheep and parrot have no skeleton layer. The cat has no standing skin model. These systems can still have cards and approximate location markers.
 
 ## 2. Processing (`tools/models/process.mjs`)
 
@@ -69,9 +69,11 @@ cd ../.. && npm run validate
 
 `source/` (raw downloads, ~1 GB) and `profiles/` are git-ignored. Never commit the API token.
 
-## Replacing a model with a licensed, segmented one
+## Adding a segmented layer
 
-1. Export GLB with one mesh per structure named to match `structures.json → meshNames`.
-2. Run it through `process.mjs` (orientation, normalisation, compression) without `rebuildNormals` or simplification that would merge parts.
-3. Set `model.type: "glb"` (exact mesh mapping) or keep `layers` and map by system. Picking then hits real parts directly.
-4. Re-fit proxies only where a structure has no mesh.
+1. Export a high and low GLB with stable node names. Use `_L` and `_R` for the animal’s left and right. Keep neighbouring parts independent during compression and simplification.
+2. Keep `model.type` set to `layers`. Set `segmented` to `true` on the relevant layer, list both files in `lods` and map the names to cards with `meshNames`. Credit the original asset and describe the changes.
+3. Run `npm run validate` from the repo root. The validator checks names on geometry in the active scene and both detail levels. Add isolation and picking tests for the new layer, then run `npm test`.
+4. Check each side in both exported files, even when a tap opens the expected card. Ask a veterinary reviewer to check the anatomy.
+
+The general processor joins primitives by material, which can destroy named parts. It skips registered segmented outputs, and `wire.mjs` leaves their pack manifests intact. Edit these manifests directly. The [dog skeleton guide](../pilot/dog-skeleton/README.md) covers the separate build process used for that layer.

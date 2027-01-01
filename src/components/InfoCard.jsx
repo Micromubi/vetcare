@@ -13,7 +13,7 @@ function Section({ title, items, className = '', note }) {
   );
 }
 
-export default function InfoCard({ s, system, onClose, onIsolate, isolated }) {
+export default function InfoCard({ s, system, onClose, children }) {
   const { t, pack } = useApp();
   const related = pack.playbooks.filter((p) => p.steps.some((st) => st.focus.includes(s.id)));
   return (
@@ -26,8 +26,8 @@ export default function InfoCard({ s, system, onClose, onIsolate, isolated }) {
         </div>
         <button className="icon-btn" onClick={onClose} aria-label={t('info.close')}>✕</button>
       </header>
+      {children}
       <div className="row gap">
-        <button className="btn-small" onClick={onIsolate} aria-pressed={isolated}>{isolated ? t('viewer.showAll') : t('viewer.isolate')}</button>
         <ReviewBadge review={s.review} />
       </div>
       <section className="info-sec"><h4>{t('info.function')}</h4><p>{s.function}</p></section>

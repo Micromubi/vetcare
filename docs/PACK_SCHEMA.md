@@ -10,7 +10,7 @@ packs/<id>/playbooks.json
 packs/<id>/remedies.json
 packs/<id>/quiz.json
 packs/<id>/symptoms.json
-packs/<id>/models/*.glb   (when licensed models are added)
+packs/<id>/models/*.glb   (high and low files for each available layer)
 packs/<id>/locales/<lang>/<file>.json   (optional translation overlays)
 ```
 
@@ -20,12 +20,12 @@ packs/<id>/locales/<lang>/<file>.json   (optional translation overlays)
 {
   "schemaVersion": 1,
   "id": "dog",
-  "version": "0.1.0",                 // bump to invalidate offline caches
+  "version": "0.3.0",                 // pack revision, independent of the offline content hash
   "name": "Dog", "species": "Canis lupus familiaris", "emoji": "🐕", "tagline": "…",
   "defaultLocale": "en",
   "locales": { "fr": { "structures": "locales/fr/structures.json" } },
   "systems": [ { "id": "skeletal", "name": "Skeleton", "color": "#eee6d3", "order": 2, "defaultVisible": true, "defaultOpacity": 1 } ],
-  "model": { "type": "proxy" }        // or { "type": "glb", "lods": [ { "quality": "high", "url": "models/dog_high.glb" }, { "quality": "low", "url": "models/dog_low.glb" } ] }
+  "model": { "type": "layers", "layers": [ … ] },  // see model layers below
   "camera": { "position": [x,y,z], "target": [x,y,z] },
   "files": { "structures": "structures.json", "playbooks": "playbooks.json", "remedies": "remedies.json", "quiz": "quiz.json", "symptoms": "symptoms.json" },
   "review": { … }                     // see Review object
@@ -53,7 +53,7 @@ Systems can be added per animal (e.g. `nervous`, `respiratory`, `reproductive`);
   "meshNames": ["kidney_L", "kidney_R"],  // GLB mesh/node names that belong to this structure
   "color": "#8c3a2f",                 // optional; else system colour
   "review": { … },
-  "geometry": [ … ]                   // placeholder primitives; ignored when a GLB is present
+  "geometry": [ … ]                   // optional estimated tap targets and location markers
 }
 ```
 
@@ -107,7 +107,8 @@ Rules: no doses for traditional remedies; never phrase a traditional remedy as a
 ```
 
 - Every layer GLB is normalised by `tools/models/` (see docs/3D_PIPELINE.md): +x towards the head, +y up, ground at y = 0, body length ≈ 1.8 units, centred on x and z.
-- Layers are unsegmented meshes. A tap on a layer selects the **nearest proxy structure of that system**, so every structure needs proxy `geometry` that sits inside the realistic model.
+- Use `"segmented": true` on a layer with exact picking. All active mesh nodes must have a unique name mapped to a card in that system. Both detail levels need the same named parts. Multiple names can share a card. The optional `preview` is a path relative to the pack.
+- On other layers, unmapped taps estimate the nearest structure in that layer from `geometry`. Without any targets a tap opens the system’s cards.
 - `credits` is mandatory whenever a layer exists (CC BY attribution). The app shows it on the Credits page.
 
 ## breeds.json — breeds, varieties and (for parrots) species/colour mutations

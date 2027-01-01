@@ -700,7 +700,9 @@
   ],
   "mediaRefs": [],
   "meshNames": [
-   "rib-cage"
+   "ribs_L",
+   "ribs_R",
+   "sternum"
   ],
   "review": {
    "status": "draft",
@@ -959,7 +961,8 @@
   ],
   "mediaRefs": [],
   "meshNames": [
-   "scapula"
+   "scapula_L",
+   "scapula_R"
   ],
   "review": {
    "status": "draft",
@@ -1010,7 +1013,8 @@
   ],
   "mediaRefs": [],
   "meshNames": [
-   "humerus"
+   "humerus_L",
+   "humerus_R"
   ],
   "review": {
    "status": "draft",
@@ -1062,7 +1066,10 @@
   ],
   "mediaRefs": [],
   "meshNames": [
-   "radius-ulna"
+   "radius_L",
+   "radius_R",
+   "ulna_L",
+   "ulna_R"
   ],
   "review": {
    "status": "draft",
@@ -1113,7 +1120,8 @@
   ],
   "mediaRefs": [],
   "meshNames": [
-   "carpus-forepaw"
+   "carpus-forepaw_L",
+   "carpus-forepaw_R"
   ],
   "review": {
    "status": "draft",
@@ -1219,7 +1227,8 @@
   ],
   "mediaRefs": [],
   "meshNames": [
-   "femur"
+   "femur_L",
+   "femur_R"
   ],
   "review": {
    "status": "draft",
@@ -1271,7 +1280,12 @@
   ],
   "mediaRefs": [],
   "meshNames": [
-   "tibia-fibula"
+   "tibia_L",
+   "tibia_R",
+   "fibula_L",
+   "fibula_R",
+   "knee_L",
+   "knee_R"
   ],
   "review": {
    "status": "draft",
@@ -1321,7 +1335,8 @@
   ],
   "mediaRefs": [],
   "meshNames": [
-   "tarsus-hindpaw"
+   "tarsus-hindpaw_L",
+   "tarsus-hindpaw_R"
   ],
   "review": {
    "status": "draft",
