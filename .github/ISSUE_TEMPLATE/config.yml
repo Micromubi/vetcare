@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Partnerships, paid work or a longer-term role
+  - name: 3D contributions and questions about paid tasks
+    url: https://github.com/Micromubi/vetcare/issues/1
+    about: Ask about scope and funding before starting. Keep payment details private.
+  - name: Nodestech
     url: https://www.nodestech.com.ng
-    about: Contact Nodestech, the company behind VetCare 3D.
+    about: Learn about the company behind VetCare 3D.

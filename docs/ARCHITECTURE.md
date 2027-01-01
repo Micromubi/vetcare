@@ -42,13 +42,13 @@ Hash routing keeps the app deployable as plain static files (CDN, Capacitor) wit
 
 ## 3D viewer
 
-**Layers.** `manifest.systems` defines the layer list (skin, muscles, skeleton, organs, heart & vessels; packs can add more). `manifest.model.layers` maps a system to a realistic GLB (high/low LOD). A system without a GLB is drawn with its proxy geometry.
+**Layers.** The viewer draws visible GLBs from `manifest.model.layers`. The list includes every body system in `manifest.systems`. A system without a model opens its cards and can show a location marker if geometry is available.
 
-**Picking on unsegmented models.** Free/realistic models are single meshes, so a tap returns a point, not a part. The viewer finds the **nearest proxy structure of the tapped layer's system** (vertex-distance search over that system's proxy geometry, sampled for large meshes). Proxies are invisible on realistic layers, except for the selected or focused structure, which is drawn as a glowing overlay through the model. When segmented, licensed models arrive, they can use exact mesh-name mapping instead (`structure.meshNames`, `model.type: "glb"`), with no UI change.
+**Picking.** `src/viewer/selection.js` matches a visible node to the current system’s `meshNames`. A segmented layer never falls back to proximity. Other layers can estimate the nearest location from proxy geometry or open a filtered list if no target exists. The raycaster ignores hidden and clipped surfaces. Isolating a mapped part frames its bounds and leaves the shared source model unchanged.
 
 **Clipping.** One `THREE.Plane` applied to both GLB and proxy materials (`localClippingEnabled`). The Y-axis slider is scaled by `camera.height`.
 
-**Performance.** Models are meshopt-compressed and quantised (≈0.2–1.2 MB per skeleton, 1–6 MB per textured body). Settings → *3D quality: Low* loads the low LOD, disables antialiasing and shadows, and uses fewer proxy segments. Scenery can be switched off.
+**Performance.** The anatomy and joint screens load on demand. Only visible 3D layers mount. The low detail setting uses the smaller export and limits pixel density. Rendering pauses between interactions. Scenery is optional.
 
 **Coordinate frame.** Every model and proxy uses +x = head, +y = up, +z = animal's right, ground at y = 0, body length ≈ 1.8 units.
 
@@ -60,7 +60,7 @@ Hash routing keeps the app deployable as plain static files (CDN, Capacitor) wit
 | Tracker | `localStorage["vetcare3d.tracker.v1"]` | Device only; JSON backup/restore |
 | Progress | `localStorage` via `progress.js` | |
 | Settings | `localStorage["vetcare3d.settings"]` | |
-| Offline cache | Service worker (`public/sw.js`) | Shell cache-first; packs network-first with cache fallback; "Download for offline" pre-caches a pack including its GLBs |
+| Offline cache | `scripts/build-worker.mjs` generates `dist/sw.js` from `scripts/worker.js` | Content hashes version the app shell and each pack. Downloads include nested models and verify all expected cache keys. |
 
 All `localStorage` access goes through `storage.js`, which never throws (private mode, blocked storage).
 

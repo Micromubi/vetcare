@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.0 — pre-release
+
+- Split the wolf-based dog skeleton into 30 selectable parts and groups at both detail levels. Include Blender source, comparison renders and regression tests. Veterinary review is pending.
+- Open the skeleton or knee from the home screen, search by animal or structure, switch sides, isolate parts and restore hidden bones. Distinguish named parts, approximate locations and cards without tap targets.
+- Offer only available layers and pages. Support recovery from missing models and packs.
+- Include build assets, previews and regional models in offline downloads and verify completeness.
+- Use local calendar dates for records, handle repeat reminders and validate an entire backup before merging. Warn when the browser cannot persist a change.
+
 ## 0.2.0 — 10 animals, realistic 3D, tracker (October 2026)
 
 **Animals & content**

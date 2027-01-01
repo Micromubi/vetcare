@@ -23,6 +23,7 @@ Thank you for helping. VetCare is a small project: one maintainer ([@Micromubi](
 4. **Keep it small.** One model, one feature or one fix per pull request.
 5. **Check before you push.**
    ```bash
+   npm test           # includes mesh isolation and ray picking on both levels
    npm run validate   # every pack must pass
    npm run build      # must build without errors
    ```
@@ -62,8 +63,8 @@ This matters more than anything else in a 3D PR.
 
 1. Put the processed GLB files in `public/packs/<animal>/models/` (or `regions/` for a detailed region).
 2. Put your `.blend` source in `pilot/<animal>-<part>/`.
-3. Update `manifest.json` and `structures.json` for that animal.
-4. Run `npm run validate` and check the model in the app: tap several parts and confirm the right card opens.
+3. Add `segmented: true` to the processed layer in `manifest.json` and map the exported names in `structures.json`. Include credits and any limits on accuracy.
+4. Run `npm run validate` and `npm test`. Open both exported GLBs independently and hide each side in turn. Check its counterpart and neighbours stay intact, then confirm each tap opens the expected card. See the [dog example](pilot/dog-skeleton/README.md).
 5. Attach renders (side, front, top) to the PR.
 
 Large raw downloads (anything over ~10 MB) do not go in the repo. Put the link in the PR instead.
@@ -100,4 +101,4 @@ Be respectful and patient. Give useful, specific feedback. Harassment or abuse o
 
 ## Questions
 
-Open an issue with the `question` label. For partnerships, paid tasks or a longer-term role, contact **Nodestech** at [www.nodestech.com.ng](https://www.nodestech.com.ng).
+Ask in the relevant issue or the [3D contributor thread](https://github.com/Micromubi/vetcare/issues/1). For paid work, wait for explicit agreement from the maintainer on the scope, usage rights, review criteria and payment terms before starting. Keep private contact and payment details out of public threads.

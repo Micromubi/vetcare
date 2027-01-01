@@ -4,9 +4,13 @@
 
 VetCare 3D is a phone-first web app for learning animal anatomy in 3D and for keeping animals healthy. It covers **10 animals**: dog, cat, horse, cow, goat, sheep, pig, rabbit, chicken and parrot. It is built for pet owners, smallholder farmers, vet and animal-science students and extension workers, with Nigeria and West Africa as the first market.
 
-It runs in any modern browser, installs as an app (PWA), and works offline. One codebase will later become the Android and iOS apps.
+Install the web app in a modern browser. Save an animal pack while online to use it offline. The tracker stores records on this device.
 
-> ⚠ **Status: pre-release demo (v0.2).** All veterinary content is marked *Draft — awaiting veterinary review*. The 3D models are free Creative Commons models used for demonstration. They are **not segmented** and **not checked by a veterinary anatomist**. Do not use this app for real treatment decisions.
+> **Pre-release demo v0.3.** All veterinary content is still in draft. The [dog skeleton](pilot/dog-skeleton/README.md) uses a scaled wolf model. A veterinary anatomist still needs to check the parts, their names and the fit to the dog. Do not use this demo to make treatment decisions.
+
+![The dog skeleton with the right shoulder blade selected in the viewer](pilot/dog-skeleton/viewer.jpg)
+
+*Wolf Skeleton by [Ahnaf Tauseef](https://sketchfab.com/3d-models/wolf-skeleton-1b447d8c2f7c4e69b40db888fbe3b187), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), scaled and split for VetCare.*
 
 **We are looking for contributors, especially 3D artists.** See [Help wanted](#help-wanted) and [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -34,14 +38,14 @@ It runs in any modern browser, installs as an app (PWA), and works offline. One 
 
 | Area | What the user gets |
 |---|---|
-| **3D anatomy** | A realistic model of each animal in its own scene (yard, paddock, pasture, pen, hutch, farmyard, living room, perch). Peel layers: skin → muscles → skeleton → organs → heart and vessels. Tap anywhere to see the nearest structure's info card. Isolate, cross-section, and "Show in 3D" from any page. |
+| **3D anatomy** | Search 547 cards across ten species. Tap a named part of the dog skeleton to highlight, isolate or hide it. Other layers offer estimated locations or a list of cards. A separate model shows the dog knee. |
 | **Breeds** | Breed profiles, with ★ for breeds common in Nigeria and West Africa: weight, height, lifespan, temperament, production traits, health risks and a normal growth band. |
 | **My animals (tracker)** | Profiles for pets, single farm animals or whole flocks. Regular check-ins (weight, body condition, temperature, appetite, droppings, eggs, milk). Health records (vaccinations, deworming, vet visits) with due dates. Charts against the breed's growth band. Automatic alerts. **Data stays on the device. No account.** Backup and restore as JSON. |
-| **Clinical reference** | Vital signs, blood ranges, body-condition scale, ageing, vaccination and parasite schedules, 15–25 diseases per species, toxins, cited sources. |
+| **Clinical reference** | The dog, horse, cow, goat and chicken packs include breed and clinical records. The other five have no clinical tables yet. |
 | **Care playbooks** | Step-by-step routines. Each step links to the 3D model. |
 | **Remedies** | Modern and traditional treatments side by side, with honest evidence ratings. Harmful practices are flagged. Every remedy says when to see a vet. |
 | **Symptoms, quizzes, progress** | Sign → body system → urgency. Quizzes and learning progress. |
-| **Platform** | Light UI (dark mode optional), offline-first, English and French, accessibility settings (text size, high contrast, colour-blind-safe highlights, a text list of every 3D structure). |
+| **Platform** | Light and dark themes, offline downloads, English and partial French interface, text size and contrast controls, alternate highlights and a searchable structure list. |
 
 ## Who it is for
 
@@ -50,7 +54,7 @@ It runs in any modern browser, installs as an app (PWA), and works offline. One 
 | Pet owner | Understand the pet, act early, avoid harm | 3D anatomy, symptoms with urgency, playbooks, tracker |
 | Smallholder farmer | Healthy, productive animals at low cost | Local breeds, vaccination schedules, egg/milk/weight tracking, honest remedy guidance |
 | Vet or animal-science student | Learn anatomy and clinical facts | Layered 3D, clinical reference, quizzes |
-| Extension worker or vet | Explain problems to owners | "Show in 3D" on any structure |
+| Extension worker or vet | Explain problems to owners | Use the anatomy cards and available 3D layers |
 
 More detail: [docs/PRODUCT.md](docs/PRODUCT.md).
 
@@ -61,7 +65,7 @@ You need **Node.js 18 or newer** (20 or 22 recommended) and Git.
 ```bash
 git clone https://github.com/Micromubi/vetcare.git
 cd vetcare
-npm install
+npm ci
 npm run dev
 ```
 
@@ -70,6 +74,7 @@ Open http://localhost:5173. The terminal also prints a Network URL, so you can o
 Production build and offline test:
 
 ```bash
+npm test           # checks the real skeleton files, tracker and offline inventory
 npm run build      # checks every animal pack, then builds to dist/
 npm run preview    # http://localhost:4173 — the offline service worker runs here
 ```
@@ -92,7 +97,7 @@ Why web and React Three Fiber rather than Unity: [docs/TECH_STACK.md](docs/TECH_
 ```
 public/packs/<animal>/      one content pack per animal (see docs/PACK_SCHEMA.md)
   manifest.json             body systems (layers), 3D model layers, camera, scene, credits
-  structures.json           anatomy records + simple "proxy" shapes used as tap targets
+  structures.json           anatomy records, mesh names and optional estimated locations
   breeds.json clinical.json playbooks.json remedies.json quiz.json symptoms.json
   models/*.glb              realistic layers, high + low detail (meshopt-compressed)
   regions/                  detailed regional models (first one: dog stifle / knee)
@@ -106,6 +111,7 @@ src/
 scripts/validate-packs.mjs  schema and cross-reference checker (runs before every build)
 tools/models/               3D asset pipeline: download → clean → align → compress → wire
 tools/blender/              Blender Python scripts used for the dog stifle pilot
+pilot/dog-skeleton/         Blender source, isolation renders and verification guide
 pilot/dog-stifle/           Blender source files and renders for the first hand-built region
 docs/                       product, architecture, schema, 3D pipeline, roadmap and more
 ```
@@ -114,13 +120,13 @@ docs/                       product, architecture, schema, 3D pipeline, roadmap 
 
 ### 3D models (top priority)
 
-The 3D models are the biggest gap in the project. The app already works end to end. What it needs now is anatomy that is **accurate, split into named parts, and light enough for a cheap Android phone**.
+The biggest gap is species-specific anatomy reviewed by a veterinarian. We need named parts that students can select on an affordable Android phone.
 
 **What we have now**
 
 | Animal | Skin / body | Skeleton | Muscles | Organs | Heart & vessels |
 |---|---|---|---|---|---|
-| Dog | ✅ | ✅ (wolf, scaled) | ❌ | ❌ | ❌ |
+| Dog | ✅ | ✅ (scaled wolf, split into 30 parts and groups) | ❌ | ❌ | ❌ |
 | Cat | ❌ | ✅ | ✅ | ❌ | ❌ |
 | Horse | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Cow | ✅ | ✅ | ❌ | ❌ | ❌ |
@@ -131,7 +137,7 @@ The 3D models are the biggest gap in the project. The app already works end to e
 | Chicken | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Parrot | ✅ | ❌ | ❌ | ❌ | ❌ |
 
-Every ✅ is a single fused mesh. When a user taps it, the app guesses the nearest structure. ❌ means the layer is drawn with simple placeholder shapes.
+A check mark means a 3D layer is available. The dog skeleton has 30 named parts and groups linked to 15 cards. The other full-body layers use approximate tap targets where available. Pig and rabbit taps open a list because those packs have no targets. Missing layers still have searchable cards.
 
 **What a good model looks like**
 
@@ -143,7 +149,7 @@ Every ✅ is a single fused mesh. When a user taps it, the app guesses the neare
 
 **Tasks open right now (good first 3D tasks are marked ★)**
 
-- ★ **Split an existing skeleton into named bones** (dog, cat, horse, cow, pig, rabbit or chicken). The source is already in the repo.
+- ★ **Split an existing skeleton into named bones** for cat, horse, cow, pig, rabbit or chicken. Check the [dog pilot](pilot/dog-skeleton/README.md) before proposing a split. Both dog femurs and shoulder blades are already separate.
 - ★ **Goat, sheep or parrot skeleton**: model one, or find a CC0 / CC BY source and clean it.
 - **Dog muscles**: superficial and deep layers that fit the existing dog body.
 - **Organ layers**: start with the dog abdomen. A CT-derived CC BY model is listed in [docs/FREE_RESOURCES.md](docs/FREE_RESOURCES.md).
@@ -158,11 +164,11 @@ Tools: Blender (any recent version) is enough. The Blender scripts in `tools/ble
 
 ### Code
 
-- Swap segmented GLB models into the viewer with exact mesh-to-structure picking.
+- Extend the dog skeleton checks to new segmented assets and test touch selection on physical phones.
 - Performance on low-end Android (draw calls, texture memory, load time).
 - Capacitor builds for Android and iOS.
 - Hausa, Yoruba and Igbo translations of the interface.
-- Tests for the tracker analysis engine (`src/core/analysis.js`).
+- Expand the tracker tests with anonymised examples of long-term herd records.
 
 ### Veterinary content
 
@@ -178,7 +184,7 @@ VetCare is a small project and will stay small: **the maintainer plus one or two
 - **Small, focused pull requests.** One model, one feature or one fix per PR. Big changes start as an issue so we agree before you spend time.
 - **Claim before you start.** Comment on an issue to take it, so two people don't build the same thing.
 - **Regular contributors** who deliver good work over time can be offered a longer-term role on the project. Contact us (below) to discuss.
-- **Paid work.** Some 3D and veterinary review tasks may be paid. Ask before you start; nothing is paid retroactively.
+- **Paid work.** Confirm scope, funding, terms and acceptance criteria with the maintainer before starting. A proposal or issue assignment alone does not authorise payment.
 
 Full workflow, branch names and commit style: [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -209,4 +215,4 @@ Full workflow, branch names and commit style: [CONTRIBUTING.md](CONTRIBUTING.md)
 
 **Nodestech** — [www.nodestech.com.ng](https://www.nodestech.com.ng)
 
-For contributor questions, open a GitHub issue. For partnerships, paid work or a longer-term role, contact us through the website.
+For contributor questions, including paid task enquiries, comment on the [3D contributor thread](https://github.com/Micromubi/vetcare/issues/1) or the relevant issue. Keep payment and personal details private.

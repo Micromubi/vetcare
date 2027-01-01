@@ -2,9 +2,10 @@
 
 Timeline assumes a small dedicated team. Week 0 = team and vet reviewer contracted.
 
-## Done so far (demo v0.2)
+## Done so far (demo v0.3)
+
 - ✅ 10 animal packs (dog, cat, horse, cow, goat, sheep, pig, rabbit, chicken, parrot) with anatomy, playbooks, remedies, quizzes, symptoms.
-- ✅ Realistic free (CC BY) 3D model layers for all 10, processed for mobile, in themed scenes; nearest-structure picking.
+- ✅ 3D layers for all ten animals, with exact selection on the draft dog skeleton and estimated targets or card lists elsewhere.
 - ✅ Breeds, clinical reference, expanded remedies with traditional practices and references (being completed per animal).
 - ✅ "My animals" tracker with growth bands, alerts and health records — device-only, no accounts.
 - ✅ Light, modern UI; documentation set (`docs/`).
