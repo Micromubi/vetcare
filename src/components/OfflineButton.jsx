@@ -1,32 +1,53 @@
 import React, { useEffect, useState } from 'react';
 import { useApp } from '../App.jsx';
-import { content } from '../core/content.js';
-import { load, save } from '../core/storage.js';
+import Icon from './Icon.jsx';
 
-// Caches a pack's files via the service worker's cache so it works with no connection.
+async function askWorker(id, type) {
+  const { active } = await Promise.race([navigator.serviceWorker.ready, new Promise(resolve => setTimeout(() => resolve({}), 15000))]);
+  if (!active) return false;
+  const channel = new MessageChannel();
+  return new Promise(resolve => {
+    const timer = setTimeout(() => done(false), type === 'download' ? 180000 : 5000);
+    function done(value) {
+      clearTimeout(timer);
+      channel.port1.close();
+      resolve(value);
+    }
+    channel.port1.onmessage = e => done(e.data === true);
+    active.postMessage({ type, id }, [channel.port2]);
+  });
+}
+
 export default function OfflineButton({ manifest }) {
   const { t } = useApp();
-  const key = `vetcare3d.offline.${manifest.id}@${manifest.version}`;
-  const [state, setState] = useState(() => (load(key, false) ? 'ready' : 'idle'));
-  useEffect(() => setState(load(key, false) ? 'ready' : 'idle'), [key]);
-
-  const download = async () => {
-    if (!('caches' in window)) { console.warn(t('offline.unsupported')); return; }
-    setState('busy');
+  const [state, setState] = useState('download');
+  const supported = import.meta.env.PROD && import.meta.env.VITE_CONTENT_SOURCE !== 'cms' &&
+    'serviceWorker' in navigator && 'caches' in window;
+  useEffect(() => {
+    if (!supported) return;
+    let live = true;
+    const check = () => askWorker(manifest.id, 'status').then(ready => {
+      if (live) setState(old => old === 'downloading' ? old : ready ? 'ready' : 'download');
+    }).catch(() => {});
+    check();
+    window.addEventListener('focus', check);
+    return () => { live = false; window.removeEventListener('focus', check); };
+  }, [manifest.id, supported]);
+  if (!supported) return null;
+  async function download() {
+    setState('downloading');
     try {
-      const cache = await caches.open('vetcare3d-packs-v1');
-      await cache.addAll(content.packFileUrls(manifest));
-      save(key, true);
-      setState('ready');
-    } catch (e) {
-      console.warn(e);
-      setState('idle');
-    }
-  };
-  return (
-    <button className="btn-small" onClick={download} disabled={state !== 'idle'} title={t('offline.download')} aria-label={t('offline.download')}>
-      <span aria-hidden>{state === 'ready' ? '✓' : state === 'busy' ? '…' : '⬇'}</span>{' '}
-      <span className="hide-sm">{state === 'ready' ? t('offline.ready') : state === 'busy' ? t('offline.downloading') : t('offline.download')}</span>
+      const ready = await askWorker(manifest.id, 'download');
+      setState(ready ? 'ready' : 'failed');
+    } catch { setState('failed'); }
+  }
+  const label = state === 'failed' ? t('retry') : t('offline.' + state);
+  return <>
+    <button className="btn-small offline-btn" onClick={download} disabled={['ready','downloading'].includes(state)}
+      title={label} aria-label={label} aria-busy={state === 'downloading'}>
+      {state === 'downloading' ? '…' : <Icon name={state === 'ready' ? 'check' : 'download'} />}
+      <span className="hide-sm">{label}</span>
     </button>
-  );
+    {state === 'failed' && <div className="offline-error" role="alert">{t('offline.failed')}</div>}
+  </>;
 }

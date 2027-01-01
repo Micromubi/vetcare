@@ -45,12 +45,6 @@ const staticSource = {
     }
     return { manifest, ...data };
   },
-  packFileUrls(manifest) {
-    const urls = [`${BASE}packs/index.json`, manifest._base + 'manifest.json', ...Object.values(manifest.files).map((f) => manifest._base + f)];
-    (manifest.model?.lods || []).forEach((l) => urls.push(manifest._base + l.url));
-    (manifest.model?.layers || []).forEach((layer) => layer.lods.forEach((l) => urls.push(manifest._base + l.url)));
-    return urls;
-  },
 };
 
 // CMS adapter — expects REST endpoints returning the same JSON shapes as the static packs.
@@ -65,9 +59,6 @@ const cmsSource = {
     const keys = Object.keys(manifest.files);
     const entries = await Promise.all(keys.map(async (k) => [k, await getJSON(`${CMS_URL}/packs/${manifest.id}/${k}?locale=${locale}`)]));
     return { manifest, ...Object.fromEntries(entries) };
-  },
-  packFileUrls(manifest) {
-    return Object.keys(manifest.files).map((k) => `${CMS_URL}/packs/${manifest.id}/${k}`);
   },
 };
 
