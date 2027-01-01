@@ -21,7 +21,7 @@ Downloaded but not yet wired: CT-segmented dog heart, dog liver, cow/sheep/rabbi
 
 **Search method.** Sketchfab public search API (`/v3/search?type=models&downloadable=true&q=…`), filtered to CC BY / CC BY-SA / CC0, excluding NonCommercial and NoDerivs. Candidates were judged from thumbnails and then from multi-view renders. Listings whose description did not match the model (likely spam) were rejected.
 
-**Gaps (no free model found):** dog muscles, organ and vessel layers for most species, goat/sheep/parrot skeletons, a standing realistic cat body. These remain proxy geometry. See `docs/ASSET_SOURCING.md` for the paid/licensed plan.
+**Gaps (no free model found):** dog muscles, organ and vessel layers for most species, goat/sheep/parrot skeletons, a standing realistic cat body. These remain proxy geometry. See `docs/ASSET_SOURCING.md` for the volunteer sourcing and review plan.
 
 ## 2. Processing (`tools/models/process.mjs`)
 
