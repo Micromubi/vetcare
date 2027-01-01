@@ -183,8 +183,8 @@ VetCare is a small project and will stay small: **the maintainer plus one or two
 - **One maintainer decides.** [@Micromubi](https://github.com/Micromubi) owns the roadmap, reviews every pull request and merges to `main`.
 - **Small, focused pull requests.** One model, one feature or one fix per PR. Big changes start as an issue so we agree before you spend time.
 - **Claim before you start.** Comment on an issue to take it, so two people don't build the same thing.
-- **Regular contributors** who deliver good work over time can be offered a longer-term role on the project. Contact us (below) to discuss.
-- **Paid work.** Confirm scope, funding, terms and acceptance criteria with the maintainer before starting. A proposal or issue assignment alone does not authorise payment.
+- **Regular contributors** who deliver good work over time are welcome to discuss a longer-term volunteer role with the maintainer.
+- **Volunteer contributions.** VetCare 3D is a volunteer community project. There is no budget for fees or expenses; please do not spend money on the project. Ask about scope in the relevant GitHub issue before starting.
 
 Full workflow, branch names and commit style: [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -215,4 +215,4 @@ Full workflow, branch names and commit style: [CONTRIBUTING.md](CONTRIBUTING.md)
 
 **Nodestech** — [www.nodestech.com.ng](https://www.nodestech.com.ng)
 
-For contributor questions, including paid task enquiries, comment on the [3D contributor thread](https://github.com/Micromubi/vetcare/issues/1) or the relevant issue. Keep payment and personal details private.
+For contribution and review questions, use the [3D contributor thread](https://github.com/Micromubi/vetcare/issues/1) or the relevant GitHub issue. Keep personal details out of public threads.
