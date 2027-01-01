@@ -7,6 +7,8 @@
 //   Log         { id, animalId, date (YYYY-MM-DD), metrics: { [metricId]: number }, note }
 //   HealthEvent { id, animalId, date, type: vaccination|deworming|vet-visit|treatment|illness|test|breeding|other, title, notes, nextDue|null }
 import { useEffect, useState } from 'react';
+import { today } from './dates.js';
+import { mergeBackup } from './backup.js';
 import { load, save } from './storage.js';
 
 const KEY = 'vetcare3d.tracker.v1';
@@ -19,11 +21,12 @@ function normalise(s) {
 }
 function commit(next) {
   state = next;
-  save(KEY, state);
+  const persisted = save(KEY, state);
+  if (typeof window !== 'undefined') window.dispatchEvent(new CustomEvent('tracker-storage', { detail: persisted }));
   listeners.forEach((l) => l(state));
 }
 export const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
-export const today = () => new Date().toISOString().slice(0, 10);
+export { today };
 
 export function useTracker() {
   const [s, set] = useState(state);
@@ -45,7 +48,7 @@ export function deleteAnimal(id) {
   commit({ ...state, animals: state.animals.filter((a) => a.id !== id), logs: state.logs.filter((l) => l.animalId !== id), events: state.events.filter((e) => e.animalId !== id) });
 }
 export function addLog(log) {
-  const metrics = Object.fromEntries(Object.entries(log.metrics || {}).filter(([, v]) => v !== '' && v != null && !Number.isNaN(+v)).map(([k, v]) => [k, +v]));
+  const metrics = Object.fromEntries(Object.entries(log.metrics || {}).filter(([, v]) => v !== '' && v != null && Number.isFinite(+v)).map(([k, v]) => [k, +v]));
   if (!Object.keys(metrics).length && !log.note) return null;
   const entry = { id: uid(), date: today(), note: '', ...log, metrics };
   commit({ ...state, logs: [...state.logs, entry] });
@@ -67,11 +70,11 @@ export function exportJSON() {
   return JSON.stringify({ ...state, exportedAt: new Date().toISOString(), app: 'VetCare 3D' }, null, 2);
 }
 // Merges by id so importing a backup twice does not duplicate records.
-export function importJSON(text) {
-  const inc = normalise(JSON.parse(text));
-  const merge = (a, b) => Object.values(Object.fromEntries([...a, ...b].map((x) => [x.id, x])));
-  commit({ version: 1, animals: merge(state.animals, inc.animals), logs: merge(state.logs, inc.logs), events: merge(state.events, inc.events) });
-  return inc.animals.length;
+export function importJSON(text, species) {
+  const next = mergeBackup(state, text, species);
+  const added = ['animals','logs','events'].reduce((n, k) => n + next[k].length - state[k].length, 0);
+  if (added) commit(next);
+  return added;
 }
 
 // Downscale a picked photo to a small JPEG data URL (keeps storage small).
@@ -87,7 +90,7 @@ export function photoToDataUrl(file, max = 320) {
       URL.revokeObjectURL(img.src);
       resolve(c.toDataURL('image/jpeg', 0.82));
     };
-    img.onerror = reject;
+    img.onerror = e => { URL.revokeObjectURL(img.src); reject(e); };
     img.src = URL.createObjectURL(file);
   });
 }

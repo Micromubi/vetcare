@@ -1,3 +1,6 @@
+import { today as localDay, addDays, daysBetween } from './dates.js';
+export { daysBetween };
+
 // Health analysis for one tracked animal. Pure functions — no UI, no storage — so they are easy to test and to move server-side later.
 // Inputs: the animal, its logs and health events, plus the species pack's clinical.json (reference ranges + alert rules)
 // and the breed record (growth band). Output: status, alerts, insights, growth position and the next check-in date.
@@ -21,11 +24,6 @@ const DEFAULT_METRICS = ['weight', 'bcs', 'temperature', 'appetite', 'faeces', '
 const FREQ_DAYS = { daily: 1, weekly: 7, fortnightly: 14, monthly: 30, quarterly: 90 };
 const RANK = { ok: 0, monitor: 1, soon: 2, emergency: 3 };
 
-const DAY = 86400000;
-const toDate = (s) => new Date(s + 'T12:00:00');
-export const daysBetween = (a, b) => Math.round((toDate(b) - toDate(a)) / DAY);
-const isoPlus = (s, d) => new Date(toDate(s).getTime() + d * DAY).toISOString().slice(0, 10);
-
 export function metricsFor(clinical, species) {
   const ids = (clinical?.monitoring?.metrics || []).map((m) => m.id).filter((id) => METRICS[id]);
   const list = ids.length ? ids : [...DEFAULT_METRICS, ...(species === 'chicken' ? ['eggs'] : []), ...(['cow', 'goat'].includes(species) ? ['milk'] : [])];
@@ -33,7 +31,7 @@ export function metricsFor(clinical, species) {
   return list.map((id) => ({ id, ...METRICS[id], ...(extra[id] ? { label: extra[id].label || METRICS[id].label, unit: extra[id].unit ?? METRICS[id].unit, frequency: extra[id].frequency || METRICS[id].frequency, help: extra[id].help } : {}) }));
 }
 
-export function ageInDays(animal, at = new Date().toISOString().slice(0, 10)) {
+export function ageInDays(animal, at = localDay()) {
   return animal.birthDate ? Math.max(0, daysBetween(animal.birthDate, at)) : null;
 }
 export function ageLabel(days) {
@@ -41,7 +39,8 @@ export function ageLabel(days) {
   if (days < 14) return `${days} day${days === 1 ? '' : 's'}`;
   if (days < 120) return `${Math.round(days / 7)} weeks`;
   if (days < 730) return `${Math.round(days / 30.4)} months`;
-  const y = Math.floor(days / 365.25), m = Math.round((days - y * 365.25) / 30.4);
+  const months = Math.round(days / 30.4375);
+  const y = Math.floor(months / 12), m = months % 12;
   return `${y} yr${y > 1 ? 's' : ''}${m ? ` ${m} mo` : ''}`;
 }
 
@@ -66,7 +65,7 @@ export function growthBand(breed, days, sex) {
 }
 
 function series(logs, metric) {
-  return logs.filter((l) => l.metrics?.[metric] != null).map((l) => ({ date: l.date, v: l.metrics[metric] })).sort((a, b) => (a.date < b.date ? -1 : 1));
+  return logs.filter((l) => l.metrics?.[metric] != null).map((l) => ({ date: l.date, v: l.metrics[metric] })).sort((a, b) => a.date.localeCompare(b.date));
 }
 
 // Least-squares slope in units/day over the last `days` days.
@@ -112,7 +111,7 @@ function evalRule(alert, ctx) {
       return band && last.v < band.min * 0.95 ? `${last.v} kg vs typical ${band.min.toFixed(1)}–${band.max.toFixed(1)} kg for age` : null;
     }
     case 'missingLog': {
-      const lastAny = last?.date || ctx.animal.createdAt?.slice(0, 10);
+      const lastAny = last?.date || (ctx.animal.createdAt && Number.isFinite(Date.parse(ctx.animal.createdAt)) ? localDay(new Date(ctx.animal.createdAt)) : null);
       const gap = lastAny ? daysBetween(lastAny, ctx.today) : null;
       return gap != null && gap > rule.days ? `no ${METRICS[alert.metric]?.label.toLowerCase() || alert.metric} entry for ${gap} days` : null;
     }
@@ -121,9 +120,9 @@ function evalRule(alert, ctx) {
   }
 }
 
-export function analyze({ animal, logs, events, clinical, breed, today = new Date().toISOString().slice(0, 10) }) {
-  const mine = logs.filter((l) => l.animalId === animal.id);
-  const evs = events.filter((e) => e.animalId === animal.id).sort((a, b) => (a.date < b.date ? 1 : -1));
+export function analyze({ animal, logs, events, clinical, breed, today = localDay() }) {
+  const mine = logs.filter((l) => l.animalId === animal.id && l.date <= today);
+  const evs = events.filter((e) => e.animalId === animal.id && e.date <= today).sort((a, b) => b.date.localeCompare(a.date));
   const days = ageInDays(animal, today);
   const young = days != null && days < 180;
   const ctx = { animal, logs: mine, clinical, breed, today, young };
@@ -156,10 +155,13 @@ export function analyze({ animal, logs, events, clinical, breed, today = new Dat
 
   // Health-record reminders.
   const due = [];
+  const newest = new Map();
   for (const e of evs) {
+    const key = e.type + '/' + (e.title || '').trim().toLowerCase();
+    if (!newest.has(key) || newest.get(key).date === e.date) newest.set(key, e);
+  }
+  for (const e of newest.values()) {
     if (!e.nextDue) continue;
-    const superseded = evs.some((o) => o.type === e.type && o.title === e.title && o.date > e.date);
-    if (superseded) continue;
     const d = daysBetween(today, e.nextDue);
     if (d <= 14) due.push({ ...e, inDays: d });
   }
@@ -188,7 +190,7 @@ export function analyze({ animal, logs, events, clinical, breed, today = new Dat
   const eggs = series(mine, 'eggs');
   if (eggs.length >= 7) {
     const last7 = eggs.slice(-7).reduce((s, p) => s + p.v, 0) / 7;
-    insights.push(`Laying: ${(last7 * 100).toFixed(0)}% of days over the last 7 entries.`);
+    insights.push(`Average egg count over the last 7 entries: ${last7.toFixed(1)}.`);
   }
   const milk = series(mine, 'milk');
   if (milk.length >= 3) insights.push(`Milk: average ${(milk.slice(-7).reduce((s, p) => s + p.v, 0) / Math.min(7, milk.length)).toFixed(1)} L/day recently.`);
@@ -202,7 +204,7 @@ export function analyze({ animal, logs, events, clinical, breed, today = new Dat
     if (!f) continue;
     const s = series(mine, m.id);
     const base = s.length ? s[s.length - 1].date : today;
-    let d = s.length ? isoPlus(base, f) : today;
+    let d = s.length ? addDays(base, f) : today;
     if (d < today) d = today; // overdue → due now
     if (!next || d < next.date) next = { date: d, metric: m.label };
   }

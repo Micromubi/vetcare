@@ -21,7 +21,7 @@ Owners and farmers record an animal's weight, condition and daily signs over tim
 }
 ```
 
-Stored under `localStorage["vetcare3d.tracker.v1"]`. **Backup** downloads this JSON; **Restore** merges by id (safe to import twice).
+Stored under `localStorage["vetcare3d.tracker.v1"]`. Backup downloads a JSON copy. Restore validates the entire file before adding new records by ID. Existing device records take precedence, so repeated imports do not create duplicates. If device storage is full, export a backup before closing the tab. Calendar dates follow the device’s local time.
 
 ## Analysis (`src/core/analysis.js`)
 

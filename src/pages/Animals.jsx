@@ -2,10 +2,11 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { useApp, go, goPage } from '../App.jsx';
 import { useTracker, saveAnimal, deleteAnimal, addLog, deleteLog, addEvent, deleteEvent, exportJSON, importJSON, photoToDataUrl, today } from '../core/tracker.js';
 import { analyze, metricsFor, growthBand, ageInDays, ageLabel, daysBetween, METRICS } from '../core/analysis.js';
+import { addDays } from '../core/dates.js';
 import LineChart from '../components/LineChart.jsx';
 
 const STATUS = {
-  ok: { label: 'All good', cls: 'st-ok', icon: '✓' },
+  ok: { label: 'No recorded alerts', cls: 'st-ok', icon: '✓' },
   monitor: { label: 'Keep an eye on', cls: 'st-monitor', icon: '•' },
   soon: { label: 'See a vet soon', cls: 'st-soon', icon: '!' },
   emergency: { label: 'Emergency — go now', cls: 'st-emergency', icon: '‼' },
@@ -42,7 +43,7 @@ export default function Animals() {
 }
 
 function AnimalList() {
-  const { manifests } = useApp();
+  const { manifests, t } = useApp();
   const tr = useTracker();
   const pack = useSpeciesData([...new Set(tr.animals.map((a) => a.species))]);
   const [msg, setMsg] = useState('');
@@ -52,8 +53,8 @@ function AnimalList() {
     const f = e.target.files?.[0];
     if (!f) return;
     try {
-      const n = importJSON(await f.text());
-      setMsg(`Imported ${n} animal${n === 1 ? '' : 's'}.`);
+      const n = importJSON(await f.text(), manifests.map(m => m.id));
+      setMsg(t('backup.added', { n }));
     } catch (err) {
       setMsg('That file could not be read as a VetCare 3D backup.');
     }
@@ -128,7 +129,7 @@ function AnimalList() {
 function AnimalForm({ existing, onDone }) {
   const { manifests, route } = useApp();
   const [a, setA] = useState(
-    existing || { name: '', species: route.params?.species || manifests?.[0]?.id || 'dog', breedId: route.params?.breed || '', sex: 'unknown', neutered: false, birthDate: '', birthEstimated: false, idTag: '', notes: '', photo: null }
+    existing || { name: '', species: route.params?.species || manifests[0].id, breedId: route.params?.breed || '', sex: 'unknown', neutered: false, birthDate: '', birthEstimated: false, idTag: '', notes: '', photo: null }
   );
   const pack = useSpeciesData([a.species]);
   const p = pack(a.species);
@@ -141,10 +142,10 @@ function AnimalForm({ existing, onDone }) {
     let birthDate = a.birthDate || null, birthEstimated = a.birthEstimated;
     if (ageMode === 'approx' && approx.n) {
       const days = +approx.n * { weeks: 7, months: 30.4, years: 365.25 }[approx.unit];
-      birthDate = new Date(Date.now() - days * 86400000).toISOString().slice(0, 10);
+      birthDate = addDays(today(), -days);
       birthEstimated = true;
     }
-    const saved = saveAnimal({ ...a, breedId: a.breedId || null, birthDate, birthEstimated });
+    const saved = saveAnimal({ ...a, name: a.name.trim(), breedId: a.breedId || null, birthDate, birthEstimated });
     if (onDone) onDone();
     else goPage('animals', saved.id);
   };
@@ -161,7 +162,7 @@ function AnimalForm({ existing, onDone }) {
           </label>
           {a.photo && <button type="button" className="link-btn" onClick={() => set('photo', null)}>Remove</button>}
         </div>
-        <label>Name<input required value={a.name} onChange={(e) => set('name', e.target.value)} placeholder="e.g. Bingo, Cow 14, Layer flock A" /></label>
+        <label>Name<input required pattern=".*\S.*" value={a.name} onChange={(e) => set('name', e.target.value)} placeholder="e.g. Bingo, Cow 14, Layer flock A" /></label>
         <div className="two">
           <label>Species
             <select value={a.species} onChange={(e) => setA((x) => ({ ...x, species: e.target.value, breedId: '' }))}>
@@ -211,7 +212,7 @@ function AnimalForm({ existing, onDone }) {
 }
 
 function AnimalDetail({ id }) {
-  const { manifests, route } = useApp();
+  const { manifests, route, t } = useApp();
   const tr = useTracker();
   const animal = tr.animals.find((a) => a.id === id);
   const pack = useSpeciesData(animal ? [animal.species] : []);
@@ -264,6 +265,7 @@ function AnimalDetail({ id }) {
 
 function Overview({ animal, r, logs, breed, clinical, manifest, goCheckin }) {
   const w = logs.filter((l) => l.metrics.weight != null).map((l) => ({ age: ageInDays(animal, l.date), date: l.date, v: l.metrics.weight }));
+  const { t } = useApp();
   const useAge = animal.birthDate && w.every((p) => p.age != null);
   const toX = (p) => (useAge ? p.age / 7 : daysBetween(w[w.length - 1]?.date || today(), p.date) / 7);
   const points = w.map((p) => ({ x: +toX(p).toFixed(2), y: p.v, label: `${p.date}: ${p.v} kg` }));
@@ -309,7 +311,8 @@ function Overview({ animal, r, logs, breed, clinical, manifest, goCheckin }) {
       <aside className="ov-side">
         <div className="card">
           <h3>Analysis</h3>
-          {r.alerts.length === 0 ? <p className="ok-line">✓ Nothing needs attention from the data logged so far.</p> : (
+          {!clinical && <p className="small muted">{t('tracker.noRanges')}</p>}
+          {r.alerts.length === 0 ? <p className="muted">{t(r.logCount ? 'tracker.noAlerts' : 'tracker.noData')}</p> : (
             <ul className="alert-list">
               {r.alerts.map((a, i) => (
                 <li key={i} className={`al al-${a.urgency}`}>
@@ -355,15 +358,19 @@ function CheckIn({ animal, clinical, onSaved }) {
   const [date, setDate] = useState(today());
   const [vals, setVals] = useState({});
   const [note, setNote] = useState('');
+  const [invalid, setInvalid] = useState(false);
+  const { t } = useApp();
   const save = (e) => {
     e.preventDefault();
-    if (addLog({ animalId: animal.id, date, metrics: vals, note })) onSaved();
+    if (addLog({ animalId: animal.id, date, metrics: vals, note: note.trim() })) onSaved();
+    else setInvalid(true);
   };
   const bcs = clinical?.bodyCondition;
   return (
     <form className="form-card checkin" onSubmit={save}>
-      <div className="row between"><h3>Check-in</h3><input type="date" value={date} max={today()} onChange={(e) => setDate(e.target.value)} aria-label="Date" /></div>
+      <div className="row between"><h3>Check-in</h3><input type="date" required value={date} max={today()} onChange={(e) => setDate(e.target.value)} aria-label="Date" /></div>
       <p className="small muted">Fill in what you can — even one value helps. Weigh at the same time of day, before feeding.</p>
+      {invalid && <p role="alert">{t('tracker.empty')}</p>}
       <div className="metric-grid">
         {metrics.map((m) => (
           <label key={m.id} className="metric">
@@ -398,7 +405,7 @@ function Records({ animal, events, clinical, due }) {
   const suggestions = ev.type === 'vaccination' ? (clinical?.vaccination || []).map((v) => v.disease) : ev.type === 'deworming' ? (clinical?.parasiteControl || []).map((v) => v.parasite) : [];
   const submit = (e) => {
     e.preventDefault();
-    addEvent({ ...ev, animalId: animal.id, title: ev.title || EVENT_TYPES[ev.type].replace(/^\S+\s/, ''), nextDue: ev.nextDue || null });
+    addEvent({ ...ev, animalId: animal.id, title: ev.title.trim() || EVENT_TYPES[ev.type].replace(/^\S+\s/, ''), nextDue: ev.nextDue || null });
     setEv((x) => ({ ...x, title: '', notes: '', nextDue: '' }));
   };
   return (
@@ -407,12 +414,12 @@ function Records({ animal, events, clinical, due }) {
         <h3>Add a health record</h3>
         <div className="two">
           <label>Type<select value={ev.type} onChange={(e) => set('type', e.target.value)}>{Object.entries(EVENT_TYPES).map(([k, l]) => <option key={k} value={k}>{l}</option>)}</select></label>
-          <label>Date<input type="date" value={ev.date} onChange={(e) => set('date', e.target.value)} /></label>
+          <label>Date<input type="date" required value={ev.date} max={today()} onChange={(e) => set('date', e.target.value)} /></label>
         </div>
         <label>What<input list="ev-sugg" value={ev.title} onChange={(e) => set('title', e.target.value)} placeholder={ev.type === 'vaccination' ? 'e.g. Rabies, Newcastle disease, PPR' : 'Short title'} /></label>
         <datalist id="ev-sugg">{suggestions.map((s) => <option key={s} value={s} />)}</datalist>
         <div className="two">
-          <label>Next due (optional)<input type="date" value={ev.nextDue} onChange={(e) => set('nextDue', e.target.value)} /></label>
+          <label>Next due (optional)<input type="date" value={ev.nextDue} min={ev.date} onChange={(e) => set('nextDue', e.target.value)} /></label>
           <label>Notes / vet / product<input value={ev.notes} onChange={(e) => set('notes', e.target.value)} /></label>
         </div>
         <button className="btn" type="submit">Add record</button>
