@@ -56,7 +56,7 @@ This matters more than anything else in a 3D PR.
 - **Your own work:** you agree it can be used in VetCare, including in the commercial app (see [Contribution terms](#contribution-terms)).
 - **Third-party models:** only **CC0, CC BY or CC BY-SA**. Never NonCommercial (NC), NoDerivatives (ND), "editorial use only", or anything with no stated licence.
 - For every third-party source, add an entry to `tools/models/credits.json` (title, author, link, licence) and mention it in the PR.
-- Never commit paid marketplace models unless the maintainer has bought a licence that allows it.
+- Do not buy marketplace models or licences for VetCare. Use existing assets with suitable rights, or freely available assets that meet the licence requirements above.
 
 ### How to submit
 
@@ -87,6 +87,8 @@ Read [docs/CONTENT_GUIDE.md](docs/CONTENT_GUIDE.md) and [docs/PACK_SCHEMA.md](do
 
 ## Contribution terms
 
+VetCare 3D is a volunteer community project. There is no budget for fees or expenses; please do not spend money on the project. Ask about scope in the relevant GitHub issue before starting.
+
 VetCare does not yet have an open-source licence (see the README). By opening a pull request you confirm that:
 
 1. the work is yours, or you have the right to contribute it under the licence you state; and
@@ -100,4 +102,4 @@ Be respectful and patient. Give useful, specific feedback. Harassment or abuse o
 
 ## Questions
 
-Open an issue with the `question` label. For partnerships, paid tasks or a longer-term role, contact **Nodestech** at [www.nodestech.com.ng](https://www.nodestech.com.ng).
+Open an issue with the `question` label, or ask in the [3D contributor thread](https://github.com/Micromubi/vetcare/issues/1). Please agree scope before starting and keep personal details out of public threads.
